@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【2026年11月最新】複合機のセキュリティ対策は何をする？インターネットから見えていないかの確かめ方、セキュリティプリント、メーカー6社の公式情報 | AIdollargame</title>
+<meta name="description" content="複合機のセキュリティを、IPA・JVNとメーカー6社の公式情報で整理。インターネットから見えていないかの3つの手順、2023〜2026年の脆弱性8件（CVSS 9.4の例も）、セキュリティプリントの仕組み、調達のセキュリティ要件、総務・情シスが確かめる10項目まで。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/fukugoki.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="【2026年11月最新】複合機のセキュリティ対策は何をする？インターネットから見えていないかの確かめ方、セキュリティプリント、メーカー6社の公式情報">
+<meta property="og:description" content="複合機のセキュリティを、IPA・JVNとメーカー6社の公式情報で整理。インターネットから見えていないかの3つの手順、2023〜2026年の脆弱性8件（CVSS 9.4の例も）、セキュリティプリントの仕組み、調達のセキュリティ要件、総務・情シスが確かめる10項目まで。">
+<meta property="og:url" content="https://aidollargame.com/security/fukugoki.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="複合機のセキュリティ対策">
+<meta name="twitter:description" content="複合機のセキュリティを、IPA・JVNとメーカー6社の公式情報で整理。インターネットから見えていないかの3つの手順、2023〜2026年の脆弱性8件（CVSS 9.4の例も）、セキュリティプリントの仕組み、調達のセキュリティ要件、総務・情シスが確かめる10項目まで。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "複合機のセキュリティ対策",
+   "item": "https://aidollargame.com/security/fukugoki.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "【2026年11月最新】複合機のセキュリティ対策は何をする？インターネットから見えていないかの確かめ方、セキュリティプリント、メーカー6社の公式情報",
+ "description": "複合機のセキュリティを、IPA・JVNとメーカー6社の公式情報で整理。インターネットから見えていないかの3つの手順、2023〜2026年の脆弱性8件（CVSS 9.4の例も）、セキュリティプリントの仕組み、調達のセキュリティ要件、総務・情シスが確かめる10項目まで。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  }
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/fukugoki.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "複合機 セキュリティ"
+  },
+  {
+   "@type": "Thing",
+   "name": "複合機 セキュリティ要件"
+  },
+  {
+   "@type": "Thing",
+   "name": "複合機 セキュリティプリント"
+  },
+  {
+   "@type": "Thing",
+   "name": "複合機 セキュリティ印刷"
+  },
+  {
+   "@type": "Thing",
+   "name": "キヤノン 複合機 セキュリティ"
+  },
+  {
+   "@type": "Thing",
+   "name": "リコー 複合機 セキュリティ"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "複合機のセキュリティ対策は何から始めればよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "最初に、複合機のIPアドレスがプライベートIPアドレス（10.、172.16〜31.、192.168.で始まる範囲）かを操作パネルか設定一覧で確かめます。次に、管理者パスワードが初期値のままでないかを確かめます。キヤノン、シャープ、京セラ、コニカミノルタ、富士フイルムビジネスイノベーションは、脆弱性のお知らせで共通して、インターネットに直接つながずファイアウォールやルーターで守られたネットワークの中で使うこと、初期パスワードを変えることを求めています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "複合機がインターネットに直接つながっているか、どうやって分かりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "シャープは、複合機がプライベートIPアドレスを持っていれば、インターネットから直接届かない状態だと判断できると案内しています。ただし、ルーターでポート転送やDMZを設定していると、プライベートIPアドレスでも外から届きます。ルーターの設定も合わせて見て、必要なら会社の外から見える機器を洗い出す調査を頼みます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "セキュリティプリントとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "印刷データを複合機の中に一度ためておき、利用者が複合機の前でパスワードを入れるかICカードで認証したときに印刷する機能です。富士フイルムビジネスイノベーションは「セキュリティープリント」「プライベートプリント」、キヤノンは「セキュアプリント」、リコーは「機密印刷」と呼んでいます。印刷物の放置や取り違えを防ぎます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "複合機のセキュリティ要件には何を書けばよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの「IT製品の調達におけるセキュリティ要件リスト活用ガイドブック」第2.1版（令和8年2月）は、HCD-PPかHCD cPPと同等以上の要件に適合したISO/IEC 15408認証を取得していること、という記載例を示しています。オフィス向け大型複合機は認証を取った製品が多く、小型機や家庭向けは少ないとしています。認証は構成ごとに与えられるため、納める構成と同じかも確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "キヤノンやリコーの複合機の脆弱性情報はどこで見られますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "キヤノンは canon.jp のサポートインフォメーション一覧に脆弱性対応のお知らせを載せています。リコーはリコーグループの「脆弱性ごとの情報リスト」に2022年10月1日以降の脆弱性情報を載せ、RSSでも配信しています。どのメーカーも、JVN（jvn.jp）でメーカー名や製品名を検索すると、IPAとJPCERT/CCが公表した情報を見られます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "複合機のファームウェアは自分で更新できますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "メーカーと契約で違います。富士フイルムビジネスイノベーションはEP-BBの自動更新を設定していれば自動で更新され、そうでなければカストマーコンタクトセンターに問い合わせるよう案内しています。シャープは販売店かお客様相談窓口、京セラは保守実施店への依頼を案内しています。まずリースや保守の契約先に、今の版と最新の版を聞きます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "NOTICEの注意喚起は複合機も対象ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "NOTICEは総務省、NICT、ICT-ISACなどが2019年2月20日から行っている取り組みで、グローバルIPアドレスでインターネットにつながったIoT機器を観測して注意喚起します。公式サイトのトップで具体的に挙げているのはルーターとネットワークカメラで、複合機を対象として明記した記述は確認できず（未確認）です。NOTICEから連絡が来ないことを、複合機が安全な理由にはしないでください。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "複合機をリースで返すとき、データは消えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "自動で消えるとは限りません。富士フイルムビジネスイノベーションの白書では、HDDの機種はオプションの上書き消去キットが無いと初期化だけになり、SSDで暗号化している機種は一括消去で鍵ごと消えると説明しています。誰がいつどの方法で消すかを販売店と決め、複合機に登録していたサーバーやメールのパスワードは返却後に変えます。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">MFP SECURITY</div>
+  <h1>【2026年11月最新】複合機のセキュリティ対策は何をする？インターネットから見えていないかの確かめ方、セキュリティプリント、メーカー6社の公式情報</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約11分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>複合機のセキュリティ対策は、インターネットから管理画面が見えないようにすること、管理者パスワードを初期値から変えること、ファームウェアを最新にすることの3つから始めます。キヤノン、シャープ、京セラ、コニカミノルタ、富士フイルムビジネスイノベーションは脆弱性のお知らせで共通して、ファイアウォールやルーターで守られたネットワークの中でプライベートIPアドレスを使うよう求めています。印刷物の放置はセキュリティプリントで、リース返却時の漏えいはデータ消去で防ぎます。</div>
+
+<h2 data-en="WHY MFP" class="blue">複合機のセキュリティとは：中身はネットワークにつながったコンピューター</h2>
+<p>会社の複合機は、コピー機である前に、社内のネットワークにつながった1台のコンピューターです。中にはハードディスクかSSDがあり、印刷・スキャン・ファクスのデータが一時的に保存されます。ブラウザから設定を変える管理画面（Webの管理画面）を持ち、アドレス帳には取引先のメールアドレスやファクス番号が入っています。スキャンした文書をメールやファイルサーバーに送るため、メールサーバーや共有フォルダにログインするためのIDとパスワードも複合機の中に登録されています。</p>
+<p>IPA（情報処理推進機構）の「5分でできる！情報セキュリティ自社診断」は、25項目のNo.4「データの共有設定を必要な人に限定していますか？」の説明で、「ネットワーク接続した複合機の設定を間違ったために、無関係な人に情報を覗き見られるトラブルが増えています」と書いています。対策の例として、ネットワーク接続の複合機・カメラ・NASの共有範囲を限定すること、異動や退職のときに設定を変える（削除する）ことを挙げています。25項目の全体は<a href="./checklist.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ対策チェックリスト</a>にまとめています。</p>
+<p>総務や情シスの担当者が複合機について確かめることは、大きく分けて次の4つです。</p>
+<ol>
+<li>インターネットから複合機の管理画面が見えていないか（置き場所とネットワークの設定）</li>
+<li>管理者パスワードが初期値のままになっていないか、誰が使えるか（認証と権限）</li>
+<li>ファームウェアが最新か、メーカーのサポートが続いている機種か（脆弱性への対応）</li>
+<li>リース返却や廃棄のときに、中のデータを消しているか（残ったデータの消去）</li>
+</ol>
+<p>会社のネットワークの出入口（ファイアウォールやルーター）の考え方は<a href="./network.html" style="color:#111111;text-decoration:underline;">ファイアウォールとルーターのセキュリティ対策</a>に、NASについては<a href="./nas.html" style="color:#111111;text-decoration:underline;">NASのランサムウェア対策</a>に書いています。このページは複合機に固有の話だけを扱います。</p>
+<h2 data-en="THREATS" class="amber">複合機のセキュリティ上の脅威：公的な資料が挙げる6つ</h2>
+<p>IPAの「IT製品の調達におけるセキュリティ要件リスト活用ガイドブック」第2.1版（令和8年2月）は、デジタル複合機（MFP）のセキュリティ上の脅威として次の6つを挙げ、それぞれに対応する機能を整理しています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>脅威（要件リストの表現）</th><th>何が起きるか</th><th>対応する機能の例</th></tr></thead><tbody>
+<tr><td class="n">1. 他の利用者による不正な操作</td><td>権限のない社員や来訪者が、他人の文書を印刷・閲覧・転送する</td><td>利用者の識別認証（ログイン）、アクセス制御</td></tr>
+<tr><td class="n">2. 通信データの盗聴、改ざん</td><td>パソコンと複合機の間、複合機とサーバーの間の通信が盗み見られる</td><td>通信の暗号化、ファクス回線から社内ネットワークへの転送の禁止</td></tr>
+<tr><td class="n">3. 管理機能への不正なアクセス</td><td>管理画面に入られ、設定やアドレス帳を書き換えられる</td><td>管理者の認証と、管理機能の制限</td></tr>
+<tr><td class="n">4. 複合機のソフトウェアの改ざん・破損</td><td>ファームウェアを書き換えられ、複合機が別の目的に使われる</td><td>起動時の自己テスト（完全性の検証）</td></tr>
+<tr><td class="n">5. 監査ログの改ざん・不正な削除</td><td>誰が何をしたかの記録が消され、後から追えなくなる</td><td>監査ログの生成・保護・タイムスタンプ</td></tr>
+<tr><td class="n">6. 複合機内に保存された文書データの漏えい</td><td>リース終了の返却や廃棄の後、ハードディスクから文書が取り出される</td><td>残ったデータを使えなくする機能、上書き消去、暗号化</td></tr>
+</tbody></table></div>
+<p>富士フイルムビジネスイノベーションの「デジタル複合機のセキュリティー白書」も、ほぼ同じ分け方で7つの脅威を挙げています。上の6つに、「管理者またはエンドユーザーのうっかりミスによる情報漏えい」（誤送信や印刷物の放置）を加えた形です。メーカーの機能の説明も、この分け方に沿って書かれていることが多いので、カタログや提案書を比べるときの物差しに使えます。</p>
+<h2 data-en="INTERNET EXPOSURE" class="blue">複合機がインターネットから見えていないか：確かめ方</h2>
+<p>キヤノン、シャープ、京セラ、コニカミノルタ、富士フイルムビジネスイノベーションの各社は、脆弱性のお知らせの中で、共通して「複合機をインターネットに直接つながず、ファイアウォールやルーターで守られたネットワークの中で使う」ことを求めています。キヤノン、シャープ、京セラ、コニカミノルタは、さらに複合機にプライベートIPアドレスを設定することを挙げています。京セラは、グローバルIPアドレスでの運用は情報漏えいのリスクを高めると書いています。</p>
+<p>シャープは、複合機がプライベートIPアドレスを持っていれば、インターネットから直接は届かない状態だと判断できるとし、グローバルIPアドレスでつながっている場合は速やかに見直すよう案内しています。プライベートIPアドレスは、インターネットの標準を決める文書 RFC 1918 で、次の3つの範囲と決められています。</p>
+<ul>
+<li>10.0.0.0 から 10.255.255.255</li>
+<li>172.16.0.0 から 172.31.255.255</li>
+<li>192.168.0.0 から 192.168.255.255</li>
+</ul>
+<h3>手順1：複合機のIPアドレスを見る</h3>
+<p>操作パネルの設定画面か、印刷できる設定一覧（ネットワークの設定リスト）で、複合機のIPアドレスを見ます。上の3つの範囲に入っていれば、複合機そのものはプライベートIPアドレスです。入っていなければ、グローバルIPアドレスでインターネットに直接つながっている可能性があるので、販売店に見直しを頼みます。メニューの名前は機種ごとに違うため、取扱説明書かメーカーのスタートガイドを見ます。</p>
+<h3>手順2：ルーターで複合機への通り道が開いていないか見る</h3>
+<p>複合機がプライベートIPアドレスでも、ルーターのポート転送（ポートフォワーディング）、DMZ、UPnPの設定によって、外から複合機の管理画面に届くことがあります。遠隔で印刷やスキャンを使うために、導入時に開けたまま残っている例もあります。ルーターの管理画面で見る順番は<a href="./network.html" style="color:#111111;text-decoration:underline;">ルーターのセキュリティ設定の確認方法</a>に書いています。</p>
+<h3>手順3：外から見て確かめる</h3>
+<p>IPAは2025年12月と2026年4月の長期休暇前の注意喚起で、インターネットに接続された機器・装置類の脆弱性や設定不備を悪用する「ネットワーク貫通型攻撃」が相次いでいると書き、自分の組織のインターネットに接続された機器を確かめるよう求めています。IoT機器を把握するために、SHODAN（インターネットにつながった機器を調べて一覧にする検索サービス）の利用も検討するよう案内しています。会社の外から何が見えているかを洗い出す方法は、<a href="./asm.html" style="color:#111111;text-decoration:underline;">ASM診断（外から見える資産の洗い出し）</a>にまとめています。</p>
+<p>インターネットからの接続をどうしても許す場合について、富士フイルムビジネスイノベーションは、必要なIPアドレスだけに限るか、VPNでつなぐことを検討するよう書いています。VPN機器そのものの対策は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPNのセキュリティ対策</a>にあります。</p>
+<h2 data-en="VULNERABILITIES" class="amber">複合機の脆弱性：2023年から2026年の公表例</h2>
+<p>複合機の脆弱性は、JVN（IPAとJPCERT/CCが運営する脆弱性対策情報のポータル）と、各メーカーのお知らせで公表されます。下の表は、JVNとメーカーの公式ページで確かめたものだけです。多くはブラウザから使う管理画面（Webの管理画面）の不具合で、管理画面が外から見えない場所にあれば、悪用される経路が狭まります。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>公表日</th><th>メーカー</th><th>内容</th><th>対策（公表元の案内）</th></tr></thead><tbody>
+<tr><td class="n">2023年8月1日</td><td>京セラドキュメントソリューションズ</td><td>管理ツール Command Center RX のパストラバーサル、DoS、ユーザー名の列挙（CVE-2023-34259〜34261、JVNVU#98785541）</td><td>対策ファームウェアは保守実施店に依頼。ユーザー名の列挙はアカウントロック機能の設定で防ぐ</td></tr>
+<tr><td class="n">2024年10月25日</td><td>シャープ、東芝テック</td><td>9件の脆弱性。Webの認証を迂回される不具合（CVE-2024-47406、CVSS基本値9.1）を含む（JVNVU#95063136）</td><td>ファームウェアを更新。インターネットに直接つながない。管理者パスワードを初期値から変える</td></tr>
+<tr><td class="n">2025年4月1日</td><td>キヤノン</td><td>一部のプリンタドライバの境界外書き込み。EMFレコードの処理の不具合（CVE-2025-1268）はCVSS基本値9.4（JVNVU#93701955）</td><td>CVE-2025-1268はアップデート。残り3件はワークアラウンド</td></tr>
+<tr><td class="n">2025年5月12日</td><td>リコー（コニカミノルタジャパンも該当製品あり）</td><td>Web Image Monitor の反射型クロスサイトスクリプティング（CVE-2025-41393、JVN#20474768）</td><td>Web Image Monitor を最新版へ更新</td></tr>
+<tr><td class="n">2025年6月30日</td><td>コニカミノルタ</td><td>pass-back攻撃で、複合機に登録したLDAP・SMTP・SMBなどの外部サービスのパスワードが漏れるおそれ（CVE-2025-6081）</td><td>管理者パスワードを初期値から変える。アドレス帳の変更を管理者に限る。権限の強いアカウントを複合機に登録しない</td></tr>
+<tr><td class="n">2026年6月29日（対象機種一覧の更新日）</td><td>キヤノン</td><td>リモート管理機能で、管理者権限を得た第三者にアドレス帳などの情報を取られるおそれ（CVE-2026-1789）</td><td>一部機種はファームウェアの更新。インターネットに直接つながない。管理者と一般利用者のIDを分ける</td></tr>
+<tr><td class="n">2026年7月31日</td><td>シャープ</td><td>認可されていない権限で機能に入れる不具合、USBから印刷したPDFで別のファイルが印刷される不具合（CVE-2026-60011、CVE-2026-63545、JVNVU#98759887）</td><td>対策ファームウェアは販売店かお客様相談窓口へ。ファームウェアの提供が終わった機種は回避策、利用停止、後継機への移行を検討</td></tr>
+<tr><td class="n">2026年9月30日</td><td>富士フイルムビジネスイノベーション</td><td>Webの管理画面のパストラバーサルで機器内部の情報を参照されるおそれ（CVE-2026-78249、CVSSv4基本値6.8）。掲載時点で悪用は確認されていない</td><td>対策版ファームウェア。EP-BBの自動更新を設定していれば自動で更新</td></tr>
+</tbody></table></div>
+<h3>複合機に登録した「別のシステムのパスワード」が狙われる</h3>
+<p>コニカミノルタの2025年6月30日のお知らせが扱う pass-back攻撃は、複合機の設定画面に入った者が、接続先のサーバーを自分の用意したサーバーに書き換え、複合機が送ってくるLDAP・SMTP・FTP・SMB・WebDAVのIDとパスワードを受け取る手口です。複合機そのものより、スキャンの送り先として登録した共有フォルダやメールサーバー、Active Directoryのパスワードが漏れることが問題になります。コニカミノルタは、Active Directoryなどで強い権限を持つアカウントを複合機に登録しないよう求めています。スキャン用には、送り先のフォルダだけに書き込める専用のアカウントを作ります。</p>
+<h3>ファームウェアの提供が終わった機種</h3>
+<p>シャープの2026年7月31日のお知らせは、対策ファームウェアを出せる機種（表1）と、ファームウェアのサポートが終わった機種（表2）を分けて載せ、表2の機種はすべての版が影響を受けるとしています。表2の機種については、回避策を実施するか、使うのをやめるか、後継の機種に移るかを検討するよう書いています。リース期間の長い複合機は、契約の途中でファームウェアの提供が終わることがあります。機種名を販売店に伝え、ファームウェアの提供がいつまで続くかを聞いておきます。</p>
+<h2 data-en="VENDORS" class="blue">メーカー別：公式のセキュリティ情報、主な機能、ファームウェア更新の案内</h2>
+<p>下の表は、各メーカーの公式ページで確かめた事実だけです。機能の有無や名前は機種とオプションで変わるため、自社の機種の取扱説明書（セキュリティ編）で確かめます。確かめられなかった項目は「未確認」と書いています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>メーカー</th><th>脆弱性・セキュリティ情報の公式ページ</th><th>印刷物を本人だけが受け取る機能（公式の名前）</th><th>ファームウェア更新の案内</th></tr></thead><tbody>
+<tr><td class="n">キヤノン</td><td>canon.jp の「サポートインフォメーション一覧」に脆弱性対応のお知らせを掲載。キヤノン株式会社は「製品をネットワークに接続する際のセキュリティ対策について」を別に公開</td><td>セキュアプリント、暗号化セキュアプリント（暗号化セキュアプリントはドライバーに専用の拡張を入れる。必要なオプションは機種ごと）</td><td>お知らせごとの対象機種一覧で確かめ、該当すれば最新のファームウェアに更新</td></tr>
+<tr><td class="n">リコー</td><td>リコーグループの「脆弱性ごとの情報リスト」。2022年10月1日以降の脆弱性情報をここに載せ、RSSでも配信</td><td>機密印刷（出力データを本体に「機密印刷文書」として保存し、操作部で印刷する）</td><td>共通の案内文は未確認（脆弱性ごとのページで案内）</td></tr>
+<tr><td class="n">シャープ</td><td>ビジネス向け複合機の「サポート」ページのお知らせ欄に、脆弱性のお知らせを掲載</td><td>未確認</td><td>購入した販売店か、お客様相談窓口に相談</td></tr>
+<tr><td class="n">京セラドキュメントソリューションズ</td><td>「お知らせ（過去の情報）」に、複合機・プリンターのセキュリティー脆弱性のお知らせを掲載</td><td>未確認</td><td>保守実施店に依頼</td></tr>
+<tr><td class="n">コニカミノルタ</td><td>Konica Minolta の Product Security サイトの Vulnerability Information（英語）。ID別（km-2025-0003 など）に掲載</td><td>英語版の取扱説明書では Secure Print（文書IDとパスワードで本体に保存し、パネルで入力して印刷）。日本語の機能名は未確認</td><td>契約しているサービス担当者に相談</td></tr>
+<tr><td class="n">富士フイルムビジネスイノベーション</td><td>「脆弱性に関する情報」の一覧。報告を受け付ける「脆弱性公開ポリシー」（ISO/IEC 29147に基づく）も公開</td><td>セキュリティープリント（パスワードを入れて出力）、プライベートプリント（認証した本人のジョブだけを出力）</td><td>EP-BBの自動更新を設定していれば自動。そうでなければカストマーコンタクトセンターに問い合わせ</td></tr>
+</tbody></table></div>
+<p>リコーの Web Image Monitor の脆弱性（JVN#20474768）では、コニカミノルタジャパンにも「該当製品あり」とされました。同じ部品やソフトを複数のメーカーが使っている場合があるため、JVNのお知らせは自社のメーカー名だけでなく、製品の名前でも確かめます。</p>
+<h2 data-en="SECURE PRINT" class="amber">複合機のセキュリティプリント（セキュリティ印刷）とは</h2>
+<p>セキュリティプリントは、パソコンから送った印刷データをすぐに紙にせず、複合機の中に一度ためておき、利用者が複合機の前でパスワードを入れるかICカードで認証したときに初めて印刷する機能です。印刷物の置き忘れ、他人の取り違え、持ち去りを防ぎます。メーカーによって名前が違い、富士フイルムビジネスイノベーションは「セキュリティープリント」「プライベートプリント」、キヤノンは「セキュアプリント」、リコーは「機密印刷」と呼んでいます。</p>
+<h3>パスワード方式と認証方式の違い</h3>
+<p>富士フイルムビジネスイノベーションの白書は、2つを分けて説明しています。</p>
+<ul>
+<li>セキュリティープリント：第三者に見られたくない文書を、出力データを本体に一時的にためておき、パスワードを入れて出力を始める。無償のツールで、プリンタードライバーの設定をセキュリティープリントに固定することもできる。</li>
+<li>プライベートプリント：印刷ジョブを強制的に複合機の記憶装置にため、認証した後に出力する。放置プリントやミスプリントを防ぐ。認証モードでの運用が必要。</li>
+</ul>
+<p>キヤノンの取扱説明書は、セキュア文書と暗号化セキュア文書は印刷しなくても自動的に消去され、消去までの時間は本体の「セキュアプリント消去時間」で変えられると説明しています。キヤノンとコニカミノルタは、パソコンからの印刷をセキュアプリント（Secure Print）だけに限る設定があることも取扱説明書に書いています。</p>
+<h3>導入するときに決めること</h3>
+<ol>
+<li>全員の印刷を必ず保留にするか、給与明細や人事書類など特定の書類だけにするか</li>
+<li>本人の確かめ方を、印刷ごとのパスワードにするか、社員証などのICカードにするか（ICカードは読み取り装置のオプションが要る機種が多い）</li>
+<li>印刷されずに残ったデータを何時間で消すか</li>
+<li>ドライバーの設定を固定して、利用者が普通の印刷に戻せないようにするか</li>
+</ol>
+<p>セキュリティプリントは、複合機の前での取り違えや放置を防ぐ機能です。管理画面がインターネットから見えている、管理者パスワードが初期値のまま、という問題は解決しません。上の「インターネットから見えていないか」と、下の確認項目とは別に考えます。パスワードの決め方は<a href="./password.html" style="color:#111111;text-decoration:underline;">会社のパスワード管理</a>にあります。</p>
+<h2 data-en="REQUIREMENTS" class="blue">複合機のセキュリティ要件：調達仕様書に書くこと</h2>
+<p>官公庁や大企業の調達で使われる「複合機のセキュリティ要件」は、IPAの「IT製品の調達におけるセキュリティ要件リスト」が基になっています。活用ガイドブック第2.1版は、国際標準に基づく要件を使う場合の調達仕様書の記載例として、次の文を示しています。</p>
+<p>「以下のいずれかと同等以上のセキュリティ要件に適合したISO/IEC 15408（Common Criteria）認証を取得していること。Protection Profile for Hardcopy Devices（Version 1.0 以上）、collaborative Protection Profile for Hardcopy Devices（Version 1.0 以上）」</p>
+<p>Protection Profile for Hardcopy Devices（HCD-PP）は、IPAと米国の認証機関NIAPが、日米の複合機メーカーや評価機関と協力して作った、複合機の政府調達のためのセキュリティ要件です（V1.0は2015年9月10日付）。後継の collaborative Protection Profile（HCD cPP）について、IPAは今後CCRA加盟国全体でこれに適合する製品が主流になると見ています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>複合機の種類（ガイドブックの区分）</th><th>要件リストを使えるか</th><th>ガイドブックの説明</th></tr></thead><tbody>
+<tr><td class="n">[A] 印刷業務向けプロダクションプリンター</td><td>現状は使える製品が無い</td><td>設置場所とネットワークを分け、リモート管理機能を業務で使わず、暗証番号を設定するなど、使う環境で守る</td></tr>
+<tr><td class="n">[B] オフィス向け大型複合機</td><td>使える</td><td>認証を取った製品が市場に多い。ただしファイアウォールで守られていない場所に置くと、認証の前提が崩れる</td></tr>
+<tr><td class="n">[C] 小規模オフィス向け小型複合機</td><td>使える場合もある（注意が必要）</td><td>認証を取った製品はあまり出回っていない</td></tr>
+<tr><td class="n">[D] 家庭向けインクジェット複合機</td><td>現状は使える製品が無い</td><td>共用のオフィスでの利用なら[B]の調達を検討する</td></tr>
+</tbody></table></div>
+<p>ガイドブックは注意点も書いています。ISO/IEC 15408の認証は特定の構成と版に与えられるため、ファクスのオプションの有無など構成が違うと、認証を取った製品とみなせない場合があります。中小企業が入札をしない場合でも、見積もりを取るときに「この機種はHCD-PPかHCD cPPの認証を取っているか」「認証の構成と、納める構成は同じか」を販売店に聞くと、セキュリティ機能を比べる材料になります。認証を取った製品の一覧は、IPAのJISEC（ITセキュリティ評価及び認証制度）のサイトで公開されています。</p>
+<h2 data-en="CHECKLIST" class="amber">総務・情シスが確かめる10項目</h2>
+<p>キヤノンの「製品をネットワークに接続する際のセキュリティ対策について」（2026年4月23日掲載）、コニカミノルタの一般的な推奨事項（2025年6月30日のお知らせ）、シャープと富士フイルムビジネスイノベーションの脆弱性のお知らせに共通して書かれている項目を、確かめる順に並べました。</p>
+<ol>
+<li>複合機のIPアドレスがプライベートIPアドレスか（上の手順1）</li>
+<li>ルーターに複合機向けのポート転送やDMZの設定が残っていないか（上の手順2）</li>
+<li>管理者パスワードを初期値から変えたか。初期値は取扱説明書に書かれていて誰でも知りうる、とシャープは書いている</li>
+<li>管理者と一般利用者のIDとパスワードを分けているか。管理者パスワードを知っている人を最小限にしているか</li>
+<li>管理画面へのパスワードによるアクセス制限がオンになっているか（シャープは工場出荷時にオンと案内）</li>
+<li>使わない機能とポートを止めているか（例：使っていない古い印刷の通信方式、遠隔管理）</li>
+<li>通信の暗号化（HTTPS、LDAPS、IPPSなど）を、使える所でオンにしているか</li>
+<li>スキャンの送り先に登録したアカウントが、必要な最小限の権限か</li>
+<li>ファームウェアが最新か。メーカーのお知らせを定期的に見る担当を決めているか</li>
+<li>監査ログや通信ログを取れる機種なら、定期的に見ているか</li>
+</ol>
+<p>3と4の管理者パスワードは、ルーターやNASと同じく、全拠点で同じものを使い回さないようにします。複合機やシステムが使うIDは多要素認証の例外になりやすいため、<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証の導入</a>で書いた例外アカウントの洗い出しにも入れます。</p>
+<h2 data-en="DISPOSAL" class="blue">リース返却・廃棄のときのデータ消去</h2>
+<p>要件リストの6つ目の脅威は、リース終了の返却や廃棄の後に、複合機の中に残った文書データが漏れることです。暗号化も物理的な消去もしていなければ、画面からは見えなくなっていても復元される可能性がある、と富士フイルムビジネスイノベーションの白書は書いています。</p>
+<p>同じ白書は、消し方を記憶装置の種類で分けて説明しています。</p>
+<ul>
+<li>HDDを積んだ機種：オプションの「データ上書き消去キット」を入れていれば、HDDのデータを上書きして消す（上書きは1回か3回を選べる）。入れていない機種は初期化（フォーマット）だけになる。</li>
+<li>SSDを積んだ機種：初期化（Secure Erase）で消す。保存データを暗号化していれば、一括消去で暗号化の鍵も消え、データを読み出せなくなる。</li>
+</ul>
+<p>京セラドキュメントソリューションズも、廃棄の段階で設定の初期化と内部データの完全消去ができると説明しています。リースを返すときは、アドレス帳と、スキャンの送り先に登録したパスワードも中に残っていることを前提に、誰がいつどの方法で消すかを販売店と決めておきます。複合機に登録していたサーバーやメールのパスワードは、返却の後に変えます。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=fukugoki" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。この話題では、承諾を得て会社の外から複合機の管理画面やルーターの開いた通り道が見えていないかを調べ、ルーターの設定を直します。複合機本体のファームウェア更新とデータ消去は、リース・保守の契約先の作業です。パソコンの監視（EDR）とWAFは引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
+
+
+<h2>よくある質問</h2>
+<h3>複合機のセキュリティ対策は何から始めればよいですか？</h3>
+<p>最初に、複合機のIPアドレスがプライベートIPアドレス（10.、172.16〜31.、192.168.で始まる範囲）かを操作パネルか設定一覧で確かめます。次に、管理者パスワードが初期値のままでないかを確かめます。キヤノン、シャープ、京セラ、コニカミノルタ、富士フイルムビジネスイノベーションは、脆弱性のお知らせで共通して、インターネットに直接つながずファイアウォールやルーターで守られたネットワークの中で使うこと、初期パスワードを変えることを求めています。</p>
+<h3>複合機がインターネットに直接つながっているか、どうやって分かりますか？</h3>
+<p>シャープは、複合機がプライベートIPアドレスを持っていれば、インターネットから直接届かない状態だと判断できると案内しています。ただし、ルーターでポート転送やDMZを設定していると、プライベートIPアドレスでも外から届きます。ルーターの設定も合わせて見て、必要なら会社の外から見える機器を洗い出す調査を頼みます。</p>
+<h3>セキュリティプリントとは何ですか？</h3>
+<p>印刷データを複合機の中に一度ためておき、利用者が複合機の前でパスワードを入れるかICカードで認証したときに印刷する機能です。富士フイルムビジネスイノベーションは「セキュリティープリント」「プライベートプリント」、キヤノンは「セキュアプリント」、リコーは「機密印刷」と呼んでいます。印刷物の放置や取り違えを防ぎます。</p>
+<h3>複合機のセキュリティ要件には何を書けばよいですか？</h3>
+<p>IPAの「IT製品の調達におけるセキュリティ要件リスト活用ガイドブック」第2.1版（令和8年2月）は、HCD-PPかHCD cPPと同等以上の要件に適合したISO/IEC 15408認証を取得していること、という記載例を示しています。オフィス向け大型複合機は認証を取った製品が多く、小型機や家庭向けは少ないとしています。認証は構成ごとに与えられるため、納める構成と同じかも確かめます。</p>
+<h3>キヤノンやリコーの複合機の脆弱性情報はどこで見られますか？</h3>
+<p>キヤノンは canon.jp のサポートインフォメーション一覧に脆弱性対応のお知らせを載せています。リコーはリコーグループの「脆弱性ごとの情報リスト」に2022年10月1日以降の脆弱性情報を載せ、RSSでも配信しています。どのメーカーも、JVN（jvn.jp）でメーカー名や製品名を検索すると、IPAとJPCERT/CCが公表した情報を見られます。</p>
+<h3>複合機のファームウェアは自分で更新できますか？</h3>
+<p>メーカーと契約で違います。富士フイルムビジネスイノベーションはEP-BBの自動更新を設定していれば自動で更新され、そうでなければカストマーコンタクトセンターに問い合わせるよう案内しています。シャープは販売店かお客様相談窓口、京セラは保守実施店への依頼を案内しています。まずリースや保守の契約先に、今の版と最新の版を聞きます。</p>
+<h3>NOTICEの注意喚起は複合機も対象ですか？</h3>
+<p>NOTICEは総務省、NICT、ICT-ISACなどが2019年2月20日から行っている取り組みで、グローバルIPアドレスでインターネットにつながったIoT機器を観測して注意喚起します。公式サイトのトップで具体的に挙げているのはルーターとネットワークカメラで、複合機を対象として明記した記述は確認できず（未確認）です。NOTICEから連絡が来ないことを、複合機が安全な理由にはしないでください。</p>
+<h3>複合機をリースで返すとき、データは消えますか？</h3>
+<p>自動で消えるとは限りません。富士フイルムビジネスイノベーションの白書では、HDDの機種はオプションの上書き消去キットが無いと初期化だけになり、SSDで暗号化している機種は一括消去で鍵ごと消えると説明しています。誰がいつどの方法で消すかを販売店と決め、複合機に登録していたサーバーやメールのパスワードは返却後に変えます。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>IPA 中小企業の情報セキュリティ対策ガイドライン 第4.0版 付録3 5分でできる！情報セキュリティ自社診断（PDF） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0_app_3.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0_app_3.pdf</a></li>
+    <li>IPA IT製品の調達におけるセキュリティ要件リスト活用ガイドブック 第2.1版（令和8年2月、PDF） <a href="https://www.ipa.go.jp/security/it-product/gmcbt80000005uzp-att/reqlistguider2_1.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/it-product/gmcbt80000005uzp-att/reqlistguider2_1.pdf</a></li>
+    <li>IPA JISEC デジタル複合機のプロテクションプロファイル <a href="https://www.ipa.go.jp/security/jisec/shinsei/digitalcopier.html" target="_blank" rel="noopener">www.ipa.go.jp/security/jisec/shinsei/digitalcopier.html</a></li>
+    <li>IPA 2025年度 年末年始における情報セキュリティに関する注意喚起 <a href="https://www.ipa.go.jp/security/anshin/heads-up/alert20251216.html" target="_blank" rel="noopener">www.ipa.go.jp/security/anshin/heads-up/alert20251216.html</a></li>
+    <li>IPA 2026年度 ゴールデンウイークにおける情報セキュリティに関する注意喚起 <a href="https://www.ipa.go.jp/security/anshin/heads-up/alert20260420.html" target="_blank" rel="noopener">www.ipa.go.jp/security/anshin/heads-up/alert20260420.html</a></li>
+    <li>NOTICE（総務省・NICT・ICT-ISAC） <a href="https://notice.go.jp/" target="_blank" rel="noopener">notice.go.jp/</a></li>
+    <li>RFC 1918 Address Allocation for Private Internets <a href="https://www.rfc-editor.org/rfc/rfc1918" target="_blank" rel="noopener">www.rfc-editor.org/rfc/rfc1918</a></li>
+    <li>JVNVU#95063136 シャープ製および東芝テック製複合機（MFP）における複数の脆弱性 <a href="https://jvn.jp/vu/JVNVU95063136/" target="_blank" rel="noopener">jvn.jp/vu/JVNVU95063136/</a></li>
+    <li>JVNVU#93701955 キヤノン製複合機およびレーザービームプリンターの一部のプリンタドライバにおける複数の境界外書き込みの脆弱性 <a href="https://jvn.jp/vu/JVNVU93701955/" target="_blank" rel="noopener">jvn.jp/vu/JVNVU93701955/</a></li>
+    <li>JVN#20474768 リコー製Web Image Monitorを実装している複数のレーザープリンタおよび複合機における反射型クロスサイトスクリプティングの脆弱性 <a href="https://jvn.jp/jp/JVN20474768/" target="_blank" rel="noopener">jvn.jp/jp/JVN20474768/</a></li>
+    <li>キヤノン 製品をネットワークに接続する際のセキュリティ対策について <a href="https://corporate.jp.canon/caution/160106" target="_blank" rel="noopener">corporate.jp.canon/caution/160106</a></li>
+    <li>キヤノン プロダクションプリンター・オフィス向け複合機・スモールオフィス向け複合機の脆弱性対応について <a href="https://canon.jp/support/support-info/260423vulnerability-response" target="_blank" rel="noopener">canon.jp/support/support-info/260423vulnerability-response</a></li>
+    <li>キヤノン サポートインフォメーション一覧 <a href="https://canon.jp/support/support-info" target="_blank" rel="noopener">canon.jp/support/support-info</a></li>
+    <li>キヤノン 取扱説明書 パソコンからのプリントをセキュアプリントに限定する <a href="https://oip.manual.canon/USRMA-8417-zz-SSM-460-jaJP/contents/devu-sec-prevent-prt_rest-pc_sec_prt.html" target="_blank" rel="noopener">oip.manual.canon/USRMA-8417-zz-SSM-460-jaJP/contents/devu-sec-prevent-prt_rest-pc_sec_prt.html</a></li>
+    <li>キヤノン 取扱説明書 セキュアプリントの操作の流れ <a href="https://oip.manual.canon/USRMA-0055-zz-PS-jaJP/contents/PS800_secure2214_secureprintnosousanonagare.html" target="_blank" rel="noopener">oip.manual.canon/USRMA-0055-zz-PS-jaJP/contents/PS800_secure2214_secureprintnosousanonagare.html</a></li>
+    <li>Konica Minolta bizhub 4752/4052 User's Guide Printing Highly Confidential Documents ([Secure Print]) <a href="https://manuals.konicaminolta.eu/bizhub-4752-4052-UD/EN/contents/id01-_102671099.html" target="_blank" rel="noopener">manuals.konicaminolta.eu/bizhub-4752-4052-UD/EN/contents/id01-_102671099.html</a></li>
+    <li>キヤノン セキュアプリント（中小企業向けお役立ち情報） <a href="https://canon.jp/biz/solution/smb/tips/device/print/secure" target="_blank" rel="noopener">canon.jp/biz/solution/smb/tips/device/print/secure</a></li>
+    <li>リコー 脆弱性ごとの情報リスト <a href="https://jp.ricoh.com/security/products/vulnerabilities" target="_blank" rel="noopener">jp.ricoh.com/security/products/vulnerabilities</a></li>
+    <li>リコー セキュリティーガイド 機密印刷文書を管理する <a href="https://manuals.ricoh.com/mfp/p_manual/MP5054JPN/ja/security/int/0151.htm" target="_blank" rel="noopener">manuals.ricoh.com/mfp/p_manual/MP5054JPN/ja/security/int/0151.htm</a></li>
+    <li>シャープ 弊社複合機における複数のセキュリティ脆弱性について（2026年7月31日） <a href="https://jp.sharp/business/print/information/info_security_2026-07_01.html" target="_blank" rel="noopener">jp.sharp/business/print/information/info_security_2026-07_01.html</a></li>
+    <li>シャープ 複合機のセキュリティ（外部からの不正アクセス） <a href="https://jp.sharp/business/print/solution/security/state3.html" target="_blank" rel="noopener">jp.sharp/business/print/solution/security/state3.html</a></li>
+    <li>シャープ ビジネス向け複合機 サポート <a href="https://jp.sharp/business/print/support/" target="_blank" rel="noopener">jp.sharp/business/print/support/</a></li>
+    <li>京セラドキュメントソリューションズ 当社製複合機・プリンターのセキュリティー脆弱性について（2023年8月1日） <a href="https://www.kyoceradocumentsolutions.co.jp/support/information/info_20230801.html" target="_blank" rel="noopener">www.kyoceradocumentsolutions.co.jp/support/information/info_20230801.html</a></li>
+    <li>京セラドキュメントソリューションズ お知らせ（過去の情報） <a href="https://www.kyoceradocumentsolutions.co.jp/support/information/past_info.html" target="_blank" rel="noopener">www.kyoceradocumentsolutions.co.jp/support/information/past_info.html</a></li>
+    <li>京セラドキュメントソリューションズ 複合機・プリンターのセキュリティー対策 <a href="https://www.kyoceradocumentsolutions.co.jp/security/" target="_blank" rel="noopener">www.kyoceradocumentsolutions.co.jp/security/</a></li>
+    <li>Konica Minolta Vulnerability Information <a href="https://www.konicaminolta.com/global-en/security/advisory/index.html" target="_blank" rel="noopener">www.konicaminolta.com/global-en/security/advisory/index.html</a></li>
+    <li>Konica Minolta Pass-Back Attack Vulnerability in Konica Minolta Multifunction Printers（2025年6月30日、PDF） <a href="https://www.konicaminolta.com/global-en/security/advisory/pdf/km-2025-0003.pdf" target="_blank" rel="noopener">www.konicaminolta.com/global-en/security/advisory/pdf/km-2025-0003.pdf</a></li>
+    <li>富士フイルムビジネスイノベーション 弊社複合機およびプリンターにおけるパストラバーサル攻撃に対する脆弱性について（2026年9月30日） <a href="https://www.fujifilm.com/fb/ja/news/15736" target="_blank" rel="noopener">www.fujifilm.com/fb/ja/news/15736</a></li>
+    <li>富士フイルムビジネスイノベーション 脆弱性に関する情報 <a href="https://www.fujifilm.com/fb/ja/about/initiatives/quality/product-security/vulnerability" target="_blank" rel="noopener">www.fujifilm.com/fb/ja/about/initiatives/quality/product-security/vulnerability</a></li>
+    <li>富士フイルムビジネスイノベーション 脆弱性公開ポリシー <a href="https://www.fujifilm.com/fb/ja/about/initiatives/quality/product-security/vdp" target="_blank" rel="noopener">www.fujifilm.com/fb/ja/about/initiatives/quality/product-security/vdp</a></li>
+    <li>富士フイルムビジネスイノベーション デジタル複合機のセキュリティー白書 v2.6（PDF） <a href="https://asset-fb.fujifilm.com/www/fb/files/2026-08/850cfb3c2b69bee108962fd08f06ff93/jpn_security_whitepaper_v2_6.pdf" target="_blank" rel="noopener">asset-fb.fujifilm.com/www/fb/files/2026-08/850cfb3c2b69bee108962fd08f06ff93/jpn_security_whitepaper_v2_6.pdf</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=fukugoki" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./network.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ファイアウォールとルーターの対策</div></a>
+    <a href="./asm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ASM診断とサブドメイン乗っ取り【2026年版】</div></a>
+    <a href="./nas.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">NASのランサムウェア対策【2026年版】</div></a>
+    <a href="./password.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">会社のパスワード管理方法</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=fukugoki" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

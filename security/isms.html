@@ -193,6 +193,70 @@
     "@type": "Answer",
     "text": "PマークはJIPDECの「プライバシーマーク付与事業者検索」、ISMSはISMS-ACの「ISMS認証取得組織検索」で社名から調べられます。2026年9月30日時点のPマーク付与事業者は17,749社、ISMSの登録は2026年11月25日時点で8,783件です。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "ISMSとは？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ISMSは、会社が持つ情報を守るための社内の仕組み全体のことです。ISMS-ACの説明では、情報が漏れないこと（機密性）、書き換えや誤りがないこと（完全性）、必要なときに使えること（可用性）の3つを守る仕組みで、技術の対策だけでなく、社員の教育や体制づくりも含みます。この仕組みが国際規格に合っていると認証機関が審査して証明するのが「ISMS認証」です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ISMSとは何の略ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ISMSはInformationSecurityManagementSystem（情報セキュリティマネジメントシステム）の略です（ISMS-ACのパンフレット）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ISMSとISO27001の関係は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ISO/IEC27001は、ISMSをどう作り、動かし、直していくかを定めた国際規格で、日本語に訳した同じ内容の規格がJISQ27001です。ISMS-ACは「ISMS認証」「ISO/IEC27001認証」「JISQ27001認証」は同じ意味だと説明しています。2025年5月20日にJISQ27001:2025（ISO/IEC27001:2022と追補1:2024に対応）が公示されました（ISMS-AC）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ISMSの有効性評価の方法は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ISMS-ACは、認証の後も年1回以上のサーベイランス審査で、ISMSが規格に合い有効に保たれているかを確かめるとしています。自社で点検するやり方として、IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版は、質問（インタビュー）、閲覧（文書・記録・設定画面の確認）、観察（職場を見る）、技術診断（専用ソフトで確かめる）、チェックリストの5つを挙げています。点検の結果は経営者に報告し、指示を文書にして、直し終わるまで追いかけるよう勧めています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ISMSの不適合の事例は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ISMS-ACとJIPDECのサイトでは、審査で見つかった不適合の事例の一覧は確認できず（未確認）です。公表された例としては、株式会社イセトーが2024年のランサムウェア被害の後、認証機関の特別審査を受けてISMS認証が一時停止になり、2025年2月10日に解除されたと自ら発表しています。Pマークでは、JIPDECの規約が、事故の重さに応じて取消し・一時停止・勧告・注意の4つの措置を定めています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Pマークは会社単位で取りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "はい。JIPDECの申請資格のページによると、Pマークは法人単位で付与され、グループ会社でも1社ずつ申請します。ISMSは、会社全体でなく特定の部門や拠点だけを範囲にして取ることもできます（ISMS-AC）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "プライバシーマークの更新期間（有効期間）は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Pマークの有効期間は2年で、更新すると満了日の翌日から2年延びます（JIPDECの規約第11条）。更新の申請は満了の8か月前から4か月前までです。期限内に申請していれば、審査の結果が出るまでの間は満了日を過ぎても付与の契約が続き、その期間は更新後の2年に含まれます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "プライバシーマークをやめた（更新しなかった）らどうなりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "有効期間が満了すると付与の契約は失効し、JIPDECの登録簿に失効日と理由が記載されます（規約第7条）。JIPDECは、契約が終わった会社を「中止事業者」と呼び、サイトなどでPマークを使い続けている中止事業者を、不正使用として事業者名つきで公表しています。やめた後は、名刺、サイト、パンフレットからPマークを外す必要があります。"
+   }
   }
  ]
 }
@@ -436,6 +500,26 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 
+<!-- round13 -->
+<h2 data-en="RISK ASSESSMENT">ISMSのリスクアセスメントの方法と事例（IPAの手順）</h2>
+<p>ISMS-AC（情報マネジメントシステム認定センター）は、ISMSを「自らのリスクアセスメントにより必要なセキュリティレベルを決め、プランを持ち、資源配分して、システムを運用するもの」と説明しています。審査の基準になる JIS Q 27001 の本文は日本規格協会が販売している有料の文書なので、ここでは無料で公開されているIPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版の手順で、やり方を説明します。</p>
+<h3>4つのやり方</h3>
+<ul><li>ベースラインアプローチ: 既にある基準（例えばIPAの「5分でできる！情報セキュリティ自社診断」）に沿って対策を決める。簡単だが、基準によって対策が強すぎたり弱すぎたりする。</li><li>非形式的アプローチ: 担当者の経験や、機器の保守会社の助言で決める。短い時間でできるが、人によって判断が偏る。</li><li>資産ベースのリスク分析: 情報資産ごとに「価値」「脅威」「脆弱性」を評価して決める。資産ごとに合った対策を選べるが、手間がかかる。</li><li>組み合わせ: 上の方法を組み合わせる。IPAは、ベースラインと非形式的の組み合わせがよく使われるとしています。</li></ul>
+<h3>資産ベースのリスク分析の3つの手順</h3>
+<ol><li>情報資産を洗い出す: 毎日の業務でどんな電子データや書類を使っているかを書き出し、機密性・完全性・可用性をそれぞれ3〜1で評価します。重要度は3つのうち一番大きい値で、個人情報を含むもの、事故で会社の存続が危うくなるものは3にします。IPAは書き出し用の資産の一覧表（付録6、Excel）を配っています。</li><li>リスク値を出す: リスク値＝重要度×被害発生可能性です。被害発生可能性は、脅威の起こりやすさ（3: いつ起きてもおかしくない〜1: 通常は起きない）と、脆弱性のつけ込みやすさ（3: 対策をしていない〜1: 必要な対策を全てしている）から出します。リスク値は9〜6が大、4が中、3〜1が小です。</li><li>対策を決める: リスク値の大きいものから、低減する（対策を足す）、保有する（費用が損害を上回るので今のままにする）、回避する（業務のやり方を変えてリスクそのものをなくす）、移転する（保険や外部のサービスに任せる）の4つから選びます。</li></ol>
+<h3>IPAが挙げている事例</h3>
+<p>IPAのガイドラインは「回避する」の例として、発送が終わった後もパソコンに残していた発送先の住所や氏名を、使い終わったらすぐに消すようにした例を挙げています。もう1つは、インターネットバンキングに使うパソコンでメールやウェブを見ていたのをやめ、バンキング専用のパソコンを置いて、USBメモリや外付けハードディスクもつながないようにした例です。どちらも、新しい製品を買わずに、業務のやり方を変えてリスク値を下げています。</p>
+<h2 data-en="SUSPENSION AND REVOCATION">ISMS・Pマークの取り消しと一時停止：仕組みと、公表された事例</h2>
+<h3>Pマークの4つの措置（JIPDECの規約）</h3>
+<p>JIPDECの「プライバシーマーク付与に関する規約」（JIP-PMK500）は、個人情報の事故などがあったPマークの会社への措置を4つに分けています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>措置</th><th>中身（規約の別紙2）</th></tr></thead><tbody><tr><td>取消し</td><td>申請の虚偽、調査に応じない、一時停止に従わない、一時停止が1年を超えても終わらない、事故で仕組みを根本から作り直す必要がある、など。Pマークの使用を直ちにやめ、JIPDECのサイトで公表される</td></tr><tr><td>一時停止</td><td>是正を1か月〜12か月の間に終えるよう求められ、その間Pマークを使えない。JIPDECのサイトで公表される。一時停止中も有効期間は進む</td></tr><tr><td>勧告</td><td>是正を2か月以内に終えるよう求められる</td></tr><tr><td>注意</td><td>気を付けていても起こり得る事故として、同じ事故を防ぐよう注意される</td></tr></tbody></table></div>
+<p>取消しの前には、会社に聴聞か弁明の機会があり、JIPDECのプライバシーマーク制度委員会の審議を経て決まります。</p>
+<h3>JIPDECが公表した措置</h3>
+<p>JIPDECの「お知らせ」には、2024年9月20日と2025年10月1日に付与の取消し、2024年12月24日と2025年5月30日に付与の一時停止の公表があります。取消しは1年後に措置が終わったとして、一時停止は終了の確認後に、事業者名が削除されています（2026年11月30日確認）。</p>
+<p>当事者が自ら公表している例では、株式会社イセトーが、2024年5月26日に分かったランサムウェアの被害を受けて、2024年9月2日にISMS（ISO27001）とクラウドセキュリティ（ISO27017）の認証の一時停止を発表しました。認証機関のBSIグループジャパンによる特別審査の結果です。同社は2024年12月24日にPマークの一時停止（3か月）も発表し、ISMSの一時停止は2025年2月10日に解除、2026年2月13日には2022年版の規格で認証を更新したと発表しています。</p>
+<h3>ISMSの取り消しは誰が決めるか</h3>
+<p>ISMSの認証は、ISMS-ACが認定した認証機関が審査して出すものです。上のイセトーの例でも、一時停止は認証を出した認証機関（BSIグループジャパン）の特別審査の結果でした。ISMS-ACのサイトでは、取消しになった会社の一覧は確認できず（未確認）です。取引先の認証が今も有効かは、ISMS-ACの「ISMS認証取得組織検索」で確かめられます。Pマークの付与事業者は、JIPDECの「プライバシーマーク付与事業者検索」で確かめられます。</p>
+
 <h2>よくある質問</h2>
 <h3>Pマークの取得費用はいくらですか？</h3>
 <p>JIPDEC の料金表（2026年10月1日から、税込）では、新規の合計が小規模336,600円、中規模690,800円、大規模1,382,700円です。更新は小規模244,200円、中規模518,100円、大規模1,037,300円です。現地審査の交通費・宿泊費は別です。</p>
@@ -463,6 +547,23 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>Pマーク・ISMSを取っている会社はどこで調べられますか？</h3>
 <p>PマークはJIPDECの「プライバシーマーク付与事業者検索」、ISMSはISMS-ACの「ISMS認証取得組織検索」で社名から調べられます。2026年9月30日時点のPマーク付与事業者は17,749社、ISMSの登録は2026年11月25日時点で8,783件です。</p>
 
+<h3>ISMSとは？分かりやすく教えてください。</h3>
+<p>ISMSは、会社が持つ情報を守るための社内の仕組み全体のことです。ISMS-ACの説明では、情報が漏れないこと（機密性）、書き換えや誤りがないこと（完全性）、必要なときに使えること（可用性）の3つを守る仕組みで、技術の対策だけでなく、社員の教育や体制づくりも含みます。この仕組みが国際規格に合っていると認証機関が審査して証明するのが「ISMS認証」です。</p>
+<h3>ISMSとは何の略ですか？</h3>
+<p>ISMSは Information Security Management System（情報セキュリティマネジメントシステム）の略です（ISMS-ACのパンフレット）。</p>
+<h3>ISMSとISO27001の関係は？</h3>
+<p>ISO/IEC 27001 は、ISMSをどう作り、動かし、直していくかを定めた国際規格で、日本語に訳した同じ内容の規格が JIS Q 27001 です。ISMS-ACは「ISMS認証」「ISO/IEC 27001認証」「JIS Q 27001認証」は同じ意味だと説明しています。2025年5月20日に JIS Q 27001:2025（ISO/IEC 27001:2022 と追補1:2024 に対応）が公示されました（ISMS-AC）。</p>
+<h3>ISMSの有効性評価の方法は？</h3>
+<p>ISMS-ACは、認証の後も年1回以上のサーベイランス審査で、ISMSが規格に合い有効に保たれているかを確かめるとしています。自社で点検するやり方として、IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版は、質問（インタビュー）、閲覧（文書・記録・設定画面の確認）、観察（職場を見る）、技術診断（専用ソフトで確かめる）、チェックリストの5つを挙げています。点検の結果は経営者に報告し、指示を文書にして、直し終わるまで追いかけるよう勧めています。</p>
+<h3>ISMSの不適合の事例は？</h3>
+<p>ISMS-ACとJIPDECのサイトでは、審査で見つかった不適合の事例の一覧は確認できず（未確認）です。公表された例としては、株式会社イセトーが2024年のランサムウェア被害の後、認証機関の特別審査を受けてISMS認証が一時停止になり、2025年2月10日に解除されたと自ら発表しています。Pマークでは、JIPDECの規約が、事故の重さに応じて取消し・一時停止・勧告・注意の4つの措置を定めています。</p>
+<h3>Pマークは会社単位で取りますか？</h3>
+<p>はい。JIPDECの申請資格のページによると、Pマークは法人単位で付与され、グループ会社でも1社ずつ申請します。ISMSは、会社全体でなく特定の部門や拠点だけを範囲にして取ることもできます（ISMS-AC）。</p>
+<h3>プライバシーマークの更新期間（有効期間）は？</h3>
+<p>Pマークの有効期間は2年で、更新すると満了日の翌日から2年延びます（JIPDECの規約 第11条）。更新の申請は満了の8か月前から4か月前までです。期限内に申請していれば、審査の結果が出るまでの間は満了日を過ぎても付与の契約が続き、その期間は更新後の2年に含まれます。</p>
+<h3>プライバシーマークをやめた（更新しなかった）らどうなりますか？</h3>
+<p>有効期間が満了すると付与の契約は失効し、JIPDECの登録簿に失効日と理由が記載されます（規約 第7条）。JIPDECは、契約が終わった会社を「中止事業者」と呼び、サイトなどでPマークを使い続けている中止事業者を、不正使用として事業者名つきで公表しています。やめた後は、名刺、サイト、パンフレットからPマークを外す必要があります。</p>
+
 <div class="sources">
   <h3>出典（JIPDEC・ISMS-AC・IPA。2026年11月25日・2026年11月30日確認）</h3>
   <ul>
@@ -482,6 +583,20 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>JIPDEC プライバシーマーク付与事業者検索 <a href="https://entity-search.jipdec.or.jp/pmark" target="_blank" rel="noopener">entity-search.jipdec.or.jp/pmark</a></li>
     <li>ISMS-AC ISMS認証取得組織検索 <a href="https://isms.jp/lst/ind/index.html" target="_blank" rel="noopener">isms.jp/lst/ind/index.html</a></li>
     <li>アームスタンダード株式会社 ISO認証審査 料金一覧 <a href="https://www.armstandard.com/pricing/iso" target="_blank" rel="noopener">www.armstandard.com/pricing/iso</a></li>
+      <li>ISMS-AC ISMS適合性評価制度 <a href="https://isms.jp/isms.html" target="_blank" rel="noopener">isms.jp/isms.html</a></li>
+    <li>ISMS-AC JIS Q 27001:2025 発行のお知らせ（2025年5月20日） <a href="https://isms.jp/topics/news/202500520.html" target="_blank" rel="noopener">isms.jp/topics/news/202500520.html</a></li>
+    <li>IPA 中小企業の情報セキュリティ対策ガイドライン 第4.0版（PDF） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf</a></li>
+    <li>JIPDEC プライバシーマーク付与に関する規約 JIP-PMK500（PDF） <a href="https://privacymark.jp/system/about/PMK500.pdf" target="_blank" rel="noopener">privacymark.jp/system/about/PMK500.pdf</a></li>
+    <li>JIPDEC 措置の状況 <a href="https://privacymark.jp/certification_info/rlist/index.html" target="_blank" rel="noopener">privacymark.jp/certification_info/rlist/index.html</a></li>
+    <li>JIPDEC 事業者に対する措置について（2024年9月20日） <a href="https://privacymark.jp/news/2024/system/0920.html" target="_blank" rel="noopener">privacymark.jp/news/2024/system/0920.html</a></li>
+    <li>JIPDEC 事業者に対する措置について（2024年12月24日） <a href="https://privacymark.jp/news/2024/system/1224.html" target="_blank" rel="noopener">privacymark.jp/news/2024/system/1224.html</a></li>
+    <li>JIPDEC 事業者に対する措置について（2025年5月30日） <a href="https://privacymark.jp/news/2025/system/0530.html" target="_blank" rel="noopener">privacymark.jp/news/2025/system/0530.html</a></li>
+    <li>JIPDEC 事業者に対する措置について（2025年10月1日） <a href="https://privacymark.jp/news/2025/system/1001.html" target="_blank" rel="noopener">privacymark.jp/news/2025/system/1001.html</a></li>
+    <li>JIPDEC プライバシーマーク（ロゴ）の不正使用について <a href="https://privacymark.jp/warning/index.html" target="_blank" rel="noopener">privacymark.jp/warning/index.html</a></li>
+    <li>株式会社イセトー ISO27001認証及びISO27017認証の一時停止について（2024年9月2日） <a href="https://www.iseto.co.jp/news/news_202409.html" target="_blank" rel="noopener">www.iseto.co.jp/news/news_202409.html</a></li>
+    <li>株式会社イセトー プライバシーマーク付与の一時停止について（2024年12月24日） <a href="https://www.iseto.co.jp/news/news_202412.html" target="_blank" rel="noopener">www.iseto.co.jp/news/news_202412.html</a></li>
+    <li>株式会社イセトー ISO27001認証及びISO27017認証の一時停止解除について（2025年2月10日） <a href="https://www.iseto.co.jp/news/news_202502.html" target="_blank" rel="noopener">www.iseto.co.jp/news/news_202502.html</a></li>
+    <li>株式会社イセトー ISMS認証更新のお知らせ（2026年3月6日） <a href="https://www.iseto.co.jp/news/news_202603.html" target="_blank" rel="noopener">www.iseto.co.jp/news/news_202603.html</a></li>
   </ul>
 </div>
 

@@ -185,6 +185,62 @@
     "@type": "Answer",
     "text": "IPAの「2024年度 中小企業における情報セキュリティ対策に関する実態調査」の設問には、選択肢にEDRとUTMが無く、導入率は出ていません（確認できず）。同じ調査で、ウイルス対策ソフト・サービスは80.0%、ファイアウォールは37.3%でした。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMとはどんな機器ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "UTM（UnifiedThreatManagement、統合脅威管理）は、事務所のネットワークがインターネットにつながる出入口に置く、1台の箱型の機器です。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版は、UTMを、ファイアウォール、IDS・IPS、メールフィルタリング、URLフィルタリングなど複数の守りを1つのハードウェアにまとめたものと説明しています。事務所の通信はすべてこの機器を通ってから外に出るので、出入口で怪しい通信を止められます。反対に、社員が自宅や外出先から直接クラウドのサービスにつなぐ通信は、事務所のUTMを通りません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMは払う費用に見合いますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "UTMを入れた会社がどれだけ被害を減らせたかを示す公的な数字は、確認できず（未確認）です。判断の材料になる数字は2つあります。1つは価格で、NTT東日本の「おまかせサイバーみまもりセキュリティパッケージ」はUTM1台と端末5台分の守りで初期20,350円・月20,350円（税込）です。もう1つは侵入の経路で、警察庁の令和8年版警察白書では、ランサムウェア被害の有効回答92件のうち61件（66.3%）がVPN機器から入られていました。UTMはVPNの機能を兼ねることが多く、ファームウェアを更新し続けないと、UTMそのものが入口になります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMを廃棄するときの方法は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "UTMには、社内のネットワークの設定、VPNの利用者のアカウント、管理者のパスワード、通信の記録が残っています。IPAが公開している「媒体のデータ抹消処理（サニタイズ）に関するガイドライン」は、ルーターやスイッチについて、メーカーの手順で工場出荷時の設定に戻すことを基本の消し方とし、機種で機能が違うのでメーカーに確かめるよう書いています。手順はこのページの「UTMを廃棄・返却するときの方法」に書きました。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRはどうやって検知するのですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EDRは、パソコンの中で起きる動きを記録し続け、ウイルスの名前の一覧に無い怪しいふるまいも見つけます。MicrosoftのDefenderforEndpointの説明では、プロセスの情報、ネットワークの通信、メモリの詳しい分析、ログインの記録、レジストリやファイルの変更を集め、その記録を6か月残します。怪しい動きが見つかると知らせ（アラート）が出て、同じ手口や同じ犯人による知らせは1つの「インシデント」にまとめられます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRを入れたらウイルス対策ソフトはいりませんか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "いりません、とはなりません。EDRとウイルス対策ソフトは別の役目です。Microsoftは、他社のウイルス対策ソフトを主に使い、MicrosoftDefenderウイルス対策が待機の状態（パッシブモード）の端末向けに「ブロックモードのEDR」を用意していますが、その状態では常時の見張り（リアルタイム保護）などが使えないと書いています。IPAの「情報セキュリティ6か条」（2026年9月）も、2つ目に「ウイルス対策ソフトを導入しよう！」を挙げています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ハッカー対策のセキュリティソフトは何を入れればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "会社で最初に入れるのは、全部のパソコンへのウイルス対策ソフトです。IPAの「情報セキュリティ6か条」（2026年9月）は、OSやソフトウェアを最新にする、ウイルス対策ソフトを入れる、パスワードを強くする、共有設定を見直す、バックアップを取る、手口を知る、の6つを基本に挙げています。ソフトを入れて済むのはこのうち一部で、OSの更新（WindowsUpdate）や共有設定の見直しは、人が設定を確かめる作業です。IPAは、パソコンのソフトが最新か確かめる無料の「MyJVNバージョンチェッカ」も案内しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "セキュリティ対策ツールは、どこに入れるものですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "セキュリティ対策ソフトウェア・ツールは、入れる場所で3つに分かれます。1つ目はパソコン・サーバーに入れるもの（ウイルス対策ソフトのEPP、入られた後に見つけるEDR）、2つ目は事務所の出入口に置くもの（UTM・ファイアウォール）、3つ目はクラウドのサービスのアカウントの設定（多要素認証など）です。社員の働く場所が事務所の外に多い会社ほど、出入口のUTMを通る通信が少なくなり、パソコンとアカウントの守りの比重が大きくなります。どれを先にするかは、このページの「会社の形ごとの組み合わせ」の表で決められます。"
+   }
   }
  ]
 }
@@ -434,6 +490,19 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 
+<!-- round13 -->
+<h2 data-en="DISPOSAL">UTMを廃棄・返却するときの方法</h2>
+<p>UTMを入れ替えるとき、古い機器をそのまま捨てたり返したりすると、中に残った設定が外に出ます。UTMには、社内のネットワークの構成、VPNでつなぐ社員のアカウント、管理者のパスワード、通信の記録が入っています。IPAの「媒体のデータ抹消処理（サニタイズ）に関するガイドライン」（米国NIST SP 800-88 Rev.1 の和訳）は、ルーターやスイッチについて、メーカーの手順で工場出荷時の設定に戻すことを消し方の基本とし、機種で機能が違うためメーカーに確かめるよう書いています。消せない場合の方法として、細断、粉砕などの物理的な破壊も挙げています。</p>
+<ol>
+<li>新しい機器に移す設定を書き出す。書き出したファイルにはパスワードやVPNの鍵が入るので、社内の決まった場所に保管し、メールで回さない。</li>
+<li>古い機器に登録していたVPNのアカウントと証明書を止める。古い機器と同じ管理者パスワードを他の機器で使っていたら、そちらも変える。</li>
+<li>メーカーの手順で工場出荷時の状態に戻す。フォーティネットのFortiGateでは、同社のコミュニティの技術記事（2026年7月）が、CLIで「execute factoryreset」を実行し、ディスクのある機種は「execute erase-disk」でランダムなデータを上書きし、さらに起動用の領域を初期化してファームウェアを入れ直す手順を示しています。</li>
+<li>リースやレンタルの機器は、契約で決められた返却の方法を先に確かめる。初期化を事業者がする契約もある。</li>
+<li>処分を業者に頼むときは、データを消した記録を受け取れるか確かめる。</li>
+<li>機器と一緒に、設定を書いた紙のメモやネットワークの構成図も処分する。</li>
+</ol>
+<p>同じ考え方は、VPN機器、ルーター、NASにも当てはまります。中に残るのは社員のパソコンと同じくらい重い情報なので、パソコンの廃棄と同じ手続きの中に入れておきます。</p>
+
 <h2>よくある質問</h2>
 <h3>UTMとEDRの違いは何ですか？</h3>
 <p>UTM は会社のネットワークの出入口に置き、ファイアウォールやウイルス対策などをまとめる機器です。EDR はパソコンなど端末1台ずつで、入られた後の怪しい動きを見つけて隔離します。</p>
@@ -459,6 +528,21 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>中小企業のEDRの導入率は分かりますか？</h3>
 <p>IPAの「2024年度 中小企業における情報セキュリティ対策に関する実態調査」の設問には、選択肢にEDRとUTMが無く、導入率は出ていません（確認できず）。同じ調査で、ウイルス対策ソフト・サービスは80.0%、ファイアウォールは37.3%でした。</p>
 
+<h3>UTMとはどんな機器ですか？</h3>
+<p>UTM（Unified Threat Management、統合脅威管理）は、事務所のネットワークがインターネットにつながる出入口に置く、1台の箱型の機器です。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版は、UTMを、ファイアウォール、IDS・IPS、メールフィルタリング、URLフィルタリングなど複数の守りを1つのハードウェアにまとめたものと説明しています。事務所の通信はすべてこの機器を通ってから外に出るので、出入口で怪しい通信を止められます。反対に、社員が自宅や外出先から直接クラウドのサービスにつなぐ通信は、事務所のUTMを通りません。</p>
+<h3>UTMは払う費用に見合いますか？</h3>
+<p>UTMを入れた会社がどれだけ被害を減らせたかを示す公的な数字は、確認できず（未確認）です。判断の材料になる数字は2つあります。1つは価格で、NTT東日本の「おまかせサイバーみまもり セキュリティパッケージ」はUTM 1台と端末5台分の守りで初期20,350円・月20,350円（税込）です。もう1つは侵入の経路で、警察庁の令和8年版警察白書では、ランサムウェア被害の有効回答92件のうち61件（66.3%）がVPN機器から入られていました。UTMはVPNの機能を兼ねることが多く、ファームウェアを更新し続けないと、UTMそのものが入口になります。</p>
+<h3>UTMを廃棄するときの方法は？</h3>
+<p>UTMには、社内のネットワークの設定、VPNの利用者のアカウント、管理者のパスワード、通信の記録が残っています。IPAが公開している「媒体のデータ抹消処理（サニタイズ）に関するガイドライン」は、ルーターやスイッチについて、メーカーの手順で工場出荷時の設定に戻すことを基本の消し方とし、機種で機能が違うのでメーカーに確かめるよう書いています。手順はこのページの「UTMを廃棄・返却するときの方法」に書きました。</p>
+<h3>EDRはどうやって検知するのですか？</h3>
+<p>EDRは、パソコンの中で起きる動きを記録し続け、ウイルスの名前の一覧に無い怪しいふるまいも見つけます。MicrosoftのDefender for Endpointの説明では、プロセスの情報、ネットワークの通信、メモリの詳しい分析、ログインの記録、レジストリやファイルの変更を集め、その記録を6か月残します。怪しい動きが見つかると知らせ（アラート）が出て、同じ手口や同じ犯人による知らせは1つの「インシデント」にまとめられます。</p>
+<h3>EDRを入れたらウイルス対策ソフトはいりませんか？</h3>
+<p>いりません、とはなりません。EDRとウイルス対策ソフトは別の役目です。Microsoftは、他社のウイルス対策ソフトを主に使い、Microsoft Defender ウイルス対策が待機の状態（パッシブモード）の端末向けに「ブロックモードのEDR」を用意していますが、その状態では常時の見張り（リアルタイム保護）などが使えないと書いています。IPAの「情報セキュリティ6か条」（2026年9月）も、2つ目に「ウイルス対策ソフトを導入しよう！」を挙げています。</p>
+<h3>ハッカー対策のセキュリティソフトは何を入れればいいですか？</h3>
+<p>会社で最初に入れるのは、全部のパソコンへのウイルス対策ソフトです。IPAの「情報セキュリティ6か条」（2026年9月）は、OSやソフトウェアを最新にする、ウイルス対策ソフトを入れる、パスワードを強くする、共有設定を見直す、バックアップを取る、手口を知る、の6つを基本に挙げています。ソフトを入れて済むのはこのうち一部で、OSの更新（Windows Update）や共有設定の見直しは、人が設定を確かめる作業です。IPAは、パソコンのソフトが最新か確かめる無料の「MyJVNバージョンチェッカ」も案内しています。</p>
+<h3>セキュリティ対策ツールは、どこに入れるものですか？</h3>
+<p>セキュリティ対策ソフトウェア・ツールは、入れる場所で3つに分かれます。1つ目はパソコン・サーバーに入れるもの（ウイルス対策ソフトのEPP、入られた後に見つけるEDR）、2つ目は事務所の出入口に置くもの（UTM・ファイアウォール）、3つ目はクラウドのサービスのアカウントの設定（多要素認証など）です。社員の働く場所が事務所の外に多い会社ほど、出入口のUTMを通る通信が少なくなり、パソコンとアカウントの守りの比重が大きくなります。どれを先にするかは、このページの「会社の形ごとの組み合わせ」の表で決められます。</p>
+
 <div class="sources">
   <h3>出典（IPA・NTT東日本・NTT西日本・Microsoft。2026年11月25日・2026年11月30日確認）</h3>
   <ul>
@@ -478,6 +562,11 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>トレンドマイクロ EDRとXDRの違いとは <a href="https://www.trendmicro.com/ja_jp/what-is/xdr/edr-vs-xdr.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/what-is/xdr/edr-vs-xdr.html</a></li>
     <li>トレンドマイクロ EPP・EDR・XDRの違いを理解する <a href="https://www.trendmicro.com/ja_jp/jp-security/22/k/securitytrend-20221128-01.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/jp-security/22/k/securitytrend-20221128-01.html</a></li>
     <li>クラウドストライク EDR、MDR、XDRの比較 <a href="https://www.crowdstrike.com/ja-jp/cybersecurity-101/endpoint-security/edr-vs-mdr-vs-xdr/" target="_blank" rel="noopener">www.crowdstrike.com/ja-jp/cybersecurity-101/endpoint-security/edr-vs-mdr-vs-xdr/</a></li>
+      <li>IPA「情報セキュリティ6か条（解説編）」2026年9月 <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/jouhousecurity6kajou(kaisetsuhen)_r16.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/jouhousecurity6kajou(kaisetsuhen)_r16.pdf</a></li>
+    <li>IPA「媒体のデータ抹消処理（サニタイズ）に関するガイドライン」 <a href="https://www.ipa.go.jp/security/crypto/gmcbt80000005u4j-att/SP800-88rev1.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/crypto/gmcbt80000005u4j-att/SP800-88rev1.pdf</a></li>
+    <li>Microsoft Learn「エンドポイントの検出と応答の機能の概要」 <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/overview-endpoint-detection-response" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/overview-endpoint-detection-response</a></li>
+    <li>Microsoft Learn「ブロック モードでのエンドポイントの検出と応答」 <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/edr-in-block-mode" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/edr-in-block-mode</a></li>
+    <li>Fortinet Community「Technical Tip: How to sanitize and securely wipe a FortiGate」 <a href="https://community.fortinet.com/fortigate-3/technical-tip-how-to-sanitize-and-securely-wipe-a-fortigate-228853" target="_blank" rel="noopener">community.fortinet.com/fortigate-3/technical-tip-how-to-sanitize-and-securely-wipe-a-fortigate-228853</a></li>
   </ul>
 </div>
 

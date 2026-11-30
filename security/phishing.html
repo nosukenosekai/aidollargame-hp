@@ -169,6 +169,62 @@
     "@type": "Answer",
     "text": "Outlookに組み込みの［レポート］ボタンから［フィッシング詐欺の報告］を選びます。報告したメールは削除され、管理者が決めた報告用のメールボックス、Microsoft、またはその両方に送られます。管理者は Microsoft Defender ポータルの［申請］の［ユーザーの報告］で内容を確かめられます。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "なりすましメールとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "差出人の名前やアドレスを、実在する会社や人のものに偽って送るメールです。IPAは、見かけ上の送信元の表示名とアドレスはメールソフトやメールサービスの設定で好きなものを登録して送れるため、受け取った人がそれを見て真偽を判断するのは難しいと書いています。差出人が正しく見えても、内容が不自然なら前から知っている電話番号など、メール以外の方法で相手に確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "なりすましメールが自分のアドレスから届きました。対策は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAは、お金を要求する偽のセクストーションメールで、送信元が受け取った人自身のアドレスに偽装されている例を挙げ、乗っ取られたように見えても実際はそうではないと説明しています。添付ファイルを開かない、本文のURLにアクセスしない、書かれた電話番号に電話しない、返信しない、の4つを守ります。会社のドメインで届く場合は、自社のドメインのDMARCをquarantineかrejectにしておくと、DMARCを確かめるメールサーバーでは、自社のドメインを名乗る偽メールが迷惑メールフォルダに入るか、受け取られなくなります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "フィッシングメールとは？フィッシング詐欺とは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "フィッシング対策協議会は、フィッシングを、実在する組織をかたってユーザー名、パスワード、アカウントID、暗証番号、クレジットカード番号などを盗み取ることと説明しています。フィッシングメールは、その入口として銀行や通販、取引先などを名乗り、偽のログイン画面に誘うメールです。協議会への報告は2026年10月に116,580件でした。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "スピアフィッシング・ボイスフィッシング・デバイスコードフィッシングの事例は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "スピアフィッシングでは、2015年に日本年金機構で、職員がウイルスの入った添付ファイルを開き、約125万件の個人情報が流出しました（機構の発表）。ボイスフィッシングでは、銀行を名乗る自動音声の電話から法人口座の不正送金につながる手口を、警察庁が2026年6月にも注意しています。デバイスコードフィッシングでは、Microsoftが2025年2月、Teamsの会議招待を装ってサインイン用のコードを入力させ、ログインの証明を奪う活動（Storm-2372）を公表しました。詳しくは上の節に書きました。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "会社のアドレスに迷惑メールが多すぎます。なぜですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "迷惑メール相談センターは、ホームページや掲示板、SNSなど公開されたサイトに載せたアドレスは、アドレス収集ツールで自動で集められる危険があると書いています。特定電子メール法では、ホームページで公表している団体のアドレスへの広告メールは、事前の同意を取る決まりの例外になります。ただし、アドレスと一緒に「送信を拒否する」旨を書いておくと例外にならず、送れば法律違反になると同センターは説明しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "迷惑メールが対策しても来ます。会社として次に何をしますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "サイトに載せている代表アドレスは問い合わせフォームに置き換えるか、載せるならアドレスの近くに広告メールの送信を拒否する旨を書きます（迷惑メール相談センター）。Microsoft365は事前設定されたセキュリティポリシーのStandardかStrict、GoogleWorkspaceは管理コンソールのGmailの［安全］の保護をオンにします。すり抜けたメールは社員が［フィッシング詐欺の報告］や［フィッシングを報告］のボタンで報告し、判定の材料にします。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "メールセキュリティとは？製品にはどんな種類がありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "メールセキュリティは、届くメールから偽メールやウイルス付きのメールを止める対策と、自社の名前で偽メールを出させない対策の2つに分かれます。前者は、Microsoft365に含まれるExchangeOnlineProtectionと追加のDefenderforOffice365（Plan1は1ユーザー月2ドル、年払い）、GoogleWorkspaceのGmailの保護設定などで、社員の報告ボタンや訓練も入ります。後者は製品を買うものではなく、自社のドメインのDNSにSPF・DKIM・DMARCを設定するもので、設定の頼み先はDMARC設定代行の料金比較にまとめました。"
+   }
   }
  ]
 }
@@ -305,7 +361,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">PHISHING DEFENSE</div>
   <h1>会社のフィッシング・迷惑メール対策【2026年11月最新】見分け方、社員の訓練、報告の流れ、SPF・DKIMの確認方法</h1>
-  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約13分</span></div>
+  <div class="meta"><span>2026 / 11 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約13分</span></div>
 </div>
 <article class="body">
 
@@ -400,6 +456,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=phishing" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
 </div>
 
+<!-- round13 -->
+<h2 data-en="CASES">スピアフィッシング・ボイスフィッシング・デバイスコードフィッシングの事例</h2><p>フィッシングはメールで偽のログイン画面に誘う形だけではありません。特定の組織を狙い撃ちにするもの、電話から始まるもの、本物のサインイン画面を使わせるものがあります。公的機関と各社の公式発表で確かめられた事例を3つ書きます。</p><h3>スピアフィッシング：日本年金機構（2015年）</h3><p>特定の組織や人を狙い、相手の業務を調べた上で仕事に関係する内容で送るメールを、IPAは標的型攻撃メールとして説明しています。日本年金機構は2015年6月1日、職員の端末への外部からのウイルスメールによる不正アクセスで個人情報の一部が流出したと発表しました。原因は、電子メールのウイルスが入った添付ファイルを開いたことで、流出したと考えられる件数は約125万件（基礎年金番号・氏名・生年月日など）でした。機構は感染したパソコンを隔離し、全拠点でインターネットへの接続を遮断しました。</p><h3>ボイスフィッシング：法人口座を狙う電話（警察庁、2026年6月）</h3><p>警察庁の「サイバー警察局便り」2026 Vol.6は、手口を変えて再び起きている法人口座の不正送金を、次の流れで説明しています。</p><ol><li>銀行を名乗る自動音声の電話がかかり、ネットバンキングを使っている人に番号を押させる。発信元は国際電話番号。</li><li>犯人の声に代わり「パソコンの環境の更新が必要」と言って、担当者のメールアドレスと携帯電話番号を聞き出す。</li><li>偽メールのリンクから「セキュリティ強化のためのソフト」と称する遠隔操作ソフトを入れさせ、会社のパソコンを遠隔で操作する。</li><li>SMSのリンクから偽サイトに誘い、ネットバンキングのIDとパスワードを盗む。</li><li>会社のパソコンに「システム更新中」などの偽の画面を出している間に、盗んだIDとパスワードで不正に送金する。</li></ol><p>警察庁は、銀行をかたるメールやSMSのリンクを開かないこと、銀行から電話があれば営業店や代表電話にかけ直して本物か確かめることを、社内で徹底するよう求めています。</p><h3>デバイスコードフィッシング：Storm-2372（Microsoft、2025年2月）</h3><p>テレビやプリンターのように文字を打ちにくい機器でサインインするとき、別の端末で短いコードを入力する仕組みがあります。Microsoftは2025年2月13日、この仕組みを悪用する活動を「Storm-2372」として公表しました。犯人は2024年8月から、WhatsApp・Signal・Teamsで要人を装って相手と親しくなった後、Teamsの会議招待を装ったメールを送り、本物のMicrosoftのサインイン画面に犯人が用意したコードを入力させていました。入力した時点で、犯人の手元にログインの証明（トークン）が渡ります。狙われたのは政府、NGO、IT、防衛、通信、医療、高等教育、エネルギーの組織で、地域は欧州、北米、アフリカ、中東でした。Microsoftは、デバイスコードによるサインインを使わない組織では条件付きアクセスで止め、怪しい動きがあればサインインの証明を取り消すよう勧めています。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargameのホワイトハックは、セキュリティ担当のいない会社に代わり、サイト・メール・VPN機器の穴を見つけて直す代行です。メールでは自社ドメインのSPF・DKIM・DMARCを確かめ、スタンダード（月15万円・税別）で当社が設定を直します。無料チェックは whitehack.jp で使えます。訓練メールの配信、迷惑メールのフィルター、パソコンの監視（EDR）は引き受けていません。</p>
 
@@ -421,6 +480,21 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>DKIMは、送る会社がメールに電子署名を付け、受け取った会社がDNSに置かれた公開鍵で署名を確かめる仕組みです。差出人が本物か、途中で書き換えられていないかが分かります。Microsoft 365 は selector1 と selector2 の2つのCNAME、Google Workspace は既定で google._domainkey のTXTに公開鍵を置きます。</p>
 <h3>Microsoft 365で社員がフィッシングを報告するには？</h3>
 <p>Outlookに組み込みの［レポート］ボタンから［フィッシング詐欺の報告］を選びます。報告したメールは削除され、管理者が決めた報告用のメールボックス、Microsoft、またはその両方に送られます。管理者は Microsoft Defender ポータルの［申請］の［ユーザーの報告］で内容を確かめられます。</p>
+
+<h3>なりすましメールとは何ですか？</h3>
+<p>差出人の名前やアドレスを、実在する会社や人のものに偽って送るメールです。IPAは、見かけ上の送信元の表示名とアドレスはメールソフトやメールサービスの設定で好きなものを登録して送れるため、受け取った人がそれを見て真偽を判断するのは難しいと書いています。差出人が正しく見えても、内容が不自然なら前から知っている電話番号など、メール以外の方法で相手に確かめます。</p>
+<h3>なりすましメールが自分のアドレスから届きました。対策は？</h3>
+<p>IPAは、お金を要求する偽のセクストーションメールで、送信元が受け取った人自身のアドレスに偽装されている例を挙げ、乗っ取られたように見えても実際はそうではないと説明しています。添付ファイルを開かない、本文のURLにアクセスしない、書かれた電話番号に電話しない、返信しない、の4つを守ります。会社のドメインで届く場合は、自社のドメインのDMARCをquarantineかrejectにしておくと、DMARCを確かめるメールサーバーでは、自社のドメインを名乗る偽メールが迷惑メールフォルダに入るか、受け取られなくなります。</p>
+<h3>フィッシングメールとは？フィッシング詐欺とは？</h3>
+<p>フィッシング対策協議会は、フィッシングを、実在する組織をかたってユーザー名、パスワード、アカウントID、暗証番号、クレジットカード番号などを盗み取ることと説明しています。フィッシングメールは、その入口として銀行や通販、取引先などを名乗り、偽のログイン画面に誘うメールです。協議会への報告は2026年10月に116,580件でした。</p>
+<h3>スピアフィッシング・ボイスフィッシング・デバイスコードフィッシングの事例は？</h3>
+<p>スピアフィッシングでは、2015年に日本年金機構で、職員がウイルスの入った添付ファイルを開き、約125万件の個人情報が流出しました（機構の発表）。ボイスフィッシングでは、銀行を名乗る自動音声の電話から法人口座の不正送金につながる手口を、警察庁が2026年6月にも注意しています。デバイスコードフィッシングでは、Microsoftが2025年2月、Teamsの会議招待を装ってサインイン用のコードを入力させ、ログインの証明を奪う活動（Storm-2372）を公表しました。詳しくは上の節に書きました。</p>
+<h3>会社のアドレスに迷惑メールが多すぎます。なぜですか？</h3>
+<p>迷惑メール相談センターは、ホームページや掲示板、SNSなど公開されたサイトに載せたアドレスは、アドレス収集ツールで自動で集められる危険があると書いています。特定電子メール法では、ホームページで公表している団体のアドレスへの広告メールは、事前の同意を取る決まりの例外になります。ただし、アドレスと一緒に「送信を拒否する」旨を書いておくと例外にならず、送れば法律違反になると同センターは説明しています。</p>
+<h3>迷惑メールが対策しても来ます。会社として次に何をしますか？</h3>
+<p>サイトに載せている代表アドレスは問い合わせフォームに置き換えるか、載せるならアドレスの近くに広告メールの送信を拒否する旨を書きます（迷惑メール相談センター）。Microsoft 365は事前設定されたセキュリティポリシーのStandardかStrict、Google Workspaceは管理コンソールのGmailの［安全］の保護をオンにします。すり抜けたメールは社員が［フィッシング詐欺の報告］や［フィッシングを報告］のボタンで報告し、判定の材料にします。</p>
+<h3>メールセキュリティとは？製品にはどんな種類がありますか？</h3>
+<p>メールセキュリティは、届くメールから偽メールやウイルス付きのメールを止める対策と、自社の名前で偽メールを出させない対策の2つに分かれます。前者は、Microsoft 365に含まれるExchange Online Protectionと追加のDefender for Office 365（Plan 1は1ユーザー月2ドル、年払い）、Google WorkspaceのGmailの保護設定などで、社員の報告ボタンや訓練も入ります。後者は製品を買うものではなく、自社のドメインのDNSにSPF・DKIM・DMARCを設定するもので、設定の頼み先は<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC設定代行の料金比較</a>にまとめました。</p>
 
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
@@ -453,6 +527,15 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Google 管理者ツールボックス Dig <a href="https://toolbox.googleapps.com/apps/dig/" target="_blank" rel="noopener">toolbox.googleapps.com/apps/dig/</a></li>
     <li>Microsoft Message Header Analyzer <a href="https://mha.azurewebsites.net/" target="_blank" rel="noopener">mha.azurewebsites.net/</a></li>
     <li>RFC 7208（SPF） <a href="https://datatracker.ietf.org/doc/html/rfc7208" target="_blank" rel="noopener">datatracker.ietf.org/doc/html/rfc7208</a></li>
+      <li>IPA メールの見かけ上の送信元情報を安易に信じないで（2021年9月21日） <a href="https://www.ipa.go.jp/security/anshin/attention/2021/mgdayori20210921.html" target="_blank" rel="noopener">www.ipa.go.jp/security/anshin/attention/2021/mgdayori20210921.html</a></li>
+    <li>フィッシング対策協議会 フィッシングとは <a href="https://www.antiphishing.jp/consumer/abt_phishing.html" target="_blank" rel="noopener">www.antiphishing.jp/consumer/abt_phishing.html</a></li>
+    <li>日本年金機構 日本年金機構の個人情報流出について（2015年6月1日、PDF） <a href="https://www.mhlw.go.jp/kinkyu/dl/houdouhappyou_jps_150601-01.pdf" target="_blank" rel="noopener">www.mhlw.go.jp/kinkyu/dl/houdouhappyou_jps_150601-01.pdf</a></li>
+    <li>警察庁 サイバー警察局便り 2026 Vol.6（2026年6月、PDF） <a href="https://www.npa.go.jp/bureau/cyber/pdf/R8_Vol.6cpal.pdf" target="_blank" rel="noopener">www.npa.go.jp/bureau/cyber/pdf/R8_Vol.6cpal.pdf</a></li>
+    <li>Microsoft Threat Intelligence Storm-2372 conducts device code phishing campaign（2025年2月13日） <a href="https://www.microsoft.com/en-us/security/blog/2025/02/13/storm-2372-conducts-device-code-phishing-campaign/" target="_blank" rel="noopener">www.microsoft.com/en-us/security/blog/2025/02/13/storm-2372-conducts-device-code-phishing-campaign/</a></li>
+    <li>迷惑メール相談センター 個人情報を守るには <a href="https://www.dekyo.or.jp/soudan/contents/taisaku/3-2.html" target="_blank" rel="noopener">www.dekyo.or.jp/soudan/contents/taisaku/3-2.html</a></li>
+    <li>迷惑メール相談センター 特定電子メール法 <a href="https://www.dekyo.or.jp/soudan/contents/taisaku/1-2.html" target="_blank" rel="noopener">www.dekyo.or.jp/soudan/contents/taisaku/1-2.html</a></li>
+    <li>Google Workspace DMARC を設定する <a href="https://knowledge.workspace.google.com/admin/security/set-up-dmarc?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/security/set-up-dmarc?hl=ja</a></li>
+    <li>Microsoft Defender for Office 365 <a href="https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-office-365" target="_blank" rel="noopener">www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-office-365</a></li>
   </ul>
 </div>
 

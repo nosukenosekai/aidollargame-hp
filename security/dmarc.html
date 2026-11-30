@@ -57,7 +57,7 @@
  "headline": "DMARC設定代行の料金比較【2026年11月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス",
  "description": "自社の名前で送られる偽メールを止め、Gmailに届くようにするSPF・DKIM・DMARCの設定を頼める先を、公式サイトの事実だけで比較。三蔵堂ITエンジニアリング・A.T.WORKS・オートビズ・NTTドコモビジネス・フィードテイラー・ライトアップ・GMO・TwoFive・dmarcian・Proofpoint・当社。DNSへの書き込みまで代行するか、Googleの要件、急いでrejectにしたときに止まるもの。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-11-28",
+ "dateModified": "2026-11-30",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部"
@@ -214,6 +214,62 @@
     "@type": "Answer",
     "text": "株式会社AIdollargameの whitehack.jp にドメインを入れると、公開されているDNSの記録だけを読んで、SPF・DKIM・DMARCの有無とDMARCのポリシーをその場で表示します。相手のサーバーには接続しません。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "DMARCとは？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DMARCは、自社のドメインを名乗るメールがSPFとDKIMの確認に通らなかったとき、受け取ったメールサーバーにどう扱ってほしいかを、送る会社が前もって宣言しておく設定です。Googleの説明では、扱いはnone（そのまま届けて記録する）、quarantine（迷惑メールフォルダに入れる）、reject（受け取らない）の3つから選びます。宣言は、ドメインのDNSに「_dmarc.自社ドメイン」という名前のTXTの記録を1行置くだけで、メールサーバーの入れ替えは要りません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DMARCとは？Gmailに送るには何が必要ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Googleのメール送信者のガイドラインは、Gmailあてに1日5,000件以上送る送信者に、DMARCの設定（ポリシーはnoneでもよい）と、差出人（From:）のドメインがSPFかDKIMのドメインと一致していることを求めています。PostmasterToolsで報告される迷惑メール率を0.3%未満に保つことも求めています。1日5,000件未満の送信者にも、SPFかDKIMのどちらかが必要です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DMARC認証に合格する条件は何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Googleの説明では、DMARCに合格するには、SPFに合格して差出人のドメインとSPFのドメインが一致しているか、DKIMに合格して差出人のドメインとDKIMの署名のドメインが一致しているかの、少なくとも1つが必要です。SPFやDKIMに合格していても、差出人のドメインと違うドメインで合格しているだけならDMARCは不合格になります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SPFとは？SPFレコードとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SPFは「自社のドメインの名前でメールを送ってよいサーバーはこれ」とDNSに公開しておく設定で、受け取ったサーバーは送ってきたサーバーと見比べて差出人の真偽を確かめます。SPFレコードは、ドメインのDNSに置く「v=spf1」で始まる1行のTXTの記録で、GoogleWorkspaceの例はv=spf1include:_spf.google.com~allです。Googleは、SPFレコードに入れられるincludeタグは最大10個までと書いています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DKIMとは？分かりやすく教えてください。DKIMレコードとは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DKIMは、送るメールに電子署名を付け、受け取ったサーバーがDNSに公開された公開鍵でその署名を確かめる仕組みです。署名が合えば、そのドメインの会社が送ったことと、途中で書き換えられていないことが分かります。DKIMレコードは「セレクタ名._domainkey.ドメイン」という名前で置く記録（GoogleWorkspaceの例はgoogle._domainkeyのTXT）で、公開鍵が書かれています。Googleは、ドメインの業者が対応していれば2,048ビットの鍵を選ぶよう案内しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DKIMリプレイ攻撃とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DKIMの署名が付いた本物のメールを1通手に入れた犯人が、署名を壊さないまま、同じメールを大量の別の宛先に送り直す手口です。IETFの資料（DKIMReplayProblemStatement、2023年7月）は、評判のよいドメインのメールサービスにアカウントを作った犯人が自分あてに1通送り、届いた署名付きのメールを送り直す流れを説明しています。DKIMの署名は配送に使う宛先（封筒の宛先）を含まないため、送り直しても署名は合格したままです。資料は、署名や鍵の使える期間を短くする、同じ署名が大量に届いたら疑うなどの案を長所と短所つきで並べていますが、決まった解決策は示していません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "なりすましメール拒否設定とは？会社のメールが届かなくなることはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ドコモのspモードの「なりすましメール拒否」は、送信ドメイン認証などで差出人のアドレスを偽ったメールを拒否する、受け取る人の設定です。推奨の「すべて拒否する」を選ぶと、送信ドメイン認証の検証に失敗したメールを受け取りません。会社が顧客の携帯電話のアドレスにメールを送る場合、自社のドメインのSPFが正しく入っていないと、この設定をした顧客には届かない可能性があります。ドコモは、転送メールやメーリングリストも拒否される可能性があると書いています。"
+   }
   }
  ]
 }
@@ -349,7 +405,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">EMAIL SPOOFING GUIDE</div>
   <h1>DMARC設定代行の料金比較【2026年11月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス</h1>
-  <div class="meta"><span>2026 / 11 / 24</span><span>AIdollargame 編集部</span><span>読了 約7分</span></div>
+  <div class="meta"><span>2026 / 11 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約7分</span></div>
 </div>
 <article class="body">
 
@@ -415,6 +471,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-dmarc" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
 </div>
 
+<!-- round13 -->
+<h2 data-en="SPF DKIM DMARC">SPF・DKIM・DMARCとは（3つの役割と、DMARCのポリシー）</h2><p>メールの差出人の欄は、メールソフトの設定で誰でも好きな名前とアドレスに書き換えられます。そこで、受け取ったメールサーバーが「このメールは本当にそのドメインの会社が送ったのか」を確かめられるよう、送る会社がDNSに3つの記録を置きます。それがSPF・DKIM・DMARCです。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>設定</th><th>受け取ったサーバーが確かめること</th><th>DNSに置く記録</th></tr></thead><tbody><tr><td>SPF</td><td>送ってきたサーバーが、そのドメインの名前で送ってよいサーバーか</td><td>ドメインに「v=spf1」で始まるTXTの記録を1行</td></tr><tr><td>DKIM</td><td>メールに付いた電子署名が、そのドメインの公開鍵で確かめられるか（途中で書き換えられていないか）</td><td>「セレクタ名._domainkey.ドメイン」に公開鍵</td></tr><tr><td>DMARC</td><td>SPFかDKIMが、差出人のドメインと一致した形で合格したか。不合格ならどう扱うか</td><td>「_dmarc.ドメイン」に「v=DMARC1」で始まるTXTの記録</td></tr></tbody></table></div><p>SPFとDKIMは「確かめる材料」を出すだけで、不合格のメールをどうするかは受け取った会社任せです。DMARCは、その扱いを送る会社が指定し、結果の報告（集計レポート）を受け取れるようにする設定です。Googleの説明では、DMARCのポリシー（pタグ）は次の3つです。</p><ul><li>none：不合格のメールもそのまま届け、日ごとのレポートに記録する。</li><li>quarantine：不合格のメールを受信者の迷惑メールフォルダに入れる。</li><li>reject：不合格のメールを受け取らない。</li></ul><p>記録の例は v=DMARC1; p=none; rua=mailto:dmarc-report@example.co.jp のような1行です。ruaはレポートの送り先で、Googleは省略できるが常に入れるよう勧め、個人のアドレスではなく専用の受信箱やグループにするよう書いています。</p><p>Googleが勧める進め方は、最初はp=noneで始め、レポートで自社の名前で送っているメールの認証の状況を確かめてから、quarantine、rejectと上げることです。pctタグで、ポリシーを当てる不合格メールの割合を一部から始め、100に近づけていく方法も案内しています。会計ソフトの請求書メールやメール配信サービスなど、自社の名前で送っている仕組みが漏れていると、rejectにした時点でそのメールも届かなくなるため、上げる前にレポートで全部の送信元が合格しているかを見ます。</p><p>総務省・警察庁・経済産業省は2023年2月、クレジットカード会社等に、なりすましメールを受信拒否するポリシーでのDMARCの運用を要請しました。「DMARC対策」とは、多くの場合、このp=noneからp=rejectまでの移行を指します。中小企業の設定の状況は<a href="./dmarc-chosa.html" style="color:#111111;text-decoration:underline;">1,571ドメインの調査</a>にまとめました。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>ホワイトハックは、メールの設定だけを頼むサービスではありません。サイト・メール・VPN機器をまとめて毎日診断し、見つけた穴を当社が直すセキュリティ担当の代行です。DMARC の設定だけを1回で済ませたい場合は、表の設定代行のサービスの方が安く済みます。メール以外も含めて、誰も見ていない状態をなくしたい会社に向いています。</p>
 <p>自分で設定する場合の、レンタルサーバー別の設定場所は<a href="./server.html" style="color:#111111;text-decoration:underline;">こちら</a>にまとめました。</p>
@@ -430,6 +489,21 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>2024年2月1日から、すべての送信者にSPFかDKIMのどちらかが必要です。1日5,000件以上を送る送信者は、SPFとDKIMの両方と、DMARC（ポリシーはnoneでもよい）が必要です。</p>
 <h3>自社のドメインにDMARCが入っているか、無料で確かめられますか？</h3>
 <p>株式会社AIdollargameの whitehack.jp にドメインを入れると、公開されているDNSの記録だけを読んで、SPF・DKIM・DMARCの有無とDMARCのポリシーをその場で表示します。相手のサーバーには接続しません。</p>
+
+<h3>DMARCとは？分かりやすく教えてください。</h3>
+<p>DMARCは、自社のドメインを名乗るメールがSPFとDKIMの確認に通らなかったとき、受け取ったメールサーバーにどう扱ってほしいかを、送る会社が前もって宣言しておく設定です。Googleの説明では、扱いはnone（そのまま届けて記録する）、quarantine（迷惑メールフォルダに入れる）、reject（受け取らない）の3つから選びます。宣言は、ドメインのDNSに「_dmarc.自社ドメイン」という名前のTXTの記録を1行置くだけで、メールサーバーの入れ替えは要りません。</p>
+<h3>DMARCとは？Gmailに送るには何が必要ですか？</h3>
+<p>Googleのメール送信者のガイドラインは、Gmailあてに1日5,000件以上送る送信者に、DMARCの設定（ポリシーはnoneでもよい）と、差出人（From:）のドメインがSPFかDKIMのドメインと一致していることを求めています。Postmaster Toolsで報告される迷惑メール率を0.3%未満に保つことも求めています。1日5,000件未満の送信者にも、SPFかDKIMのどちらかが必要です。</p>
+<h3>DMARC認証に合格する条件は何ですか？</h3>
+<p>Googleの説明では、DMARCに合格するには、SPFに合格して差出人のドメインとSPFのドメインが一致しているか、DKIMに合格して差出人のドメインとDKIMの署名のドメインが一致しているかの、少なくとも1つが必要です。SPFやDKIMに合格していても、差出人のドメインと違うドメインで合格しているだけならDMARCは不合格になります。</p>
+<h3>SPFとは？SPFレコードとは何ですか？</h3>
+<p>SPFは「自社のドメインの名前でメールを送ってよいサーバーはこれ」とDNSに公開しておく設定で、受け取ったサーバーは送ってきたサーバーと見比べて差出人の真偽を確かめます。SPFレコードは、ドメインのDNSに置く「v=spf1」で始まる1行のTXTの記録で、Google Workspaceの例は v=spf1 include:_spf.google.com ~all です。Googleは、SPFレコードに入れられるincludeタグは最大10個までと書いています。</p>
+<h3>DKIMとは？分かりやすく教えてください。DKIMレコードとは？</h3>
+<p>DKIMは、送るメールに電子署名を付け、受け取ったサーバーがDNSに公開された公開鍵でその署名を確かめる仕組みです。署名が合えば、そのドメインの会社が送ったことと、途中で書き換えられていないことが分かります。DKIMレコードは「セレクタ名._domainkey.ドメイン」という名前で置く記録（Google Workspaceの例は google._domainkey のTXT）で、公開鍵が書かれています。Googleは、ドメインの業者が対応していれば2,048ビットの鍵を選ぶよう案内しています。</p>
+<h3>DKIMリプレイ攻撃とは何ですか？</h3>
+<p>DKIMの署名が付いた本物のメールを1通手に入れた犯人が、署名を壊さないまま、同じメールを大量の別の宛先に送り直す手口です。IETFの資料（DKIM Replay Problem Statement、2023年7月）は、評判のよいドメインのメールサービスにアカウントを作った犯人が自分あてに1通送り、届いた署名付きのメールを送り直す流れを説明しています。DKIMの署名は配送に使う宛先（封筒の宛先）を含まないため、送り直しても署名は合格したままです。資料は、署名や鍵の使える期間を短くする、同じ署名が大量に届いたら疑うなどの案を長所と短所つきで並べていますが、決まった解決策は示していません。</p>
+<h3>なりすましメール拒否設定とは？会社のメールが届かなくなることはありますか？</h3>
+<p>ドコモのspモードの「なりすましメール拒否」は、送信ドメイン認証などで差出人のアドレスを偽ったメールを拒否する、受け取る人の設定です。推奨の「すべて拒否する」を選ぶと、送信ドメイン認証の検証に失敗したメールを受け取りません。会社が顧客の携帯電話のアドレスにメールを送る場合、自社のドメインのSPFが正しく入っていないと、この設定をした顧客には届かない可能性があります。ドコモは、転送メールやメーリングリストも拒否される可能性があると書いています。</p>
 
 <div class="sources">
   <h3>出典（各社の公式サイト・公的機関の発表。2026年11月24日確認）</h3>
@@ -449,6 +523,11 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>TwoFive DMARC/25 <a href="https://www.twofive25.com/service/dmarc25.html" target="_blank" rel="noopener">www.twofive25.com/service/dmarc25.html</a></li>
     <li>dmarcian 料金 <a href="https://dmarcian.com/ja/pricing/" target="_blank" rel="noopener">dmarcian.com/ja/pricing/</a></li>
     <li>ソフトバンク Proofpoint EFD <a href="https://www.softbank.jp/biz/services/security/proofpoint-efd/" target="_blank" rel="noopener">www.softbank.jp/biz/services/security/proofpoint-efd/</a></li>
+      <li>Google Workspace DMARC を設定する <a href="https://knowledge.workspace.google.com/admin/security/set-up-dmarc?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/security/set-up-dmarc?hl=ja</a></li>
+    <li>Google Workspace SPF を設定する <a href="https://knowledge.workspace.google.com/admin/security/set-up-spf?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/security/set-up-spf?hl=ja</a></li>
+    <li>Google Workspace DKIM を設定する <a href="https://knowledge.workspace.google.com/admin/security/set-up-dkim?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/security/set-up-dkim?hl=ja</a></li>
+    <li>IETF DKIM Replay Problem Statement（draft-ietf-dkim-replay-problem-00、2023年7月） <a href="https://www.ietf.org/archive/id/draft-ietf-dkim-replay-problem-00.html" target="_blank" rel="noopener">www.ietf.org/archive/id/draft-ietf-dkim-replay-problem-00.html</a></li>
+    <li>NTTドコモ なりすましメール拒否 <a href="https://www.docomo.ne.jp/info/spam_mail/spmode/spoofedemail/" target="_blank" rel="noopener">www.docomo.ne.jp/info/spam_mail/spmode/spoofedemail/</a></li>
   </ul>
 </div>
 

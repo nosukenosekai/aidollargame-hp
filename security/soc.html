@@ -173,6 +173,62 @@
     "@type": "Answer",
     "text": "何を見張るか（UTM・パソコン・クラウド）、24時間か昼だけか、何分以内に知らせるか、隔離まで行うか、ログを何日残すか、報告書を取引先のチェックシートに使えるかの6つをそろえて、2〜3社に見積もりを頼みます。お助け隊の基準は重大な事故の連絡を60分以内を目標にしています。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "IDSとは？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IDS（IntrusionDetectionSystem、侵入検知システム）は、ネットワークやパソコンの中で起きている出来事を見張り、不正な侵入のしるしを見つけたら管理者に知らせる仕組みです。米国のNIST（国立標準技術研究所）のSP800-94は、侵入検知を「コンピュータやネットワークで起きる出来事を監視し、インシデントの兆候がないか分析すること」と定義しています。IDSは知らせるだけで通信は止めず、止めるところまでするものをIPS（侵入防止システム）と呼びます。中小企業では、IDSは単体の機械ではなく、事務所の出入口に置くUTMの機能の1つとして入っていることが多いです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SIEMとは？分かりやすく一言で言うと何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SIEM（シーム、SecurityInformationandEventManagement）は、パソコン、サーバー、ファイアウォール、クラウドのサービスに散らばった記録（ログ）を1か所に集め、組み合わせて怪しい動きを見つける仕組みです。Microsoftの説明では、乗っ取られたアカウントの証拠と普段と違う通信が別々の機械に記録されたとき、SIEMが2つを関係のある出来事として結び付け、担当者に調べるよう知らせます。SIEMは道具の名前で、その知らせを受けて調べる人や組織がSOCです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SIEMとSplunkの関係は？SplunkはSIEMですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Splunkの公式ページは、SplunkEnterpriseSecurityを「脅威の検出、調査、対応（TDIR）のための統合プラットフォーム」と説明し、その中の機能の1つとしてSIEMを挙げています。ほかにSOAR（対応の自動化）やUEBA（利用者のふるまいの分析）も同じ製品に入っています。Splunk社は、Ciscoが2024年3月18日に買収を完了した会社です（Cisco発表。1株157ドルの現金、株式価値で約280億ドル）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "NG-SIEM（次世代SIEM）とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "NG-SIEM（Next-GenSIEM、次世代SIEM）は、従来のSIEMを作り直した製品群を各社が呼ぶ名前で、公的機関の定義は確認できず（未確認）です。CrowdStrikeの公式ページは、従来のSIEMとの違いとして、ログに加えて通信の流れやIDの情報まで取り込むこと、AIや機械学習で知らせの数を絞ること、クラウドのサービスとして提供されること、SOARの自動対応が組み込まれていることを挙げています。導入を考えるときは、名前ではなく、どのログを取り込み、何日残し、誰が知らせを見るかを確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Agentic SIEM（エージェント型SIEM）とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "AgenticSIEMは、AIが知らせの調査や判断まで進めるSIEMを指す新しい言葉です。トレンドマイクロの公式ページは「人的な介入を必要とせず、SIEMを自律的に実行するように設計されたAIシステム」と説明し、従来のSIEMは知らせを人間の分析担当が見て判断していた点を違いに挙げています。公的機関の定義は確認できず（未確認）で、各社で指す範囲が違います。AIが何を判断し、どこから人が確認するかは製品ごとに確かめる必要があります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "NDRとXDRとは？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "NDR（NetworkDetectionandResponse）は、社内のネットワークを流れる通信のふるまいを見て、普段と違う通信を見つけて対応する仕組みです（トレンドマイクロ）。XDR（ExtendedDetectionandResponse）は、Microsoftの説明では「エンドポイント、ネットワーク、クラウド、メール、IDからデータを取り込み、サイバー脅威を検出、調査、応答する統合プラットフォーム」です。パソコンの中を見るEDR、通信を見るNDR、両方とメールやクラウドまで突き合わせるXDR、という範囲の違いです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "セキュリティエンジニアはCSIRTで何をしますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "日本シーサート協議会の「CSIRT人材の定義と確保」Ver.2.1（2020年12月）は、CSIRTの役割を18に分けています。技術の担当として、セキュリティ機器の知らせや予兆を調べるリサーチャー、集めた情報を分析するキュレーター、自社のシステムの穴を検査する脆弱性診断士、セキュリティ機器の全体設計と導入を行うソリューションアナリスト、起きたインシデントに対応するインシデントハンドラー、証拠を保全して足跡を調べるフォレンジック担当が並んでいます。同じ資料は、1人が複数の役割を兼ねる組み方や、一部の役割を外部に任せる例も示しています。"
+   }
   }
  ]
 }
@@ -309,7 +365,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">SOC AND MDR</div>
   <h1>SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年11月最新】</h1>
-  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
+  <div class="meta"><span>2026 / 11 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
 </div>
 <article class="body">
 
@@ -469,6 +525,24 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=soc" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
 </div>
 
+<!-- round13 -->
+<h2 data-en="SIEM USE CASES">SIEMの事例：どんな動きを見つけるのか、Splunk・次世代SIEMとの関係</h2>
+<p>「SIEM 事例」で調べる人が知りたいのは、SIEMを入れると実際に何が見つかるか、だと考えます。ここでは各社の公式の説明だけを使って、使われ方を3つに分けます。中小企業がSIEMを入れた事例は、公的機関の公表資料では確認できず（未確認）です。</p>
+<h3>使われ方1：別々の記録を結び付けて、乗っ取りを見つける</h3>
+<p>Microsoftは、SIEMの役目として、内部の人による不正、長い期間をかけて入り込む攻撃、複数の場所にまたがる攻撃の発見を挙げています。例として、アカウントが乗っ取られた証拠と普段と違う通信が両方あるとき、SIEMが2つを関係のある出来事と判断して、担当者に調べるよう知らせる流れを示しています。1台の機械の記録だけでは見えない動きを、複数の記録を並べて見つける使い方です。</p>
+<h3>使われ方2：法令や規格に沿った記録の保管</h3>
+<p>同じくMicrosoftは、SOCが地域の規制（米国の医療の法律HIPAAや欧州のGDPR）に従うためにSIEMを使うことが多いと書いています。誰がいつ何をしたかの記録を、決められた期間残して出せるようにする使い方です。</p>
+<h3>使われ方3：被害の後に、入口と広がりを調べる</h3>
+<p>侵入された後に、犯人がどこから入り、どの機械に広がったかを調べるときにも、SIEMに集めた記録を使います（Microsoft）。記録が1か所に無いと、機械ごとに管理画面を開いて照らし合わせることになります。</p>
+<h3>製品名との関係</h3>
+<ul>
+<li>Splunk Enterprise Security：Splunkの公式ページは、SIEM、SOAR、UEBAなどをまとめた「脅威の検出、調査、対応（TDIR）のための統合プラットフォーム」と説明しています。Splunk社は2024年3月にCiscoが買収を完了しました。</li>
+<li>Microsoft Sentinel：Microsoftのクラウド型のSIEMで、料金は取り込むログの量で決まります（このページの料金の章）。</li>
+<li>次世代SIEM（NG-SIEM）：CrowdStrikeなどが使う呼び名で、ログに加えて通信の流れやIDの情報を取り込み、AIで知らせを絞り、クラウドで提供する点を従来との違いに挙げています。</li>
+<li>Agentic SIEM：トレンドマイクロは、人の介入なしにSIEMの仕事を自律的に進めるAIシステムと説明しています。公的機関の定義は確認できず（未確認）です。</li>
+</ul>
+<p>どの製品でも、SIEMが見つけられるのは取り込んだログの中の動きだけです。入れる前に、今どの機械がどんなログを何日残しているかを一覧にすると、SIEMで何が見えるようになるかを先に決められます。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。24時間のSOC・MDR、パソコンの監視（EDR）、WAFは引き受けていないため、監視はお助け隊サービスなどと組み合わせます。</p>
 
@@ -491,6 +565,21 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>SOCサービスを比較するときは何を見ればよいですか？</h3>
 <p>何を見張るか（UTM・パソコン・クラウド）、24時間か昼だけか、何分以内に知らせるか、隔離まで行うか、ログを何日残すか、報告書を取引先のチェックシートに使えるかの6つをそろえて、2〜3社に見積もりを頼みます。お助け隊の基準は重大な事故の連絡を60分以内を目標にしています。</p>
 
+<h3>IDSとは？分かりやすく教えてください。</h3>
+<p>IDS（Intrusion Detection System、侵入検知システム）は、ネットワークやパソコンの中で起きている出来事を見張り、不正な侵入のしるしを見つけたら管理者に知らせる仕組みです。米国のNIST（国立標準技術研究所）の SP 800-94 は、侵入検知を「コンピュータやネットワークで起きる出来事を監視し、インシデントの兆候がないか分析すること」と定義しています。IDSは知らせるだけで通信は止めず、止めるところまでするものをIPS（侵入防止システム）と呼びます。中小企業では、IDSは単体の機械ではなく、事務所の出入口に置くUTMの機能の1つとして入っていることが多いです。</p>
+<h3>SIEMとは？分かりやすく一言で言うと何ですか？</h3>
+<p>SIEM（シーム、Security Information and Event Management）は、パソコン、サーバー、ファイアウォール、クラウドのサービスに散らばった記録（ログ）を1か所に集め、組み合わせて怪しい動きを見つける仕組みです。Microsoftの説明では、乗っ取られたアカウントの証拠と普段と違う通信が別々の機械に記録されたとき、SIEMが2つを関係のある出来事として結び付け、担当者に調べるよう知らせます。SIEMは道具の名前で、その知らせを受けて調べる人や組織がSOCです。</p>
+<h3>SIEMとSplunkの関係は？SplunkはSIEMですか？</h3>
+<p>Splunkの公式ページは、Splunk Enterprise Security を「脅威の検出、調査、対応（TDIR）のための統合プラットフォーム」と説明し、その中の機能の1つとしてSIEMを挙げています。ほかにSOAR（対応の自動化）やUEBA（利用者のふるまいの分析）も同じ製品に入っています。Splunk社は、Ciscoが2024年3月18日に買収を完了した会社です（Cisco発表。1株157ドルの現金、株式価値で約280億ドル）。</p>
+<h3>NG-SIEM（次世代SIEM）とは何ですか？</h3>
+<p>NG-SIEM（Next-Gen SIEM、次世代SIEM）は、従来のSIEMを作り直した製品群を各社が呼ぶ名前で、公的機関の定義は確認できず（未確認）です。CrowdStrikeの公式ページは、従来のSIEMとの違いとして、ログに加えて通信の流れやIDの情報まで取り込むこと、AIや機械学習で知らせの数を絞ること、クラウドのサービスとして提供されること、SOARの自動対応が組み込まれていることを挙げています。導入を考えるときは、名前ではなく、どのログを取り込み、何日残し、誰が知らせを見るかを確かめます。</p>
+<h3>Agentic SIEM（エージェント型SIEM）とは何ですか？</h3>
+<p>Agentic SIEMは、AIが知らせの調査や判断まで進めるSIEMを指す新しい言葉です。トレンドマイクロの公式ページは「人的な介入を必要とせず、SIEMを自律的に実行するように設計されたAIシステム」と説明し、従来のSIEMは知らせを人間の分析担当が見て判断していた点を違いに挙げています。公的機関の定義は確認できず（未確認）で、各社で指す範囲が違います。AIが何を判断し、どこから人が確認するかは製品ごとに確かめる必要があります。</p>
+<h3>NDRとXDRとは？分かりやすく教えてください。</h3>
+<p>NDR（Network Detection and Response）は、社内のネットワークを流れる通信のふるまいを見て、普段と違う通信を見つけて対応する仕組みです（トレンドマイクロ）。XDR（Extended Detection and Response）は、Microsoftの説明では「エンドポイント、ネットワーク、クラウド、メール、ID からデータを取り込み、サイバー脅威を検出、調査、応答する統合プラットフォーム」です。パソコンの中を見るEDR、通信を見るNDR、両方とメールやクラウドまで突き合わせるXDR、という範囲の違いです。</p>
+<h3>セキュリティエンジニアはCSIRTで何をしますか？</h3>
+<p>日本シーサート協議会の「CSIRT人材の定義と確保」Ver.2.1（2020年12月）は、CSIRTの役割を18に分けています。技術の担当として、セキュリティ機器の知らせや予兆を調べるリサーチャー、集めた情報を分析するキュレーター、自社のシステムの穴を検査する脆弱性診断士、セキュリティ機器の全体設計と導入を行うソリューションアナリスト、起きたインシデントに対応するインシデントハンドラー、証拠を保全して足跡を調べるフォレンジック担当が並んでいます。同じ資料は、1人が複数の役割を兼ねる組み方や、一部の役割を外部に任せる例も示しています。</p>
+
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
   <ul>
@@ -507,6 +596,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Microsoft SIEMとは <a href="https://www.microsoft.com/ja-jp/security/business/security-101/what-is-siem" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/security-101/what-is-siem</a></li>
     <li>Microsoft Sentinel の価格 <a href="https://www.microsoft.com/ja-jp/security/pricing/microsoft-sentinel/" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/pricing/microsoft-sentinel/</a></li>
     <li>Microsoft Learn 監査ログの保持ポリシーを管理する <a href="https://learn.microsoft.com/ja-jp/purview/audit-log-retention-policies" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/purview/audit-log-retention-policies</a></li>
+      <li>Microsoft「XDR とは」 <a href="https://www.microsoft.com/ja-jp/security/business/security-101/what-is-xdr" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/security-101/what-is-xdr</a></li>
+    <li>Splunk「Splunk Enterprise Security」 <a href="https://www.splunk.com/ja_jp/products/enterprise-security.html" target="_blank" rel="noopener">www.splunk.com/ja_jp/products/enterprise-security.html</a></li>
+    <li>Cisco「Cisco Completes Acquisition of Splunk」（2024年3月18日） <a href="https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html" target="_blank" rel="noopener">newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html</a></li>
+    <li>CrowdStrike「次世代SIEMとは」 <a href="https://www.crowdstrike.com/ja-jp/cybersecurity-101/next-gen-siem/" target="_blank" rel="noopener">www.crowdstrike.com/ja-jp/cybersecurity-101/next-gen-siem/</a></li>
+    <li>トレンドマイクロ「Agentic SIEMとは」 <a href="https://www.trendmicro.com/ja_jp/what-is/security-operations/agentic-siem.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/what-is/security-operations/agentic-siem.html</a></li>
+    <li>日本シーサート協議会「CSIRT人材の定義と確保（Ver.2.1）」 <a href="https://www.nca.gr.jp/activity/PDF/recruit-hr20201211.pdf" target="_blank" rel="noopener">www.nca.gr.jp/activity/PDF/recruit-hr20201211.pdf</a></li>
   </ul>
 </div>
 

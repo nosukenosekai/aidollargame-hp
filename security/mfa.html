@@ -169,6 +169,70 @@
     "@type": "Answer",
     "text": "漏れた事実がなければ、定期的に変える必要はありません。総務省は、定期的な変更が作り方のパターン化や使い回しにつながる方が問題だとし、NISCも漏れたときに速やかに変えるよう示しています。代わりに、サービスごとに違う長いパスワードを使い、MFAを掛けます。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "MFAとは何の略ですか？MFA認証とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MFAはMulti-FactorAuthenticationの略で、日本語では多要素認証です。パスワードのような「知っているもの」、スマートフォンやセキュリティキーのような「持っているもの」、指紋や顔のような「本人の体の特徴」のうち、2つ以上を組み合わせて本人を確かめます。「MFA認証」は「多要素認証認証」と同じ言葉の重なりですが、指している中身はMFAと同じです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "MFA設定とは何をすることですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MFA設定には2つの作業があります。1つは社員1人1人が、自分のアカウントに2つ目の確認の手段（認証アプリ、パスキー、セキュリティキーなど）を登録する作業です。もう1つは管理者が、会社の全員にMFAを使わせる設定を管理画面で入れる作業です。管理者の設定が無いと、登録した人だけが守られ、登録していない人のアカウントはパスワードだけで入れるまま残ります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "AWSでMFAを設定する方法は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "AWSの公式ドキュメントでは、IAMユーザーの場合、IAMコンソールで「ユーザー」からユーザー名を選び、「セキュリティ認証情報」タブの「MFAデバイスの割り当て」から登録します。認証アプリの場合は、表示されたQRコードをアプリで読み取り、続けて表示される2つのコードを入力します。AWSは、すべての種類のアカウントのルートユーザーにMFAを必須にしており、1つのユーザーに最大8台のMFAデバイスを登録できます。SMSのMFAは新規の有効化を終えていて、AWSはパスキーかセキュリティキーを勧めています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Salesforceで多要素認証を設定する方法は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Salesforceは、サービスの利用規約で、画面からログインするすべての利用者にMFAを求めています（Salesforce公式の学習サイトTrailhead）。管理者は「設定」のクイック検索で「ID検証」を開き、「Salesforce組織へのすべての直接UIログインに多要素認証(MFA)が必要」にチェックを入れて保存します。使える確認の手段は、SalesforceAuthenticator、GoogleAuthenticatorなどの認証アプリ、FIDO2などのセキュリティキー、指紋や顔認証などの端末に組み込まれた認証です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Microsoft 365（MS365）で多要素認証を設定する方法は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "追加の費用なしで使える方法は「セキュリティの既定値群」です。MicrosoftLearnによると、条件付きアクセス管理者以上の役割でMicrosoftEntra管理センターに入り、「EntraID」の「概要」から「プロパティ」を開き、「セキュリティの既定値群の管理」で「有効」にして保存します。有効にすると全員がMFAへの登録を求められ、2024年7月29日以降は登録までの14日間の猶予がありません。社員はmyprofile.microsoft.comの「セキュリティ情報」からMicrosoftAuthenticatorを登録します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Googleアカウントの二段階認証とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Googleの「2段階認証プロセス」は、パスワードが盗まれてもアカウントを守るための仕組みで、ログインにパスワードと2つ目の確認、またはパスキーを求めます（Googleアカウントヘルプ）。設定は、Googleアカウントの「セキュリティとログイン」から「2段階認証プロセスを有効にする」を選びます。2つ目の確認には、パスキー、スマートフォンへの通知、認証アプリのコード、SMSや音声通話のコード、バックアップコード、セキュリティキーが使えます。Googleは、SMSのコードは電話番号を狙った手口に弱い面があると書いています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "パスキーのデメリットは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "パスキーは端末やそのメーカーのアカウントに保存されるので、端末を失くしたときや別のメーカーの端末に移るときに、取り戻す手順が要ります。FIDOアライアンスは、同期された端末を失った場合にはセキュリティキーを取り戻しの手段に使えること、別のメーカーの端末に移る場合は通常のアカウント回復として扱うことを書いています。会社で使う場合は、MicrosoftAuthenticatorのパスキーならAndroid14以降かiOS17以降が要り、別の端末からのログインにはBluetoothとインターネットの接続が要ります（MicrosoftLearn）。詳しくはこのページの「パスキーを会社のパソコンで使うとき」の章に書きました。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "パスキーが突破された事例はありますか？対策は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "パスキーの仕組みそのものが破られた事例は、公的機関とFIDOアライアンスの公表では確認できず（未確認）です。一方で、ログインが終わった後の「通行証」（トークンやクッキー）を盗まれると、パスキーでもMFAでも、もう一度確かめずに入られます。Microsoftは2022年11月の公式ブログで、偽サイトを間にはさんで通行証を盗む手口と、ウイルスでブラウザのクッキーを抜き出す手口を挙げ、対策として、フィッシングに強いMFA、会社が管理する端末だけを通す設定、ログインの有効期間を短くすることを勧めています。"
+   }
   }
  ]
 }
@@ -305,7 +369,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">MFA AND PASSKEYS</div>
   <h1>多要素認証（MFA）とは？二段階認証との違い、パスキー、MFA疲労攻撃の対策、会社での導入手順【2026年11月最新】</h1>
-  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約11分</span></div>
+  <div class="meta"><span>2026 / 11 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約11分</span></div>
 </div>
 <article class="body">
 
@@ -471,6 +535,28 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=mfa" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
 </div>
 
+<!-- round13 -->
+<h2 data-en="SETUP BY SERVICE">多要素認証の設定方法：Microsoft 365・Google・AWS・Salesforce</h2>
+<p>中小企業で使う主なクラウドのサービスについて、各社の公式ヘルプに書かれた設定の場所をまとめます（2026年11月30日確認）。どのサービスも、社員が自分で登録する作業と、管理者が全員に使わせる設定の2つがあります。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>サービス</th><th>管理者が入れる設定</th><th>使える確認の手段</th><th>公式に書かれている注意</th></tr></thead><tbody>
+<tr><td>Microsoft 365</td><td>Microsoft Entra 管理センターの「Entra ID」→「概要」→「プロパティ」→「セキュリティの既定値群の管理」を「有効」</td><td>Microsoft Authenticator（通知）、他社の認証アプリのコード</td><td>有効にすると、IMAP・SMTP・POP3 などの古い方式のログインが止まる。複合機やソフトからのメール送信を先に確かめる</td></tr>
+<tr><td>Google アカウント</td><td>本人が「セキュリティとログイン」→「2段階認証プロセスを有効にする」。職場や学校のアカウントは管理者が決めている場合がある</td><td>パスキー、通知、認証アプリ、SMS・音声通話、バックアップコード、セキュリティキー</td><td>SMSのコードは電話番号を狙った手口に弱い面がある</td></tr>
+<tr><td>AWS</td><td>IAMコンソール→「ユーザー」→ユーザー名→「セキュリティ認証情報」→「MFAデバイスの割り当て」</td><td>パスキー、セキュリティキー、認証アプリ、ハードウェアのトークン</td><td>ルートユーザーはMFAが必須。SMSのMFAは新規の有効化を終了。1ユーザー最大8台</td></tr>
+<tr><td>Salesforce</td><td>「設定」→「ID検証」→「Salesforce 組織へのすべての直接 UI ログインに多要素認証 (MFA) が必要」</td><td>Salesforce Authenticator、認証アプリ、セキュリティキー、端末の生体認証</td><td>利用規約で、画面からのログインにMFAが求められている</td></tr>
+</tbody></table></div>
+<p>Microsoft 365 で有料の Microsoft Entra ID P1 以上を持っている会社は、セキュリティの既定値群の代わりに「条件付きアクセス」で、人や場所ごとに細かく決められます（Microsoft Learn）。設定を入れた後は、管理者のアカウントで全員の登録の状況を確かめ、登録していない人を残さないようにします。</p>
+<h2 data-en="PASSKEY AT WORK">パスキーを会社のパソコンで使うとき：仕組みとデメリット</h2>
+<p>パスキーを分かりやすく言うと、パスワードの代わりに、スマートフォンやパソコンの画面ロック（指紋、顔、PIN）でログインする方法です。FIDOアライアンスは、パスキーを「パスワードの代わりになる技術」で、技術としてはパスワードを使わない認証のためのFIDOの資格情報だと説明しています。ログイン先の本物のサイトと結び付いているため、偽サイトに入力させる手口が通らない、とされています。</p>
+<h3>同期されるパスキーと、1台の端末に閉じたパスキー</h3>
+<p>パスキーには、利用者の複数の端末の間で同期されるものと、1台の端末から出ないものがあります（FIDOアライアンス）。会社で使う場合、Microsoft Entra ID では管理者が「パスキープロファイル」で種類を「デバイスバインド」に限ったり、使える製品を Microsoft Authenticator だけに絞ったりできます（Microsoft Learn）。社員の個人のアカウントに会社のパスキーが同期されないようにしたい会社は、この設定を先に決めます。</p>
+<h3>会社で入れるときに起きること</h3>
+<ul>
+<li>Microsoft Authenticator のパスキーは Android 14 以降か iOS 17 以降が必要。古いスマートフォンの社員がいれば、セキュリティキーを配る。</li>
+<li>スマートフォンでパソコンのログインを確かめる使い方には、両方の端末でBluetoothとインターネットの接続が要る。Bluetoothを禁止している会社は、パスキーの機器とのペアリングだけを許す設定がある（Microsoft Learn）。</li>
+<li>端末を失くしたときの取り戻し方を決めておく。FIDOアライアンスは、セキュリティキーを取り戻しの手段に使えると書いています。</li>
+<li>パスキーと並んで、SMSなど弱い方法が残っていると、犯人はそちらでのログインを試せる。入れた後は、使わない方法を止める。</li>
+</ul>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargame の「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、社外から入れるメール・VPN機器・サイトの管理画面を調べ、多要素認証が掛かっていない入口を見つけて当社が設定を直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、直す作業はスタンダード）。パソコンの監視（EDR）とWAFは引き受けていません。</p>
 
@@ -493,6 +579,23 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>会社のパスワードは定期的に変更すべきですか？</h3>
 <p>漏れた事実がなければ、定期的に変える必要はありません。総務省は、定期的な変更が作り方のパターン化や使い回しにつながる方が問題だとし、NISCも漏れたときに速やかに変えるよう示しています。代わりに、サービスごとに違う長いパスワードを使い、MFAを掛けます。</p>
 
+<h3>MFAとは何の略ですか？MFA認証とは何ですか？</h3>
+<p>MFAは Multi-Factor Authentication の略で、日本語では多要素認証です。パスワードのような「知っているもの」、スマートフォンやセキュリティキーのような「持っているもの」、指紋や顔のような「本人の体の特徴」のうち、2つ以上を組み合わせて本人を確かめます。「MFA認証」は「多要素認証認証」と同じ言葉の重なりですが、指している中身はMFAと同じです。</p>
+<h3>MFA設定とは何をすることですか？</h3>
+<p>MFA設定には2つの作業があります。1つは社員1人1人が、自分のアカウントに2つ目の確認の手段（認証アプリ、パスキー、セキュリティキーなど）を登録する作業です。もう1つは管理者が、会社の全員にMFAを使わせる設定を管理画面で入れる作業です。管理者の設定が無いと、登録した人だけが守られ、登録していない人のアカウントはパスワードだけで入れるまま残ります。</p>
+<h3>AWSでMFAを設定する方法は？</h3>
+<p>AWSの公式ドキュメントでは、IAMユーザーの場合、IAMコンソールで「ユーザー」からユーザー名を選び、「セキュリティ認証情報」タブの「MFAデバイスの割り当て」から登録します。認証アプリの場合は、表示されたQRコードをアプリで読み取り、続けて表示される2つのコードを入力します。AWSは、すべての種類のアカウントのルートユーザーにMFAを必須にしており、1つのユーザーに最大8台のMFAデバイスを登録できます。SMSのMFAは新規の有効化を終えていて、AWSはパスキーかセキュリティキーを勧めています。</p>
+<h3>Salesforceで多要素認証を設定する方法は？</h3>
+<p>Salesforceは、サービスの利用規約で、画面からログインするすべての利用者にMFAを求めています（Salesforce公式の学習サイトTrailhead）。管理者は「設定」のクイック検索で「ID検証」を開き、「Salesforce 組織へのすべての直接 UI ログインに多要素認証 (MFA) が必要」にチェックを入れて保存します。使える確認の手段は、Salesforce Authenticator、Google Authenticator などの認証アプリ、FIDO2 などのセキュリティキー、指紋や顔認証などの端末に組み込まれた認証です。</p>
+<h3>Microsoft 365（MS365）で多要素認証を設定する方法は？</h3>
+<p>追加の費用なしで使える方法は「セキュリティの既定値群」です。Microsoft Learn によると、条件付きアクセス管理者以上の役割で Microsoft Entra 管理センターに入り、「Entra ID」の「概要」から「プロパティ」を開き、「セキュリティの既定値群の管理」で「有効」にして保存します。有効にすると全員がMFAへの登録を求められ、2024年7月29日以降は登録までの14日間の猶予がありません。社員は myprofile.microsoft.com の「セキュリティ情報」から Microsoft Authenticator を登録します。</p>
+<h3>Googleアカウントの二段階認証とは何ですか？</h3>
+<p>Googleの「2段階認証プロセス」は、パスワードが盗まれてもアカウントを守るための仕組みで、ログインにパスワードと2つ目の確認、またはパスキーを求めます（Googleアカウント ヘルプ）。設定は、Googleアカウントの「セキュリティとログイン」から「2段階認証プロセスを有効にする」を選びます。2つ目の確認には、パスキー、スマートフォンへの通知、認証アプリのコード、SMSや音声通話のコード、バックアップコード、セキュリティキーが使えます。Googleは、SMSのコードは電話番号を狙った手口に弱い面があると書いています。</p>
+<h3>パスキーのデメリットは何ですか？</h3>
+<p>パスキーは端末やそのメーカーのアカウントに保存されるので、端末を失くしたときや別のメーカーの端末に移るときに、取り戻す手順が要ります。FIDOアライアンスは、同期された端末を失った場合にはセキュリティキーを取り戻しの手段に使えること、別のメーカーの端末に移る場合は通常のアカウント回復として扱うことを書いています。会社で使う場合は、Microsoft Authenticator のパスキーなら Android 14 以降か iOS 17 以降が要り、別の端末からのログインにはBluetoothとインターネットの接続が要ります（Microsoft Learn）。詳しくはこのページの「パスキーを会社のパソコンで使うとき」の章に書きました。</p>
+<h3>パスキーが突破された事例はありますか？対策は？</h3>
+<p>パスキーの仕組みそのものが破られた事例は、公的機関とFIDOアライアンスの公表では確認できず（未確認）です。一方で、ログインが終わった後の「通行証」（トークンやクッキー）を盗まれると、パスキーでもMFAでも、もう一度確かめずに入られます。Microsoftは2022年11月の公式ブログで、偽サイトを間にはさんで通行証を盗む手口と、ウイルスでブラウザのクッキーを抜き出す手口を挙げ、対策として、フィッシングに強いMFA、会社が管理する端末だけを通す設定、ログインの有効期間を短くすることを勧めています。</p>
+
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
   <ul>
@@ -514,6 +617,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Microsoft Learn Mandatory multifactor authentication for Azure and admin portals <a href="https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication" target="_blank" rel="noopener">learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication</a></li>
     <li>CISA Implementing Phishing-Resistant MFA（2022年10月） <a href="https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf" target="_blank" rel="noopener">www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf</a></li>
     <li>CISA Implementing Number Matching in MFA Applications（2022年10月） <a href="https://www.cisa.gov/sites/default/files/publications/fact-sheet-implement-number-matching-in-mfa-applications-508c.pdf" target="_blank" rel="noopener">www.cisa.gov/sites/default/files/publications/fact-sheet-implement-number-matching-in-mfa-applications-508c.pdf</a></li>
+      <li>Microsoft Learn「Microsoft Entra ID のセキュリティの既定値を構成する」 <a href="https://learn.microsoft.com/ja-jp/entra/fundamentals/security-defaults" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/entra/fundamentals/security-defaults</a></li>
+    <li>Microsoft Learn「Authenticator での Microsoft Entra ID のパスキーの有効化とサポート」 <a href="https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-enable-authenticator-passkey" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-enable-authenticator-passkey</a></li>
+    <li>Googleアカウント ヘルプ「2段階認証プロセスを有効にする」 <a href="https://support.google.com/accounts/answer/185839?hl=ja" target="_blank" rel="noopener">support.google.com/accounts/answer/185839?hl=ja</a></li>
+    <li>AWS「AWS Identity and Access Management の多要素認証」 <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html" target="_blank" rel="noopener">docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html</a></li>
+    <li>AWS「AWS マネジメントコンソールで仮想 MFA デバイスを割り当てる」 <a href="https://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/id_credentials_mfa_enable_virtual.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/id_credentials_mfa_enable_virtual.html</a></li>
+    <li>Salesforce Trailhead「ユーザーの ID を保護する」 <a href="https://trailhead.salesforce.com/ja/content/learn/modules/identity_login/identity_login_2fa" target="_blank" rel="noopener">trailhead.salesforce.com/ja/content/learn/modules/identity_login/identity_login_2fa</a></li>
+    <li>Microsoft Security Blog「Token tactics: How to prevent, detect, and respond to cloud token theft」（2022年11月16日） <a href="https://www.microsoft.com/en-us/security/blog/2022/11/16/token-tactics-how-to-prevent-detect-and-respond-to-cloud-token-theft/" target="_blank" rel="noopener">www.microsoft.com/en-us/security/blog/2022/11/16/token-tactics-how-to-prevent-detect-and-respond-to-cloud-token-theft/</a></li>
   </ul>
 </div>
 

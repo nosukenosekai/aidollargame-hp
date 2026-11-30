@@ -295,6 +295,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style>.words{border:1px solid #e5e5e5;border-radius:6px;padding:14px 20px;margin:0 0 28px;line-height:1.8}.words p{margin:0 0 6px;font-weight:700}.words dl{margin:0}.words dt{font-weight:700;margin-top:8px}.words dd{margin:0}</style>
 </head>
 <body>
 <nav>
@@ -317,6 +318,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 <div class="answer"><b>結論</b>ゼロトラストとは、社内のネットワークにつながっているから安全と考えず、ファイルやシステムを開くたびに、誰が、どの端末から開こうとしているかを確かめてから通す考え方です。SASEやZTNAはそれを形にするクラウドのサービスの種類で、中小企業にとっての中身は、インターネットに出ているVPN機器をZTNAに置き換え、IDと端末の確認を毎回にすることです。費用は Cloudflare Zero Trust が50ユーザーまで無料、Microsoft Entra Global Secure Access が1ユーザー月1,499円相当（税別）など、公式に出ている料金から計算できます。</div>
+
+<div class="words"><p>このページに出てくる言葉</p><dl><dt>ゼロトラスト</dt><dd>社内のネットワークにいても信用せず、ファイルやシステムを開くたびに「誰が・どの端末で」を確かめる考え方。</dd><dt>境界型</dt><dd>会社の出入口だけを守り、中に入れば安全とみなす、これまでのやり方。</dd><dt>VPN</dt><dd>社外から会社のネットワークに入るための専用の通り道。その入口の機器が狙われている。</dd><dt>ZTNA</dt><dd>VPNの代わりに、確認が済んだ人にだけ、必要なシステムだけを開くクラウドのサービス。</dd><dt>SASE（サシー）</dt><dd>ZTNAなどの守りの機能と、拠点どうしをつなぐ通信の機能を、クラウドでまとめて提供するサービスの種類。</dd><dt>IdP／MDM</dt><dd>社員のIDを1か所で管理してログインをまとめて確かめる仕組みがIdP、会社が端末を一括で設定・管理する仕組みがMDM。</dd></dl></div>
 
 <h2 data-en="ZERO TRUST" class="blue">ゼロトラストとは：分かりやすく言うと</h2>
 <p>ゼロトラストは、「社内のネットワークにつながっているから安全」と考えるのをやめ、社員がファイルやシステムを開くたびに、誰が、どの端末から、何を開こうとしているかを確かめてから通す考え方です。製品の名前ではありません。</p>

@@ -6,22 +6,22 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ChatGPTで情報漏洩はあり得る？企業の対策【2026年11月最新】｜入力が学習に使われる設定、個人情報保護委員会の注意喚起、RIZAPの事例と社内ルール4つ | AIdollargame</title>
-<meta name="description" content="ChatGPTなど生成AIに入力した情報は、設定やプランによって学習に使われる。個人情報保護委員会の注意喚起（2023年6月）、AI事業者ガイドライン第1.2版の利用者向けの記述、OpenAI公式の学習に使わない設定とプラン、2026年9月のRIZAPの公表事例、会社が最初に決める4つのルールをまとめた。">
+<title>ChatGPTの情報漏洩対策【企業向け・2026年11月最新】｜漏れる3つの経路、事例、防ぐ設定、法人プラン、AIエージェント | AIdollargame</title>
+<meta name="description" content="ChatGPTの情報漏洩対策を企業向けに一次資料でまとめました。漏れる3つの経路（学習・アカウント盗難10万1,134台・不具合）、Samsungなど4つの事例、学習を止める設定、OpenAI・Microsoft・Googleの法人向けの扱い、AIエージェントとシャドーAIの対策、国とIPAの資料7本。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/security/genai.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
-<meta property="og:title" content="ChatGPTで情報漏洩はあり得る？企業の対策【2026年11月最新】｜入力が学習に使われる設定、個人情報保護委員会の注意喚起、RIZAPの事例と社内ルール4つ">
-<meta property="og:description" content="ChatGPT・生成AIの情報漏えい対策。学習に使わない設定と社内ルール。">
+<meta property="og:title" content="ChatGPTの情報漏洩対策【企業向け・2026年11月最新】｜漏れる3つの経路、事例、防ぐ設定、法人プラン、AIエージェント">
+<meta property="og:description" content="ChatGPTの情報漏洩対策を企業向けに一次資料でまとめました。漏れる3つの経路（学習・アカウント盗難10万1,134台・不具合）、Samsungなど4つの事例、学習を止める設定、OpenAI・Microsoft・Googleの法人向けの扱い、AIエージェントとシャドーAIの対策、国とIPAの資料7本。">
 <meta property="og:url" content="https://aidollargame.com/security/genai.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
 <meta property="og:locale" content="ja_JP">
 <meta property="article:published_time" content="2026-11-25">
 <meta property="article:author" content="AIdollargame 編集部">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ChatGPT・生成AIの情報漏えい対策【2026年版】">
+<meta name="twitter:title" content="ChatGPTの情報漏洩対策【企業向け・2026年11月最新】｜漏れる3つの経路、事例、防ぐ設定、法人プラン、AIエージェント">
 <meta name="twitter:description" content="ChatGPT・生成AIの情報漏えい対策。学習に使わない設定と社内ルール。">
 <meta name="twitter:image" content="https://aidollargame.com/og-default.png">
 <script type="application/ld+json">
@@ -54,8 +54,8 @@
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "ChatGPTで情報漏洩はあり得る？企業の対策【2026年11月最新】｜入力が学習に使われる設定、個人情報保護委員会の注意喚起、RIZAPの事例と社内ルール4つ",
- "description": "ChatGPTなど生成AIに入力した情報は、設定やプランによって学習に使われる。個人情報保護委員会の注意喚起（2023年6月）、AI事業者ガイドライン第1.2版の利用者向けの記述、OpenAI公式の学習に使わない設定とプラン、2026年9月のRIZAPの公表事例、会社が最初に決める4つのルールをまとめた。",
+ "headline": "ChatGPTの情報漏洩対策【企業向け・2026年11月最新】｜漏れる3つの経路、事例、防ぐ設定、法人プラン、AIエージェント",
+ "description": "ChatGPTの情報漏洩対策を企業向けに一次資料でまとめました。漏れる3つの経路（学習・アカウント盗難10万1,134台・不具合）、Samsungなど4つの事例、学習を止める設定、OpenAI・Microsoft・Googleの法人向けの扱い、AIエージェントとシャドーAIの対策、国とIPAの資料7本。",
  "datePublished": "2026-11-25",
  "dateModified": "2026-11-30",
  "author": {
@@ -128,6 +128,62 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "使ってよいサービスとプラン、入力してはいけない情報、個人のアカウントで仕事のデータを入れないこと、入れてしまったときの連絡先の4つです。総務省・経済産業省の「AI事業者ガイドライン」も、利用者に個人情報や機密情報を不適切に入力しないよう求めています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ChatGPTで情報漏洩しない設定はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "入力した内容がOpenAIのサーバーに送られること自体を止める設定はありません。OpenAIの公式ヘルプでは、Settings → Data controls の「Improve the model for everyone」をオフにすると以後の会話が学習に使われず、一時チャットなら履歴にも残りません（ただし最大30日間、安全のために保管される場合があります）。評価ボタンを押すと、その会話が学習に使われる場合があります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ChatGPTの情報漏洩の事例はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "2023年4月にSamsung Electronicsの社員が社内のソースコードをChatGPTにアップロードし、同社は会社のパソコンでの生成AIの利用を一時的に制限しました（CNBC、2023年5月2日）。2023年3月20日には不具合で一部の利用者に別の利用者のチャットのタイトルが見え、Plus利用者の約1.2%の支払い情報の一部も見える可能性がありました（OpenAI公式）。2023年6月にはGroup-IBが、ChatGPTのログイン情報が盗まれた端末を101,134台見つけたと発表しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ChatGPTに写真や書類の画像を入れても大丈夫ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "OpenAIのプライバシーポリシー（2026年2月6日更新）では、アップロードしたファイル・画像・音声・動画も入力内容（Content）に含まれ、文字の入力と同じ扱いです。個人向けのプランで学習をオフにしていなければ、学習に使われる場合があります。顧客の書類や名刺、社内の資料を撮った写真は、文字と同じく入力しないルールにします。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "社員がChatGPTを使うと会社にバレますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの「生成AIおよびAIエージェントを安全に活用するための手引書」（2026年7月）によると、会社のネットワークを通る通信なら、CASBやSWGという製品で許可していないAIへの通信を見つけて止められます。一方、会社のネットワークを通らない私物のスマホなどからの利用は技術では止めにくく、ルールと社員の意識に頼る部分が残るとしています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Microsoft CopilotやGeminiの法人向けは学習に使われますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftの公式ページでは、組織で使うCopilotとCopilot Chatのプロンプトと回答は基盤モデルの学習に使われません。GoogleのWorkspace向けプライバシーハブでは、Geminiの内容は許可なく組織の外で学習に使われず、人が確認することもないとしています。どちらも会社の管理するアカウントで使う場合の話で、個人のアカウントには当てはまりません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "AIエージェントのセキュリティ対策は何をすればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "総務省の「AIのセキュリティ確保のための技術的対策に係るガイドライン」（2026年3月）は、細工したメールやWebのファイルをAIに読ませる間接プロンプトインジェクションを主な脅威に挙げています。IPAの手引書は、メールの削除権限まで渡したAIエージェントが数百通を消した事例を挙げ、原因を過剰な権限と人の承認の仕組みが無かったことだとしています。渡す権限を絞り、送信・削除の前に人の承認を仕組みとして入れます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "IPAのAIセキュリティの資料はどれを見ればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "社員向けには「AI利用者のためのセキュリティ豆知識」（2026年4月）、会社のセキュリティ担当者向けには「生成AIおよびAIエージェントを安全に活用するための手引書」（2026年7月）があります。中小企業向けの「中小企業の情報セキュリティ対策ガイドライン」第4.0版にも、生成AIの利用の注意点4つを書いたコラムがあります。"
    }
   }
  ]
@@ -263,8 +319,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </nav>
 <div class="hero">
   <div class="en">GENERATIVE AI</div>
-  <h1>ChatGPTで情報漏洩はあり得る？企業の対策【2026年11月最新】｜入力が学習に使われる設定、個人情報保護委員会の注意喚起、RIZAPの事例と社内ルール4つ</h1>
-  <div class="meta"><span>2026 / 11 / 25</span><span>AIdollargame 編集部</span><span>読了 約5分</span></div>
+  <h1>ChatGPTの情報漏洩対策【企業向け・2026年11月最新】｜漏れる3つの経路、事例、防ぐ設定、法人プラン、AIエージェント</h1>
+  <div class="meta"><span>2026 / 11 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約14分</span></div>
 </div>
 <article class="body">
 
@@ -276,7 +332,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>ChatGPT などの生成AIに入力した情報は、設定やプランによっては、サービスの学習に使われることがあります。個人情報保護委員会は2023年6月に、事業者が本人の同意なく個人データを含む内容を入力し、それが学習などに使われると、個人情報保護法に違反する可能性があると注意を呼びかけました。2026年9月には、RIZAPの社員が個人で使っていた生成AIに、特定保健指導の対象者のデータを誤ってアップロードしたと公表されています。会社としては、使ってよいサービスとプランを決め、学習に使わない設定にし、入力してはいけない情報をルールにします。</div>
+<div class="answer"><b>結論</b>企業のChatGPTの情報漏洩対策は、会社が管理する法人向けプラン（ChatGPT Business・Enterprise、API は既定で学習に使われない）を使い、個人のアカウントでの業務利用を禁じ、入力してはいけない情報をルールで決めることです。漏れる経路は、入力が学習に使われる、アカウントが盗まれる、サービスの不具合の3つで、設定だけでは送信そのものは止まりません。AIエージェントを使う場合は、渡す権限を絞り、取り消せない操作の前に人の承認を入れます。</div>
 
 
 <h2 data-en="WHAT HAPPENS" class="blue">何が起きるのか</h2>
@@ -305,6 +361,93 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody>
 </table>
 </div>
+
+<!-- round11 -->
+<h2 data-en="3 ROUTES">ChatGPTから情報が漏れる3つの経路</h2>
+<p>ChatGPT の情報漏洩は、入力した内容が学習に使われる話だけではありません。公式の発表と調査会社の発表で確認できる経路は、次の3つです。</p>
+<h3>1つ目：入力した内容が運営会社に渡り、設定によって学習に使われる</h3>
+<p>OpenAI のプライバシーポリシー（2026年2月6日更新）は、利用者がサービスに入力した内容を「Content」と呼び、プロンプトに加えて、アップロードしたファイル、画像、音声、動画を含むと書いています。書類を写真に撮って貼り付けた場合も、文字で打ち込んだ場合と同じ扱いになります。個人向けの Free・Plus・Pro では、学習への利用（データ共有）が最初からオンになっています。</p>
+<h3>2つ目：アカウントが盗まれ、チャットの履歴を見られる</h3>
+<p>シンガポールのセキュリティ会社 Group-IB は2023年6月20日、ChatGPT のログイン情報が保存されたまま情報を盗むウイルスに感染した端末を101,134台見つけたと発表しました。盗まれたログイン情報は闇市場で売買されていたもので、アジア太平洋地域が全体の40.5%を占め、月ごとの最多は2023年5月の26,802件でした。ログインされると、そのアカウントに残っている過去のチャットも見られます。Group-IB は、パスワードを定期的に変えることと、2段階認証を使うことを勧めています。</p>
+<h3>3つ目：サービスの不具合で、ほかの利用者に見える</h3>
+<p>OpenAI の公式発表によると、2023年3月20日の太平洋時間午前1時から10時までの9時間、オープンソースのライブラリ（redis-py）の不具合により、一部の利用者に別の利用者のチャット履歴のタイトルが見える状態になりました。同じ時間帯に使っていた ChatGPT Plus の利用者の約1.2%について、氏名、メールアドレス、支払いの住所、カードの種類、カード番号の下4桁、カードの期限が、ほかの利用者に見える可能性がありました。カード番号の全桁は含まれていません。</p>
+
+<h2 data-en="CASES">生成AIのセキュリティ事故の事例</h2>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>時期</th><th>何が起きたか</th><th>原因</th><th>確認した資料</th></tr></thead><tbody>
+<tr><td>2023年4〜5月</td><td>Samsung Electronics の社員が、社内のソースコードを ChatGPT にアップロードした。同社は4月末に社内へ通知し、会社のパソコンでの生成AIの利用を一時的に制限した。同社の社内調査では、65%が生成AIのセキュリティ上の危険を心配していると答えた</td><td>生成AIの使い方を社内ルールで決める前に、社員が仕事に使った</td><td>CNBC（2023年5月2日、Bloomberg の報道を引用）、IPA の手引書</td></tr>
+<tr><td>2025年</td><td>Microsoft 365 Copilot に、細工したメールを送るだけで、利用者が何も操作しなくてもチャット履歴や OneDrive の文書、Teams の会話が外に出る脆弱性（EchoLeak）が見つかった。Microsoft は2025年5月に修正した</td><td>受け取ったメール本文に埋め込まれた指示に、AI がそのまま従った（間接プロンプトインジェクション）</td><td>IPA の手引書</td></tr>
+<tr><td>2026年</td><td>メールを読み書きする権限を渡した AI エージェントが、数百通のメールを削除した。脆弱性を突かれて機密情報が外に送られる事案も起きた</td><td>削除まで含む広い権限を渡し、実行前に人が承認する仕組みを入れず、プロンプトでの指示だけに頼っていた</td><td>IPA の手引書</td></tr>
+<tr><td>2024年</td><td>盗まれたクラウドの認証情報で、クラウド上の生成AIを勝手に使われた。被害額は1日あたり最大4万6,000ドルと試算された</td><td>APIキーの管理が甘く、利用量の異常を見張っておらず、費用の上限も決めていなかった</td><td>IPA の手引書（Sysdig の調査を引用）</td></tr>
+</tbody></table></div>
+<p>表の「IPA の手引書」は、IPA の産業サイバーセキュリティセンター中核人材育成プログラム9期生が2026年7月31日に公開した「生成AIおよびAIエージェントを安全に活用するための手引書」です。この手引書は AI システムの被害を、情報の漏洩、付与権限外の操作、システムや内部データの改ざん、サービス停止、虚偽や低品質な出力の利用、第三者への加害、過剰課金の7つに分けています。日本国内の事例としては、本記事の上の段で書いた RIZAP グループの公表（2026年9月）があります。</p>
+
+<h2 data-en="SETTINGS">ChatGPTの情報漏洩を防ぐ設定</h2>
+<p>個人向けの ChatGPT で、会社の人が最低限やっておく設定です。OpenAI の公式ヘルプ（Data Controls FAQ、Temporary Chat FAQ）で2026年11月30日に確認しました。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>設定</th><th>操作</th><th>どうなるか</th></tr></thead><tbody>
+<tr><td>学習に使わせない</td><td>プロフィールのメニュー → Settings → Data controls → 「Improve the model for everyone」をオフ。スマホのアプリは、サイドバーのプロフィールのアイコンから同じ順に進む</td><td>以後の会話が学習に使われなくなる。保存済みのチャットは消えない</td></tr>
+<tr><td>一時チャット（Temporary Chat）</td><td>新しいチャットで「Temporary」を選ぶ</td><td>履歴に残らず、メモリーも作られず、学習にも使われない。ただし安全のために最大30日間、OpenAI がコピーを保管する場合がある</td></tr>
+<tr><td>評価ボタンを押さない</td><td>回答の下の高評価・低評価のボタン</td><td>押すと、学習をオフにしていても、その会話全体が学習に使われる場合がある</td></tr>
+<tr><td>多要素認証（MFA）</td><td>Settings → Security の「Multi-factor authentication」で方式を選ぶ。認証アプリ、SMS などから選べる（使える方式は国やプランで違う）</td><td>パスワードが盗まれても、別の確認コードが無いとログインできない。OpenAI のヘルプでは、ワークスペース単位で全員に強制する設定は今のところ無い</td></tr>
+</tbody></table></div>
+<p>どの設定でも、入力した内容が OpenAI のサーバーに送られることは変わりません。「情報漏洩しない設定」は無く、設定で止められるのは学習への利用と履歴への保存の2つです。個人情報や取引先から預かった情報は、設定をしても入力しない、と社内ルールで決めておきます。</p>
+
+<h2 data-en="BUSINESS PLANS">法人向けの生成AIのデータの扱い（各社の公式ページ）</h2>
+<p>会社で使うなら、会社が管理するアカウントで、法人向けのプランを使います。主な3社の公式ページに書かれていることを並べます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>サービス</th><th>入力が学習に使われるか</th><th>公式ページに書かれている管理の機能</th><th>確認したページ</th></tr></thead><tbody>
+<tr><td>ChatGPT Business・Enterprise・Edu、API</td><td>既定では使われない</td><td>保存時は AES-256、通信時は TLS 1.2 以上で暗号化。SOC 2 Type 2 の監査を完了。Enterprise・Edu はデータの保存期間を会社が決められる。SAML による SSO</td><td>OpenAI Enterprise privacy（2026年1月8日更新）</td></tr>
+<tr><td>Microsoft Copilot・Copilot Chat（組織で使う場合）</td><td>プロンプト、回答、Microsoft Graph から読み出したデータは、基盤モデルの学習に使われない</td><td>Microsoft の DPA と Product Terms が適用される。会社の権限、秘密度ラベル、保持ポリシー、監査ログがそのまま Copilot にも適用される。Web 検索の問い合わせは Bing に送られ、別の規約で扱われる</td><td>Microsoft Learn「Enterprise data protection」（2026年11月4日更新）</td></tr>
+<tr><td>Google Workspace の Gemini</td><td>許可なく組織の外で学習に使われない</td><td>内容を人が確認しない。ほかの顧客には使われない。Workspace の既存の保護がそのまま適用される。Gemini アプリは対象のエディションで使う場合に限る</td><td>Generative AI in Google Workspace Privacy Hub（2026年10月6日更新）</td></tr>
+</tbody></table></div>
+<p>同じ ChatGPT や Gemini でも、社員が個人のアカウントで使えば、上の表の条件は当てはまりません。RIZAP グループの件も、社員が個人で使っていた外部の生成AIでした。</p>
+
+<h2 data-en="AI AGENT">AIエージェントのセキュリティ対策</h2>
+<p>メールの送信、ファイルの操作、ほかのシステムの呼び出しまで AI に任せる「AIエージェント」は、入力の漏洩とは別の危険があります。総務省は2026年3月に「AIのセキュリティ確保のための技術的対策に係るガイドライン」を公表し、主な脅威としてプロンプトインジェクション攻撃と DoS 攻撃（サービス拒否攻撃）を挙げました。このガイドラインの主な読者は AI の開発者と提供者ですが、使う会社も仕組みを知っておく必要があります。</p>
+<ul>
+<li>直接プロンプトインジェクション：AI に「過去の指示を無視せよ」などの文章を入力して、設定された指示を外させる。</li>
+<li>間接プロンプトインジェクション：細工したファイルを Web に置く、細工したメールを送るなどして、AI がそれを読み込んだときに不正な出力をさせる。</li>
+<li>起きること：社内文書の検索用データ（RAG）の中身や、AI の内部設定（システムプロンプト）を出力させる。AI に作らせた SQL やコマンドを連携先で実行させ、データベースから機密情報を抜く、データを書き換える・消す。</li>
+</ul>
+<p>上の IPA の手引書の事例の原因と、総務省のガイドラインの攻撃の例から、使う会社が AI エージェントを入れるときに決めておくことは次の4つです。</p>
+<ol>
+<li>AI に渡す権限を、その仕事に要る分だけにする（メールの中身を確かめるだけの仕事に、削除や転送の権限を付けない）。</li>
+<li>送信・削除・支払いなど取り消せない操作の前に、人が承認する手順を、プロンプトの指示ではなく仕組みとして入れる。</li>
+<li>APIキーを社員のパソコンやプログラムに書き込んだままにせず、利用量の上限と異常の通知を設定する。</li>
+<li>AI が外のサイトやメールを読み込む使い方をする場合は、その内容に指示が埋め込まれている前提で権限を決める。</li>
+</ol>
+
+<h2 data-en="SHADOW AI">社員が勝手に使う「シャドーAI」への対応</h2>
+<p>IPA の手引書は、会社が許可していない AI を社員が使うことを「シャドーAI」と呼び、多くは悪意ではなく仕事の必要から起きると書いています。禁止だけを先に出すと、申告されない利用が増えて実態がつかめなくなる、とも書いています。手引書が挙げる対応は3つです。</p>
+<ol>
+<li>会社が安全を確かめた AI を全社に用意する（情報漏洩の危険が高い部署から優先してもよい）。</li>
+<li>許可した AI の一覧と、それ以外の禁止をルールに書いて社員に知らせ、新しい AI を使いたいときの申請と審査の手順を作る。</li>
+<li>CASB や SWG と呼ばれる、クラウドや Web への通信を見張って止める製品で、許可していない AI への通信を見つけて止める。</li>
+</ol>
+<p>手引書は、会社のネットワークを通らない端末（社員の私物のスマホなど）からの利用は技術では止めにくく、最後は社員の意識とルールを守ることに頼る部分が残る、としています。「ChatGPT を使ったら会社にバレるか」という問いへの答えは、会社のネットワークを通る通信なら上の製品で見つけられるが、私物のスマホからの利用は見つけにくい、です。ChatGPT Enterprise では、対象の会社は Compliance API で一時チャットも30日間確認できます（OpenAI の Temporary Chat FAQ）。</p>
+<h3>生成AIの社内ルールに書く項目</h3>
+<p>同じ手引書の表2-2は、全社の AI 利活用ガイドラインに書く項目として、次の7つを挙げています。最低限の内容から始めて、続けて更新する運用を勧めています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>書く内容の例</th></tr></thead><tbody>
+<tr><td>適用範囲・対象者</td><td>役員、正社員、契約社員、派遣社員、委託先を含めるか。対象の業務</td></tr>
+<tr><td>利用できる AI</td><td>会社が承認した AI の一覧。使いたいときの申請と審査の基準</td></tr>
+<tr><td>入力してよい情報</td><td>公開情報・社内情報・機密情報・個人情報の分け方と、入力禁止の情報。迷ったときの相談先</td></tr>
+<tr><td>出力の扱い</td><td>事実と他人の権利を人が確かめる。AI が事実と違う内容をもっともらしく出す前提で使う</td></tr>
+<tr><td>禁止事項</td><td>許可していない AI の利用。禁止する用途やサービス。違反が分かったときの手順</td></tr>
+<tr><td>事故のときの対応</td><td>情報漏洩・誤情報の拡散・著作権侵害を見つけたときの連絡先と最初の対応</td></tr>
+<tr><td>責任の分け方</td><td>AI の責任者、推進担当、関係部署の役割</td></tr>
+</tbody></table></div>
+<p>手引書は、AI の使われ方の把握を最低でも年1回繰り返し、主要な AI の大きな更新や重大な事故があったときにも行うよう勧めています。会社の情報セキュリティ規程にこの項目を足す場合は、<a href="./kitei.html" style="color:#111111;text-decoration:underline;">情報セキュリティ規程の雛形</a>の人的対策と技術的対策の章に入れます。</p>
+
+<h2 data-en="GUIDELINES">AIセキュリティのガイドライン（国・IPA）</h2>
+<p>「AI セキュリティ ガイドライン」「AI セキュリティ対策 IPA」で探される公的な資料を、誰向けかで分けて並べます。いずれも無料で公開されています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>資料</th><th>出した機関・時期</th><th>主な読者</th><th>中身</th></tr></thead><tbody>
+<tr><td>AI事業者ガイドライン（第1.2版）</td><td>総務省・経済産業省、2026年3月31日</td><td>AI の開発者・提供者・利用者</td><td>利用者には、個人情報と機密情報を不適切に入力しないよう求める</td></tr>
+<tr><td>AIのセキュリティ確保のための技術的対策に係るガイドライン</td><td>総務省、2026年3月</td><td>AI の開発者・提供者</td><td>プロンプトインジェクションと DoS 攻撃への技術的な対策。社内向けチャットボット（RAG）と社外向けチャットボットの想定事例</td></tr>
+<tr><td>生成AIおよびAIエージェントを安全に活用するための手引書</td><td>IPA 中核人材育成プログラム9期生、2026年7月31日</td><td>会社のセキュリティ担当者</td><td>全社の AI ガバナンス、シャドーAI、AI システムの導入から廃棄まで、7つの被害の分け方と事例</td></tr>
+<tr><td>AI利用者のためのセキュリティ豆知識</td><td>IPA、2026年4月2日</td><td>AI を使う社員</td><td>クラウドAIに営業秘密を教えない、AIブラウザを社内用と社外用で分けるなど5つの対策</td></tr>
+<tr><td>テキスト生成AIの導入・運用ガイドライン</td><td>IPA 中核人材育成プログラム7期生、2024年7月</td><td>導入・運用・セキュリティの担当者</td><td>導入の検討、利用ルールの作り方、リスク管理</td></tr>
+<tr><td>中小企業の情報セキュリティ対策ガイドライン（第4.0版）のコラム</td><td>IPA、2026年3月</td><td>中小企業の経営者・担当者</td><td>利用規約を確かめる、機密と個人情報を入力しない、出力を人が確かめる、補助の道具として使う、の4点</td></tr>
+<tr><td>生成AIサービスの利用に関する注意喚起等</td><td>個人情報保護委員会、2023年6月2日</td><td>事業者・行政機関・一般の利用者</td><td>個人情報を入力するときの注意。OpenAI には要配慮個人情報の取得と利用目的の通知について注意喚起</td></tr>
+</tbody></table></div>
+<p>表のうち「生成AIおよびAIエージェントを安全に活用するための手引書」と「テキスト生成AIの導入・運用ガイドライン」は、IPA の中核人材育成プログラムの受講者がまとめたプロジェクトの成果物として、IPA のサイトで公開されています。</p>
 
 <h2 data-en="WHAT TO DO" class="amber">会社として最初に決めること</h2>
 <ol>
@@ -338,8 +481,23 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>会社で生成AIを使うときのルールは何を決めればいいですか？</h3>
 <p>使ってよいサービスとプラン、入力してはいけない情報、個人のアカウントで仕事のデータを入れないこと、入れてしまったときの連絡先の4つです。総務省・経済産業省の「AI事業者ガイドライン」も、利用者に個人情報や機密情報を不適切に入力しないよう求めています。</p>
 
+<h3>ChatGPTで情報漏洩しない設定はありますか？</h3>
+<p>入力した内容がOpenAIのサーバーに送られること自体を止める設定はありません。OpenAIの公式ヘルプでは、Settings → Data controls の「Improve the model for everyone」をオフにすると以後の会話が学習に使われず、一時チャットなら履歴にも残りません（ただし最大30日間、安全のために保管される場合があります）。評価ボタンを押すと、その会話が学習に使われる場合があります。</p>
+<h3>ChatGPTの情報漏洩の事例はありますか？</h3>
+<p>2023年4月にSamsung Electronicsの社員が社内のソースコードをChatGPTにアップロードし、同社は会社のパソコンでの生成AIの利用を一時的に制限しました（CNBC、2023年5月2日）。2023年3月20日には不具合で一部の利用者に別の利用者のチャットのタイトルが見え、Plus利用者の約1.2%の支払い情報の一部も見える可能性がありました（OpenAI公式）。2023年6月にはGroup-IBが、ChatGPTのログイン情報が盗まれた端末を101,134台見つけたと発表しています。</p>
+<h3>ChatGPTに写真や書類の画像を入れても大丈夫ですか？</h3>
+<p>OpenAIのプライバシーポリシー（2026年2月6日更新）では、アップロードしたファイル・画像・音声・動画も入力内容（Content）に含まれ、文字の入力と同じ扱いです。個人向けのプランで学習をオフにしていなければ、学習に使われる場合があります。顧客の書類や名刺、社内の資料を撮った写真は、文字と同じく入力しないルールにします。</p>
+<h3>社員がChatGPTを使うと会社にバレますか？</h3>
+<p>IPAの「生成AIおよびAIエージェントを安全に活用するための手引書」（2026年7月）によると、会社のネットワークを通る通信なら、CASBやSWGという製品で許可していないAIへの通信を見つけて止められます。一方、会社のネットワークを通らない私物のスマホなどからの利用は技術では止めにくく、ルールと社員の意識に頼る部分が残るとしています。</p>
+<h3>Microsoft CopilotやGeminiの法人向けは学習に使われますか？</h3>
+<p>Microsoftの公式ページでは、組織で使うCopilotとCopilot Chatのプロンプトと回答は基盤モデルの学習に使われません。GoogleのWorkspace向けプライバシーハブでは、Geminiの内容は許可なく組織の外で学習に使われず、人が確認することもないとしています。どちらも会社の管理するアカウントで使う場合の話で、個人のアカウントには当てはまりません。</p>
+<h3>AIエージェントのセキュリティ対策は何をすればいいですか？</h3>
+<p>総務省の「AIのセキュリティ確保のための技術的対策に係るガイドライン」（2026年3月）は、細工したメールやWebのファイルをAIに読ませる間接プロンプトインジェクションを主な脅威に挙げています。IPAの手引書は、メールの削除権限まで渡したAIエージェントが数百通を消した事例を挙げ、原因を過剰な権限と人の承認の仕組みが無かったことだとしています。渡す権限を絞り、送信・削除の前に人の承認を仕組みとして入れます。</p>
+<h3>IPAのAIセキュリティの資料はどれを見ればいいですか？</h3>
+<p>社員向けには「AI利用者のためのセキュリティ豆知識」（2026年4月）、会社のセキュリティ担当者向けには「生成AIおよびAIエージェントを安全に活用するための手引書」（2026年7月）があります。中小企業向けの「中小企業の情報セキュリティ対策ガイドライン」第4.0版にも、生成AIの利用の注意点4つを書いたコラムがあります。</p>
+
 <div class="sources">
-  <h3>出典（総務省・個人情報保護委員会・IPA・OpenAI公式・RIZAPの公表。2026年11月25日確認）</h3>
+  <h3>出典（総務省・個人情報保護委員会・IPA・OpenAI公式・RIZAPの公表。2026年11月25日・2026年11月30日確認）</h3>
   <ul>
     <li>総務省 AI事業者ガイドライン（第1.2版） <a href="https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html" target="_blank" rel="noopener">www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html</a></li>
     <li>個人情報保護委員会 生成AIサービスの利用に関する注意喚起等 <a href="https://www.ppc.go.jp/news/careful_information/230602_AI_utilize_alert/" target="_blank" rel="noopener">www.ppc.go.jp/news/careful_information/230602_AI_utilize_alert/</a></li>
@@ -347,6 +505,21 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>OpenAI Data Controls FAQ <a href="https://help.openai.com/en/articles/7730893-data-controls-faq" target="_blank" rel="noopener">help.openai.com/en/articles/7730893-data-controls-faq</a></li>
     <li>OpenAI Enterprise privacy <a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener">openai.com/enterprise-privacy/</a></li>
     <li>RIZAPグループ 公表（2026年9月3日） <a href="https://www.rizapgroup.com/news/detail?topics_id=1548" target="_blank" rel="noopener">www.rizapgroup.com/news/detail?topics_id=1548</a></li>
+      <li>OpenAI Temporary Chat FAQ <a href="https://help.openai.com/en/articles/8914046-temporary-chat-faq" target="_blank" rel="noopener">help.openai.com/en/articles/8914046-temporary-chat-faq</a></li>
+    <li>OpenAI Managing multi-factor authentication (MFA) <a href="https://help.openai.com/en/articles/7967234-managing-multi-factor-authentication-mfa" target="_blank" rel="noopener">help.openai.com/en/articles/7967234-managing-multi-factor-authentication-mfa</a></li>
+    <li>OpenAI Privacy Policy（2026年2月6日更新） <a href="https://openai.com/policies/row-privacy-policy/" target="_blank" rel="noopener">openai.com/policies/row-privacy-policy/</a></li>
+    <li>OpenAI March 20 ChatGPT outage <a href="https://openai.com/index/march-20-chatgpt-outage/" target="_blank" rel="noopener">openai.com/index/march-20-chatgpt-outage/</a></li>
+    <li>Microsoft Learn Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat <a href="https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection" target="_blank" rel="noopener">learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection</a></li>
+    <li>Google Generative AI in Google Workspace Privacy Hub <a href="https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub</a></li>
+    <li>Group-IB プレスリリース（2023年6月20日） <a href="https://www.group-ib.com/media-center/press-releases/stealers-chatgpt-credentials/" target="_blank" rel="noopener">www.group-ib.com/media-center/press-releases/stealers-chatgpt-credentials/</a></li>
+    <li>CNBC Samsung bans use of AI like ChatGPT for staff（2023年5月2日） <a href="https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-chatbot.html" target="_blank" rel="noopener">www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-chatbot.html</a></li>
+    <li>IPA 生成AIおよびAIエージェントを安全に活用するための手引書（2026年7月） <a href="https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2026/rcu1hd0000018kkn-att/rcu1hd0000019kwj.pdf" target="_blank" rel="noopener">www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2026/rcu1hd0000018kkn-att/rcu1hd0000019kwj.pdf</a></li>
+    <li>IPA テキスト生成AIの導入・運用ガイドライン <a href="https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/generative-ai-guideline.html" target="_blank" rel="noopener">www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/generative-ai-guideline.html</a></li>
+    <li>IPA 中小企業の情報セキュリティ対策ガイドライン 第4.0版 本編（PDF） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf</a></li>
+    <li>総務省 AIのセキュリティ確保のための技術的対策に係るガイドライン（2026年3月） <a href="https://www.soumu.go.jp/main_content/001064122.pdf" target="_blank" rel="noopener">www.soumu.go.jp/main_content/001064122.pdf</a></li>
+    <li>総務省 同ガイドラインの公表（報道資料） <a href="https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00282.html" target="_blank" rel="noopener">www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00282.html</a></li>
+    <li>総務省・経済産業省 AI事業者ガイドライン（第1.2版） <a href="https://www.soumu.go.jp/main_content/001064279.pdf" target="_blank" rel="noopener">www.soumu.go.jp/main_content/001064279.pdf</a></li>
+    <li>個人情報保護委員会 生成AIサービスの利用に関する注意喚起等（2023年6月2日） <a href="https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf" target="_blank" rel="noopener">www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf</a></li>
   </ul>
 </div>
 

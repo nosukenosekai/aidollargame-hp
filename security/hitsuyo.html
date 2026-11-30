@@ -6,22 +6,22 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>中小企業に脆弱性診断は必要？【2026年11月最新】｜被害は約2割・入口の6割はVPN機器。費用は月数百円から、頻度と選び方 | AIdollargame</title>
-<meta name="description" content="中小企業にも脆弱性診断は必要。IPA調査で約2割が被害（平均約73万円・最大1億円）、2025年のランサムウェア被害の約6割が中小企業で侵入経路の6割以上がVPN機器（警察庁）。無料チェック・自動診断（月330円〜）・専門家の診断（1回6万円〜）・ペネトレーションテスト・修正の代行の選び方と頻度。">
+<title>中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器 | AIdollargame</title>
+<meta name="description" content="中小企業に脆弱性診断は必要か。IPAの調査で約2割が被害、ランサムウェアの入口の6割以上はVPN機器（警察庁）。脆弱性診断とは何か（3つの区分）、頼むときの5つの手順、無料ツール、IPAの適合サービスリストでの会社選び、CVSS 7.0以上を14日以内に直す目安まで。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/security/hitsuyo.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
-<meta property="og:title" content="中小企業に脆弱性診断は必要？【2026年11月最新】｜被害は約2割・入口の6割はVPN機器。費用は月数百円から、頻度と選び方">
-<meta property="og:description" content="中小企業に脆弱性診断は必要？被害の実態・費用・頻度・選び方。">
+<meta property="og:title" content="中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器">
+<meta property="og:description" content="中小企業に脆弱性診断は必要か。IPAの調査で約2割が被害、ランサムウェアの入口の6割以上はVPN機器（警察庁）。脆弱性診断とは何か（3つの区分）、頼むときの5つの手順、無料ツール、IPAの適合サービスリストでの会社選び、CVSS 7.0以上を14日以内に直す目安まで。">
 <meta property="og:url" content="https://aidollargame.com/security/hitsuyo.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
 <meta property="og:locale" content="ja_JP">
 <meta property="article:published_time" content="2026-11-30">
 <meta property="article:author" content="AIdollargame 編集部">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="中小企業に脆弱性診断は必要か">
+<meta name="twitter:title" content="中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器">
 <meta name="twitter:description" content="中小企業に脆弱性診断は必要？被害の実態・費用・頻度・選び方。">
 <meta name="twitter:image" content="https://aidollargame.com/og-default.png">
 <script type="application/ld+json">
@@ -54,8 +54,8 @@
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "中小企業に脆弱性診断は必要？【2026年11月最新】｜被害は約2割・入口の6割はVPN機器。費用は月数百円から、頻度と選び方",
- "description": "中小企業にも脆弱性診断は必要。IPA調査で約2割が被害（平均約73万円・最大1億円）、2025年のランサムウェア被害の約6割が中小企業で侵入経路の6割以上がVPN機器（警察庁）。無料チェック・自動診断（月330円〜）・専門家の診断（1回6万円〜）・ペネトレーションテスト・修正の代行の選び方と頻度。",
+ "headline": "中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器",
+ "description": "中小企業に脆弱性診断は必要か。IPAの調査で約2割が被害、ランサムウェアの入口の6割以上はVPN機器（警察庁）。脆弱性診断とは何か（3つの区分）、頼むときの5つの手順、無料ツール、IPAの適合サービスリストでの会社選び、CVSS 7.0以上を14日以内に直す目安まで。",
  "datePublished": "2026-11-30",
  "dateModified": "2026-11-30",
  "author": {
@@ -128,6 +128,54 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "多くの診断サービスは報告書と修正例までで、直すのはお客様か制作会社・保守会社です。社内に担当者がいない場合は、直す作業まで請け負う会社を選ぶか、直す人を先に決めておく必要があります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "サイト・サーバー・VPN機器・スマートフォンアプリなどに、既に知られている穴や設定の誤りが残っていないかを調べる検査です。経済産業省の情報セキュリティサービス基準は、ウェブアプリケーション、プラットフォーム、スマートフォンアプリケーションの3つを脆弱性診断の区分にしています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断のやり方は？自社でもできますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "対象を一覧にし、インターネットから直接つながる物から順に、承諾を取って診断します。自社で行う場合は、ZAPのような無料のオープンソースのツールや、月330円からの自動診断があります。自社が管理していないサイトに検査の通信を送ってはいけません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断ツールは無料で使えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "使えます。ZAPはオープンソースで無料です。IPAは「安全なウェブサイトの作り方」とセキュリティ実装チェックリスト、「ウェブ健康診断仕様」を無料で公開しています。お名前.com ネットde診断は申込月の末日まで、ネットde診断 Liteは初回登録に限り30日間無料です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断とペネトレーションテストの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "脆弱性診断は、既に知られている穴が残っていないかを網羅的に調べて一覧にする検査です。ペネトレーションテストは、その穴を使って本当に中まで入れるかを試す検査で、経済産業省の情報セキュリティサービス基準（第4版）では脆弱性診断のオプションの扱いです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断の会社はどう探せばいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの「情報セキュリティサービス基準適合サービスリスト」に、基準に合うと判定された脆弱性診断サービスが、業種と対象地域つきで載っています（2026年10月9日掲載）。そのうえで、報告書の見本、再診断の有無、直す作業を誰がするかを比べます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "報告書にあるCVSSとは何ですか？どれから直しますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "脆弱性の深刻度を0から10.0で表す物差しです。IPAの解説では、CVSS v3で9.0以上が緊急、7.0〜8.9が重要です。SCS評価制度の星3は、CVSS 7.0以上の脆弱性を直す更新を公開から14日以内に当てることを求めています。"
    }
   }
  ]
@@ -263,8 +311,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </nav>
 <div class="hero">
   <div class="en">DO WE NEED IT</div>
-  <h1>中小企業に脆弱性診断は必要？【2026年11月最新】｜被害は約2割・入口の6割はVPN機器。費用は月数百円から、頻度と選び方</h1>
-  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約4分</span></div>
+  <h1>中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器</h1>
+  <div class="meta"><span>2026 / 11 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
 </div>
 <article class="body">
 
@@ -276,7 +324,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>必要です。IPA の調査では、中小企業の約2割が1年の間にサイバー攻撃などの被害に遭い、被害額は平均約73万円、最大1億円でした。警察庁によると、2025年のランサムウェア被害の約6割が中小企業で、侵入経路の6割以上は VPN 機器、侵入経路とされた機器の71件中40件に未適用のパッチがありました。外から入れる穴が残っているかは、診断しないと分かりません。費用は、自動診断ツールなら月数百円から、専門家の診断なら1回6万円からです。</div>
+<div class="answer"><b>結論</b>中小企業にも脆弱性診断は必要です。IPAの調査では中小企業の約2割が1年の間に被害に遭い、警察庁によると2025年のランサムウェア被害の侵入経路の6割以上はVPN機器でした。脆弱性診断はサイト・サーバー・VPN機器などに既知の穴が残っていないかを調べる検査で、無料の外部チェックや月330円からの自動診断で始め、専門家の診断（1 IPあたり6万円から）は年1回や大きな改修の後に受けます。</div>
 
 
 <h2 data-en="WHY" class="blue">なぜ中小企業にも必要か</h2>
@@ -304,6 +352,92 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="HOW OFTEN" class="blue">どのくらいの頻度で受けるか</h2>
 <p>新しい脆弱性は毎日のように公表されるため、1回の診断はその時点の状態しか分かりません。外に出しているサイトや VPN 機器は、自動診断で継続して見張り、専門家の診断は年1回や大きな改修の後に受ける、という組み合わせを当社はすすめています。カード決済のある EC サイトは、ガイドラインに沿って定期的な診断が求められます。</p>
 
+<!-- round11 -->
+<h2 data-en="WHAT IS">脆弱性診断とは</h2>
+<p>脆弱性診断は、サイト・サーバー・VPN機器・スマートフォンアプリなどに、既に知られている穴（脆弱性）や設定の誤りが残っていないかを調べる検査です。経済産業省の「情報セキュリティサービス基準」は、脆弱性診断サービスを、システムやソフトウェアの脆弱性について一定の知見を持つ人が行う、次の3つのいずれか、または全てのサービスとしています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>種類（基準の区分）</th><th>調べる物</th><th>中小企業で対象になりやすい物</th></tr></thead><tbody>
+<tr><td class="n">ウェブアプリケーション脆弱性診断</td><td>サイトの入力欄、ログイン、会員ページ、問い合わせフォーム、決済までの画面</td><td>WordPressのサイト、ECサイト、予約フォーム（<a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPressの診断</a>・<a href="./ec.html" style="color:#111111;text-decoration:underline;">ECサイトの診断</a>）</td></tr>
+<tr><td class="n">プラットフォーム脆弱性診断</td><td>サーバーやネットワーク機器のOS・ソフトの版、開いているポート、設定</td><td>VPN機器、UTM、メールサーバー、NAS（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>）</td></tr>
+<tr><td class="n">スマートフォンアプリケーション脆弱性診断</td><td>アプリ本体と、アプリが通信するサーバー</td><td>自社のアプリを配っている会社</td></tr>
+</tbody></table></div>
+<p>同じ基準の第4版（2024年4月）は、ペネトレーションテストを脆弱性診断のオプションとして加え、「実際に既知の技術を用いて侵入を試みるテスト方式」と説明しています。脆弱性診断が穴の一覧を作る検査で、ペネトレーションテストは見つけた穴を使って本当に中まで入れるかを試す検査です（<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストとの違い</a>）。また、自社が把握していない外部公開のサーバーやサブドメインを探す仕組みをASMと呼び、どこを診断するかを決める前の洗い出しに使われます（<a href="./asm.html" style="color:#111111;text-decoration:underline;">ASMとは</a>）。</p>
+<h2 data-en="HOW TO">脆弱性診断のやり方（頼むときの5つの手順）</h2>
+<ol>
+<li>対象を一覧にする。会社のドメイン、サイト、VPN機器、メールサーバー、クラウドの管理画面を書き出します。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版（2026年3月）は、管理されていない機器やソフトウェアが穴になりやすいとし、資産の一覧表のサンプル（付録6）を付けています。</li>
+<li>順番を決める。インターネットから直接つながる物を先にします。警察庁によると、2025年のランサムウェア被害では、侵入経路の6割以上がVPN機器でした。次に、個人データやカード情報を扱う画面、止まると業務が止まるシステムの順です。</li>
+<li>承諾を取る。レンタルサーバー、クラウド、制作会社が管理しているサーバーは、管理している会社の規約と承諾を確かめてから診断します。自社が管理していないサイトに、検査の通信を送ってはいけません。</li>
+<li>見積もりを同じ条件で取る。対象のIPアドレスの数、ページや機能の数、ツールだけか人の手の検査も入るか、報告会と再診断の有無で金額が変わります。公式価格の例では、PFUが1 IPあたり6万円・Webアプリ24万円（税別）、アイレットが1機能15万円（税別）です（<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">費用相場と料金表</a>）。</li>
+<li>直して、直ったかを確かめる。報告を受けたら穴を直し、再診断で直ったことを確かめます。直す担当（社内、制作会社、保守会社）は、診断を頼む前に決めておきます。</li>
+</ol>
+<h2 data-en="PREPARE">診断を頼む前に社内で用意するもの</h2>
+<ul>
+<li>診断する物の一覧: サイトのURL、サーバーやVPN機器のIPアドレス、ログインが要る画面の範囲</li>
+<li>検査用のアカウント: 会員ページや管理画面を診断する場合。本番のお客様のデータに触れない、検査専用のものを用意する</li>
+<li>検査してよい日時: 予約や注文の多い時間を外す</li>
+<li>管理している会社への連絡: レンタルサーバー、クラウド、制作会社、保守会社に、診断の日時と送り元のIPアドレスを伝え、承諾を取る</li>
+<li>バックアップ: 検査で入力欄にデータが入ることがあるため、診断の前にサイトとデータのバックアップを取る</li>
+<li>異常が出たときの連絡先: 社内の担当者と、診断の会社の担当者の両方</li>
+</ul>
+<h2 data-en="TOOLS">脆弱性診断ツール（無料と有料）</h2>
+<p>ツールは、決まった検査を自動で送り、結果を一覧にする道具です。人が仕様を見て調べる手動の診断と比べて安く、回数を多くできます。一方で、ログインした後の画面や、業務の流れに沿った穴は見つけにくくなります。無料で使えるものと、無料のお試しがあるものの例は次のとおりです（2026年11月30日に各公式ページで確認）。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>ツール・資料（提供元）</th><th>形</th><th>無料の範囲</th><th>注意</th></tr></thead><tbody>
+<tr><td class="n">whitehack.jp（株式会社AIdollargame・当社）</td><td>公開されている記録だけを見る</td><td>無料</td><td>サーバーには接続しないため、サーバーのソフトの穴は分からない</td></tr>
+<tr><td class="n">5分でできる！情報セキュリティ自社診断（IPA）</td><td>質問に答えるチェックシート</td><td>無料</td><td>サイトや機器そのものは検査しない（<a href="./checklist.html" style="color:#111111;text-decoration:underline;">チェックリスト</a>）</td></tr>
+<tr><td class="n">安全なウェブサイトの作り方 改訂第7版とセキュリティ実装 チェックリスト（IPA）</td><td>サイトを作る・頼むときの資料</td><td>無料（PDFとExcel）</td><td>SQLインジェクションなど11種類の脆弱性の対策。制作会社に渡して、作り方を確かめてもらう</td></tr>
+<tr><td class="n">ウェブ健康診断仕様（IPA）</td><td>診断の仕様書</td><td>無料</td><td>13の診断項目と判定の基準。IPAは、検出されなくても安全宣言にはつながらないとしている</td></tr>
+<tr><td class="n">ZAP（ZAP Dev Team）</td><td>サイトに検査の通信を送るオープンソースのツール</td><td>無料（オープンソース）</td><td>自社が管理するサイトだけに使う。設定と結果の判断に知識が要る</td></tr>
+<tr><td class="n">お名前.com ネットde診断（GMO）</td><td>サイトにアクセスする自動診断</td><td>申込月の末日まで無料（1 FQDNにつき1回）</td><td>その後は月330円〜</td></tr>
+<tr><td class="n">ネットde診断 Lite（GMOサイバーセキュリティ byイエラエ）</td><td>サイト・サーバー・VPN機器の毎日の自動診断</td><td>初回登録に限り30日間無料</td><td>その後は1ドメイン月4,280円（税抜）</td></tr>
+</tbody></table></div>
+<p>ほかの無料のサービスは<a href="./muryo.html" style="color:#111111;text-decoration:underline;">無料のセキュリティ診断ツール10選</a>にまとめました。ツールの結果は、穴の候補の一覧です。本当に危ないか、どう直すかの判断は、結果を見て人が決めます。</p>
+<h2 data-en="TOOL OR MANUAL">ツールの診断と、人の手の診断の違い</h2>
+<p>同じ「脆弱性診断」でも、ツールだけで調べるか、専門家が手で調べるかで、分かることと料金が変わります。料金の例は、各社の公式ページの表記です。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th></th><th>ツールの自動診断</th><th>専門家の手動の診断</th></tr></thead><tbody>
+<tr><td class="n">見つけやすい穴</td><td>古い版のソフト、開いているポート、決まった型の入力の誤り</td><td>ログインした後の画面、他人のデータが見えてしまう誤り、業務の流れに沿った穴</td></tr>
+<tr><td class="n">結果</td><td>穴の候補の一覧。誤って検出したものも混じる</td><td>確かめた穴の一覧、再現の手順、直し方</td></tr>
+<tr><td class="n">頻度</td><td>毎日・毎月</td><td>年1回、大きな改修の後</td></tr>
+<tr><td class="n">料金の例（公式）</td><td>お名前.com ネットde診断 月330円〜／ネットde診断 Lite 1ドメイン月4,280円（税抜）／スリーシェイク Securify 月5万円〜</td><td>PFU 1 IPあたり6万円・Webアプリ24万円（税別）／アイレット 1機能15万円（税別）／GMOサイバーセキュリティ byイエラエ フォーカス診断 60万円〜（税抜）</td></tr>
+</tbody></table></div>
+<p>外に出ているサイトやVPN機器はツールで毎日見張り、取引先や監査に出す報告書が要るときや、サイトを作り替えたときに、専門家の診断を受ける、という分け方ができます。</p>
+<h2 data-en="FINDINGS">診断で見つかる穴の例</h2>
+<h3>サイト（ウェブアプリケーション）</h3>
+<p>IPAの「安全なウェブサイトの作り方」改訂第7版は、届出の多かった脆弱性や影響の大きい脆弱性として、次の11種類を取り上げています。ウェブアプリケーションの診断で調べる項目の多くが、この一覧と重なります。</p>
+<ul>
+<li>SQLインジェクション（入力欄から、データベースの中身を抜き出される）</li>
+<li>OSコマンド・インジェクション</li>
+<li>パス名パラメータの未チェック／ディレクトリ・トラバーサル</li>
+<li>セッション管理の不備</li>
+<li>クロスサイト・スクリプティング</li>
+<li>CSRF（クロスサイト・リクエスト・フォージェリ）</li>
+<li>HTTPヘッダ・インジェクション</li>
+<li>メールヘッダ・インジェクション（問い合わせフォームから、迷惑メールの送り元にされる）</li>
+<li>クリックジャッキング</li>
+<li>バッファオーバーフロー</li>
+<li>アクセス制御や認可制御の欠落（ログインしなくても、他人の情報の画面が開ける）</li>
+</ul>
+<p>IPAは、項番は対策の優先順位を示すものではなく、優先順位はサイトの状況に合わせて決めるよう書いています。</p>
+<h3>VPN機器・ネットワーク機器（プラットフォーム）</h3>
+<p>プラットフォームの診断では、機器のソフトの版が、修正の出ている古い版のままになっていないかを主に調べます。IPAの「重要なセキュリティ情報」には、2025年度から2026年度にかけて、Fortinet製品（CVE-2025-59718など）、WatchGuard Firebox（CVE-2025-14733）、Palo Alto Networks製PAN-OS（CVE-2026-0300）、Check Point Software Technologies製品（CVE-2026-50751）、NetScaler ADCとNetScaler Gateway（CVE-2026-88771など）といった、会社の出入口に置く機器の脆弱性が並んでいます。自社の機器の機種名と版が分かっていれば、この一覧と突き合わせるだけでも、急いで更新すべき機器が分かります。</p>
+<h2 data-en="VENDOR">脆弱性診断の会社の選び方</h2>
+<ul>
+<li>公的な一覧で探す。IPAは、経済産業省の情報セキュリティサービス基準に合うと審査登録機関（日本セキュリティ監査協会）が判定したサービスを、「情報セキュリティサービス基準適合サービスリスト」として公開しています。脆弱性診断の一覧（2026年10月9日掲載）には、サービスごとに概要、主な顧客の業種、対象の地域、ペネトレーションテストの有無が載っています。IPAは、掲載がIPAによる保証を意味しないとしています。</li>
+<li>報告書の見本を見る。危険度をどの物差しで付けているか（CVSSなど）、再現の手順、直し方が書かれているか。</li>
+<li>再診断が料金に入っているか。直した後に、もう一度調べてもらえるか。</li>
+<li>直す作業を誰がするか。診断の会社の多くは、報告書と直し方の例までです。</li>
+<li>検査の日時と止め方。営業時間中に負荷をかけないか、異常が出たときの連絡先。</li>
+</ul>
+<h2 data-en="REPORT">報告書の見方と、直す順番</h2>
+<p>多くの報告書は、見つかった穴ごとに危険度を付けています。広く使われている物差しがCVSSです。IPAの解説では、CVSSは脆弱性の深刻度を0から10.0の数値で表し、CVSS v3では次のように段階を分けています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>深刻度</th><th>スコア</th></tr></thead><tbody>
+<tr><td class="n">緊急</td><td>9.0〜10.0</td></tr>
+<tr><td class="n">重要</td><td>7.0〜8.9</td></tr>
+<tr><td class="n">警告</td><td>4.0〜6.9</td></tr>
+<tr><td class="n">注意</td><td>0.1〜3.9</td></tr>
+<tr><td class="n">なし</td><td>0</td></tr>
+</tbody></table></div>
+<p>直す期限の目安として、経済産業省とIPAのSCS評価制度の星3の要求事項は、重大・高リスク、またはCVSS 7.0以上の脆弱性を直す更新を、公開から14日以内に当てるとしています。インターネットとの境界にあるネットワーク機器のOSとファームウェアも対象です（<a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度</a>）。点数が同じなら、インターネットから直接届く機器と、個人データやカード情報を扱う画面を先に直します。警察庁によると、2025年のランサムウェアで侵入経路とされた機器71件のうち40件に、未適用のパッチがありました。</p>
+<p>経営者に報告するときは、穴の名前を並べるのではなく、「どの機器の、どの穴を、誰が、いつまでに直すか」と、直すのに要る費用を1枚にまとめると、決めることがはっきりします。</p>
+
 <h2 data-en="AFTER" class="amber">診断の後が本番</h2>
 <p>診断で見つかった穴は、直さなければ残ります。当社が公式サイトを調べた範囲では、脆弱性診断・監視・顧問の延べ20以上のサービスのうち、見つけた穴を直す作業まで請け負うと書いていたのは2つだけでした（<a href="./hikaku.html" style="color:#111111;text-decoration:underline;">比較</a>）。社内に担当者がいない会社は、直す人を先に決めてから診断を頼むと、報告書が棚に残るだけになるのを防げます。</p>
 
@@ -330,6 +464,19 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>脆弱性診断で見つかった穴は誰が直しますか？</h3>
 <p>多くの診断サービスは報告書と修正例までで、直すのはお客様か制作会社・保守会社です。社内に担当者がいない場合は、直す作業まで請け負う会社を選ぶか、直す人を先に決めておく必要があります。</p>
 
+<h3>脆弱性診断とは何ですか？</h3>
+<p>サイト・サーバー・VPN機器・スマートフォンアプリなどに、既に知られている穴や設定の誤りが残っていないかを調べる検査です。経済産業省の情報セキュリティサービス基準は、ウェブアプリケーション、プラットフォーム、スマートフォンアプリケーションの3つを脆弱性診断の区分にしています。</p>
+<h3>脆弱性診断のやり方は？自社でもできますか？</h3>
+<p>対象を一覧にし、インターネットから直接つながる物から順に、承諾を取って診断します。自社で行う場合は、ZAPのような無料のオープンソースのツールや、月330円からの自動診断があります。自社が管理していないサイトに検査の通信を送ってはいけません。</p>
+<h3>脆弱性診断ツールは無料で使えますか？</h3>
+<p>使えます。ZAPはオープンソースで無料です。IPAは「安全なウェブサイトの作り方」とセキュリティ実装チェックリスト、「ウェブ健康診断仕様」を無料で公開しています。お名前.com ネットde診断は申込月の末日まで、ネットde診断 Liteは初回登録に限り30日間無料です。</p>
+<h3>脆弱性診断とペネトレーションテストの違いは何ですか？</h3>
+<p>脆弱性診断は、既に知られている穴が残っていないかを網羅的に調べて一覧にする検査です。ペネトレーションテストは、その穴を使って本当に中まで入れるかを試す検査で、経済産業省の情報セキュリティサービス基準（第4版）では脆弱性診断のオプションの扱いです。</p>
+<h3>脆弱性診断の会社はどう探せばいいですか？</h3>
+<p>IPAの「情報セキュリティサービス基準適合サービスリスト」に、基準に合うと判定された脆弱性診断サービスが、業種と対象地域つきで載っています（2026年10月9日掲載）。そのうえで、報告書の見本、再診断の有無、直す作業を誰がするかを比べます。</p>
+<h3>報告書にあるCVSSとは何ですか？どれから直しますか？</h3>
+<p>脆弱性の深刻度を0から10.0で表す物差しです。IPAの解説では、CVSS v3で9.0以上が緊急、7.0〜8.9が重要です。SCS評価制度の星3は、CVSS 7.0以上の脆弱性を直す更新を公開から14日以内に当てることを求めています。</p>
+
 <div class="sources">
   <h3>出典（IPA・警察庁・各社の公式料金ページ。2026年11月30日確認）</h3>
   <ul>
@@ -338,6 +485,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>お名前.com ネットde診断 <a href="https://www.onamae.com/option/shindan/" target="_blank" rel="noopener">www.onamae.com/option/shindan/</a></li>
     <li>GMOインターネットグループ ネットde診断Lite 発表 <a href="https://group.gmo/news/article/9875/" target="_blank" rel="noopener">group.gmo/news/article/9875/</a></li>
     <li>PFU 脆弱性診断サービス Lite <a href="https://www.pfu.ricoh.com/infra/secure-infra/assessment/vulnerability-assessment-lite/" target="_blank" rel="noopener">www.pfu.ricoh.com/infra/secure-infra/assessment/vulnerability-assessment-lite/</a></li>
+      <li>IPA 中小企業の情報セキュリティ対策ガイドライン 第4.0版（PDF。情報セキュリティサービス基準の区分を掲載） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf</a></li>
+    <li>IPA 情報セキュリティサービス基準適合サービスリスト <a href="https://www.ipa.go.jp/security/service_list.html" target="_blank" rel="noopener">www.ipa.go.jp/security/service_list.html</a></li>
+    <li>IPA 情報セキュリティサービス基準適合サービスリスト 脆弱性診断サービス（PDF、2026年10月9日掲載） <a href="https://www.ipa.go.jp/security/ug65p90000019fc0-att/20261009_2.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/ug65p90000019fc0-att/20261009_2.pdf</a></li>
+    <li>IPA 共通脆弱性評価システムCVSS v3概説 <a href="https://www.ipa.go.jp/security/vuln/scap/cvssv3.html" target="_blank" rel="noopener">www.ipa.go.jp/security/vuln/scap/cvssv3.html</a></li>
+    <li>IPA 安全なウェブサイトの作り方 <a href="https://www.ipa.go.jp/security/vuln/websecurity/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/vuln/websecurity/about.html</a></li>
+    <li>ZAP（Zed Attack Proxy）公式サイト <a href="https://www.zaproxy.org/" target="_blank" rel="noopener">www.zaproxy.org/</a></li>
   </ul>
 </div>
 

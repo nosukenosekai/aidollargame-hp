@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>多要素認証（MFA）とは？二段階認証との違い、パスキー、MFA疲労攻撃の対策、会社での導入手順【2026年11月最新】 | AIdollargame</title>
+<meta name="description" content="多要素認証（MFA）の3要素と二段階認証・二要素認証の違い、警察庁の不正アクセス統計（2025年は399件、フィッシング経由77件）、Microsoft・Googleが公表した防げる割合（99.9%等）、MFA疲労攻撃とパスキー、2025年の金融庁の必須化、会社での導入8段階を一次資料で整理。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/mfa.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="多要素認証（MFA）とは？二段階認証との違い、パスキー、MFA疲労攻撃の対策、会社での導入手順【2026年11月最新】">
+<meta property="og:description" content="多要素認証（MFA）の3要素と二段階認証・二要素認証の違い、警察庁の不正アクセス統計（2025年は399件、フィッシング経由77件）、Microsoft・Googleが公表した防げる割合（99.9%等）、MFA疲労攻撃とパスキー、2025年の金融庁の必須化、会社での導入8段階を一次資料で整理。">
+<meta property="og:url" content="https://aidollargame.com/security/mfa.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="多要素認証（MFA）とは">
+<meta name="twitter:description" content="多要素認証（MFA）の3要素と二段階認証・二要素認証の違い、警察庁の不正アクセス統計（2025年は399件、フィッシング経由77件）、Microsoft・Googleが公表した防げる割合（99.9%等）、MFA疲労攻撃とパスキー、2025年の金融庁の必須化、会社での導入8段階を一次資料で整理。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "多要素認証（MFA）とは",
+   "item": "https://aidollargame.com/security/mfa.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "多要素認証（MFA）とは？二段階認証との違い、パスキー、MFA疲労攻撃の対策、会社での導入手順【2026年11月最新】",
+ "description": "多要素認証（MFA）の3要素と二段階認証・二要素認証の違い、警察庁の不正アクセス統計（2025年は399件、フィッシング経由77件）、Microsoft・Googleが公表した防げる割合（99.9%等）、MFA疲労攻撃とパスキー、2025年の金融庁の必須化、会社での導入8段階を一次資料で整理。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  }
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/mfa.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "多要素認証 とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "MFA とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "二段階認証 二要素認証 違い"
+  },
+  {
+   "@type": "Thing",
+   "name": "パスキー とは 会社"
+  },
+  {
+   "@type": "Thing",
+   "name": "MFA疲労攻撃 対策"
+  },
+  {
+   "@type": "Thing",
+   "name": "多要素認証 義務化"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "多要素認証（MFA）とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ログインのときに、知識情報（パスワードなど）・所持情報（スマートフォンなど）・生体情報（指紋や顔など）の3つのうち2つ以上を組み合わせて本人を確かめる仕組みです。総務省の国民のためのサイバーセキュリティサイトは、2つの要素を使うものを2要素認証と呼ぶと説明しています。パスワードが盗まれても、それだけではログインできなくなります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "二段階認証と二要素認証の違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "二段階認証は確認の回数が2回であること、二要素認証は違う種類の要素を2つ使うことを指します。パスワードの後に秘密の質問を聞く仕組みは、2回とも知識情報なので二段階認証ではあっても二要素認証ではありません。パスワードの後にスマートフォンのコードを入れる仕組みは、両方に当てはまります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "MFAでどれくらいの乗っ取りを防げますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftは2019年に、MFAでアカウントの乗っ取りの試みの99.9%超を止められると公表し、2023年の Microsoft Research の論文では、MFAで乗っ取られる危険が99.22%下がったとしています。Googleの2019年の調査では、SMSのコードで狙い撃ちの攻撃の76%、スマートフォンへの確認通知で90%を止めました。方式によって止められる割合は違います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "MFA疲労攻撃の対策は何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "承認の通知を連打して押させる手口なので、ログイン画面の数字をアプリに入力しないと承認できない番号照合を入れ、身に覚えのない通知は拒否して報告するよう社員に伝えます。通知が届いた時点でパスワードは漏れているので、すぐにパスワードを変えます。CISAは番号照合を、パスキーなどフィッシングに耐える方式へ移るまでのつなぎとしています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "パスキーとは何ですか？会社でも使えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "FIDOアライアンスの規格をもとにした、パスワードを使わないログインの方式で、端末のロック解除と同じ指紋・顔・PINでログインします。警察庁は、本物のサイト以外では認証が働かないため認証情報が漏れる危険を下げられると説明しています。Microsoft 365のアカウント（Microsoft Entra ID）でもMFAの方法として登録できます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "多要素認証は義務化されていますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "証券会社には、金融庁が2025年10月15日に改正した監督指針で、ログイン・出金・出金先口座の変更時のフィッシングに耐性のある多要素認証の実装と必須化が求められ、2026年6月末までの対応が要請されています。MicrosoftはAzureの管理画面でMFAを必須にしました。すべての会社に一律に義務づける法律は確認できず（未確認）です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SMSの認証コードは安全ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "パスワードだけよりは強く、Googleの2019年の調査ではばらまき型のフィッシングの96%を止めました。ただし偽サイトにコードまで入力させる手口は止められず、狙い撃ちの攻撃では76%でした。CISAは、フィッシングに耐える方式としてFIDO（パスキー・セキュリティキー）とPKIの証明書を挙げています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "会社のパスワードは定期的に変更すべきですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "漏れた事実がなければ、定期的に変える必要はありません。総務省は、定期的な変更が作り方のパターン化や使い回しにつながる方が問題だとし、NISCも漏れたときに速やかに変えるよう示しています。代わりに、サービスごとに違う長いパスワードを使い、MFAを掛けます。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">MFA AND PASSKEYS</div>
+  <h1>多要素認証（MFA）とは？二段階認証との違い、パスキー、MFA疲労攻撃の対策、会社での導入手順【2026年11月最新】</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約11分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/ipa-soudan-access-kyoka-2026-hero.jpg" alt="鍵と錠前の図（1930年代の水彩画）" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>多要素認証（MFA）は、パスワードなどの知識情報、スマートフォンなどの所持情報、指紋や顔などの生体情報のうち2つ以上を組み合わせてログインの本人確認をする仕組みで、パスワードが盗まれてもそれだけでは入られなくなります。二段階認証は確認の回数、二要素認証・多要素認証は確認に使う情報の種類を見た呼び名です。偽サイトにコードまで入力させる手口があるため、金融庁は2025年10月に証券会社へパスキーなどフィッシングに耐性のある多要素認証の必須化を求めました。</div>
+
+<h2 data-en="WHAT IS MFA" class="blue">多要素認証（MFA）とは。3つの要素のうち2つ以上を組み合わせる本人確認</h2>
+<p>多要素認証（MFA：Multi-Factor Authentication）は、ログインのときに本人かどうかを、性質の違う2つ以上の情報で確かめる仕組みです。総務省の「国民のためのサイバーセキュリティサイト」は、認証に使う情報を次の3つに分け、そのうち2つ以上を組み合わせて認証することを多要素認証、2つの要素を使うものを2要素認証と呼ぶと説明しています。</p>
+<div class="tblwrap"><table class="cmp">
+<thead><tr><th>要素</th><th>中身</th><th>会社で使われる例</th></tr></thead>
+<tbody>
+<tr><td class="n">知識情報（知っているもの）</td><td>本人だけが覚えている情報</td><td>パスワード、PIN、秘密の質問の答え</td></tr>
+<tr><td class="n">所持情報（持っているもの）</td><td>本人だけが手元に持っている物</td><td>会社支給のスマートフォン、認証アプリ、セキュリティキー、ICカード</td></tr>
+<tr><td class="n">生体情報（本人自身の特徴）</td><td>体の特徴</td><td>指紋、顔、静脈、虹彩</td></tr>
+</tbody></table></div>
+<p>警察庁・総務省・経済産業省が2026年3月12日に公表した「不正アクセス行為の発生状況」も、二要素認証を「本人だけが知っていること、本人だけが所有しているもの及び本人自身の特徴」から2つを組み合わせる方式と定義し、IDとパスワードでの認証に、本人だけが持つスマートフォンのアプリでの認証を足す例を挙げています。</p>
+<p>ポイントは、パスワードが盗まれても、それだけではログインできなくなることです。IPA（情報処理推進機構）は、多要素認証を設定していれば、仮にIDとパスワードを不正に使われても、それだけではログインできないと説明しています。偽サイトでパスワードを入力してしまった社員がいても、犯人の手元にスマートフォンや指紋が無ければ、ログインの手前で止まります。</p>
+
+<h2 data-en="2FA VS MFA" class="amber">二段階認証・二要素認証・多要素認証の違い</h2>
+<p>3つの言葉は混ぜて使われがちですが、見ているところが違います。二段階認証は「確認の回数」、二要素認証と多要素認証は「確認に使う情報の種類」を見ています。</p>
+<div class="tblwrap"><table class="cmp">
+<thead><tr><th>呼び名</th><th>何を数えているか</th><th>例</th><th>パスワードが漏れたとき</th></tr></thead>
+<tbody>
+<tr><td class="n">二段階認証</td><td>確認の回数が2回</td><td>パスワードの後に秘密の質問（どちらも知識情報）／パスワードの後にSMSのコード（知識＋所持）</td><td>2回とも知識情報なら、両方とも盗まれると入られる</td></tr>
+<tr><td class="n">二要素認証（2FA）</td><td>違う種類の要素が2つ</td><td>パスワード＋認証アプリのコード</td><td>スマートフォンが無いと入れない</td></tr>
+<tr><td class="n">多要素認証（MFA）</td><td>違う種類の要素が2つ以上</td><td>パスワード＋スマートフォン＋指紋</td><td>二要素認証を含む、より広い呼び名</td></tr>
+</tbody></table></div>
+<p>つまり、パスワードを2回聞くだけの仕組みは「二段階」ではあっても「二要素」ではありません。一方で、パスワードの後にスマートフォンへ届くコードを入れる仕組みは、二段階認証でもあり二要素認証でもあります。</p>
+<p>サービスごとに呼び名が違う点にも注意が要ります。IPAも、個別のサービスで使われている名称は異なるとした上で、本質的に複数の要素で認証している方式をまとめて「多要素認証」と書いています。例えばGoogleの画面では「2段階認証プロセス」、Microsoftの画面では「多要素認証」と表示されます。会社のルールを作るときは、呼び名ではなく「パスワードのほかに何を確かめているか」で判断します。</p>
+
+<h2 data-en="ACCOUNT TAKEOVER" class="blue">アカウント乗っ取りの手口。警察庁の統計で見る、パスワードが盗まれる道筋</h2>
+<p>2025年に検挙された不正アクセス禁止法違反のうち、他人のIDとパスワードを入力して入る型（識別符号窃用型）は399件で、不正アクセス行為の90%以上を占めました。手口の内訳は次のとおりです（警察庁・総務省・経済産業省、2026年3月12日公表）。</p>
+<div class="tblwrap"><table class="cmp">
+<thead><tr><th>IDとパスワードの入手のしかた</th><th>2025年</th><th>2024年</th></tr></thead>
+<tbody>
+<tr><td class="n">パスワードの設定・管理の甘さにつけ込んで入手</td><td>84件</td><td>174件</td></tr>
+<tr><td class="n">フィッシングサイトから入手</td><td>77件</td><td>41件</td></tr>
+<tr><td class="n">IDを知り得る立場にあった元従業員や知人等による犯行</td><td>61件</td><td>107件</td></tr>
+</tbody></table></div>
+<p>推測しやすいパスワードや使い回しにつけ込む手口は減った一方、偽サイトでIDとパスワードを入力させる手口は前年の41件から77件へ増えました。不正に使われたサービスで最も多かったのは「社員・会員用等の専用サイト」（122件）でした。会社の業務システムや会員サイトは、狙われる入口の1つ目です。</p>
+<p>同じ資料の参考欄には、IPAに届いた2025年の届出として「インターネットサービス（Microsoft 365 等）アカウントを乗っ取られたことによる不正メールの送信被害等が見られた」と書かれています。会社のメールアカウントが乗っ取られると、取引先に偽の請求書や振込先変更の連絡が送られます。この流れは<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺（BEC）のページ</a>で詳しく扱っています。元従業員のIDが残っていた例と止め方は<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者のアカウント削除のページ</a>にまとめました。</p>
+
+<h2 data-en="HOW MUCH IT STOPS" class="amber">MFAで防げる割合。Microsoft・Googleが公表している数字</h2>
+<p>MFAでどれだけ乗っ取りを止められるかについて、Microsoft と Google は自社のサービスのデータから数字を出しています。どれも各社のサービスの中での測定で、調べた時期も古いものがあるため、条件と一緒に並べます。</p>
+<div class="tblwrap"><table class="cmp">
+<thead><tr><th>出した会社・年</th><th>調べたもの</th><th>結果</th></tr></thead>
+<tbody>
+<tr><td class="n">Microsoft（2019年8月のブログ）</td><td>アカウントの乗っ取りの試み</td><td>MFAで、アカウントを乗っ取る試みの99.9%超を止められる。クラウドサービスへの不正なサインインの試みは1日3億回超</td></tr>
+<tr><td class="n">Microsoft Research（2023年5月の論文）</td><td>2022年4月から9月に不審な動きのあった Azure Active Directory の利用者</td><td>MFAを入れたアカウントは乗っ取られる危険が99.22%下がり、パスワードが漏れていたアカウントでも98.56%下がった。専用の認証アプリの方がSMSのコードより守れていた</td></tr>
+<tr><td class="n">Google（2019年5月のブログ）</td><td>1年間の乗っ取りの試み（ニューヨーク大学・カリフォルニア大学サンディエゴ校と共同）。不審なログインのときに追加で確かめる方法ごとの結果</td><td>登録した電話番号へ送るSMSのコードで、自動の乗っ取り100%、ばらまき型のフィッシング96%、狙い撃ちの攻撃76%を止めた。スマートフォンへの確認通知では100%・99%・90%。セキュリティキーだけを使う利用者で、狙い撃ちのフィッシングの被害に遭った人は0人</td></tr>
+</tbody></table></div>
+<p>3つの数字から読み取れることは2つあります。1つ目は、パスワードだけのアカウントとMFAを入れたアカウントでは、乗っ取られる危険の大きさが桁違いだということです。2つ目は、MFAの方式によって止められる割合が違うことです。Googleの数字では、SMSのコードは狙い撃ちの攻撃の4件に1件ほどを止められていません。次の章で方式ごとの違いを並べます。</p>
+
+<h2 data-en="METHODS" class="blue">MFAの方式の違い。SMS・認証アプリ・プッシュ通知・パスキー</h2>
+<p>米国のCISA（サイバーセキュリティ・インフラストラクチャセキュリティ庁）は2022年10月、MFAの方式を強さで並べたファクトシートを2本出しました。フィッシングに耐えられる方式として挙げているのは、FIDO/WebAuthn（パスキーやセキュリティキー）と、PKI（公開鍵基盤）をベースにした証明書の認証の2つです。</p>
+<div class="tblwrap"><table class="cmp">
+<thead><tr><th>方式</th><th>仕組み</th><th>偽サイトに入力させる手口に対して</th><th>会社で入れるときの注意</th></tr></thead>
+<tbody>
+<tr><td class="n">SMS・音声電話のコード</td><td>携帯電話に届く数字を入力する</td><td>偽サイトにコードも入力させられると、犯人がそのまま使える</td><td>電話番号を持たない社員、海外出張中の受信、番号の乗り換えを考える</td></tr>
+<tr><td class="n">認証アプリのワンタイムパスワード（TOTP）</td><td>アプリが短い時間ごとに作る数字を入力する</td><td>SMSと同じく、偽サイトに入力すると使われる</td><td>機種変更のときに引き継ぎの手順が要る</td></tr>
+<tr><td class="n">プッシュ通知（承認・拒否）</td><td>スマートフォンに届く通知で「承認」を押す</td><td>通知を何度も送りつけて押させる手口（MFA疲労攻撃）に弱い</td><td>番号照合を必ず入れる</td></tr>
+<tr><td class="n">プッシュ通知＋番号照合</td><td>ログイン画面に出た数字をアプリに入力して承認する</td><td>通知の連打には耐えるが、偽サイトに表示された数字を入力させる手口は残る</td><td>CISAは、フィッシングに耐える方式へ移るまでのつなぎとして勧めている</td></tr>
+<tr><td class="n">パスキー・セキュリティキー（FIDO2）</td><td>端末のロック解除（指紋・顔・PIN）でログインする。秘密の鍵は端末から出ない</td><td>本物のサイト以外では認証が働かない</td><td>端末の紛失時の再登録、共有アカウントの扱いを決める</td></tr>
+<tr><td class="n">証明書の認証（PKI）</td><td>端末に入れた電子証明書で確かめる</td><td>CISAがフィッシングに耐える方式として挙げる</td><td>証明書の配布・失効の管理が要る</td></tr>
+</tbody></table></div>
+<p>警察庁の資料も、サイトを運営する会社（アクセス管理者）に向けて、ワンタイムパスワード等の二要素認証や二経路認証に加え、フィッシングに耐性のある認証技術（例としてパスキー）を積極的に導入するよう書いています。コードを入力させる方式は、パスワードだけの状態よりは大きく強くなりますが、偽サイトにコードまで入力させる手口までは止められない、というのが公的機関の共通の見方です。</p>
+
+<h2 data-en="LIMITS" class="amber">MFAを入れても乗っ取られる4つの手口</h2>
+<p>MFAは入れれば終わりではありません。公的機関と各社の公式の資料から、MFAを入れた後にも残る手口を4つ挙げます。</p>
+<h3>1. 偽サイトでコードまで入力させる</h3>
+<p>偽のログイン画面でIDとパスワードを入力させ、続けて表示した入力欄にSMSや認証アプリのコードも入力させます。犯人は受け取ったコードを、有効なうちに本物のサイトへ入力します。証券口座の乗っ取りを受けて、金融庁が証券会社に「フィッシングに耐性のある」多要素認証を求めたのは、この手口があるためです。</p>
+<h3>2. 認証コードを人に教えさせる</h3>
+<p>IPAの安心相談窓口の注意喚起（2025年8月28日）には、SMSで届いた認証コードを、メッセージを送ってきた犯人に教えてしまい、不正にログインされる流れが載っています。会社では「システム部です。確認のためにコードを教えてください」という電話やチャットの形を取ります。認証コードは誰にも伝えない、社内の担当者も聞かない、と決めておきます。</p>
+<h3>3. 登録情報を書き換えて、犯人がMFAを設定する</h3>
+<p>同じIPAの注意喚起では、ログインした犯人が、登録している電話番号やメールアドレスを変え、犯人の手元で多要素認証を設定してしまう流れが書かれています。こうなると本人が取り戻せなくなります。管理者が、MFAの登録の変更を通知で受け取れるようにしておくことと、変更の手順に本人確認を挟むことが要ります。</p>
+<h3>4. MFAを通らない古い入口が残っている</h3>
+<p>Microsoftは2019年のブログで、SMTPのような古いプロトコルはMFAを扱うように作られていないため、MFAを求めていても、犯人は古いメールソフトを使ってMFAの無い入口を探すと書いています。Microsoft 365でのレガシー認証の止め方は<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceの設定のページ</a>にあります。社外から入れるVPN機器のログインにMFAが掛かっているかは、<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPNの脆弱性のページ</a>で確かめ方をまとめています。</p>
+
+<h2 data-en="MFA FATIGUE" class="blue">MFA疲労攻撃の対策。通知を連打して「承認」を押させる手口</h2>
+<p>MFA疲労攻撃（CISAの資料ではpush bombing、push fatigueと呼ばれます）は、盗んだIDとパスワードでログインを繰り返し、社員のスマートフォンに承認の通知を何十回も送りつける手口です。夜中や会議中に通知が鳴り続け、止めたい一心で、または「システムの不具合だろう」と思って「承認」を押すと、犯人のログインが通ります。CISAはこの手口を、MFAを回り込む手口の1つとして挙げています。</p>
+<p>この手口が成り立つ前提は、パスワードが既に盗まれていることです。通知が届いたということは、自分以外の誰かが正しいパスワードを入力したということです。</p>
+<h3>会社で決めておく5つのこと</h3>
+<ol>
+<li>番号照合を入れる：ログイン画面に出た数字をアプリに入力しないと承認できない設定にします。Microsoftの公式の説明では、Microsoft Authenticator のプッシュ通知には番号照合が全件で有効になっています。他社の認証サービスでも同じ設定がないか確かめます。</li>
+<li>身に覚えのない通知は「拒否」して報告する：自分がログインしていないときに届いた承認の要求は、押さずに拒否し、すぐに社内の決まった連絡先へ伝えるよう、全員に周知します。</li>
+<li>報告を受けたらパスワードを変える：通知が来た時点でパスワードは漏れているので、その社員のパスワードを変え、ほかのサービスで同じパスワードを使っていないか確かめます。</li>
+<li>短い時間の連続した要求を止める：認証サービスの設定で、失敗や拒否が続いたときにロックする、管理者に知らせる、といった動きを入れます。</li>
+<li>フィッシングに耐える方式へ移る：CISAは、番号照合をパスキー（FIDO）などへ移るまでのつなぎと位置づけています。管理者アカウントから順にパスキーやセキュリティキーへ切り替えます。</li>
+</ol>
+
+<h2 data-en="PASSKEY" class="amber">パスキーとは。会社で使うときに決めること</h2>
+<p>パスキーは、FIDOアライアンスが定めた規格（FIDO2）をもとにした、パスワードを使わないログインの方式です。FIDOアライアンスの説明では、パスキーはスマートフォンやパソコン、またはハードウェアのセキュリティキーに保存され、利用者は端末のロックを解くときと同じ操作（指紋や顔などの生体認証、PIN、パターン）でログインします。ユーザー名とパスワードや、追加の確認コードを入力する必要がありません。</p>
+<p>警察庁の資料は、パスキーをFIDO AllianceとWorld Wide Web Consortium（W3C）が規格化したパスワード不要の認証技術とし、本物のサイト以外では認証が働かないため、認証情報が漏れる危険を下げられると説明しています。IPAも、パスワードに代わるログインの方法としてパスキーの利用を勧めています。偽サイトに誘導されても、パスキーは偽サイトの住所に対しては応答しないので、社員が見分けられなくてもログイン情報が渡りません。</p>
+<p>FIDOアライアンスが2024年に依頼した調査では、少なくとも1つのアカウントでパスキーを有効にしたと答えた人は53%でした。会社の業務用のサービスでも、Microsoft Entra ID（Microsoft 365のアカウント）ではパスキー（FIDO2）をMFAの方法として登録できます。</p>
+<h3>会社でパスキーを入れるときに決める4つのこと</h3>
+<ul>
+<li>どこに保存するか：会社支給の端末に保存するか、セキュリティキー（USBやNFCの小さな機器）を配るか。社員個人のスマートフォンに業務アカウントのパスキーを入れてよいかは、会社のルールとして決めます。</li>
+<li>なくしたときの手順：端末やキーを紛失したときに、誰に連絡し、誰がどう本人を確かめて再登録するか。この手順が弱いと、犯人が「なくした」と言って再登録を頼む手口が通ります。</li>
+<li>予備の手段：1人に2つ目のキーを持たせる、または管理者だけが発行できる一時的な入り方を用意します。</li>
+<li>共有アカウント：複数の人で1つのIDを使っていると、パスキーもMFAも1人の端末に縛られます。共有アカウントを個人のアカウントに分けるのが先です。</li>
+</ul>
+
+<h2 data-en="MANDATORY" class="blue">多要素認証の義務化。2025年の金融庁・日本証券業協会と、クラウド各社</h2>
+<h3>証券会社：フィッシングに耐性のある多要素認証の必須化</h3>
+<p>2025年、証券会社を装った偽サイトで盗まれたIDとパスワードによる、証券口座の不正アクセスと不正取引が相次ぎました。金融庁が各社から報告を受けた数字（発生日ベースの暫定値）では、不正アクセスは2025年4月だけで5,490件、2025年1月から2026年10月までの合計で19,427件、不正取引は10,782件、不正取引による売却金額は約4,419億円でした。金融庁は、この売買金額は顧客の損失額と一致しないと注記しています。</p>
+<p>これを受けて、金融庁は2025年10月15日に「金融商品取引業者等向けの総合的な監督指針」を改正し、同日から適用しました。ログイン、出金、出金先銀行口座の変更など重要な操作のときに、フィッシングに耐性のある多要素認証（例：パスキーによる認証、PKIをベースとした認証）を実装し、必須化（デフォルトとして設定）することを求めています。日本証券業協会も同じ日に「インターネット取引における不正アクセス等防止に向けたガイドライン」を改正しました。金融庁は2026年1月20日の日本証券業協会との意見交換会で、フィッシングに耐性のある多要素認証の必須化について2026年6月末までの対応を求めていると述べています。</p>
+<p>この監督指針は、顧客が必要な機器を持っていない等の理由で設定を解除する場合にも、代わりの多要素認証を用意し、解除の割合を見ながら方法を見直すよう求めています。会員サイトを運営する会社にとっても、「強い方式を既定にし、外す人には代わりを出す」という作り方の手本になります。</p>
+<h3>クラウドの管理画面：Microsoft Azure のMFA必須化</h3>
+<p>Microsoftは、Azure の管理画面へのサインインでMFAを必須にしています。公式の説明では、2024年10月から Azure portal、Microsoft Entra 管理センター、Microsoft Intune 管理センターで、2025年2月から Microsoft 365 管理センターで順に必須化が始まり、2025年10月1日からは Azure CLI や Azure PowerShell などでの作成・更新・削除の操作にも広がりました。緊急用のアカウント（ブレークグラスアカウント）も対象で、Microsoftはパスキー（FIDO2）か証明書の認証を使うよう勧めています。</p>
+<h3>一般の会社に一律の義務はあるか</h3>
+<p>証券会社のような業種ごとの監督指針はありますが、すべての会社に多要素認証を一律に義務づける法律は確認できず（未確認）でした。一方で、警察庁の資料は、サイトを運営する会社（アクセス管理者）が講ずべき措置として、二要素認証に加えてフィッシングに耐性のある認証技術の導入を挙げています。取引先から求められるセキュリティの確認項目に多要素認証が入っている場合もあるので、自社が受けている要求を一度並べてみます。</p>
+
+<h2 data-en="HOW TO START" class="amber">会社での多要素認証の導入手順（8段階）</h2>
+<p>ここでは、社員数十人規模の会社が、情報システムの専任者がいない状態でMFAを入れる順番を書きます。Microsoft 365 と Google Workspace の画面での設定は<a href="./m365.html" style="color:#111111;text-decoration:underline;">設定のページ</a>に分けて載せています。</p>
+<ol>
+<li>ログインする場所を全部書き出す：メール（Microsoft 365・Google Workspace）、ファイル共有、会計・給与・銀行、VPN、サイトの管理画面（WordPress等）、ドメインとDNSの管理画面、SNSの会社アカウント。誰のIDで入っているかも横に書きます。</li>
+<li>順番を決める：管理者の権限を持つアカウント、社外から入れる入口（メール、VPN、クラウド）、お金が動くもの（ネットバンキング、会計）を先にします。管理者が乗っ取られると、ほかの全員の設定を変えられるためです。</li>
+<li>方式を決める：管理者はパスキーかセキュリティキー、一般の社員は認証アプリ（番号照合つき）から始め、SMSは他の手段が無い人だけにします。</li>
+<li>例外のアカウントを洗い出す：共有のID、複合機やシステムが使うID、緊急用のアカウント。共有のIDは個人のIDに分け、システム用のIDはパスワードでなく専用の仕組みに移します。Microsoftも、自動処理に人のアカウントを使うことは勧めないと書いています。</li>
+<li>社員に伝える：始める日、登録のやり方、身に覚えのない通知は拒否して報告すること、認証コードは誰にも教えないことを、紙1枚で配ります。</li>
+<li>なくしたとき・機種変更のときの手順を決める：連絡先、本人確認の方法、再登録をする人を決めます。</li>
+<li>強制に切り替える：「使える」状態から「使わないとログインできない」状態に切り替え、登録していない人を一覧で確かめます。</li>
+<li>入社・退職と毎月の確認に組み込む：入社の日にMFAを登録し、退職の日にIDと登録した端末を止めます（<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者のアカウントの手順</a>）。毎月、MFAを登録していないアカウントと、管理者の権限を持つ人の数を確かめます。</li>
+</ol>
+
+<h2 data-en="PASSWORD MANAGEMENT" class="blue">会社のパスワード管理。MFAと一緒に変える3つのこと</h2>
+<p>MFAを入れても、パスワードが最初の鍵であることは変わりません。総務省の「国民のためのサイバーセキュリティサイト」と警察庁の資料から、会社のルールに入れることを3つ挙げます。</p>
+<h3>1. 使い回しをやめる。定期的な変更はしなくてよい</h3>
+<p>総務省は、パスワードを複数のサービスで使い回さないことを求め、漏れた事実がないのに定期的に変えると、作り方がパターン化したり使い回しにつながったりする方が問題だと書いています。米国国立標準技術研究所（NIST）が2017年のガイドラインで、サービスの運営者は定期的な変更を求めるべきではないとし、日本でもNISC（内閣サイバーセキュリティセンター）が、定期的に変える必要はなく漏れたときに速やかに変えるよう示しています。Microsoftの2019年のブログも、パスワードの最大73%が重複しているとしています。</p>
+<h3>2. 長く、推測されないものにする</h3>
+<p>総務省は、最低でも10文字以上のランダムな英数字の並びを理想とし、覚える必要があるものは、無関係な複数の英単語をつなげる作り方を挙げています。IDと同じ文字列、名前・電話番号・生年月日、同じ文字の繰り返し、社員コードは避けます。警察庁の資料は、サイトを運営する会社に対しても、使わなければならない文字の数を増やすなど、推測されやすいパスワードを設定できないようにすることを求めています。</p>
+<h3>3. パスワード管理ツールを会社として決める</h3>
+<p>総務省は、パスワードを保存するツールやサービスを使うときは、マスターパスワードや端末のロック（生体認証など）で守る必要があるとし、会社ごとに決まりがある場合は情報システムの担当者に確かめるよう書いています。警察庁は、インターネット上に保存するメモアプリが不正アクセスされ、保存していたパスワードが盗まれたと思われるケースがあるとして、保存場所にも注意を求めています。会社としては、使ってよい管理ツールを1つ決め、そのツール自体にMFAを掛け、パスワードをメールやチャットで送らないことをルールにします。</p>
+
+<h2 data-en="IF TAKEN OVER" class="amber">アカウントが乗っ取られたときの最初の手順</h2>
+<p>IPAは、不正ログインされたときに、すぐにパスワードを変え、登録しているメールアドレスや電話番号に自分のものでない情報があれば消し、多要素認証を設定していなければ設定するよう勧めています。会社のアカウントでは、これに加えて次のことを確かめます。</p>
+<ul>
+<li>MFAの登録に、知らない端末や電話番号が足されていないか</li>
+<li>メールの自動転送や受信ルールが勝手に作られていないか</li>
+<li>乗っ取られた間に、取引先へ送られたメールがないか</li>
+<li>同じパスワードを使っていた、ほかのサービスがないか</li>
+</ul>
+<p>被害が出た後の連絡先と手順は<a href="./sareta.html" style="color:#111111;text-decoration:underline;">サイバー攻撃をされたときのページ</a>にまとめています。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=mfa" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargame の「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、社外から入れるメール・VPN機器・サイトの管理画面を調べ、多要素認証が掛かっていない入口を見つけて当社が設定を直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、直す作業はスタンダード）。パソコンの監視（EDR）とWAFは引き受けていません。</p>
+
+
+<h2>よくある質問</h2>
+<h3>多要素認証（MFA）とは何ですか？</h3>
+<p>ログインのときに、知識情報（パスワードなど）・所持情報（スマートフォンなど）・生体情報（指紋や顔など）の3つのうち2つ以上を組み合わせて本人を確かめる仕組みです。総務省の国民のためのサイバーセキュリティサイトは、2つの要素を使うものを2要素認証と呼ぶと説明しています。パスワードが盗まれても、それだけではログインできなくなります。</p>
+<h3>二段階認証と二要素認証の違いは何ですか？</h3>
+<p>二段階認証は確認の回数が2回であること、二要素認証は違う種類の要素を2つ使うことを指します。パスワードの後に秘密の質問を聞く仕組みは、2回とも知識情報なので二段階認証ではあっても二要素認証ではありません。パスワードの後にスマートフォンのコードを入れる仕組みは、両方に当てはまります。</p>
+<h3>MFAでどれくらいの乗っ取りを防げますか？</h3>
+<p>Microsoftは2019年に、MFAでアカウントの乗っ取りの試みの99.9%超を止められると公表し、2023年の Microsoft Research の論文では、MFAで乗っ取られる危険が99.22%下がったとしています。Googleの2019年の調査では、SMSのコードで狙い撃ちの攻撃の76%、スマートフォンへの確認通知で90%を止めました。方式によって止められる割合は違います。</p>
+<h3>MFA疲労攻撃の対策は何ですか？</h3>
+<p>承認の通知を連打して押させる手口なので、ログイン画面の数字をアプリに入力しないと承認できない番号照合を入れ、身に覚えのない通知は拒否して報告するよう社員に伝えます。通知が届いた時点でパスワードは漏れているので、すぐにパスワードを変えます。CISAは番号照合を、パスキーなどフィッシングに耐える方式へ移るまでのつなぎとしています。</p>
+<h3>パスキーとは何ですか？会社でも使えますか？</h3>
+<p>FIDOアライアンスの規格をもとにした、パスワードを使わないログインの方式で、端末のロック解除と同じ指紋・顔・PINでログインします。警察庁は、本物のサイト以外では認証が働かないため認証情報が漏れる危険を下げられると説明しています。Microsoft 365のアカウント（Microsoft Entra ID）でもMFAの方法として登録できます。</p>
+<h3>多要素認証は義務化されていますか？</h3>
+<p>証券会社には、金融庁が2025年10月15日に改正した監督指針で、ログイン・出金・出金先口座の変更時のフィッシングに耐性のある多要素認証の実装と必須化が求められ、2026年6月末までの対応が要請されています。MicrosoftはAzureの管理画面でMFAを必須にしました。すべての会社に一律に義務づける法律は確認できず（未確認）です。</p>
+<h3>SMSの認証コードは安全ですか？</h3>
+<p>パスワードだけよりは強く、Googleの2019年の調査ではばらまき型のフィッシングの96%を止めました。ただし偽サイトにコードまで入力させる手口は止められず、狙い撃ちの攻撃では76%でした。CISAは、フィッシングに耐える方式としてFIDO（パスキー・セキュリティキー）とPKIの証明書を挙げています。</p>
+<h3>会社のパスワードは定期的に変更すべきですか？</h3>
+<p>漏れた事実がなければ、定期的に変える必要はありません。総務省は、定期的な変更が作り方のパターン化や使い回しにつながる方が問題だとし、NISCも漏れたときに速やかに変えるよう示しています。代わりに、サービスごとに違う長いパスワードを使い、MFAを掛けます。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>警察庁・総務省・経済産業省 不正アクセス行為の発生状況及びアクセス制御機能に関する技術の研究開発の状況（2026年3月12日） <a href="https://www.soumu.go.jp/main_content/001059979.pdf" target="_blank" rel="noopener">www.soumu.go.jp/main_content/001059979.pdf</a></li>
+    <li>総務省 国民のためのサイバーセキュリティサイト 安全なパスワードの設定・管理 <a href="https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/security/business/staff/06/" target="_blank" rel="noopener">www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/security/business/staff/06/</a></li>
+    <li>総務省 国民のためのサイバーセキュリティサイト 推測できる簡単なパスワードを利用しないようにしよう <a href="https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/security/end_user/general/01/" target="_blank" rel="noopener">www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/security/end_user/general/01/</a></li>
+    <li>IPA 安心相談窓口だより インターネットサービスへの不正ログインによる被害が増加中（2025年8月28日） <a href="https://www.ipa.go.jp/security/anshin/attention/2025/mgdayori20250828.html" target="_blank" rel="noopener">www.ipa.go.jp/security/anshin/attention/2025/mgdayori20250828.html</a></li>
+    <li>金融庁 インターネット取引サービスへの不正アクセス・不正取引にご注意ください（2026年11月13日更新） <a href="https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html" target="_blank" rel="noopener">www.fsa.go.jp/ordinary/chuui/chuui_phishing.html</a></li>
+    <li>金融庁 インターネット取引サービスでの不正アクセス・不正取引の被害状況（PDF） <a href="https://www.fsa.go.jp/ordinary/chuui/chuui_phishing/20261113.pdf" target="_blank" rel="noopener">www.fsa.go.jp/ordinary/chuui/chuui_phishing/20261113.pdf</a></li>
+    <li>金融庁 「金融商品取引業者等向けの総合的な監督指針」等の一部改正（案）に対するパブリックコメントの結果等の公表について（2025年10月15日） <a href="https://www.fsa.go.jp/news/r7/shouken/20251015/20251015.html" target="_blank" rel="noopener">www.fsa.go.jp/news/r7/shouken/20251015/20251015.html</a></li>
+    <li>金融庁 監督指針の一部改正 新旧対照表（PDF） <a href="https://www.fsa.go.jp/news/r7/shouken/20251015/02.pdf" target="_blank" rel="noopener">www.fsa.go.jp/news/r7/shouken/20251015/02.pdf</a></li>
+    <li>金融庁 業界団体との意見交換会において金融庁が提起した主な論点（2026年1月20日 日本証券業協会） <a href="https://www.fsa.go.jp/common/ronten/202601/05.pdf" target="_blank" rel="noopener">www.fsa.go.jp/common/ronten/202601/05.pdf</a></li>
+    <li>日本証券業協会 「インターネット取引における不正アクセス等防止に向けたガイドライン」の改正について（2025年10月15日） <a href="https://www.jsda.or.jp/houdou/2025/20251015fuseiaccess-guideline.pdf" target="_blank" rel="noopener">www.jsda.or.jp/houdou/2025/20251015fuseiaccess-guideline.pdf</a></li>
+    <li>FIDO Alliance Passkeys <a href="https://fidoalliance.org/passkeys/" target="_blank" rel="noopener">fidoalliance.org/passkeys/</a></li>
+    <li>Microsoft Security Blog One simple action you can take to prevent 99.9 percent of attacks on your accounts（2019年8月20日） <a href="https://www.microsoft.com/en-us/security/blog/2019/08/20/one-simple-action-you-can-take-to-prevent-99-9-percent-of-account-attacks/" target="_blank" rel="noopener">www.microsoft.com/en-us/security/blog/2019/08/20/one-simple-action-you-can-take-to-prevent-99-9-percent-of-account-attacks/</a></li>
+    <li>Microsoft Research How effective is multifactor authentication at deterring cyberattacks?（2023年5月） <a href="https://arxiv.org/abs/2305.00945" target="_blank" rel="noopener">arxiv.org/abs/2305.00945</a></li>
+    <li>Google Online Security Blog New research: How effective is basic account hygiene at preventing hijacking（2019年5月17日） <a href="https://security.googleblog.com/2019/05/new-research-how-effective-is-basic.html" target="_blank" rel="noopener">security.googleblog.com/2019/05/new-research-how-effective-is-basic.html</a></li>
+    <li>Microsoft Learn How number matching works in MFA push notifications for Authenticator <a href="https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-number-match" target="_blank" rel="noopener">learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-number-match</a></li>
+    <li>Microsoft Learn Mandatory multifactor authentication for Azure and admin portals <a href="https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication" target="_blank" rel="noopener">learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication</a></li>
+    <li>CISA Implementing Phishing-Resistant MFA（2022年10月） <a href="https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf" target="_blank" rel="noopener">www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf</a></li>
+    <li>CISA Implementing Number Matching in MFA Applications（2022年10月） <a href="https://www.cisa.gov/sites/default/files/publications/fact-sheet-implement-number-matching-in-mfa-applications-508c.pdf" target="_blank" rel="noopener">www.cisa.gov/sites/default/files/publications/fact-sheet-implement-number-matching-in-mfa-applications-508c.pdf</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=mfa" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./m365.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">Microsoft 365・Google Workspaceのセキュリティ設定【</div></a>
+    <a href="./taishoku.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">退職者のアカウント削除の手順【2026年版】</div></a>
+    <a href="./bec.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ビジネスメール詐欺（BEC）とフィッシングの対策【2026年版】</div></a>
+    <a href="./vpn.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年11月最新】VPN脆弱性診断はどこに頼むか</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=mfa" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

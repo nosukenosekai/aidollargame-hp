@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年11月最新】 | AIdollargame</title>
+<meta name="description" content="SOC・MDR・SIEM・IDS/IPS・NDRの違いを、IPAのガイドライン第4.0版と各社公式の説明で1枚の表に整理。IPAのお助け隊サービス価格一覧（ネットワーク監視33件は月1,300〜10,000円、端末監視21件は1台月500〜2,000円）から、中小企業が監視を外に任せるときの料金と選び方まで。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/soc.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年11月最新】">
+<meta property="og:description" content="SOC・MDR・SIEM・IDS/IPS・NDRの違いを、IPAのガイドライン第4.0版と各社公式の説明で1枚の表に整理。IPAのお助け隊サービス価格一覧（ネットワーク監視33件は月1,300〜10,000円、端末監視21件は1台月500〜2,000円）から、中小企業が監視を外に任せるときの料金と選び方まで。">
+<meta property="og:url" content="https://aidollargame.com/security/soc.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SOC・MDR・SIEMの違いと費用">
+<meta name="twitter:description" content="SOC・MDR・SIEM・IDS/IPS・NDRの違いを、IPAのガイドライン第4.0版と各社公式の説明で1枚の表に整理。IPAのお助け隊サービス価格一覧（ネットワーク監視33件は月1,300〜10,000円、端末監視21件は1台月500〜2,000円）から、中小企業が監視を外に任せるときの料金と選び方まで。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "SOC・MDR・SIEMの違いと費用",
+   "item": "https://aidollargame.com/security/soc.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年11月最新】",
+ "description": "SOC・MDR・SIEM・IDS/IPS・NDRの違いを、IPAのガイドライン第4.0版と各社公式の説明で1枚の表に整理。IPAのお助け隊サービス価格一覧（ネットワーク監視33件は月1,300〜10,000円、端末監視21件は1台月500〜2,000円）から、中小企業が監視を外に任せるときの料金と選び方まで。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  }
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/soc.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "SOC とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "MDR とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "SIEM とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "IDS IPS 違い"
+  },
+  {
+   "@type": "Thing",
+   "name": "NDR とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "SOC MDR 違い"
+  },
+  {
+   "@type": "Thing",
+   "name": "SOC 中小企業 費用"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "SOCとは何ですか？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SOC（Security Operation Center）は、ネットワークやパソコン、クラウドのログを常に見張り、不審な動きを見つけて分析し、担当者に知らせる組織のことです（トレンドマイクロの説明）。製品の名前ではなく、見張る人と仕組みの呼び名で、社内に置く場合と外の会社に任せる場合があります。中小企業では外の会社のSOCを月額で使う形が一般的です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOCとMDRの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "トレンドマイクロの整理では、SOCは見張りと分析、通知が中心で、封じ込めや復旧などの対処は利用者の部門が担うことが多い組織です。MDRはサービスで、検知から端末の隔離などの対処までをサービスの会社が行います。実際の契約では名前より、誰が何分以内に何をするかが仕様書に書かれているかで比べます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SIEMとは何ですか？SOCとの違いは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SIEMは、ファイアウォール、サーバー、パソコン、クラウドのログを1か所に集めて同じ形にそろえ、組み合わせて異常を探す道具です（Microsoftの説明）。SOCはSIEMを使って見張る人の組織です。SIEMは入れただけでは何も止めず、警告を読む人がいて初めて役に立ちます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "IDSとIPSの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの中小企業の情報セキュリティ対策ガイドライン第4.0版では、IDSは不正なアクセスを検知して管理者に知らせる技術、IPSは検知して自動的に遮断する技術です。IPSは誤った警告のときに正しい通信まで止めることがあります。中小企業では、IPSはUTMの機能の1つとして入っていることが多くあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "NDRとは何ですか？EDRとの違いは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "NDRは、社内ネットワークを流れる通信のふるまいを見て、侵入した後に社内で広がる動きを探す仕組みです（トレンドマイクロの説明）。EDRはパソコンに入れるソフトなので入れていない機器は見えませんが、NDRは複合機やカメラのようにEDRを入れられない機器の周りの通信も見られます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "中小企業のSOCの費用はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAが公表しているお助け隊サービスの価格一覧（2026年11月6日時点）では、ネットワーク監視型33件の月額が1,300円〜10,000円、初年度の合計が64,000円〜620,000円です（税抜き）。端末監視型21件（2026年10月31日時点）は1台月500円〜2,000円です。お助け隊以外のSOC・MDRは多くが問い合わせで、台数、ログの量、時間帯、隔離まで行うかで金額が変わります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "お助け隊サービスはSOCやMDRと同じですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "お助け隊サービスのネットワーク監視型はUTMのログを外のSOCが見る形、端末監視型はEDRを外の会社が見張るMDRの形で、そこに相談窓口、駆け付け、簡易サイバー保険を足して国の基準で価格をそろえたものです。基準には、サイトやVPN機器の脆弱性診断と、見つけた穴を直す作業は入っていません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOCサービスを比較するときは何を見ればよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "何を見張るか（UTM・パソコン・クラウド）、24時間か昼だけか、何分以内に知らせるか、隔離まで行うか、ログを何日残すか、報告書を取引先のチェックシートに使えるかの6つをそろえて、2〜3社に見積もりを頼みます。お助け隊の基準は重大な事故の連絡を60分以内を目標にしています。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">SOC AND MDR</div>
+  <h1>SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年11月最新】</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/cloud-shogai-1007-2026-hero.jpg" alt="青い照明のデータセンターに並ぶサーバーのラック" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>SOCはネットワークやログを常に見張って異常を知らせる組織、SIEMはそのためにログを1か所に集めて組み合わせる道具、MDRは見張りから隔離などの対処までを外の専門チームに任せるサービスです。IDSは不正な通信を見つけて知らせ、IPSは自動で止め、NDRは社内を流れる通信のふるまいから侵入後の動きを探します（IPA・トレンドマイクロ・Microsoft）。中小企業が監視を外に任せる場合、IPAのお助け隊サービスの価格一覧ではネットワーク監視が月1,300〜10,000円、端末監視が1台月500〜2,000円（税抜き）です。</div>
+
+<h2 data-en="FIVE WORDS" class="blue">SOC・SIEM・IDS/IPS・NDR・MDRは何が違うか（1枚の表）</h2>
+<p>見積書や営業資料には、SOC、SIEM、IDS、IPS、NDR、MDRといった英字が説明なしで並びます。この5つは同じ種類の言葉ではありません。SOCは見張る人の組織、SIEM・IDS/IPS・NDRは見張るための道具、MDRは見張りと対応を外の会社に任せるサービスの形です。まずこの分け方で並べると、見積もりの中身が読めるようになります。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>言葉</th><th>正式名</th><th>種類</th><th>何をするか</th><th>説明の出典</th></tr></thead><tbody>
+<tr><td class="n">SOC</td><td>Security Operation(s) Center</td><td>組織・拠点</td><td>ネットワークやログを常に見張り、不審な動きを見つけて分析し、知らせる</td><td>トレンドマイクロ</td></tr>
+<tr><td class="n">SIEM</td><td>Security Information and Event Management</td><td>道具（ソフト）</td><td>機器やクラウドのログを1か所に集め、組み合わせて異常を探す</td><td>Microsoft・トレンドマイクロ</td></tr>
+<tr><td class="n">IDS</td><td>Intrusion Detection System（侵入検知システム）</td><td>道具（機器・ソフト）</td><td>不正なアクセスと思われる通信を見つけ、管理者に知らせる</td><td>IPA</td></tr>
+<tr><td class="n">IPS</td><td>Intrusion Prevention System（侵入防御システム）</td><td>道具（機器・ソフト）</td><td>不正なアクセスを見つけ、自動で止める</td><td>IPA</td></tr>
+<tr><td class="n">NDR</td><td>Network Detection and Response</td><td>道具（機器・ソフト）</td><td>社内ネットワークを流れる通信のふるまいを見て、侵入された後の動きを探す</td><td>トレンドマイクロ</td></tr>
+<tr><td class="n">MDR</td><td>Managed Detection and Response</td><td>サービス</td><td>外の専門チームが、検知から隔離などの対処までを代わりに行う</td><td>トレンドマイクロ・クラウドストライク</td></tr>
+</tbody></table></div>
+<p>EDR・XDR・EPPとMDRの関係は、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a>のページに表でまとめています。このページでは、ネットワークとログを見張る仕組み（SOC・SIEM・IDS/IPS・NDR）と、見張りを外に任せるときのサービスの形と料金を扱います。</p>
+
+<h2 data-en="WHAT IS SOC" class="amber">SOCとは：見張りを担当する組織のこと</h2>
+<p>トレンドマイクロは、SOCを「ネットワークやログを常時監視し、サイバー攻撃や不審な挙動を検知・分析し、インシデント対応を行う専門組織」と説明しています。SOCは製品の名前ではなく、見張る人と仕組みをまとめた呼び名です。社内に置く場合も、外の会社に任せる場合もあります。</p>
+<h3>SOCが毎日していること</h3>
+<ol>
+<li>集める: UTMやファイアウォール、サーバー、パソコン、クラウドサービスのログを1か所に集める。</li>
+<li>見つける: 決めておいた規則や、ふだんと違う動きの検知で、怪しい出来事に印を付ける。</li>
+<li>見分ける: 印の付いた出来事を担当者が調べ、本物の攻撃か、誤った警告かを判断する。</li>
+<li>知らせる: 本物と判断したら、深刻さを付けて利用者の担当者に連絡する。</li>
+<li>対応を手伝う: 通信を止める、パソコンを切り離すなどの初動を、自社で行うか利用者に指示する。どこまでするかはサービスによって違う。</li>
+<li>報告する: 月ごとなどに、見つけた件数と対応の記録をまとめる。</li>
+</ol>
+<p>トレンドマイクロの整理では、SOCは検知・分析・通知が中心で、封じ込めや復旧などの対処は利用者の別の部門が担うことが多いとされています。対処まで含めたサービスはMDRと呼ばれます（後の節）。</p>
+<h3>自社SOCと外部SOC</h3>
+<p>自社にSOCを作るには、24時間365日交代で見張る人員、SIEMなどの道具、脅威の情報の更新が要ります。トレンドマイクロは、人材の確保と継続した運用に大きな費用と負荷がかかると説明しています。社内にセキュリティの担当者がいない中小企業では、自社でSOCを作るのではなく、外の会社のSOCを月額で使う形が一般的です。自社でSOCを作る場合の費用の相場を示した公的な資料は、確認できず（未確認）です。</p>
+<h3>SOCとCSIRTの違い</h3>
+<p>SOCが見張りと通知を担い、CSIRT（シーサート）は事故が起きたときに社内で対応するチームです。小さな会社では、事故のときに誰が何をするかを決めておくことがCSIRTの代わりになります（<a href="./yougo.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ用語集</a>）。外部SOCから夜中に連絡が来たとき、電話を受けてパソコンを止める判断をする人を、契約の前に決めておきます。</p>
+
+<h2 data-en="WHAT IS SIEM" class="blue">SIEMとは：ログを1か所に集めて組み合わせる道具</h2>
+<p>Microsoftは、SIEMをアプリ、デバイス、サーバー、ユーザーから出る大量のデータをリアルタイムで集めて分析し、組織全体の状況を1つの画面で見えるようにする仕組みと説明しています。トレンドマイクロも、SIEMは主にSOCで使われる道具だとしています。</p>
+<h3>SIEMの仕組み（4つの段階）</h3>
+<ol>
+<li>集める: ファイアウォール、サーバー、パソコン、データベース、クラウドサービスからログを受け取る。</li>
+<li>そろえる: 機器ごとに形の違うログを、同じ形に直す（Microsoftは「正規化」と書いています）。</li>
+<li>組み合わせる: 単体では普通に見える記録を結び付ける。トレンドマイクロは、ログインの失敗が数回続いたあと、ふだんと違う場所からログインに成功した場合を、パスワードの総当たりの兆しの例に挙げています。</li>
+<li>知らせて残す: 規則に当てはまったら担当者に知らせ、調査と監査のために記録を保存する。</li>
+</ol>
+<h3>SIEMとSOAR・XDRの違い</h3>
+<p>Microsoftの説明では、SIEMは「何が起きているか」を見つけて分類する道具で、SOARはその後の対応の手順を自動で進める道具です。トレンドマイクロは、SIEMが規則にもとづいて検知し攻撃かどうかの判断を運用担当者に頼るのに対して、XDRは製品を作る会社の脅威の情報で判定し、対応まで自動でつなぐと説明しています。両社とも、SIEMとSOAR・XDRは片方を選ぶものではなく、あわせて使われることが多いとしています。</p>
+<h3>SIEMを中小企業が自分で入れない理由</h3>
+<p>トレンドマイクロは、SIEMの課題として、導入と設定に専門知識が要ること、ログの量に応じた記憶容量と保存期間の管理が要ること、誤った警告と警告の出すぎで担当者が疲れることを挙げています。SIEMは入れただけでは何も止めず、警告を読む人がいて初めて役に立ちます。読む人がいない会社がSIEMだけを契約すると、ログはたまっても、誰も見ない状態になります。</p>
+<h3>料金の決まり方：Microsoft Sentinelの例</h3>
+<p>クラウド型のSIEMは、多くが取り込むログの量で料金が決まります。MicrosoftのSIEMであるMicrosoft Sentinelの公式の料金ページでは、分析用の層は従量課金かコミットメントレベルの2つから選べ、コミットメントレベルは1日あたり100GBから50,000GBの範囲で取り込み量を予約し、従量課金と比べて最大52%安くなると書かれています。主要なセキュリティログには、ユーザー1人あたり1日最大5MBまで取り込みが無料になる枠があります（対象の条件は同じページのリンク先）。価格は米ドルを基準に計算されると注記されており、日本円の金額は2026年11月30日に確かめた時点でページに表示がありませんでした。</p>
+<h3>SIEMが無くても残っているログ</h3>
+<p>Microsoft 365を使っている会社は、SIEMを入れていなくても、操作の記録（監査ログ）が自動で残っています。Microsoftの技術文書によると、監査（Standard）の既定の保持期間は2023年10月17日以降に作られた記録から180日です。E5などのライセンスでは1年、追加のライセンスで最大10年まで延ばせます。事故が分かるのは侵入から時間が経ってからのことが多いため、どのログが何日分残るかを先に確かめておきます（<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceのセキュリティ設定</a>）。</p>
+
+<h2 data-en="IDS VS IPS" class="amber">IDSとIPSの違い：知らせるか、止めるか</h2>
+<p>IPA（情報処理推進機構）の「中小企業の情報セキュリティ対策ガイドライン」第4.0版は、IDSを「システムやネットワークに対する不正なアクセスなどを検知して管理者に通知する技術」、IPSを不正なアクセスなどを「検知して自動的に遮断する技術」と説明しています。違いは、見つけたあとに知らせるだけか、通信を止めるところまでするかです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>IDS</th><th>IPS</th></tr></thead><tbody>
+<tr><td class="n">見つけたあと</td><td>管理者に知らせる。通信は止めない</td><td>自動で通信を止める</td></tr>
+<tr><td class="n">IPAの置き場所の例</td><td>インターネットとファイアウォールの間</td><td>インターネットとファイアウォールの間</td></tr>
+<tr><td class="n">誤った警告のとき</td><td>業務の通信は止まらない。知らせを読む人の手間が増える</td><td>正しい通信まで止まり、業務に影響が出ることがある</td></tr>
+<tr><td class="n">中小企業での入れ方</td><td>単体で入れることは少ない</td><td>UTMの機能の1つとして入っていることが多い</td></tr>
+</tbody></table></div>
+<h3>ネットワーク型とホスト型</h3>
+<p>米国国立標準技術研究所（NIST）の手引きSP 800-94は、IDSとIPS（まとめてIDPS）を、ネットワーク型、無線型、ネットワークのふるまいを分析する型、ホスト型の4つに分けています。ネットワーク型は通信の通り道に置いて社内を出入りする通信を見張り、ホスト型はサーバーやパソコン1台ずつに入れてその中の動きを見ます。4つのうち「ネットワークのふるまいを分析する型」が、次の節のNDRにつながる考え方です。</p>
+<h3>UTMに入っているIPS</h3>
+<p>中小企業の事務所では、IPSは単体の機器ではなく、UTMの機能の1つとして入っていることが多くあります。UTMはIPSなどの機能を足すほど処理できる通信の量が下がり、フォーティネットの小規模向けの機種FortiGate 40Fでは、ファイアウォールだけなら5Gbps、IPSを入れると1Gbpsです（<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a>）。IPSを有効にしたまま回線が遅いと感じて機能を切ると、見張りも止まります。</p>
+
+<h2 data-en="WHAT IS NDR" class="blue">NDRとは：社内を流れる通信のふるまいを見る</h2>
+<p>トレンドマイクロは、NDRを、ネットワークの通信を中身の検査、ふるまいの分析、機械学習で見張り続け、ほかの対策で見落とされる異常を見つけて対応する仕組みと説明しています。既知の攻撃の特徴（シグネチャ）と照らし合わせるIDS/IPSと違い、ふだんの通信の様子を覚えて、そこから外れた動きを探します。</p>
+<h3>NDRとIDS/IPS・EDRの違い</h3>
+<ul>
+<li>IDS/IPSは、主に社内と外の境目を通る通信を、決まった規則で見ます。</li>
+<li>NDRは、社内のパソコン同士、サーバーとの間を流れる通信も見ます。侵入した犯人が社内で次のパソコンに広がる動きを探すのが目的です。</li>
+<li>EDRはパソコンに入れるソフトなので、入れていない機器は見えません。トレンドマイクロは、セキュリティのソフトが入っていない、設定が古いといった管理されていない機器の周りの通信をNDRで見て、EDRの見えない所を補うと説明しています。複合機、カメラ、工場の機械のようにEDRを入れられない機器がある会社が、NDRの対象になります。</li>
+</ul>
+<h3>NDRを入れる前に確かめること</h3>
+<p>トレンドマイクロは、誤った警告を減らすための調整が前提になること、今の通信の大半は暗号化されているので中身を見るには復号の機能が要ることを挙げています。どちらも見張る人の手が要る作業です。社内に担当者がいない会社がNDRを使うときは、NDRを使うMDR（トレンドマイクロはMNDRと呼んでいます）のように、警告を読む人とセットで契約する形になります。</p>
+
+<h2 data-en="SOC VS MDR" class="amber">SOCとMDRの違い：見張って知らせるか、対処までするか</h2>
+<p>トレンドマイクロは、SOC、MDR、MSS（マネージドセキュリティサービス）の3つを次のように分けています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>言葉</th><th>何か</th><th>主な役目</th><th>対処（隔離・駆除）</th></tr></thead><tbody>
+<tr><td class="n">SOC</td><td>組織・拠点</td><td>見張りと分析、通知</td><td>利用者の別の部門が担うことが多い</td></tr>
+<tr><td class="n">MDR</td><td>サービス</td><td>検知・分析から対処まで</td><td>サービスの会社が封じ込めや隔離まで行う</td></tr>
+<tr><td class="n">MSS</td><td>サービス</td><td>ファイアウォールやIDS/IPSなど製品の監視・運用の代行</td><td>限られる</td></tr>
+</tbody></table></div>
+<p>同じページでは、多くのMDRはEDRを中心にしているものの、NDRを中心にするMNDR、端末・ネットワーク・クラウド・メールの記録を合わせて見るXDRを中心にするMXDRもあると説明されています。EDRとMDRの関係は<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a>に書いたとおりで、EDRは道具、MDRはEDRの運用を外の専門チームに任せる形です。</p>
+<p>実際の契約では、名前が「SOC」でも隔離まで行うサービスがあり、「MDR」でも通知だけのプランがあります。言葉よりも、契約書と仕様書に「誰が、何分以内に、何をするか」が書かれているかで比べます。トレンドマイクロも、MDRを選ぶときは通知だけか、隔離や駆除まで代わりに行うかを確かめるようすすめています。</p>
+
+<h2 data-en="PRICES" class="blue">監視を外に任せるサービスの形と、公式に出ている料金</h2>
+<p>中小企業が監視を外に任せる形は、大きく次の3つです。各社の料金は2026年11月30日に公式の資料で確かめた時点のものです。</p>
+<ul>
+<li>ネットワーク監視型: 事務所の出入口に置いたUTMなどのログを、外のSOCが見張る。パソコンに何も入れなくてよい。</li>
+<li>端末監視型（MDR型）: パソコンやサーバーにEDRを入れ、その記録を外の専門チームが見張り、必要なら隔離する。持ち出すノートパソコンも見られる。</li>
+<li>併用型: 上の2つを合わせる。</li>
+</ul>
+<h3>お助け隊サービスの価格一覧（IPAの公表資料）</h3>
+<p>IPAは、国の基準を満たした「サイバーセキュリティお助け隊サービス」の価格を一覧にして公表しています。数えた結果は次のとおりです（金額は税抜き）。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>一覧</th><th>時点</th><th>載っている数</th><th>月額</th><th>初年度の合計（月額×12＋初期費用）</th></tr></thead><tbody>
+<tr><td class="n">ネットワーク監視</td><td>2026年11月6日</td><td>33件</td><td>1,300円〜10,000円</td><td>64,000円〜620,000円</td></tr>
+<tr><td class="n">端末監視</td><td>2026年10月31日</td><td>21件</td><td>1台500円〜2,000円</td><td>6,000円〜（監視するパソコン1台で計算）</td></tr>
+<tr><td class="n">2類（中規模以上の中小企業向け）</td><td>2026年11月6日</td><td>23件</td><td>例: ネットワーク監視 50台まで14,000円＋端末1台600円</td><td>236,900円〜</td></tr>
+</tbody></table></div>
+<p>一覧の中から、名前にSOCやMDRが入っているものと、大手の例を挙げます（いずれもIPAの価格一覧表の記載、税抜き）。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>サービス（会社）</th><th>形</th><th>月額</th><th>初期費用</th></tr></thead><tbody>
+<tr><td class="n">オフィスSOC／おうちSOCサービス（富士ソフト）</td><td>ネットワーク監視</td><td>9,800円（10台まで）</td><td>89,000円〜</td></tr>
+<tr><td class="n">Cloud Edge運用支援 EasySOC Plus2（大塚商会）</td><td>ネットワーク監視</td><td>6,050円（20台まで）</td><td>499,000円（本体を含む）</td></tr>
+<tr><td class="n">おまかせサイバーみまもり Lightプラン（NTT東日本）</td><td>ネットワーク監視</td><td>7,000円（10台まで）</td><td>初年度合計84,000円</td></tr>
+<tr><td class="n">SOMPO SHERIFF（SOMPOリスクマネジメント）</td><td>端末監視</td><td>1台500円</td><td>0円</td></tr>
+<tr><td class="n">セキュアエッジMDR99（セキュアエッジ）</td><td>端末監視</td><td>パソコン1台990円、サーバー1台1,500円</td><td>0円</td></tr>
+<tr><td class="n">FastTriage AI-SOC お助け隊パック</td><td>端末監視</td><td>パソコン1台500円</td><td>初年度合計18,000円〜</td></tr>
+<tr><td class="n">セキュアエッジSOC99（50）（セキュアエッジ、2類）</td><td>併用</td><td>ネットワーク監視41,850円（うちSOC運用費20,000円）＋パソコン1台990円</td><td>427,630円〜（UTM本体を含む）</td></tr>
+</tbody></table></div>
+<p>NTT東日本のおまかせサイバーみまもりの上位プランと、大塚商会のほかのEasySOC、LANSCOPE、セコムなどの監視型サービスは、<a href="./komon.html" style="color:#111111;text-decoration:underline;">セキュリティ代行・顧問・SOCの比較</a>に料金と、見つけた穴を直す作業まで請け負うかを並べています。</p>
+<h3>お助け隊以外のSOC・MDRの料金</h3>
+<p>お助け隊に登録されていないSOC・MDRサービスは、多くが公式サイトで「問い合わせ」としています。監視する台数、ログの量、24時間か平日昼だけか、隔離まで行うかで金額が変わるためです。見積もりを比べるときは、この4つをそろえて2〜3社に頼みます。</p>
+<h3>IPAの「情報セキュリティサービス基準」での呼び方</h3>
+<p>IPAのガイドライン第4.0版は、外に頼めるサービスの種類の1つに「セキュリティ監視・運用サービス」を挙げ、セキュリティ事故やその兆しの検知と防御を目的とする「マネージドセキュリティサービス」と、セキュリティ製品が出すログの分析・通知・レポートを続けて提供する「セキュリティ監視サービス」に分けています。IPAの「情報セキュリティサービス基準適合サービスリスト」でこの区分を選ぶと、基準に合うと確認されたSOCのサービスを探せます。</p>
+
+<h2 data-en="OTASUKETAI" class="amber">お助け隊サービスとSOC・MDRの関係</h2>
+<p>お助け隊サービスは、中小企業向けのSOC・MDRを、国の基準で価格と中身をそろえたパッケージと見ることができます。IPAのサービス基準は、相談窓口、異常の監視、緊急時の駆け付け、簡易サイバー保険の4つを1つにまとめることを求めています。4つの中身と価格の上限（ネットワーク監視は月1万円、端末監視は1台月2,000円、いずれも税抜き）は<a href="./gaichu.html" style="color:#111111;text-decoration:underline;">セキュリティ外注のページ</a>に書いています。</p>
+<ul>
+<li>ネットワーク監視型は、UTMのログを外のSOCが見る形と同じです。IPAの利用者向けサイトは、パソコンの設定は要らず、出入口に監視装置（UTMなど）を置いて社内ネットワークをまとめて見張ると説明しています。</li>
+<li>端末監視型は、EDRを外の会社が見張るMDRと同じ形です。IPAのサイトは、パソコンを社外に持ち出しても見張れると説明しています。</li>
+<li>2類は、2024年3月15日にIPAがサービス基準2.0版で作った区分です。中規模以上の中小企業向けに価格の条件をゆるめ、監視する端末の数を50台以上に増やす、クラウドの監視を足す、毎月の相談や訪問を足す、のいずれかを1類に加えることが登録の条件です。</li>
+</ul>
+<p>お助け隊サービスはデジタル化・AI導入補助金のセキュリティ対策推進枠の対象です（<a href="./hiyo.html" style="color:#111111;text-decoration:underline;">費用と補助金</a>）。IPAの利用者向けサイトでは、これまでに全国で1万社を超える企業に導入されたとする経済産業省のコメントが載っています。</p>
+<p>お助け隊サービスの4つの要件には、サイトやVPN機器の脆弱性診断と、見つけた穴を直す作業は入っていません。監視は入ってきた通信や端末の動きを見るもので、外から見える機器の古い版のままのファームウェアや、なりすましメールを止める設定の不足は、別に確かめます（<a href="./hitsuyo.html" style="color:#111111;text-decoration:underline;">脆弱性診断は必要か</a>）。</p>
+
+<h2 data-en="HOW TO CHOOSE" class="blue">中小企業がSOC・MDRを選ぶときに確かめる7つ</h2>
+<ol>
+<li>何を見張るか。事務所の出入口（UTM）か、パソコン（EDR）か、Microsoft 365などのクラウドか。テレワークが多い会社は、事務所のUTMを通らない通信が増えます（<a href="./telework.html" style="color:#111111;text-decoration:underline;">テレワークのセキュリティ対策</a>）。</li>
+<li>いつ見張るか。24時間365日か、平日の昼だけか。人が見るのか、自動の判定だけか。</li>
+<li>何分以内に知らせるか。お助け隊の基準は、重大な事故の連絡を60分以内を目標にしています。</li>
+<li>誰が止めるか。通知だけか、パソコンの切り離しや通信の遮断まで行うか。夜中の連絡を社内の誰が受けるか。</li>
+<li>ログを何日残すか。事故の調査では、侵入した日までさかのぼってログが要ります。保存期間と、解約したときにログを返してもらえるか。</li>
+<li>報告の形。毎月の報告書を、取引先から届くセキュリティチェックシートの回答に使えるか（<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">チェックシートが届いたら</a>）。</li>
+<li>監視の外にある穴を誰が見るか。VPN機器やサイトの古い版のままのソフトは、監視では塞がりません。警察庁の調べでは、ランサムウェアの侵入口の6割以上がVPN機器です（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>）。</li>
+</ol>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=soc" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。24時間のSOC・MDR、パソコンの監視（EDR）、WAFは引き受けていないため、監視はお助け隊サービスなどと組み合わせます。</p>
+
+
+<h2>よくある質問</h2>
+<h3>SOCとは何ですか？分かりやすく教えてください。</h3>
+<p>SOC（Security Operation Center）は、ネットワークやパソコン、クラウドのログを常に見張り、不審な動きを見つけて分析し、担当者に知らせる組織のことです（トレンドマイクロの説明）。製品の名前ではなく、見張る人と仕組みの呼び名で、社内に置く場合と外の会社に任せる場合があります。中小企業では外の会社のSOCを月額で使う形が一般的です。</p>
+<h3>SOCとMDRの違いは何ですか？</h3>
+<p>トレンドマイクロの整理では、SOCは見張りと分析、通知が中心で、封じ込めや復旧などの対処は利用者の部門が担うことが多い組織です。MDRはサービスで、検知から端末の隔離などの対処までをサービスの会社が行います。実際の契約では名前より、誰が何分以内に何をするかが仕様書に書かれているかで比べます。</p>
+<h3>SIEMとは何ですか？SOCとの違いは？</h3>
+<p>SIEMは、ファイアウォール、サーバー、パソコン、クラウドのログを1か所に集めて同じ形にそろえ、組み合わせて異常を探す道具です（Microsoftの説明）。SOCはSIEMを使って見張る人の組織です。SIEMは入れただけでは何も止めず、警告を読む人がいて初めて役に立ちます。</p>
+<h3>IDSとIPSの違いは何ですか？</h3>
+<p>IPAの中小企業の情報セキュリティ対策ガイドライン第4.0版では、IDSは不正なアクセスを検知して管理者に知らせる技術、IPSは検知して自動的に遮断する技術です。IPSは誤った警告のときに正しい通信まで止めることがあります。中小企業では、IPSはUTMの機能の1つとして入っていることが多くあります。</p>
+<h3>NDRとは何ですか？EDRとの違いは？</h3>
+<p>NDRは、社内ネットワークを流れる通信のふるまいを見て、侵入した後に社内で広がる動きを探す仕組みです（トレンドマイクロの説明）。EDRはパソコンに入れるソフトなので入れていない機器は見えませんが、NDRは複合機やカメラのようにEDRを入れられない機器の周りの通信も見られます。</p>
+<h3>中小企業のSOCの費用はいくらですか？</h3>
+<p>IPAが公表しているお助け隊サービスの価格一覧（2026年11月6日時点）では、ネットワーク監視型33件の月額が1,300円〜10,000円、初年度の合計が64,000円〜620,000円です（税抜き）。端末監視型21件（2026年10月31日時点）は1台月500円〜2,000円です。お助け隊以外のSOC・MDRは多くが問い合わせで、台数、ログの量、時間帯、隔離まで行うかで金額が変わります。</p>
+<h3>お助け隊サービスはSOCやMDRと同じですか？</h3>
+<p>お助け隊サービスのネットワーク監視型はUTMのログを外のSOCが見る形、端末監視型はEDRを外の会社が見張るMDRの形で、そこに相談窓口、駆け付け、簡易サイバー保険を足して国の基準で価格をそろえたものです。基準には、サイトやVPN機器の脆弱性診断と、見つけた穴を直す作業は入っていません。</p>
+<h3>SOCサービスを比較するときは何を見ればよいですか？</h3>
+<p>何を見張るか（UTM・パソコン・クラウド）、24時間か昼だけか、何分以内に知らせるか、隔離まで行うか、ログを何日残すか、報告書を取引先のチェックシートに使えるかの6つをそろえて、2〜3社に見積もりを頼みます。お助け隊の基準は重大な事故の連絡を60分以内を目標にしています。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>IPA 中小企業の情報セキュリティ対策ガイドライン 第4.0版（PDF。IDS・IPSは48〜49ページ、セキュリティ監視・運用サービスは52ページ） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf</a></li>
+    <li>IPA サイバーセキュリティお助け隊サービス ユーザー向けサイト <a href="https://www.ipa.go.jp/security/otasuketai-pr/" target="_blank" rel="noopener">www.ipa.go.jp/security/otasuketai-pr/</a></li>
+    <li>IPA お助け隊サービス価格一覧表 ネットワーク監視（2026年11月6日時点、PDF） <a href="https://www.ipa.go.jp/security/otasuketai-pr/assets/pdf/networkkansigata.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/otasuketai-pr/assets/pdf/networkkansigata.pdf</a></li>
+    <li>IPA お助け隊サービス価格一覧表 端末監視（2026年10月31日時点、PDF） <a href="https://www.ipa.go.jp/security/otasuketai-pr/assets/pdf/tanmatukansigata.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/otasuketai-pr/assets/pdf/tanmatukansigata.pdf</a></li>
+    <li>IPA お助け隊サービス価格一覧表 2類（2026年11月6日時点、PDF） <a href="https://www.ipa.go.jp/security/otasuketai-pr/assets/pdf/nirui.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/otasuketai-pr/assets/pdf/nirui.pdf</a></li>
+    <li>IPA サイバーセキュリティお助け隊サービス制度に2類を創設（2024年3月15日） <a href="https://www.ipa.go.jp/archive/press/2023/press20240315.html" target="_blank" rel="noopener">www.ipa.go.jp/archive/press/2023/press20240315.html</a></li>
+    <li>NIST SP 800-94 Guide to Intrusion Detection and Prevention Systems (IDPS) <a href="https://csrc.nist.gov/pubs/sp/800/94/final" target="_blank" rel="noopener">csrc.nist.gov/pubs/sp/800/94/final</a></li>
+    <li>トレンドマイクロ MDRとは？仕組みやメリット、SOCとの違いを解説 <a href="https://www.trendmicro.com/ja_jp/what-is/xdr/mdr.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/what-is/xdr/mdr.html</a></li>
+    <li>トレンドマイクロ SIEMとは <a href="https://www.trendmicro.com/ja_jp/what-is/security-operations/security-information-and-event-management.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/what-is/security-operations/security-information-and-event-management.html</a></li>
+    <li>トレンドマイクロ NDRとは <a href="https://www.trendmicro.com/ja_jp/what-is/xdr/ndr.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/what-is/xdr/ndr.html</a></li>
+    <li>Microsoft SIEMとは <a href="https://www.microsoft.com/ja-jp/security/business/security-101/what-is-siem" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/security-101/what-is-siem</a></li>
+    <li>Microsoft Sentinel の価格 <a href="https://www.microsoft.com/ja-jp/security/pricing/microsoft-sentinel/" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/pricing/microsoft-sentinel/</a></li>
+    <li>Microsoft Learn 監査ログの保持ポリシーを管理する <a href="https://learn.microsoft.com/ja-jp/purview/audit-log-retention-policies" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/purview/audit-log-retention-policies</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=soc" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
+    <a href="./komon.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">セキュリティ顧問・SOC・運用代行の比較【2026年版】</div></a>
+    <a href="./gaichu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のセキュリティ外注【2026年11月最新】外注できる7業務と費用相場、情</div></a>
+    <a href="./hiyo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のセキュリティ対策の費用と補助金【2026年版】</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=soc" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

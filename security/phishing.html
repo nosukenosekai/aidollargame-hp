@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>会社のフィッシング・迷惑メール対策【2026年11月最新】見分け方、社員の訓練、報告の流れ、SPF・DKIMの確認方法 | AIdollargame</title>
+<meta name="description" content="フィッシング対策協議会への報告は2026年10月に116,580件（前月比約23%増）。IPA・警察庁の一次資料から、社員に配る見分け方7点、QRコードのフィッシング、報告の流れ、訓練の進め方、Microsoft 365・Gmailの設定、自社のSPF・DKIMを無料で確かめる3つの方法まで。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/phishing.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="会社のフィッシング・迷惑メール対策【2026年11月最新】見分け方、社員の訓練、報告の流れ、SPF・DKIMの確認方法">
+<meta property="og:description" content="フィッシング対策協議会への報告は2026年10月に116,580件（前月比約23%増）。IPA・警察庁の一次資料から、社員に配る見分け方7点、QRコードのフィッシング、報告の流れ、訓練の進め方、Microsoft 365・Gmailの設定、自社のSPF・DKIMを無料で確かめる3つの方法まで。">
+<meta property="og:url" content="https://aidollargame.com/security/phishing.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="会社のフィッシング・迷惑メール対策">
+<meta name="twitter:description" content="フィッシング対策協議会への報告は2026年10月に116,580件（前月比約23%増）。IPA・警察庁の一次資料から、社員に配る見分け方7点、QRコードのフィッシング、報告の流れ、訓練の進め方、Microsoft 365・Gmailの設定、自社のSPF・DKIMを無料で確かめる3つの方法まで。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "会社のフィッシング・迷惑メール対策",
+   "item": "https://aidollargame.com/security/phishing.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "会社のフィッシング・迷惑メール対策【2026年11月最新】見分け方、社員の訓練、報告の流れ、SPF・DKIMの確認方法",
+ "description": "フィッシング対策協議会への報告は2026年10月に116,580件（前月比約23%増）。IPA・警察庁の一次資料から、社員に配る見分け方7点、QRコードのフィッシング、報告の流れ、訓練の進め方、Microsoft 365・Gmailの設定、自社のSPF・DKIMを無料で確かめる3つの方法まで。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  }
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/phishing.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "フィッシング 対策 企業"
+  },
+  {
+   "@type": "Thing",
+   "name": "迷惑メール 対策 会社"
+  },
+  {
+   "@type": "Thing",
+   "name": "フィッシングメール 見分け方"
+  },
+  {
+   "@type": "Thing",
+   "name": "フィッシング 訓練"
+  },
+  {
+   "@type": "Thing",
+   "name": "クイッシング"
+  },
+  {
+   "@type": "Thing",
+   "name": "SPF チェッカー"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "企業のフィッシング対策は何から始めればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの2026年8月の資料は、送金の承認ルール、メールなど外から入れるサービスへの多要素認証、教育・訓練、不審なメールの報告手順の4つを事前の対策に挙げています。まず報告先を1つに決めて全社員に伝え、振込先の変更はメール以外で確かめるルールにします。あわせて、Microsoft 365やGoogle Workspaceの迷惑メールとフィッシングの保護をオンにします。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "フィッシングメールの見分け方は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "急がせる文面か、差出人の実際のアドレスがフリーメールや1文字違いのドメインではないか、リンクの行き先が正規のドメインか、いつもの連絡のしかたと同じかを見ます。ただし警察庁は、送信元やリンクの見た目は偽装できるため見分けは難しいとしています。迷ったら押さずに報告し、ブックマークや公式アプリから確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "2026年のフィッシングの報告件数は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "フィッシング対策協議会の月次報告では、2026年10月の報告は116,580件で、前月より21,919件（約23%）増えました。1月から10月の合計は1,091,068件です（当社が月次報告を足した数）。10月に名前を使われたのは国税庁が約26.1%、Amazonが約16.4%でした。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "QRコードのフィッシング（クイッシング）とは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "URLの代わりにQRコードを使って偽サイトや送金の画面に誘う手口です。IPAの10大脅威 2026個人編は、QRコードの行き先は読み取る前に目で確かめられないと注意しています。フィッシング対策協議会は、URLを書いたメールが迷惑メールの判定で止められるのを避けるためにQRコードに切り替えたとみており、QRコードが表示されるメールは詐欺の可能性が高いとしています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "フィッシング訓練（標的型攻撃メール訓練）は何を測ればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAは、開封率だけでなく、受け取った人が決めた窓口に正しく報告できたか、報告が担当者に届くまでの時間を測るよう勧めています。訓練メールに実在する会社の名前やよく似たドメインを使うと、その会社に問い合わせが集まるため使いません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "自社のドメインのSPFを無料で確かめるには？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Googleの公式の診断ツール Check MX（toolbox.googleapps.com/apps/checkmx/）にドメインを入れると、SPFの記録を調べて結果を表示します。パソコンのコマンドなら、Windowsは nslookup -type=TXT ドメイン名、Macは dig TXT ドメイン名 で「v=spf1」の行を探します。どちらも公開されたDNSの記録を見るだけです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DKIMとは？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DKIMは、送る会社がメールに電子署名を付け、受け取った会社がDNSに置かれた公開鍵で署名を確かめる仕組みです。差出人が本物か、途中で書き換えられていないかが分かります。Microsoft 365 は selector1 と selector2 の2つのCNAME、Google Workspace は既定で google._domainkey のTXTに公開鍵を置きます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Microsoft 365で社員がフィッシングを報告するには？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Outlookに組み込みの［レポート］ボタンから［フィッシング詐欺の報告］を選びます。報告したメールは削除され、管理者が決めた報告用のメールボックス、Microsoft、またはその両方に送られます。管理者は Microsoft Defender ポータルの［申請］の［ユーザーの報告］で内容を確かめられます。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">PHISHING DEFENSE</div>
+  <h1>会社のフィッシング・迷惑メール対策【2026年11月最新】見分け方、社員の訓練、報告の流れ、SPF・DKIMの確認方法</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約13分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/ipa-soudan-access-kyoka-2026-hero.jpg" alt="鍵と錠前の図（1930年代の水彩画）" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>会社のフィッシング・迷惑メール対策は、Microsoft 365やGoogle Workspaceの保護をオンにして届く数を減らし、すり抜けたメールを社員が1つの窓口に報告する流れを決め、報告までを含めた訓練をすることです。フィッシング対策協議会への報告は2026年10月に116,580件で、前月より約23%増えました。自社の名前で偽メールを出されないかは、Googleの無料ツールやパソコンのコマンドでSPF・DKIMの記録を見れば確かめられます。</div>
+
+<h2 data-en="PHISHING DATA" class="blue">2026年のフィッシングの数字（フィッシング対策協議会の月次報告）</h2>
+<p>フィッシング対策協議会は、利用者や事業者から届いたフィッシングの報告を毎月数えて公表しています。2026年1月から10月までの報告件数、偽サイトのURLの件数、名前を使われたブランドの数は次のとおりです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>月</th><th>報告件数</th><th>偽サイトのURL件数（重複なし）</th><th>名前を使われたブランド数</th></tr></thead><tbody><tr><td class="n">2026年1月</td><td>202,350件</td><td>50,822件</td><td>108</td></tr><tr><td class="n">2026年2月</td><td>57,096件</td><td>17,073件</td><td>96</td></tr><tr><td class="n">2026年3月</td><td>122,381件</td><td>69,936件</td><td>123</td></tr><tr><td class="n">2026年4月</td><td>151,112件</td><td>66,574件</td><td>117</td></tr><tr><td class="n">2026年5月</td><td>126,061件</td><td>40,912件</td><td>112</td></tr><tr><td class="n">2026年6月</td><td>72,370件</td><td>42,241件</td><td>98</td></tr><tr><td class="n">2026年7月</td><td>66,119件</td><td>43,267件</td><td>101</td></tr><tr><td class="n">2026年8月</td><td>82,338件</td><td>39,800件</td><td>96</td></tr><tr><td class="n">2026年9月</td><td>94,661件</td><td>49,032件</td><td>105</td></tr><tr><td class="n">2026年10月</td><td>116,580件</td><td>72,022件</td><td>128</td></tr></tbody></table></div>
+<p>1月から10月までの報告件数を当社で足すと1,091,068件です。月ごとの増減は大きく、2月は前月より145,254件少ない57,096件まで下がりましたが、10月は前月より21,919件（約23%）増えて116,580件になりました。偽サイトのURLは10月に72,022件で、前月より約46.9%増えています。年間では、2024年の1年間の報告が1,718,036件で、それまでで最も多かったと協議会のフィッシングレポート2025に書かれています。</p>
+<h3>10月に名前を使われた分野とブランド</h3>
+<ul><li>分野別の割合は、クレジット・信販が約28.2%、EC（通販）が約26.3%、官公庁が約26.3%、証券が約5.9%、決済とオンラインサービスが約2.6%ずつでした。官公庁と証券の名前を使うものが急に増えています。</li><li>ブランド別では国税庁が約26.1%で最も多く、Amazonが約16.4%で続きます。上位5ブランドで報告全体の約61.4%、1,000件以上の報告があった17ブランドで約86.7%を占めます。</li><li>国税庁（e-Tax）の名前で還付金や税金の督促をうたうもの、証券会社の名前でパスキーの設定をうながすもの、アプリの更新をよそおって不正なアプリを入れさせるものが多く報告されています。</li></ul>
+<p>警察庁によると、2025年の1年間のフィッシング報告は245万4,297件、インターネットバンキングの不正送金は4,747件・約103億9,700万円で、手口の約9割がフィッシングでした。取引先や社長になりすまして送金させるビジネスメール詐欺の数字と対策は、<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺（BEC）の対策</a>にまとめています。</p>
+<h2 data-en="SIX TYPES" class="amber">会社のメールに届く6つの型（IPAの2026年8月の資料）</h2>
+<p>IPAは2026年8月3日に「企業組織を狙う攻撃メールの手口とその対策」を公開し、中小企業のシステム担当者向けに、メールを入口にした手口を6つに分けて説明しています。社員に届くメールは、ほとんどがこのどれかの形をしています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>型</th><th>どんなメールか</th><th>開いた後に起きること</th></tr></thead><tbody><tr><td class="n">フィッシング</td><td>メールボックスの容量超過など、急がせる文面で偽のログイン画面に誘う</td><td>メール・VPN・Microsoft 365などのIDとパスワードを取られ、不正ログインされる</td></tr><tr><td class="n">ビジネスメール詐欺</td><td>取引先や経営者になりすまし、振込先の変更や送金を指示する</td><td>犯人の口座に送金してしまう</td></tr><tr><td class="n">標的型攻撃メール</td><td>相手の業務を調べた上で、仕事に関係する内容で添付やリンクを開かせる</td><td>パソコンがマルウェアに感染し、機密情報を長期間抜かれる</td></tr><tr><td class="n">組織の名前を使ったばらまき型</td><td>社長名でLINEグループを作らせる、人事やIT部門の名前で「パスワードの期限切れ」と送る</td><td>送金させられる、IDとパスワードを入力させられる</td></tr><tr><td class="n">マルウェア感染を狙うメール</td><td>Officeの文書や、リンク先からダウンロードさせるファイルに不正なプログラムを仕込む</td><td>保存してあるパスワードを盗まれる。ランサムウェアの被害につながる</td></tr><tr><td class="n">偽のセクストーション</td><td>「動画をばらまく」と脅して暗号資産を要求する。中身はすべて嘘</td><td>支払うと金銭被害。払わなければ被害はない</td></tr></tbody></table></div>
+<h3>多要素認証を入れていても破られる手口</h3>
+<p>IPAの同じ資料は、偽サイトに入力されたIDとパスワードをその場で本物のサイトに入れ、続けて表示させた画面でワンタイムパスワードまで入力させる「リアルタイムフィッシング」が増えていると書いています。偽サイトが本物のサイトとの通信を中継し、ログインした後の証明（セッションクッキー）を盗む手口（AiTM）もあります。SMSや認証アプリの6桁の数字は、偽サイトに入力すればそのまま使われます。協議会と金融庁は、パスキーなどフィッシングに強い認証を勧めています。</p>
+<h3>2026年に会社あてに目立ったもの</h3>
+<ul><li>社長の名前を差出人の表示名に入れ、LINEグループを作ってQRコードを返信するよう求めるメール。IPAの窓口には2025年12月16日から2026年3月10日までに106件の相談があり、返信するとLINE上で振込を指示されます。差出人のアドレスはOutlook・Hotmail・Gmailなどのフリーメールで、宛先は会社のメーリングリストが多いとされています。</li><li>経理担当者に書類の確認や提出をよそおって送るメール、実在しない法律事務所の名前で著作権侵害を通知するメール、サポート詐欺の画面に誘うメール（受け取った会社のドメインを名乗って届くものが多い）を、協議会が10月の報告で挙げています。</li><li>生成AIで作ったとみられる、指示文が本文に残ったままのメールも多く報告されています。一方で、目に見えない文字を混ぜて迷惑メールの判定をすり抜け、画面上はきれいに表示されるメールもあります。</li></ul>
+<h2 data-en="HOW TO SPOT" class="blue">フィッシングメールの見分け方（社員に配る7つの確認点）</h2>
+<p>警察庁は、送信元の名前やアドレスは簡単に偽装でき、本物に似たドメインの偽サイトも多いため、見た目での見分けは難しいと書いています。IPAも個人向けの資料で、身に覚えのないメールやSMSは「真偽を見分けようとせず」無視して削除するよう勧めています。見分け方は、迷ったときに手を止める合図として社員に伝えます。</p>
+<ol><li>急がせていないか。「アカウントを停止します」「不正アクセスを検知しました」「24時間以内に」など、焦らせる文面が典型です（警察庁・IPA）。</li><li>差出人のアドレスを表示名ではなく実際のアドレスで見たか。社長の名前なのにアドレスがフリーメール、取引先と1文字違うドメイン（example.com に対して eaxmple.com など）は疑います（IPA）。</li><li>リンクの行き先を、押す前に確かめたか。パソコンはリンクにカーソルを合わせ、スマートフォンは長押しすると、行き先のURLが表示されます。正規のドメインと一致するかを見ます（協議会・Gmailヘルプ）。</li><li>いつもの連絡のしかたと同じか。銀行がIDやパスワードをメールやSMSで聞くことはありません（警察庁）。普段メールで来ない手続きがメールで来たら疑います（協議会）。</li><li>メールサービスの警告や認証の表示はどうか。Gmailでは、送信者名の横に疑問符が出るメールは送信元が認証されていません。</li><li>パスワード管理ソフトが自動で入力しなかったか。登録した正規のサイトと違うドメインでは自動入力されないため、入力されなければ偽サイトを疑う材料になります（協議会）。</li><li>本文中のリンクではなく、ブックマークや公式アプリから開いて確かめたか。通知が本物なら、公式サイトにも同じお知らせがあります（警察庁・協議会）。</li></ol>
+<p>IPAの資料は、送る会社がSPFやDMARCを正しく設定していない場合、受け取った画面の差出人のドメインが本物と同じでも偽装されている場合があると注意しています。差出人が正しく見えても、内容が不自然ならメール以外の方法（前から知っている電話番号など）で相手に確かめます。</p>
+<h2 data-en="QUISHING" class="amber">QRコードのフィッシング（クイッシング）</h2>
+<p>URLの代わりにQRコードを使って偽サイトに誘う手口は、クイッシングと呼ばれます。IPAの「情報セキュリティ10大脅威 2026」個人編のハンドブックは、悪意のあるQRコードを読み取ると意図しない相手に送金してしまう被害と、看板やチラシ、郵送物に貼られた有害なQRコードを挙げ、QRコードの行き先は読み取る前に目で確かめられないと書いています。</p>
+<p>フィッシング対策協議会のフィッシングレポート2025は、URLを書いたメールが迷惑メールの判定で止められるのを避けるため、犯人がQRコードに切り替えたと考えられると分析しています。QRコードは画像として貼られるほか、HTMLと文字を組み合わせて描かれる場合もあり、アマゾンや三井住友カードをよそおったメールで確認されています。協議会は「QRコードが表示されるメールは詐欺の可能性が高い」と注意しています。</p>
+<h3>警視庁が挙げる3つの型</h3>
+<ul><li>「決済できなかった」「未払いがある」という偽の警告メールにQRコードを付け、読み取ると送金の画面が開く。</li><li>「在庫切れなので返金する」と言って送金用のQRコードを送り、返金のつもりで支払わせる。</li><li>店のテーブルやフードコートの正規のQRコードの上に偽のシールを貼り、偽の決済画面でカード番号を入力させる。</li></ul>
+<h3>会社として決めておくこと</h3>
+<ul><li>業務のメールでQRコードを読ませる運用をしない、と社内で決めて社員に伝える。取引先にも、QRコードだけでログインや支払いをお願いすることはないと伝えておくと、偽物に気付く材料になる。</li><li>QRコード付きのメールは、読み取らずに報告する対象に入れる。社長名でQRコードの返信を求めるメールも同じ扱いにする（IPAは無視して削除し、確かめるときは返信せず電話など別の方法で連絡するよう勧めています）。</li><li>読み取った後に送金や金額の入力の画面が出たら、操作をやめて閉じる（警視庁）。</li></ul>
+<h2 data-en="REPORT FLOW" class="blue">不審なメールの社内の報告の流れ（IPAの手順を表にしたもの）</h2>
+<p>IPAの2026年8月の資料は、迷惑メールの判定をすり抜けて受信トレイに届いたメールを社員が報告することも、検知の一部だと書いています。報告の先と書式、開いてしまったときの初動、受けた担当者の動きを先に決めておきます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>場面</th><th>誰が</th><th>やること</th></tr></thead><tbody><tr><td class="n">不審なメールが届いた</td><td>受け取った社員</td><td>リンクを押さない。添付を開かない。送信元に返信して確かめない。決めた窓口に報告する</td></tr><tr><td class="n">報告の中身</td><td>受け取った社員</td><td>受信日時、送信元、URLや添付ファイルの有無、押したか・開いたかを伝える（IPAが挙げる書式）</td></tr><tr><td class="n">リンク先でパスワードを入れた</td><td>受け取った社員</td><td>すぐにパスワードを変える。同じパスワードを使っている他のサービスも変える。担当者に連絡する</td></tr><tr><td class="n">添付ファイルを開いた</td><td>受け取った社員</td><td>パソコンをネットワークから切り離し、担当者の指示を待つ</td></tr><tr><td class="n">報告を受けた</td><td>社内の担当者</td><td>状況を聞き取り、パソコンのフルスキャンと不審な通信の有無を確かめる</td></tr><tr><td class="n">危ないメールと分かった</td><td>社内の担当者</td><td>全社員に注意を出す。メールのフィルターに条件を足す。取引先に広がるおそれがあれば責任者に上げる</td></tr><tr><td class="n">被害が出た</td><td>責任者</td><td>警察、IPAの相談窓口などに連絡する。ウイルス感染や不正アクセスはIPAへの届出も考える</td></tr></tbody></table></div>
+<h3>社外への報告先</h3>
+<ul><li>フィッシング対策協議会：フィッシングメールやSMSの情報提供を info@antiphishing.jp とWebのフォームで受け付けています。</li><li>フィッシング110番（インターネット・ホットラインセンター）：偽サイトのURLの通報先として警察庁が案内しています。</li><li>都道府県警察のサイバー犯罪相談窓口、警察庁のサイバー事案のオンライン受付：金銭の被害が出たとき。</li><li>IPA 企業組織向けサイバーセキュリティ相談窓口：被害が出た後の初動の相談も受け付けています。</li><li>名前を使われた会社（銀行・カード会社など）の窓口：カードの停止や不正利用の相談。</li></ul>
+<p>窓口の電話番号と受付時間は<a href="./soudan.html" style="color:#111111;text-decoration:underline;">サイバー攻撃の相談窓口一覧</a>に、メールを開いてしまった後に社内で最初にやることは<a href="./sareta.html" style="color:#111111;text-decoration:underline;">サイバー攻撃されたら最初にやること</a>にまとめています。</p>
+<p>IPAは、被害に至らなかった「ヒヤリハット」も担当部署に集めるよう勧めています。社員から「押しそうになった」という報告が集まると、次の教育で実物の文面を見せられます。</p>
+<h2 data-en="TRAINING" class="amber">フィッシングの訓練（標的型攻撃メール訓練）の進め方</h2>
+<p>IPAは2017年の注意喚起「組織における標的型攻撃メール訓練は実施目的を明確に」で、訓練の目的は開封率を下げることだけでなく、受け取った人が正しく対処し、組織の報告の体制が動くかを確かめることだと整理しています。2026年8月の資料でも、訓練は報告の手順どおりに報告するところまでを演習するよう求めています。</p>
+<h3>決める3つのこと（IPA）</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>決めること</th><th>選び方の例</th></tr></thead><tbody><tr><td class="n">想定する手口</td><td>特定の人を狙う標的型か、同じ文面を大量に送るばらまき型か</td></tr><tr><td class="n">何を測るか</td><td>添付やリンクを開いた人の割合か、決めた窓口に正しく報告できた人の割合か</td></tr><tr><td class="n">誰に送るか</td><td>全員か、条件に合う人（ランダムに選ぶ場合を含む）か</td></tr></tbody></table></div>
+<p>IPAは目的と測るものの組み合わせとして、ばらまき型をまねて開封率を見る、社内の情報を含むメールを送って担当者に報告が届くまでの時間を測る、送る数と時刻を調整して報告が集中したときの対応の流れを確かめる、の3つを例に挙げています。</p>
+<h3>やってはいけないこと（IPA）</h3>
+<ul><li>実在する会社や、それによく似た名前・ドメインを訓練メールに使わない。その会社に問い合わせが集まり、事実の確認に追われるおそれがあります。</li><li>訓練メールを社員がSNSに「注意」として投稿すると、名前を使った会社の評判を傷つけ、訴訟になる可能性もあります。訓練の後に、外へ出さないよう伝えます。</li><li>開いた人を責めて終わらせない。開いた後に報告できたか、報告の窓口が分かっていたかを見ます。</li></ul>
+<p>訓練メールを配るサービスの料金（ラックの100通210,000円、HENNGEの1ID月300円から、トレンドマイクロの無償の診断など）は、<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺の対策</a>の表にまとめています。Microsoft 365の攻撃シミュレーション訓練は Defender for Office 365 Plan 2 の機能です。</p>
+<p>IPAは、教育の中身を「特定の文面に注意する」だけにせず、文面や誘い方が変わっても不自然なメールに気付ける内容にするよう勧めています。協議会の10月の報告でも、犯人は数日単位で文面やブランドを切り替えています。訓練の文面は、協議会の月次報告に載る最新の例を見て毎回変えます。</p>
+<h2 data-en="MAIL SETTINGS" class="blue">Microsoft 365・Google Workspaceの迷惑メールとフィッシングの設定（公式ページ）</h2>
+<p>メールに Microsoft 365 か Google Workspace を使っている会社は、追加の費用なしで変えられる設定があります。2段階認証の強制など、アカウントを守る設定は<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceのセキュリティ設定</a>にまとめたので、ここでは迷惑メールとフィッシングを止める設定と、社員が報告するボタンに絞ります。</p>
+<h3>Microsoft 365</h3>
+<ul><li>既定のスパム対策ポリシーは組織の全員に自動で適用され、止めることはできません。設定は Microsoft Defender ポータルの［スパム対策ポリシー］（security.microsoft.com/antispam）で見られます。</li><li>Microsoft は、個別にポリシーを作るより、全員を「事前設定されたセキュリティ ポリシー」の Standard か Strict に入れることを勧めています。Defender for Office 365 を契約していない組織でも、Exchange Online Protection の部分（スパム対策・マルウェア対策・なりすまし対策）は適用できます。最初に開いたときはオフになっていることがあります（security.microsoft.com/presetSecurityPolicies）。</li><li>Standard と Strict の違いは、迷惑メールや一括メールを「迷惑メールフォルダーに移す」か「検疫する」かと、フィッシングの判定の強さ（Standard は3、Strict は4）などです。Strict は、狙われやすい一部の人に当てる設定と説明されています。</li><li>配信された後にフィッシングと分かったメールを取り除くゼロ時間自動消去（ZAP）は、既定でオンです。検疫したメールの保管は既定で15日（1〜30日で変えられる）で、過ぎると戻せません。</li><li>スパム対策ポリシーの「許可する送信者・ドメイン」に入れた相手のメールは、スパムのフィルターを飛ばして届きます。Microsoft は、これらの一覧はテナントの許可/ブロック リストにほぼ置き換えられたと書いています。</li><li>社員が報告する手段として、Outlook（Microsoft 365 版、Mac、iOS、Android、新しい Outlook for Windows、Web）に組み込みの［レポート］ボタンがあります。［フィッシング詐欺の報告］を選ぶとメールは削除され、管理者が決めた報告用のメールボックス、Microsoft、またはその両方に送られます。管理者は Defender ポータルの［申請］の［ユーザーの報告］で中身を見られます。</li></ul>
+<h3>Google Workspace</h3>
+<ul><li>管理コンソールの［アプリ］→［Google Workspace］→［Gmail］→［安全］に、添付ファイル、リンクと外部画像、なりすましと認証の3つの保護があります。なりすましと認証には、自社のドメインに似たドメイン、社員の名前をかたる社外からのメール、SPFやDKIMで認証されないメールへの保護があり、既定の動作は「受信トレイに残して警告を表示」です。「迷惑メールに移動」「検疫」に変えられ、「今後のおすすめ設定の自動適用」をオンにすると新しい保護も自動で入ります。</li><li>［迷惑メール、フィッシング、不正なソフトウェア］では、「積極的に迷惑メールに分類する」や管理者の検疫を選べます。承認済み送信者のリストに入れた相手のメールは迷惑メールのフィルターを通らずに受信トレイに届くため、Google は信頼できる送信者だけを入れるよう注意しています。「すべての受信メールにフィルタを適用しない」設定は推奨されていません。</li><li>社員は Gmail でメールを開き、返信アイコンの横のメニューから［フィッシングを報告］を選びます。間違えた場合は［フィッシングではないことを報告］で戻せます。</li></ul>
+<h2 data-en="SPF DKIM CHECK" class="amber">自社のドメインのSPF・DKIMを無料で確かめる方法</h2>
+<p>ここまでは届いたメールへの対策でした。もう1つ確かめておくのが、自社の名前で偽メールを出されない状態か、です。警察庁は事業者に、送信ドメイン認証（SPF・DKIM・DMARC）の導入を求めています。DMARCの設定と頼み先は<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC設定代行の料金比較</a>に、中小企業の導入率は<a href="./dmarc-chosa.html" style="color:#111111;text-decoration:underline;">1,571ドメインの調査</a>に書いたので、ここではSPFとDKIMが入っているかを自分で確かめる手順を書きます。</p>
+<h3>SPFとDKIMとは（分かりやすく）</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>仕組み</th><th>何を確かめるか</th><th>どこに書いてあるか</th></tr></thead><tbody><tr><td class="n">SPF</td><td>そのドメインの名前でメールを送ってよいサーバーかを、送ってきたサーバーのIPアドレスで確かめる</td><td>ドメインのDNSに「v=spf1」で始まるTXTの記録を1つ置く</td></tr><tr><td class="n">DKIM</td><td>メールに付けた電子署名で、送った会社が本物か、途中で書き換えられていないかを確かめる</td><td>「セレクタ名._domainkey.ドメイン」に公開鍵を置く。Microsoft 365 はCNAME、Google Workspace はTXT</td></tr><tr><td class="n">DMARC</td><td>SPFかDKIMが差出人のドメインと一致して合格したかを見て、不合格のメールをどう扱うかを送る会社が指定する</td><td>「_dmarc.ドメイン」にTXTの記録を置く</td></tr></tbody></table></div>
+<h3>方法1：Google管理者ツールボックス（ブラウザだけで使える）</h3>
+<ul><li>Check MX（toolbox.googleapps.com/apps/checkmx/）にドメインを入れると、MXとSPFの記録を調べ、問題を緑・黄・赤で表示します。DKIMのセレクタ名を入れると、DKIMの記録も確かめられます。Googleの公式の診断ツールです。</li><li>Dig（toolbox.googleapps.com/apps/dig/）は、ドメインのTXTやCNAMEなどの記録をそのまま表示します。「_dmarc.自社ドメイン」のTXTを見ればDMARCの有無も分かります。</li></ul>
+<h3>方法2：パソコンのコマンドで調べる</h3>
+<p>Windows はコマンドプロンプト、Mac はターミナルで、次のように打ちます（example.co.jp を自社のドメインに置き換えます）。どちらも公開されているDNSの記録を見るだけで、相手のサーバーには何も送りません。</p>
+<ul><li>SPF：Windows は nslookup -type=TXT example.co.jp、Mac は dig TXT example.co.jp +short。「v=spf1」で始まる行があればSPFが入っています。</li><li>DMARC：nslookup -type=TXT _dmarc.example.co.jp。「v=DMARC1」で始まる行を探します。</li><li>DKIM：Microsoft 365 なら nslookup -type=CNAME selector1._domainkey.example.co.jp と selector2 の2つ、Google Workspace なら既定のセレクタ名が google なので nslookup -type=TXT google._domainkey.example.co.jp。Microsoft は2つのCNAMEが両方そろっていないと鍵の入れ替えができないと書いています。</li></ul>
+<h3>方法3：実際に送ったメールで確かめる（セレクタ名が分からないとき）</h3>
+<p>DKIMはセレクタ名が分からないと外からは調べられません。会計ソフトやメール配信サービスなど、自社の名前で送っている仕組みごとにセレクタ名が違うこともあります。そのときは、社外のGmailのアドレスにテストのメールを送り、受信したGmailの画面で確かめます。</p>
+<ol><li>Gmailでメールを開き、返信アイコンの横のメニューから［メッセージのソースを表示］を選ぶ。</li><li>「Authentication-Results」の行で spf=pass、dkim=pass、dmarc=pass になっているかを見る。DKIM-Signature の行の d= が署名したドメイン、s= がセレクタ名です。</li><li>［クリップボードにコピー］を押し、Googleの Messageheader（toolbox.googleapps.com/apps/messageheader/）か、Microsoft の案内している Message Header Analyzer（mha.azurewebsites.net）に貼ると、経路と判定が整理されて表示されます。</li></ol>
+<p>Microsoft は、送る人と受け取る人が同じ組織のドメインにいると DKIM 署名が省かれると書いています。テストは社外のアドレスに送ります。</p>
+<h3>結果の見方と、よくある間違い</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>見えた結果</th><th>意味</th><th>次にやること</th></tr></thead><tbody><tr><td class="n">v=spf1 の行が無い</td><td>どのサーバーから送ってもSPFでは判断されない</td><td>使っているメールサービスの案内どおりにSPFを書く</td></tr><tr><td class="n">v=spf1 の行が2つある</td><td>SPFの規格（RFC 7208）では、記録が複数あるとエラーになる</td><td>1行にまとめる</td></tr><tr><td class="n">include が多い</td><td>SPFの判定でDNSを引く回数は10回までと規格で決まっている</td><td>使っていない配信サービスの記述を消す</td></tr><tr><td class="n">Microsoft 365 で selector1 だけある</td><td>DKIMの鍵を入れ替えられない</td><td>selector2 のCNAMEも作る</td></tr><tr><td class="n">dkim=pass でも dmarc=fail</td><td>署名したドメイン（d=）が差出人のドメインと一致していない</td><td>差出人と同じドメインで署名するよう設定する</td></tr><tr><td class="n">_dmarc の行が無い、または p=none</td><td>偽メールが届いても受け取った会社は止めない</td><td><a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARCの設定</a>を段階的に進める</td></tr></tbody></table></div>
+<p>レンタルサーバーごとの設定画面の場所は<a href="./server.html" style="color:#111111;text-decoration:underline;">DMARC・SPF・DKIMの設定場所</a>に、取引先から「なりすましの可能性」と警告が出たときの直し方は<a href="./keikoku.html" style="color:#111111;text-decoration:underline;">メールになりすましの警告が出たら</a>に書いています。協議会は10月の報告でも、なりすまして送られたフィッシングメールのうち、DMARCが none の設定や未対応のドメインを使ったものがあったと数えています。</p>
+<h2 data-en="FIRST STEPS" class="blue">会社として最初にやる順番</h2>
+<ol><li>不審なメールの報告先を1つに決め、全社員に伝える（メールアドレスか、Outlook・Gmailの報告ボタン）。報告の書式と、開いてしまったときの初動も一緒に配る。</li><li>振込先の変更と、社長名の急ぎの送金指示は、メール以外で確かめるルールにする。送金は2人で承認する。</li><li>メールとMicrosoft 365・Google Workspaceのアカウントに多要素認証を入れる。できるところはパスキーにする。</li><li>Microsoft 365 は事前設定されたセキュリティ ポリシーを、Google Workspace は［安全］の保護をオンにする。許可リストに取引先のドメインを丸ごと入れていないか見直す。</li><li>自社のドメインのSPF・DKIM・DMARCを、上の方法で確かめる。</li><li>年に1回以上、報告までを含めた訓練をする。文面は協議会の月次報告の最新の例から作る。</li></ol>
+<p>IPAの「情報セキュリティ10大脅威 2026」個人編には「フィッシングによる個人情報等の詐取」が入っています。組織編の順位は<a href="./10dai.html" style="color:#111111;text-decoration:underline;">10大脅威 2026（組織編）</a>にまとめています。用語が分からないときは<a href="./yougo.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ用語集</a>を見てください。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=phishing" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameのホワイトハックは、セキュリティ担当のいない会社に代わり、サイト・メール・VPN機器の穴を見つけて直す代行です。メールでは自社ドメインのSPF・DKIM・DMARCを確かめ、スタンダード（月15万円・税別）で当社が設定を直します。無料チェックは whitehack.jp で使えます。訓練メールの配信、迷惑メールのフィルター、パソコンの監視（EDR）は引き受けていません。</p>
+
+
+<h2>よくある質問</h2>
+<h3>企業のフィッシング対策は何から始めればいいですか？</h3>
+<p>IPAの2026年8月の資料は、送金の承認ルール、メールなど外から入れるサービスへの多要素認証、教育・訓練、不審なメールの報告手順の4つを事前の対策に挙げています。まず報告先を1つに決めて全社員に伝え、振込先の変更はメール以外で確かめるルールにします。あわせて、Microsoft 365やGoogle Workspaceの迷惑メールとフィッシングの保護をオンにします。</p>
+<h3>フィッシングメールの見分け方は？</h3>
+<p>急がせる文面か、差出人の実際のアドレスがフリーメールや1文字違いのドメインではないか、リンクの行き先が正規のドメインか、いつもの連絡のしかたと同じかを見ます。ただし警察庁は、送信元やリンクの見た目は偽装できるため見分けは難しいとしています。迷ったら押さずに報告し、ブックマークや公式アプリから確かめます。</p>
+<h3>2026年のフィッシングの報告件数は？</h3>
+<p>フィッシング対策協議会の月次報告では、2026年10月の報告は116,580件で、前月より21,919件（約23%）増えました。1月から10月の合計は1,091,068件です（当社が月次報告を足した数）。10月に名前を使われたのは国税庁が約26.1%、Amazonが約16.4%でした。</p>
+<h3>QRコードのフィッシング（クイッシング）とは？</h3>
+<p>URLの代わりにQRコードを使って偽サイトや送金の画面に誘う手口です。IPAの10大脅威 2026個人編は、QRコードの行き先は読み取る前に目で確かめられないと注意しています。フィッシング対策協議会は、URLを書いたメールが迷惑メールの判定で止められるのを避けるためにQRコードに切り替えたとみており、QRコードが表示されるメールは詐欺の可能性が高いとしています。</p>
+<h3>フィッシング訓練（標的型攻撃メール訓練）は何を測ればいいですか？</h3>
+<p>IPAは、開封率だけでなく、受け取った人が決めた窓口に正しく報告できたか、報告が担当者に届くまでの時間を測るよう勧めています。訓練メールに実在する会社の名前やよく似たドメインを使うと、その会社に問い合わせが集まるため使いません。</p>
+<h3>自社のドメインのSPFを無料で確かめるには？</h3>
+<p>Googleの公式の診断ツール Check MX（toolbox.googleapps.com/apps/checkmx/）にドメインを入れると、SPFの記録を調べて結果を表示します。パソコンのコマンドなら、Windowsは nslookup -type=TXT ドメイン名、Macは dig TXT ドメイン名 で「v=spf1」の行を探します。どちらも公開されたDNSの記録を見るだけです。</p>
+<h3>DKIMとは？分かりやすく教えてください。</h3>
+<p>DKIMは、送る会社がメールに電子署名を付け、受け取った会社がDNSに置かれた公開鍵で署名を確かめる仕組みです。差出人が本物か、途中で書き換えられていないかが分かります。Microsoft 365 は selector1 と selector2 の2つのCNAME、Google Workspace は既定で google._domainkey のTXTに公開鍵を置きます。</p>
+<h3>Microsoft 365で社員がフィッシングを報告するには？</h3>
+<p>Outlookに組み込みの［レポート］ボタンから［フィッシング詐欺の報告］を選びます。報告したメールは削除され、管理者が決めた報告用のメールボックス、Microsoft、またはその両方に送られます。管理者は Microsoft Defender ポータルの［申請］の［ユーザーの報告］で内容を確かめられます。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>フィッシング対策協議会 2026年10月 フィッシング報告状況（2026年11月20日公開） <a href="https://www.antiphishing.jp/report/monthly/202610.html" target="_blank" rel="noopener">www.antiphishing.jp/report/monthly/202610.html</a></li>
+    <li>フィッシング対策協議会 月次報告（2026年1月〜9月） <a href="https://www.antiphishing.jp/report/monthly/202609.html" target="_blank" rel="noopener">www.antiphishing.jp/report/monthly/202609.html</a></li>
+    <li>フィッシング対策協議会 フィッシングレポート2025（PDF） <a href="https://www.antiphishing.jp/report/phishing_report_2025.pdf" target="_blank" rel="noopener">www.antiphishing.jp/report/phishing_report_2025.pdf</a></li>
+    <li>フィッシング対策協議会 利用者向けフィッシング詐欺対策ガイドライン 2026年度版 <a href="https://www.antiphishing.jp/report/guideline/consumer_guideline2026.html" target="_blank" rel="noopener">www.antiphishing.jp/report/guideline/consumer_guideline2026.html</a></li>
+    <li>フィッシング対策協議会 フィッシング対策ガイドライン 2026年度版（事業者向け、PDF） <a href="https://www.antiphishing.jp/report/antiphishing_guideline_2026.pdf" target="_blank" rel="noopener">www.antiphishing.jp/report/antiphishing_guideline_2026.pdf</a></li>
+    <li>IPA 企業組織を狙う攻撃メールの手口とその対策（2026年8月3日、PDF） <a href="https://www.ipa.go.jp/security/support/rcu1hd0000019vmo-att/20260803_1.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/support/rcu1hd0000019vmo-att/20260803_1.pdf</a></li>
+    <li>IPA 社長等をかたる詐欺メールに注意！（2026年3月12日） <a href="https://www.ipa.go.jp/security/anshin/attention/2025/mgdayori20260312.html" target="_blank" rel="noopener">www.ipa.go.jp/security/anshin/attention/2025/mgdayori20260312.html</a></li>
+    <li>IPA 組織における標的型攻撃メール訓練は実施目的を明確に <a href="https://www.ipa.go.jp/security/anshin/attention/2017/mgdayori20170731.html" target="_blank" rel="noopener">www.ipa.go.jp/security/anshin/attention/2017/mgdayori20170731.html</a></li>
+    <li>IPA 情報セキュリティ10大脅威 2026 個人編ハンドブック（PDF） <a href="https://www.ipa.go.jp/security/10threats/omgdg50000008fi8-att/setsumei_2026_kojin.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/10threats/omgdg50000008fi8-att/setsumei_2026_kojin.pdf</a></li>
+    <li>警察庁 フィッシング対策 <a href="https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html" target="_blank" rel="noopener">www.npa.go.jp/bureau/cyber/countermeasures/phishing.html</a></li>
+    <li>警察庁 令和7年におけるサイバー空間をめぐる脅威の情勢等について（PDF） <a href="https://www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf" target="_blank" rel="noopener">www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf</a></li>
+    <li>警視庁 QRコードを利用する時の注意点（2026年7月10日更新） <a href="https://www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/qrcord.html" target="_blank" rel="noopener">www.keishicho.metro.tokyo.lg.jp/kurashi/cyber/notes/qrcord.html</a></li>
+    <li>総務省 フィッシングメール対策の強化に関する要請（2025年9月1日） <a href="https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000260.html" target="_blank" rel="noopener">www.soumu.go.jp/menu_news/s-news/01kiban18_01000260.html</a></li>
+    <li>Microsoft スパム フィルター ポリシーの構成 <a href="https://learn.microsoft.com/ja-jp/defender-office-365/anti-spam-policies-configure" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-office-365/anti-spam-policies-configure</a></li>
+    <li>Microsoft 事前設定されたセキュリティ ポリシー <a href="https://learn.microsoft.com/ja-jp/defender-office-365/preset-security-policies" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-office-365/preset-security-policies</a></li>
+    <li>Microsoft Outlook でフィッシングと疑わしいメールを報告する <a href="https://learn.microsoft.com/ja-jp/defender-office-365/submissions-outlook-report-messages" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-office-365/submissions-outlook-report-messages</a></li>
+    <li>Microsoft カスタム ドメインで DKIM をメールに使用する方法 <a href="https://learn.microsoft.com/ja-jp/defender-office-365/email-authentication-dkim-configure" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-office-365/email-authentication-dkim-configure</a></li>
+    <li>Google Workspace 高度なフィッシングと不正なソフトウェアへの対策 <a href="https://knowledge.workspace.google.com/admin/gmail/advanced/advanced-phishing-and-malware-protection?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/gmail/advanced/advanced-phishing-and-malware-protection?hl=ja</a></li>
+    <li>Google Workspace Gmail の迷惑メールの設定 <a href="https://knowledge.workspace.google.com/admin/gmail/advanced/add-custom-spam-filters-to-gmail?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/gmail/advanced/add-custom-spam-filters-to-gmail?hl=ja</a></li>
+    <li>Google Workspace DKIM を設定する <a href="https://knowledge.workspace.google.com/admin/security/set-up-dkim?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/security/set-up-dkim?hl=ja</a></li>
+    <li>Google Workspace の診断ツール（Check MX・Messageheader） <a href="https://knowledge.workspace.google.com/admin/support/troubleshooting/google-workspace-diagnostic-tools?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/support/troubleshooting/google-workspace-diagnostic-tools?hl=ja</a></li>
+    <li>Gmail ヘルプ フィッシング メールを報告する、回避する <a href="https://support.google.com/mail/answer/8253?hl=ja" target="_blank" rel="noopener">support.google.com/mail/answer/8253?hl=ja</a></li>
+    <li>Gmail ヘルプ 詳細ヘッダーでメールの経路を確認する <a href="https://support.google.com/mail/answer/29436?hl=ja" target="_blank" rel="noopener">support.google.com/mail/answer/29436?hl=ja</a></li>
+    <li>Gmail ヘルプ Gmail のメールが認証されているかどうかを確認する <a href="https://support.google.com/mail/answer/180707?hl=ja" target="_blank" rel="noopener">support.google.com/mail/answer/180707?hl=ja</a></li>
+    <li>Google 管理者ツールボックス Check MX <a href="https://toolbox.googleapps.com/apps/checkmx/" target="_blank" rel="noopener">toolbox.googleapps.com/apps/checkmx/</a></li>
+    <li>Google 管理者ツールボックス Dig <a href="https://toolbox.googleapps.com/apps/dig/" target="_blank" rel="noopener">toolbox.googleapps.com/apps/dig/</a></li>
+    <li>Microsoft Message Header Analyzer <a href="https://mha.azurewebsites.net/" target="_blank" rel="noopener">mha.azurewebsites.net/</a></li>
+    <li>RFC 7208（SPF） <a href="https://datatracker.ietf.org/doc/html/rfc7208" target="_blank" rel="noopener">datatracker.ietf.org/doc/html/rfc7208</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=phishing" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./bec.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ビジネスメール詐欺（BEC）とフィッシングの対策【2026年版】</div></a>
+    <a href="./dmarc.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">DMARC・SPF・DKIMの設定代行の比較【2026年版】</div></a>
+    <a href="./server.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">レンタルサーバー別のDMARC設定場所【2026年版】</div></a>
+    <a href="./m365.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">Microsoft 365・Google Workspaceのセキュリティ設定【</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=phishing" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

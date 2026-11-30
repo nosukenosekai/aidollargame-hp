@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ゼロトラストとは？SASE・ZTNAとの違い、中小企業の始め方と費用【2026年11月最新】 | AIdollargame</title>
+<meta name="description" content="ゼロトラストとは何かを、デジタル庁の適用方針・NIST SP 800-207の7つの考え方で分かりやすく説明。SASE・ZTNAとVPNの違い、Cloudflare（50ユーザーまで無料）・Microsoft Entra（月1,499円相当）など公式の料金、中小企業が今のVPNから移る8つの手順。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/zerotrust.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="ゼロトラストとは？SASE・ZTNAとの違い、中小企業の始め方と費用【2026年11月最新】">
+<meta property="og:description" content="ゼロトラストとは何かを、デジタル庁の適用方針・NIST SP 800-207の7つの考え方で分かりやすく説明。SASE・ZTNAとVPNの違い、Cloudflare（50ユーザーまで無料）・Microsoft Entra（月1,499円相当）など公式の料金、中小企業が今のVPNから移る8つの手順。">
+<meta property="og:url" content="https://aidollargame.com/security/zerotrust.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ゼロトラスト・SASEとは">
+<meta name="twitter:description" content="ゼロトラストとは何かを、デジタル庁の適用方針・NIST SP 800-207の7つの考え方で分かりやすく説明。SASE・ZTNAとVPNの違い、Cloudflare（50ユーザーまで無料）・Microsoft Entra（月1,499円相当）など公式の料金、中小企業が今のVPNから移る8つの手順。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "ゼロトラスト・SASEとは",
+   "item": "https://aidollargame.com/security/zerotrust.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "ゼロトラストとは？SASE・ZTNAとの違い、中小企業の始め方と費用【2026年11月最新】",
+ "description": "ゼロトラストとは何かを、デジタル庁の適用方針・NIST SP 800-207の7つの考え方で分かりやすく説明。SASE・ZTNAとVPNの違い、Cloudflare（50ユーザーまで無料）・Microsoft Entra（月1,499円相当）など公式の料金、中小企業が今のVPNから移る8つの手順。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  }
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/zerotrust.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "ゼロトラスト とは わかりやすく"
+  },
+  {
+   "@type": "Thing",
+   "name": "SASE とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "ZTNA とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "ゼロトラスト VPN 違い"
+  },
+  {
+   "@type": "Thing",
+   "name": "ゼロトラスト 費用"
+  },
+  {
+   "@type": "Thing",
+   "name": "ゼロトラスト 中小企業"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "ゼロトラストとは何ですか？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "社内のネットワークにつながっているから安全、と考えずに、ファイルやシステムを開くたびに、誰が、どの端末から開こうとしているかを確かめてから通す考え方です。総務省のテレワークセキュリティガイドライン第5版は「決して信頼せず、必ず確認せよ」と説明しています。製品の名前ではありません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SASEとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SASE（Secure Access Service Edge、サシー）は、ZTNA、SWG、CASB などのセキュリティの機能と、拠点どうしをつなぐネットワークの機能（SD-WANなど）をクラウドでまとめて提供するサービスの種類です。米国の調査会社ガートナーが2019年8月のレポートで示した言葉です。セキュリティの機能だけのものはSSEと呼びます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ZTNAとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ZTNA（Zero Trust Network Access）は、社外から社内のシステムに入るときに、利用者と端末を確かめたうえで、許可したアプリだけにつなぐ仕組みです。VPNのように社内のネットワーク全体にはつなぎません。Microsoft Entra Private Access や Cloudflare Access がこの種類です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ゼロトラストとVPNの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "VPNは接続するときに1回確かめ、つながった端末を社内のネットワークの一員として扱います。ゼロトラスト（ZTNA）は、アプリを開くたびに本人と端末の状態を確かめ、許可したアプリだけを開けます。またZTNAでは社内のコネクタが外向きにつなぐため、VPN機器のように外から見える待ち受けのポートを開けずに済みます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ゼロトラストの費用はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "公式の料金では、Cloudflare Zero Trust は50ユーザーまで無料、それを超えると1ユーザー月7ドル（従量課金のプラン）です。Microsoft の Entra Global Secure Access は1ユーザー月1,499円相当（税別、年間契約）で、別に Entra ID P1（1ユーザー月1,049円相当、Microsoft 365 Business Premium に含まれる）が必要です。Zscaler と Cato Networks は公式ページに金額の記載がなく、見積もりです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "中小企業はゼロトラストを何から始めればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "今のVPN機器のファームウェア更新と多要素認証を先に済ませ、VPNで何に入っているかを一覧にします。次に Microsoft 365 か Google Workspace のIDを1つにまとめて全員に多要素認証を入れ、会社の端末を端末管理に登録します。そのうえで1つのアプリだけZTNAに載せて試し、順に移して、最後にVPN機器のインターネットへの公開を止めます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "デジタル庁のゼロトラストアーキテクチャ適用方針は民間企業も守る必要がありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ありません。デジタル庁の「ゼロトラストアーキテクチャ適用方針」（2022年6月30日、DS-210）の対象は政府情報システムで、文書自身が理解を深める参考文書であり遵守を求めるものではない、と書いています。ただし、リソースの識別から始める6つの適用方針の順番は、中小企業の移行の手順にも使えます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ゼロトラストにすればUTMやファイアウォールはいりませんか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "すぐに外す必要はありません。デジタル庁の適用方針は、ゼロトラストは境界型セキュリティを否定するものではないと書き、総務省のガイドラインも両方を組み合わせて守ることが期待されていると書いています。変えるのは、外から社内に入る道（VPN）とログインの確かめ方です。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">ZERO TRUST AND SASE</div>
+  <h1>ゼロトラストとは？SASE・ZTNAとの違い、中小企業の始め方と費用【2026年11月最新】</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約12分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>ゼロトラストとは、社内のネットワークにつながっているから安全と考えず、ファイルやシステムを開くたびに、誰が、どの端末から開こうとしているかを確かめてから通す考え方です。SASEやZTNAはそれを形にするクラウドのサービスの種類で、中小企業にとっての中身は、インターネットに出ているVPN機器をZTNAに置き換え、IDと端末の確認を毎回にすることです。費用は Cloudflare Zero Trust が50ユーザーまで無料、Microsoft Entra Global Secure Access が1ユーザー月1,499円相当（税別）など、公式に出ている料金から計算できます。</div>
+
+<h2 data-en="ZERO TRUST" class="blue">ゼロトラストとは：分かりやすく言うと</h2>
+<p>ゼロトラストは、「社内のネットワークにつながっているから安全」と考えるのをやめ、社員がファイルやシステムを開くたびに、誰が、どの端末から、何を開こうとしているかを確かめてから通す考え方です。製品の名前ではありません。</p>
+<p>公的機関の説明は、言い方は違っても中身は同じです。</p>
+<ul><li>デジタル庁「ゼロトラストアーキテクチャ適用方針」（2022年6月30日、標準ガイドライン群ID DS-210）は、ゼロトラストを、境界の内部が侵害されることも想定したうえで、システムやサービスの要求ごとに必要最小の権限でアクセスを制御するための考え方と定義しています。</li><li>総務省「テレワークセキュリティガイドライン」第5版（2021年5月）は、従来の境界型セキュリティを「信ぜよ、されど確認せよ」、ゼロトラストを「決して信頼せず、必ず確認せよ」と対比しています。</li><li>米国の国立標準技術研究所（NIST）が2020年8月に出した SP 800-207「Zero Trust Architecture」は、ネットワークの場所だけを理由に信頼を与えない、という前提を最初に置いています。社内のLANから来た通信にも、社外から来た通信と同じ確認を求めます。</li></ul>
+<h3>境界型セキュリティとの違い</h3>
+<p>これまでの中小企業の守り方は、会社のネットワークの出入口にファイアウォールやUTMを置き、外から社内に入るときはVPN機器を通す「境界型」でした。出入口さえ守れば中は安全、という前提です。ゼロトラストとの違いを表にします。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>比べる点</th><th>境界型セキュリティ</th><th>ゼロトラスト</th></tr></thead><tbody><tr><td class="n">前提</td><td>社内のネットワークの中は信頼できる</td><td>社内のネットワークの中にも侵入した犯人がいるかもしれない</td></tr><tr><td class="n">確かめる回数</td><td>VPNにつなぐときに1回</td><td>ファイルやシステムを開くたびに毎回</td></tr><tr><td class="n">確かめる中身</td><td>IDとパスワード（多要素認証を足す会社もある）</td><td>本人であること、会社が管理する端末か、OSが更新されているか、普段と違う場所からではないか</td></tr><tr><td class="n">入った後に開けるもの</td><td>社内のネットワークにある機器の多く</td><td>許可したシステムだけ</td></tr><tr><td class="n">守る中心</td><td>ネットワーク</td><td>データ、端末、アカウント</td></tr><tr><td class="n">置く物の例</td><td>UTM、ファイアウォール、VPN機器</td><td>ID管理（IdP）、端末管理（MDM）、ZTNA、SWG</td></tr></tbody></table></div>
+<p>表の「守る中心」の行は、総務省のガイドラインが境界型を「防御対象の中心はネットワーク」、ゼロトラストを「防御対象の中心はデータや機器等の資源」と書いている箇所に合わせました。UTMとファイアウォールの違いは <a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a> に書いています。</p>
+<h3>ゼロトラストは境界型を捨てる話ではない</h3>
+<p>デジタル庁の適用方針は、ゼロトラストアーキテクチャは境界型セキュリティとネットワークでの対策を否定するものではない、と明記しています。総務省のガイドラインも、ゼロトラストは境界型に代わるものではなく、両方を組み合わせて守ることが期待されている、と書いています。IPA（情報処理推進機構）の産業サイバーセキュリティセンターの受講生がまとめた「ゼロトラスト導入指南書」（2021年6月）も、境界型を残したまま要素を足していく「ハイブリッド型」でのスモールスタートを現実的な進め方として挙げています。</p>
+<p>中小企業にとっての意味は、UTMやファイアウォールを今すぐ外す必要はない、ということです。変えるのは、外から社内に入る道（VPN）と、ログインの確かめ方です。</p>
+<h2 data-en="SEVEN TENETS" class="amber">NIST SP 800-207 の7つの考え方</h2>
+<p>ゼロトラストの元になっている文書が NIST SP 800-207 です。2.1節に7つの基本の考え方（tenets）があります。IPAの「ゼロトラスト移行のすゝめ」（2022年6月）の和訳に沿って並べ、中小企業の現場で何をすることになるかを右の列に書きました。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>番号</th><th>考え方（IPAの和訳）</th><th>中小企業で何をすることになるか</th></tr></thead><tbody><tr><td class="n">1</td><td>すべてのデータソースとコンピューティングサービスをリソースとみなす</td><td>パソコン、スマートフォン、NAS、複合機、クラウドのサービスまで、守る対象として一覧にする</td></tr><tr><td class="n">2</td><td>ネットワークの場所に関係なく、すべての通信を保護する</td><td>社内LANの中の通信も暗号化する。社内からだから認証を省く、をやめる</td></tr><tr><td class="n">3</td><td>企業リソースへのアクセスをセッション単位で付与する</td><td>1つのシステムにログインできても、別のシステムには別に確認してから通す</td></tr><tr><td class="n">4</td><td>アクセスは、利用者、アプリ、端末の状態、行動や環境の属性を含めた動的なポリシーで決める</td><td>「会社の端末で、OSが最新なら通す」「海外からのログインは止める」のような条件を決める</td></tr><tr><td class="n">5</td><td>すべての資産の整合性とセキュリティの状態を監視し、測定する</td><td>端末のOS更新、ディスクの暗号化、ウイルス対策の状態を管理画面で見られるようにする</td></tr><tr><td class="n">6</td><td>すべてのリソースの認証と認可を、アクセスが許可される前に厳格に行う</td><td>全員に多要素認証を入れる。管理者のアカウントは特に強くする</td></tr><tr><td class="n">7</td><td>資産、ネットワーク、通信の状態について可能な限り情報を集め、改善に使う</td><td>ログインの記録とアクセスの記録を残し、普段と違う動きを見直す</td></tr></tbody></table></div>
+<p>SP 800-207 自身が、これらは理想の目標であり、すべてを純粋な形で実装できるとは限らない、と書いています。7つを一度にそろえる必要はありません。</p>
+<h3>「決める仕組み」と「止める仕組み」に分ける</h3>
+<p>SP 800-207 は、通すか止めるかを判断する部分（ポリシー決定点、PDP）と、実際に通信を通したり止めたりする部分（ポリシー実施点、PEP）を分けて考えます。中小企業の製品に当てはめると、判断するのが Microsoft Entra ID や Google Workspace のようなID管理（IdP）、止めるのが ZTNA の中継サービスやSWG、という分担になります。デジタル庁の適用方針も、評価と施行を分けることで、まず「評価だけして止めない」状態で業務への影響を試せる、と書いています。この点は、後で書く移行の手順で使います。</p>
+<h2 data-en="DIGITAL AGENCY" class="blue">デジタル庁「ゼロトラストアーキテクチャ適用方針」に書いてあること</h2>
+<p>「ゼロトラスト デジタル庁」で検索する人が探しているのは、この文書です。対象は政府情報システムで、文書自身が「理解を深める参考文書であり、適用の遵守を求めるものではない」と書いています。民間企業に義務はありませんが、何から手を付けるかの順番は中小企業でもそのまま使えます。全22ページで、2章に6つの適用方針があります。</p>
+<ol><li>リソースを識別し、特定できる状態にする。アカウント、端末、サービス、データを登録する。システム用のアカウントや、業務に使うことを認めた個人の端末も含む。</li><li>主体の身元確認と当人認証を行う。パスワード（知識）、カード（所持）、顔や指紋（生体）を、業務の重要さに応じて組み合わせる。</li><li>ネットワークを保護する。社内のネットワークも安全と見なさず、通信を暗号化する。</li><li>リソースの状態を確認する。OSやソフトの版、端末の設定、アクセスした場所を、ログインの後も続けて見る。</li><li>アクセス制御ポリシーで評価し、アクセスを管理する。例えば普段と大きく違う場所からのログインには追加の認証を求める。</li><li>リソースとアクセスを観測する。ログを取り、目的に応じて、すぐ見るもの、定期的に見るもの、残すだけのものに分ける。</li></ol>
+<p>3章は進め方で、体制づくりの後、リソースと業務の流れの洗い出し、範囲の決定、実装、観測、評価と改善を繰り返すサイクルを示しています。ゼロトラストの適用は1回きりのプロジェクトではなく、1つの製品を入れて終わるものでもない、と書かれています。範囲の決定の例として、全利用者への多要素認証の必須化、信頼できるIDプロバイダとのシングルサインオン、SASEの全端末への導入が挙がっています。</p>
+<h3>自治体での検証で出た課題（2026年6月の資料）</h3>
+<p>デジタル庁は、令和7年度に自治体のネットワークにゼロトラストの考え方を入れる検証を行い、2026年6月8日に総務省の「地方公共団体における情報セキュリティポリシーガイドラインの改定等に係る検討会」（第22回）で結果を出しています。北海道、岐阜県坂祝町、福岡県北九州市、鹿児島県肝付町などの組が、Prisma Access、Zscaler、Cisco Secure Access、Chrome Enterprise などを使って試しました。資料に書かれた結果のうち、中小企業にも当てはまるものを抜き出します。</p>
+<ul><li>技術的には、どの規模の自治体でも導入できる。</li><li>リソースの現状を把握できていない団体では、導入の前提が欠ける。</li><li>単独で運用すると、情報システムの担当職員の負担が増える。ID管理やセキュリティ監視の運用には専門の知識が要る。</li><li>費用が機器の購入からサービスの利用料に変わるため、為替や物価の上昇でライセンス費用が将来上がる心配がある。</li></ul>
+<p>担当者が1人もいない中小企業では、3つ目と4つ目がそのまま課題になります。</p>
+<h2 data-en="SASE AND ZTNA" class="amber">SASEとは、ZTNAとは：似た言葉の違い</h2>
+<p>ゼロトラストは考え方で、SASEやZTNAはそれを形にする製品やサービスの種類の名前です。SASE（Secure Access Service Edge、読みはサシー）は、米国の調査会社ガートナーが2019年8月30日のレポート「The Future of Network Security Is in the Cloud」で示した言葉です（Zscalerの公式ブログ、2019年9月20日）。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>言葉</th><th>正式名</th><th>何をするか</th><th>VPNとの関係</th></tr></thead><tbody><tr><td class="n">ゼロトラスト</td><td>Zero Trust</td><td>毎回確かめてから通す、という考え方。製品ではない</td><td>VPNの「1回つないだら社内を広く開ける」を見直す</td></tr><tr><td class="n">ZTNA</td><td>Zero Trust Network Access</td><td>社内のシステムに、利用者と端末を確かめたうえで、許可したアプリだけにつなぐ</td><td>リモートアクセスのVPNの置き換え先</td></tr><tr><td class="n">SWG</td><td>Secure Web Gateway</td><td>社員がインターネットのサイトを見る通信を調べ、危ないサイトを止める</td><td>VPNで一度会社に戻してから外に出す通信の代わり</td></tr><tr><td class="n">CASB</td><td>Cloud Access Security Broker</td><td>会社が使うクラウドのサービスを見える化し、無断で使われているサービス（シャドーIT）を見つける</td><td>直接の関係はない</td></tr><tr><td class="n">FWaaS</td><td>Firewall as a Service</td><td>ファイアウォールの機能をクラウドで提供する</td><td>拠点ごとの機器を減らす</td></tr><tr><td class="n">SSE</td><td>Security Service Edge</td><td>ZTNA、SWG、CASBなどセキュリティの機能をクラウドでまとめたもの</td><td>リモートアクセスとネットの出口をまとめて置き換える</td></tr><tr><td class="n">SASE</td><td>Secure Access Service Edge</td><td>SSEに、拠点どうしをつなぐネットワークの機能（SD-WANなど）を足したもの</td><td>拠点間のVPNまで含めて置き換える</td></tr></tbody></table></div>
+<p>Microsoftの公式ドキュメントは、自社の Microsoft Entra Internet Access（SWG）と Microsoft Entra Private Access（ZTNA）をまとめて SSE と呼び、Private Access について、VPNを使わずに社内のアプリにつなげ、条件付きアクセスに基づいてアプリごとに制御する、と説明しています。拠点が1つでテレワークの入口だけを変えたい会社なら、SASE全部ではなく、ZTNA（またはSSE）から始めることになります。</p>
+<h2 data-en="VPN VS ZTNA" class="blue">ゼロトラストとVPNの違い</h2>
+<p>VPNは、社外の端末と社内のネットワークの間に暗号化した通り道を作る仕組みです。一度つながると、その端末は社内のネットワークの一員として扱われます。IPAの「ゼロトラスト移行のすゝめ」は、VPNはネットワークに対するアクセス認証を行うため、一度入られると社内のさまざまな機器に届いてしまい、ゼロトラストの考え方に合わない、と書いています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>比べる点</th><th>VPN</th><th>ZTNA</th></tr></thead><tbody><tr><td class="n">つながる先</td><td>社内のネットワーク全体（設定による）</td><td>許可したアプリやサーバーだけ</td></tr><tr><td class="n">確かめる時</td><td>接続するとき</td><td>アプリを開くたび。接続した後も続けて確かめる製品が多い</td></tr><tr><td class="n">端末の状態</td><td>見ないことが多い</td><td>会社の管理下か、OSが最新かを条件にできる</td></tr><tr><td class="n">インターネットに出る機器</td><td>VPN機器が待ち受けのポートを開けて外から見える</td><td>社内に置くコネクタが外向きにつなぐ。社内に向けて開けるポートは要らない</td></tr><tr><td class="n">機器の更新</td><td>自社（または保守業者）がファームウェアを更新する</td><td>中継の部分はサービス事業者が更新する。コネクタと端末のアプリは自社で更新する</td></tr><tr><td class="n">費用の形</td><td>機器の購入と保守</td><td>1ユーザーあたりの月額</td></tr></tbody></table></div>
+<p>「インターネットに出る機器」の行は、ZTNAの大きな違いです。Cloudflareの公式ドキュメントは、自社のコネクタ（cloudflared）が Cloudflare のネットワークへ外向きの接続だけを作り、公開のIPアドレスも社内に向けた待ち受けも使わないため、ファイアウォールで外からの通信をすべて止められる、と説明しています。IPAの資料も、社内のファイアウォールに外からの通信の穴を開ける必要がない点を利点に挙げています。</p>
+<h3>VPN機器が狙われている数字</h3>
+<p>警察庁がランサムウェアの被害に遭った企業・団体に行ったアンケートでは、2025年の感染経路の有効回答92件のうち61件、約66%がVPN機器でした。5年分の推移と、メーカー別の注意喚起は <a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a> にまとめています。</p>
+<p>IPAが2026年3月に出した「中小企業のための実例で学ぶサイバーセキュリティリスク事例集」では、経済産業省の調査で126社を外から調べたところ、10社でVPN装置の存在が外から確認できました。事例集は「すぐにできる対策」としてVPN機器のソフトウェアの更新、初期のユーザー名や弱いパスワードを使わない、使っていないアカウントの削除を挙げ、「より強固にする対策」として多要素認証の必須化と、ゼロトラスト型のリモートアクセスへの移行の検討を挙げています。</p>
+<p>VPNのままでも、更新と多要素認証で入られにくくはなります。それでもVPN機器がインターネットに出ている限り、新しい脆弱性が出た日に、パッチが出る前から狙われる状態は残ります。ZTNAへ移る理由はここにあります。テレワークの方式ごとの注意点は <a href="./telework.html" style="color:#111111;text-decoration:underline;">テレワークのセキュリティ対策</a> にあります。</p>
+<h2 data-en="PRICING" class="amber">ゼロトラスト・SASEの費用：公式に出ている料金</h2>
+<p>各社の公式ページで確かめられた料金だけを並べます（2026年11月30日確認）。円の価格は消費税別、ドルの価格は為替で円の額が変わります。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>製品</th><th>プラン</th><th>公式の料金</th><th>条件・含まれるもの</th></tr></thead><tbody><tr><td class="n">Cloudflare Zero Trust（Cloudflare One）</td><td>Free</td><td>0ドル</td><td>50ユーザーまで。ZTNA（Access）とSWG（Gateway）を含む。ログは最大24時間。サポートはコミュニティのフォーラムとDiscord</td></tr><tr><td class="n">Cloudflare Zero Trust</td><td>Pay-as-you-go</td><td>1ユーザー月7ドル</td><td>人数の上限なし。ログは最大30日。チャットとチケットのサポート</td></tr><tr><td class="n">Cloudflare Zero Trust</td><td>Contract</td><td>個別見積もり</td><td>ログは最大6か月。電話のサポート</td></tr><tr><td class="n">Microsoft Entra ID</td><td>P1</td><td>1ユーザー月1,049円相当</td><td>年間契約・自動更新。条件付きアクセスが使える。Microsoft 365 Business Premium に含まれる</td></tr><tr><td class="n">Microsoft Entra ID</td><td>P2</td><td>1ユーザー月1,499円相当</td><td>年間契約・自動更新。リスクに応じたポリシー（ID Protection）を含む</td></tr><tr><td class="n">Microsoft Entra Global Secure Access</td><td>単体</td><td>1ユーザー月1,499円相当</td><td>年間契約・自動更新。Private Access（ZTNA）と Internet Access（SWG）。Entra ID P1 または P2 が必要</td></tr><tr><td class="n">Microsoft Entra Suite</td><td>スイート</td><td>1ユーザー月1,799円相当</td><td>年間契約・自動更新。Global Secure Access、ID Governance、ID Protection、Verified ID などを含む。Entra ID P1 が必要</td></tr><tr><td class="n">Zscaler</td><td>Essentials Platform、Zscaler Platform のバンドル</td><td>公式ページに金額の記載なし</td><td>デモの依頼から見積もり。ZPA（ZTNA）は Essentials Platform ではユーザーの5%分が付く</td></tr><tr><td class="n">Cato Networks（Cato SASE Cloud）</td><td>―</td><td>公式サイトで料金表を確認できず（未確認）</td><td>問い合わせから見積もり</td></tr></tbody></table></div>
+<p>出典：Cloudflare「SASE / Zero Trust plans」、Microsoft「Microsoft Entra のプランと価格」「Microsoft Entra Suite」、Microsoft Learn「Global Secure Access とは」「Microsoft Entra のライセンス」、Zscaler「プランと料金」。</p>
+<h3>社員20名の会社で計算すると</h3>
+<p>上の公式の料金から、社員20名がテレワークで社内のファイルサーバーに入る場合の月額を計算しました（ライセンス料だけ。導入作業と運用の費用は含みません）。</p>
+<ul><li>Cloudflare の Free：0ドル。50ユーザーまでなので20名は収まる。ただしログは24時間しか残らず、困ったときの窓口はコミュニティだけ。</li><li>Cloudflare の Pay-as-you-go：20名×7ドル＝月140ドル。</li><li>既に Microsoft 365 Business Premium を使っている会社が Global Secure Access を足す場合：20名×1,499円＝月29,980円（税別）。</li><li>Entra ID P1 を持っていない会社が P1 と Global Secure Access を買う場合：20名×（1,049円＋1,499円）＝月50,960円（税別）。</li></ul>
+<p>見落としやすいのは、ライセンス以外の費用です。今のVPNの経路を調べる作業、端末にアプリを入れて回る作業、ポリシーを決めて試す作業、移った後にログを見る作業が要ります。前の章のデジタル庁の検証でも、課題として残ったのは技術ではなく、運用する人の確保と、将来のライセンス費用でした。セキュリティ全体の費用の目安は <a href="./hiyo.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の費用</a> に書いています。</p>
+<h2 data-en="MIGRATION STEPS" class="blue">中小企業が今のVPNから移る順番</h2>
+<p>IPAの「ゼロトラスト移行のすゝめ」は、ID統制とデバイス統制の優先度が高く、ログ分析の基盤づくりは防御の基盤ができてから、という順番を示しています。デジタル庁の適用方針は、まずリソースを識別すること、そして評価と施行を分けて業務への影響を先に試すことを求めています。この2つを、社員10〜50名でVPN機器を1台使っている会社に当てはめた順番が次のとおりです。</p>
+<ol><li>今のVPN機器の穴を先に塞ぐ。移行には数か月かかるので、その間も入られないようにする。ファームウェアを最新にする、多要素認証を入れる、退職者や使っていないアカウントを消す（<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者のアカウント削除</a>）。</li><li>VPNで何に入っているかを一覧にする。ファイルサーバー、NAS、販売管理や会計のソフト、社内のWebの画面、リモートデスクトップで操作しているパソコン。誰が、どの端末から、週に何回使うかも書く。デジタル庁の方針1と、IPAの「As-is 分析」に当たる作業です。</li><li>IDを1つにまとめる。Microsoft 365 か Google Workspace のアカウントを社員のIDの正本にし、全員に多要素認証を入れる。共有のIDはやめる。IPAの資料は、信頼できるIDの元が無ければ、まずそれを作るところから始める必要がある、と書いています。設定の手順は <a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspace のセキュリティ設定</a> にあります。</li><li>会社の端末を管理の下に置く。Microsoft Intune などの端末管理（MDM）に登録し、OSの更新とディスクの暗号化を設定する。IPAの資料は、管理すべき端末の洗い出しを端末管理の導入で最も重要な作業としています。私物の端末を使わせるかもここで決める。</li><li>1つのアプリだけZTNAに載せて試す。社内のWebの画面のような、止まっても業務が回るものから始める。社内のサーバーの近くにコネクタを置き、VPNと並べて動かす。この段階は、ポリシーで評価だけして止めない設定にできる製品なら、その設定で始める。</li><li>ファイルサーバー、リモートデスクトップ、業務ソフトを順にZTNAへ移す。「会社の端末で、OSが最新のときだけ通す」の条件をここで入れる。社員から「つながらない」の問い合わせが出るので、デジタル庁の方針が留意事項に挙げるとおり、問い合わせの窓口を先に決めておく。</li><li>全員が移ったら、VPN機器のリモートアクセスの機能を止め、インターネットに向けて開けていたポートを閉じる。閉じた後に、外から本当に見えなくなったかを確かめる（<a href="./asm.html" style="color:#111111;text-decoration:underline;">外から見える資産の調べ方</a>）。並行運用のまま残したVPN機器は、更新されないまま入口になる。</li><li>ログを見る。普段と違う国からのログイン、夜中の大量のダウンロード、止められたアクセスを月に1回は見直す。Cloudflare の Free のようにログが24時間で消える製品では、見直しに使えない。</li></ol>
+<h3>会社の形ごとの出発点</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>会社の形</th><th>最初にやること</th><th>ZTNAが要るか</th></tr></thead><tbody><tr><td class="n">メールもファイルもクラウド（Microsoft 365、Google Workspace）で、社内にサーバーが無い</td><td>多要素認証の全員への強制と、管理者の数を絞ること</td><td>守る社内のシステムが無いので、ZTNAより先にIDの設定。条件付きアクセスで端末の条件を付ける</td></tr><tr><td class="n">社内にファイルサーバーかNASがあり、テレワークでVPNを使う</td><td>上の手順の1から順に</td><td>要る。VPN機器を外に出さないための置き換え先</td></tr><tr><td class="n">本社と工場・店舗の拠点を拠点間VPNでつないでいる</td><td>リモートアクセスのVPNを先にZTNAへ。拠点間は後</td><td>拠点間まで替えるならSASE。見積もりが要る製品が多い</td></tr><tr><td class="n">保守業者が置いたリモート保守用のVPN機器がある</td><td>機器の一覧と、誰がいつ更新しているかを保守業者に確かめる</td><td>業者のリモート保守もZTNA経由にできるか、契約の見直しの時に相談する</td></tr></tbody></table></div>
+<p>保守業者のVPN機器から入られた事例は <a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a> の大阪急性期・総合医療センターの項にあります。</p>
+<h2 data-en="CAVEATS" class="amber">ゼロトラストの注意点とデメリット</h2>
+<ul><li>「ゼロトラスト」という名前の製品は無い。IPAの「ゼロトラスト導入指南書」は、「これを導入すればゼロトラスト実現」という製品は存在せず、要件に合わない製品を買うと管理と運用の負担が増える、と書いています。同じ資料は、Google が BeyondCorp の実現に8年かけたことも紹介しています。</li><li>IDが乗っ取られると全部が開く。ゼロトラストはIDを中心に確かめるので、IdPの管理者のアカウントが取られると、全システムの扉の鍵を渡すことになる。管理者には一番強い認証を付ける。</li><li>条件を厳しくすると業務が止まる。IPAの資料は、細かいルールでアクセスを管理すると、誤って正しい利用者を止めることによる業務への影響もありうるので、試しの段階と運用の中で自社に合うポリシーを見つける必要がある、と書いています。</li><li>入られた後を見る仕組みは別に要る。ZTNAは入口を絞る道具で、パソコンの中の不審な動きは見ない。EDRやバックアップの役割は <a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a> と <a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策</a> にあります。</li><li>サービスが止まると仕事も止まる。中継をクラウドに任せるので、サービスの障害の時に社内のシステムに入れなくなる。障害の時の連絡方法と、緊急時の別の経路を決めておく。</li><li>費用は毎月かかり、ドル建ての製品は為替で変わる。デジタル庁の自治体での検証でも、将来のライセンス費用の上昇が課題に挙がりました。</li></ul>
+<h3>ゼロトラストは中小企業に必要か</h3>
+<p>VPN機器をインターネットに出しているなら、必要です。理由は前の章の数字のとおりで、ランサムウェアの入口の多くがVPN機器だからです。一方、社内にサーバーが無く、仕事が全部クラウドのサービスで済んでいる会社では、守る社内のネットワークがありません。その場合のゼロトラストは、製品を買うことではなく、全員の多要素認証、管理者の絞り込み、会社の端末だけ通す条件付きアクセスの3つを設定することです。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=zerotrust" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて当社が直すセキュリティ担当の代行です。ゼロトラストへの移行の中では、移る前に今のVPN機器の穴を塞ぐこと、移った後にVPN機器やリモートの入口が外から見えなくなったかを試して確かめることを引き受けます。パソコンの監視（EDR）とWAFは引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。外から見える入口は whitehack.jp で無料で確かめられます。</p>
+
+
+<h2>よくある質問</h2>
+<h3>ゼロトラストとは何ですか？分かりやすく教えてください。</h3>
+<p>社内のネットワークにつながっているから安全、と考えずに、ファイルやシステムを開くたびに、誰が、どの端末から開こうとしているかを確かめてから通す考え方です。総務省のテレワークセキュリティガイドライン第5版は「決して信頼せず、必ず確認せよ」と説明しています。製品の名前ではありません。</p>
+<h3>SASEとは何ですか？</h3>
+<p>SASE（Secure Access Service Edge、サシー）は、ZTNA、SWG、CASB などのセキュリティの機能と、拠点どうしをつなぐネットワークの機能（SD-WANなど）をクラウドでまとめて提供するサービスの種類です。米国の調査会社ガートナーが2019年8月のレポートで示した言葉です。セキュリティの機能だけのものはSSEと呼びます。</p>
+<h3>ZTNAとは何ですか？</h3>
+<p>ZTNA（Zero Trust Network Access）は、社外から社内のシステムに入るときに、利用者と端末を確かめたうえで、許可したアプリだけにつなぐ仕組みです。VPNのように社内のネットワーク全体にはつなぎません。Microsoft Entra Private Access や Cloudflare Access がこの種類です。</p>
+<h3>ゼロトラストとVPNの違いは何ですか？</h3>
+<p>VPNは接続するときに1回確かめ、つながった端末を社内のネットワークの一員として扱います。ゼロトラスト（ZTNA）は、アプリを開くたびに本人と端末の状態を確かめ、許可したアプリだけを開けます。またZTNAでは社内のコネクタが外向きにつなぐため、VPN機器のように外から見える待ち受けのポートを開けずに済みます。</p>
+<h3>ゼロトラストの費用はいくらですか？</h3>
+<p>公式の料金では、Cloudflare Zero Trust は50ユーザーまで無料、それを超えると1ユーザー月7ドル（従量課金のプラン）です。Microsoft の Entra Global Secure Access は1ユーザー月1,499円相当（税別、年間契約）で、別に Entra ID P1（1ユーザー月1,049円相当、Microsoft 365 Business Premium に含まれる）が必要です。Zscaler と Cato Networks は公式ページに金額の記載がなく、見積もりです。</p>
+<h3>中小企業はゼロトラストを何から始めればいいですか？</h3>
+<p>今のVPN機器のファームウェア更新と多要素認証を先に済ませ、VPNで何に入っているかを一覧にします。次に Microsoft 365 か Google Workspace のIDを1つにまとめて全員に多要素認証を入れ、会社の端末を端末管理に登録します。そのうえで1つのアプリだけZTNAに載せて試し、順に移して、最後にVPN機器のインターネットへの公開を止めます。</p>
+<h3>デジタル庁のゼロトラストアーキテクチャ適用方針は民間企業も守る必要がありますか？</h3>
+<p>ありません。デジタル庁の「ゼロトラストアーキテクチャ適用方針」（2022年6月30日、DS-210）の対象は政府情報システムで、文書自身が理解を深める参考文書であり遵守を求めるものではない、と書いています。ただし、リソースの識別から始める6つの適用方針の順番は、中小企業の移行の手順にも使えます。</p>
+<h3>ゼロトラストにすればUTMやファイアウォールはいりませんか？</h3>
+<p>すぐに外す必要はありません。デジタル庁の適用方針は、ゼロトラストは境界型セキュリティを否定するものではないと書き、総務省のガイドラインも両方を組み合わせて守ることが期待されていると書いています。変えるのは、外から社内に入る道（VPN）とログインの確かめ方です。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>デジタル庁「ゼロトラストアーキテクチャ適用方針」（2022年6月30日、DS-210） <a href="https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/5efa5c3b/20220630_resources_standard_guidelines_guidelines_04.pdf" target="_blank" rel="noopener">www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/5efa5c3b/20220630_resources_standard_guidelines_guidelines_04.pdf</a></li>
+    <li>デジタル庁「令和7年度 国・地方ネットワークの将来像の実現に向けた検証事業」（2026年6月8日、総務省 検討会 第22回 資料2） <a href="https://www.soumu.go.jp/main_content/001080815.pdf" target="_blank" rel="noopener">www.soumu.go.jp/main_content/001080815.pdf</a></li>
+    <li>NIST SP 800-207「Zero Trust Architecture」（2020年8月） <a href="https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf" target="_blank" rel="noopener">nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf</a></li>
+    <li>IPA 産業サイバーセキュリティセンター「ゼロトラスト導入指南書」（2021年6月） <a href="https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2021/zero-trust.html" target="_blank" rel="noopener">www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2021/zero-trust.html</a></li>
+    <li>IPA 産業サイバーセキュリティセンター「ゼロトラスト移行のすゝめ」（2022年6月） <a href="https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2022/ngi93u0000002ko3-att/000099778.pdf" target="_blank" rel="noopener">www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2022/ngi93u0000002ko3-att/000099778.pdf</a></li>
+    <li>IPA「中小企業のための実例で学ぶサイバーセキュリティリスク事例集」（2026年3月） <a href="https://www.ipa.go.jp/security/reports/sme/rcu1hd0000009k82-att/sme-jirei.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/reports/sme/rcu1hd0000009k82-att/sme-jirei.pdf</a></li>
+    <li>総務省「テレワークセキュリティガイドライン」第5版（2021年5月） <a href="https://www.soumu.go.jp/main_content/000752925.pdf" target="_blank" rel="noopener">www.soumu.go.jp/main_content/000752925.pdf</a></li>
+    <li>警察庁「令和7年におけるサイバー空間をめぐる脅威の情勢等について」 <a href="https://www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf" target="_blank" rel="noopener">www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf</a></li>
+    <li>Cloudflare「SASE / Zero Trust plans」 <a href="https://www.cloudflare.com/plans/sase-zero-trust/" target="_blank" rel="noopener">www.cloudflare.com/plans/sase-zero-trust/</a></li>
+    <li>Cloudflare Docs「Cloudflare Tunnel」 <a href="https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/" target="_blank" rel="noopener">developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/</a></li>
+    <li>Microsoft「Microsoft Entra のプランと価格」 <a href="https://www.microsoft.com/ja-jp/security/business/microsoft-entra-pricing" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/microsoft-entra-pricing</a></li>
+    <li>Microsoft「Microsoft Entra Suite」 <a href="https://www.microsoft.com/ja-jp/security/business/microsoft-entra-suite" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/microsoft-entra-suite</a></li>
+    <li>Microsoft Learn「Global Secure Access とは」 <a href="https://learn.microsoft.com/ja-jp/entra/global-secure-access/overview-what-is-global-secure-access" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/entra/global-secure-access/overview-what-is-global-secure-access</a></li>
+    <li>Microsoft Learn「Microsoft Entra のライセンス」 <a href="https://learn.microsoft.com/ja-jp/entra/fundamentals/licensing" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/entra/fundamentals/licensing</a></li>
+    <li>Zscaler「プランと料金」 <a href="https://www.zscaler.com/jp/pricing-and-plans" target="_blank" rel="noopener">www.zscaler.com/jp/pricing-and-plans</a></li>
+    <li>Zscaler ブログ「New Report from Gartner Research: The Future of Network Security Is in the Cloud」（2019年9月20日） <a href="https://www.zscaler.com/jp/blogs/company-news/new-report-gartner-research-future-network-security-cloud" target="_blank" rel="noopener">www.zscaler.com/jp/blogs/company-news/new-report-gartner-research-future-network-security-cloud</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=zerotrust" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./vpn.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年11月最新】VPN脆弱性診断はどこに頼むか</div></a>
+    <a href="./telework.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">テレワークのセキュリティ対策【2026年版】</div></a>
+    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
+    <a href="./m365.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">Microsoft 365・Google Workspaceのセキュリティ設定【</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=zerotrust" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

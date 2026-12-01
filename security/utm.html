@@ -57,7 +57,7 @@
  "headline": "【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方",
  "description": "UTMとEDRの違いを、IPAの中小企業向けガイドライン第4.0版と各社公式の説明で整理。EPP・XDR・MDR・WAF・ファイアウォールとの違い、全機能を入れるとスループットが5Gbpsから600Mbpsに下がる例、ランサムウェアの侵入口の66.3%がVPN機器という警察庁の調査まで。",
  "datePublished": "2026-11-25",
- "dateModified": "2026-11-30",
+ "dateModified": "2026-12-01",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部"
@@ -241,6 +241,38 @@
     "@type": "Answer",
     "text": "セキュリティ対策ソフトウェア・ツールは、入れる場所で3つに分かれます。1つ目はパソコン・サーバーに入れるもの（ウイルス対策ソフトのEPP、入られた後に見つけるEDR）、2つ目は事務所の出入口に置くもの（UTM・ファイアウォール）、3つ目はクラウドのサービスのアカウントの設定（多要素認証など）です。社員の働く場所が事務所の外に多い会社ほど、出入口のUTMを通る通信が少なくなり、パソコンとアカウントの守りの比重が大きくなります。どれを先にするかは、このページの「会社の形ごとの組み合わせ」の表で決められます。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "HTTPSの通信もUTMで調べられますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "中身まで調べるには「ディープインスペクション」などの設定が要り、社内のパソコンにUTMの証明書を入れないと警告が出ます（フォーティネットの管理ガイド）。処理の量も増え、FortiGate40Fでは暗号化された通信を調べるときのスループットが310Mbpsで、ファイアウォールだけの5Gbpsより低くなります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMの保守期限が切れたらどうなりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "フォーティネットの説明では、ハードウェアのサポート終了日は一般に販売終了日から60か月後で、その後は販売・製造・改良をせず、保守の契約も延ばせません。穴を塞ぐ更新が届かなくなるので、サポート終了日までに入れ替えの予定を立てます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMが故障したら、インターネットは使えなくなりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "UTMを出入口に1台だけ置いている場合、その1台が止まると内側からインターネットへの通信も止まります。FortiGate40Fは2台を組にして片方が止まっても続ける構成（Active-Passiveなど）に対応していると、データシートに書かれています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ランサムウェアは、今も会社にとって一番大きな脅威ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAが2026年1月29日に公開した「情報セキュリティ10大脅威2026」の組織向けで、1位は「ランサム攻撃による被害」、2位は「サプライチェーンや委託先を狙った攻撃」、3位は初めて入った「AIの利用をめぐるサイバーリスク」です。警察庁によると、2025年のランサムウェア被害で入られた経路はVPN機器が66.3%でした。"
+   }
   }
  ]
 }
@@ -376,7 +408,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">UTM / EDR</div>
   <h1>【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方</h1>
-  <div class="meta"><span>2026 / 11 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約13分</span></div>
+  <div class="meta"><span>2026 / 12 / 01 更新</span><span>AIdollargame 編集部</span><span>読了 約13分</span></div>
 </div>
 <article class="body">
 
@@ -503,6 +535,33 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>同じ考え方は、VPN機器、ルーター、NASにも当てはまります。中に残るのは社員のパソコンと同じくらい重い情報なので、パソコンの廃棄と同じ手続きの中に入れておきます。</p>
 
+<!-- round14 -->
+<h2 data-en="UTM LIMITS">UTMで見えないもの・止まるとき（暗号化の通信、故障、保守期限）</h2>
+<p>UTMは事務所の出入口に1台置いて、通る通信をまとめて調べる機器です。そのため、出入口を通る通信の中身が見えないとき、機器そのものが止まったとき、メーカーの保守が終わったときに、守りが弱くなります。ここでは、小規模の事務所向けの機種FortiGate 40Fのデータシートと、フォーティネットの公式の文書で確かめられることだけを書きます。</p>
+<h3>HTTPSの通信は、中身を開けて調べる設定にしないと細かく見られない</h3>
+<p>ブラウザとサイトの間の通信がHTTPSで暗号化されていると、UTMは通信の宛先は分かっても、中を流れるファイルやページの中身をそのままでは調べられません。フォーティネットの管理者向けの手引き（FortiOS 7.0 管理ガイド「Deep inspection」）では、中身まで開けて調べる設定を「ディープインスペクション」と呼んでいます。この設定を使うと、UTMが通信をいったん開けて調べ直すため、社内のパソコンのブラウザにUTMの証明書を信頼させておかないと、サイトを開くたびに証明書の警告が出ます。手引きは、証明書をダウンロードしてパソコンに入れる手順を載せています。</p>
+<p>中身を開けて調べると、機器の処理の量も増えます。FortiGate 40Fのデータシートの数字は次のとおりです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>数字</th><th>データシートの条件</th></tr></thead><tbody>
+<tr><td>ファイアウォール スループット</td><td>5Gbps</td><td>ファイアウォールだけ（UDP）</td></tr>
+<tr><td>脅威防御スループット</td><td>600Mbps</td><td>ファイアウォール、IPS、アプリケーション制御、マルウェア対策</td></tr>
+<tr><td>SSLインスペクション スループット</td><td>310Mbps</td><td>IPSを入れ、暗号の方式が違うHTTPSの通信を平均したもの</td></tr>
+</tbody></table></div>
+<p>暗号化された通信を開けて調べたときの数字は310Mbpsで、ファイアウォールだけのときの約16分の1です。見積もりで機種を比べるときは、HTTPSの中身まで調べるかどうかを先に決め、調べるならこの数字を事務所の回線の速さと並べます。中身を調べない設定なら、ウイルスの入ったファイルがHTTPSで届いたときは、パソコンの側のウイルス対策ソフトやEDRが見つける役目を担います。</p>
+<h3>1台が止まると、事務所のインターネットが止まる</h3>
+<p>UTMは事務所の出入口に1台で置くことが多く、その1台が故障すると、内側のパソコンからインターネットに出る通信も止まります。FortiGate 40Fのデータシートには、2台以上を組にして片方が止まっても通信を続ける構成（Active-Active、Active-Passive、クラスタリング）に対応していると書かれています。この構成にすると機器は2台要ります。1台のまま使う場合は、故障したときに代わりの機器が届くまでの日数を、保守の契約で確かめておきます。</p>
+<h3>保守期限（サポート終了）を過ぎると、直す更新が届かなくなる</h3>
+<p>フォーティネットの公式の説明では、ハードウェアのサポート終了日（EOS）は、一般に販売終了日（EOO）から60か月後です。サポート終了日を過ぎると、フォーティネットはその製品の販売、製造、改良をせず、保守の契約もサポート終了日を越えて延ばせません。UTMやVPN機器は、メーカーが見つかった穴を塞ぐ更新を出し続けることで守りを保つ機器なので、サポート終了日は使える年数の上限になります。機種ごとの日付はメーカーの製品ライフサイクルのページで確かめられます。VPN機器の穴の確かめ方は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>にまとめています。</p>
+<h2 data-en="OTASUKETAI NEW">お助け隊サービスの新類型（2026年10月からの実証事業）</h2>
+<p>IPA（情報処理推進機構）は、2026年9月15日に「サイバーセキュリティお助け隊サービス（新類型）実証事業」のページを公開しました。今のお助け隊サービスは、UTMなどのネットワーク監視と端末の監視を中小企業向けの価格の上限つきで提供する仕組みです（上の価格の表）。新類型は、経済産業省とIPAが進める<a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度</a>の星3・星4を、中小企業が取れるように支える仕組みとして作られています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>IPAのページに書かれていること</th></tr></thead><tbody>
+<tr><td>期間</td><td>2026年10月から2027年9月までの1年間を予定。2027年度末までの制度化を目指す</td></tr>
+<tr><td>中身</td><td>STEP1 SCS評価制度の要件ごとに対策の状況を診断し、改善計画書にまとめる。STEP2 推奨のITツールの導入と、規程やインシデントの手順書の整備、セキュリティ教育。STEP3 専門家による評価と申請書の作成の支援</td></tr>
+<tr><td>費用</td><td>実証への参加は無償。実証の後も続けるときは有償になる見込み</td></tr>
+<tr><td>提供する事業者</td><td>15社（NTTデータ、大阪商工会議所、三井物産セキュアディレクション、オプティム、GMOサイバーセキュリティ byイエラエ、SOMPOリスクマネジメント、リコージャパンなど）</td></tr>
+<tr><td>申し込み方</td><td>事業者に直接連絡する。複数の事業者への重複参加はできない。募集を終えた事業者もある</td></tr>
+</tbody></table></div>
+<p>新類型の中で、UTMやEDRをどう扱うかは、IPAのページでは実証全体の決まりとしては書かれていません（未確認）。一部の事業者の説明に、SOCによる監視や24時間の監視が載っています。参加を考えるときは、その事業者のサービスに、出入口の機器（UTM）と端末の監視（EDR）のどちらが入るか、実証が終わった後の月額はいくらかを、申し込む前に事業者に確かめます。</p>
+
 <h2>よくある質問</h2>
 <h3>UTMとEDRの違いは何ですか？</h3>
 <p>UTM は会社のネットワークの出入口に置き、ファイアウォールやウイルス対策などをまとめる機器です。EDR はパソコンなど端末1台ずつで、入られた後の怪しい動きを見つけて隔離します。</p>
@@ -543,6 +602,15 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>セキュリティ対策ツールは、どこに入れるものですか？</h3>
 <p>セキュリティ対策ソフトウェア・ツールは、入れる場所で3つに分かれます。1つ目はパソコン・サーバーに入れるもの（ウイルス対策ソフトのEPP、入られた後に見つけるEDR）、2つ目は事務所の出入口に置くもの（UTM・ファイアウォール）、3つ目はクラウドのサービスのアカウントの設定（多要素認証など）です。社員の働く場所が事務所の外に多い会社ほど、出入口のUTMを通る通信が少なくなり、パソコンとアカウントの守りの比重が大きくなります。どれを先にするかは、このページの「会社の形ごとの組み合わせ」の表で決められます。</p>
 
+<h3>HTTPSの通信もUTMで調べられますか？</h3>
+<p>中身まで調べるには「ディープインスペクション」などの設定が要り、社内のパソコンにUTMの証明書を入れないと警告が出ます（フォーティネットの管理ガイド）。処理の量も増え、FortiGate 40Fでは暗号化された通信を調べるときのスループットが310Mbpsで、ファイアウォールだけの5Gbpsより低くなります。</p>
+<h3>UTMの保守期限が切れたらどうなりますか？</h3>
+<p>フォーティネットの説明では、ハードウェアのサポート終了日は一般に販売終了日から60か月後で、その後は販売・製造・改良をせず、保守の契約も延ばせません。穴を塞ぐ更新が届かなくなるので、サポート終了日までに入れ替えの予定を立てます。</p>
+<h3>UTMが故障したら、インターネットは使えなくなりますか？</h3>
+<p>UTMを出入口に1台だけ置いている場合、その1台が止まると内側からインターネットへの通信も止まります。FortiGate 40Fは2台を組にして片方が止まっても続ける構成（Active-Passiveなど）に対応していると、データシートに書かれています。</p>
+<h3>ランサムウェアは、今も会社にとって一番大きな脅威ですか？</h3>
+<p>IPAが2026年1月29日に公開した「情報セキュリティ10大脅威 2026」の組織向けで、1位は「ランサム攻撃による被害」、2位は「サプライチェーンや委託先を狙った攻撃」、3位は初めて入った「AIの利用をめぐるサイバーリスク」です。警察庁によると、2025年のランサムウェア被害で入られた経路はVPN機器が66.3%でした。</p>
+
 <div class="sources">
   <h3>出典（IPA・NTT東日本・NTT西日本・Microsoft。2026年11月25日・2026年11月30日確認）</h3>
   <ul>
@@ -567,6 +635,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Microsoft Learn「エンドポイントの検出と応答の機能の概要」 <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/overview-endpoint-detection-response" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/overview-endpoint-detection-response</a></li>
     <li>Microsoft Learn「ブロック モードでのエンドポイントの検出と応答」 <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/edr-in-block-mode" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/edr-in-block-mode</a></li>
     <li>Fortinet Community「Technical Tip: How to sanitize and securely wipe a FortiGate」 <a href="https://community.fortinet.com/fortigate-3/technical-tip-how-to-sanitize-and-securely-wipe-a-fortigate-228853" target="_blank" rel="noopener">community.fortinet.com/fortigate-3/technical-tip-how-to-sanitize-and-securely-wipe-a-fortigate-228853</a></li>
+      <li>フォーティネット FortiOS 7.0.3 Administration Guide「Deep inspection」 <a href="https://docs.fortinet.com/document/fortigate/7.0.3/administration-guide/122078" target="_blank" rel="noopener">docs.fortinet.com/document/fortigate/7.0.3/administration-guide/122078</a></li>
+    <li>フォーティネット Technical Tip: Product Life Cycle Information on Fortinet products <a href="https://community.fortinet.com/t5/Customer-Service/Technical-Tip-Product-Life-Cycle-Information-on-Fortinet/ta-p/194438" target="_blank" rel="noopener">community.fortinet.com/t5/Customer-Service/Technical-Tip-Product-Life-Cycle-Information-on-Fortinet/ta-p/194438</a></li>
+    <li>IPA サイバーセキュリティお助け隊サービス（新類型）実証事業 <a href="https://www.ipa.go.jp/security/sme/otasuke-scs.html" target="_blank" rel="noopener">www.ipa.go.jp/security/sme/otasuke-scs.html</a></li>
+    <li>IPA 情報セキュリティ10大脅威 2026 <a href="https://www.ipa.go.jp/security/10threats/10threats2026.html" target="_blank" rel="noopener">www.ipa.go.jp/security/10threats/10threats2026.html</a></li>
   </ul>
 </div>
 

@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【2026年11月最新】プラットフォーム診断とは？ネットワーク診断・ペネトレーションテストとの違いと、外部診断・内部診断 | AIdollargame</title>
+<meta name="description" content="プラットフォーム診断とは何かを、経済産業省の基準の3区分とNIST SP 800-115で整理。ネットワーク診断・アプリケーション診断・ペネトレーションテストとの違い、外部診断と内部診断、調べる7項目、ツール3つ、AWSの侵入テストのポリシーまで。2025年の侵入経路は92件中61件がVPN機器。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/platform.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="【2026年11月最新】プラットフォーム診断とは？ネットワーク診断・ペネトレーションテストとの違いと、外部診断・内部診断">
+<meta property="og:description" content="プラットフォーム診断とは何かを、経済産業省の基準の3区分とNIST SP 800-115で整理。ネットワーク診断・アプリケーション診断・ペネトレーションテストとの違い、外部診断と内部診断、調べる7項目、ツール3つ、AWSの侵入テストのポリシーまで。2025年の侵入経路は92件中61件がVPN機器。">
+<meta property="og:url" content="https://aidollargame.com/security/platform.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="プラットフォーム診断とは">
+<meta name="twitter:description" content="プラットフォーム診断とは何かを、経済産業省の基準の3区分とNIST SP 800-115で整理。ネットワーク診断・アプリケーション診断・ペネトレーションテストとの違い、外部診断と内部診断、調べる7項目、ツール3つ、AWSの侵入テストのポリシーまで。2025年の侵入経路は92件中61件がVPN機器。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "プラットフォーム診断とは",
+   "item": "https://aidollargame.com/security/platform.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "【2026年11月最新】プラットフォーム診断とは？ネットワーク診断・ペネトレーションテストとの違いと、外部診断・内部診断",
+ "description": "プラットフォーム診断とは何かを、経済産業省の基準の3区分とNIST SP 800-115で整理。ネットワーク診断・アプリケーション診断・ペネトレーションテストとの違い、外部診断と内部診断、調べる7項目、ツール3つ、AWSの侵入テストのポリシーまで。2025年の侵入経路は92件中61件がVPN機器。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  }
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/platform.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "プラットフォーム診断とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "プラットフォーム診断 ネットワーク診断 違い"
+  },
+  {
+   "@type": "Thing",
+   "name": "プラットフォーム診断 アプリケーション診断 ペネトレーションテスト 違い"
+  },
+  {
+   "@type": "Thing",
+   "name": "脆弱性診断 外部 内部"
+  },
+  {
+   "@type": "Thing",
+   "name": "プラットフォーム診断 ツール"
+  },
+  {
+   "@type": "Thing",
+   "name": "プラットフォーム診断 aws"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "プラットフォーム診断とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "サーバーやネットワーク機器のOS、ミドルウェア、ファームウェアに、既知の脆弱性や危ない設定が残っていないかを調べる診断です。経済産業省の「情報セキュリティサービス基準」は、脆弱性診断をWebアプリケーション、プラットフォーム、スマートフォンアプリの3つに分けていて、その2つ目の区分です。中小企業ではVPN機器、ルーター、公開しているサーバー、社内のファイルサーバーが主な対象です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "プラットフォーム診断とネットワーク診断は何が違いますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "多くの診断会社で同じ物を指す呼び方の違いです。経済産業省の基準とIPAのリストは「プラットフォーム脆弱性診断」と呼び、診断会社の商品名は「ネットワーク診断」「インフラ診断」などに分かれます。名前より、対象の数え方（IPアドレスの数）、外部か内部か、手での確認があるかを比べます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "プラットフォーム診断、アプリケーション診断、ペネトレーションテストの違いは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "プラットフォーム診断はサーバーと機器、アプリケーション診断はサイトの画面や入力欄の作りの穴を洗い出します。ペネトレーションテストは、見つかった穴や設定の不備を実際に使い、決めた目的まで入れるかを試す試験で、経済産業省の基準第4版では脆弱性診断サービスのオプションとして加えられました。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断の外部診断と内部診断はどう違いますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "外部診断はインターネットから、内部診断は社内ネットワークの中から機器を調べます。NIST SP 800-115は、中からのスキャンのほうがふつう多くの脆弱性が見つかるが両方の視点が大事で、両方行うなら外部を先にすると書いています。ソフトクリエイトの例では、リモート診断が13万円から、オンサイト診断が25万円からです（税の表記なし）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "プラットフォーム診断のツールにはどんなものがありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "開いている入口を数えるNmap、脆弱性スキャナーのNessus、AWSの中を調べるAmazon Inspectorなどがあります。Nessus Essentialsは無料ですが5 IPまでで、非商用の利用に限るとTenableは書いています。ツールは公表済みの脆弱性との照合が中心で、本当に穴か、その会社にとっての危険度はどれくらいかは人が確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "AWSでプラットフォーム診断をするのに申請は要りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EC2、RDS、CloudFront、Lambda、Lightsailなど、AWSの侵入テストのポリシーに載っているサービスは事前の承認なしで診断できます。DoS・DDoSとそのシミュレーション、フラッディング、サブドメインの乗っ取りなどは禁止で、フィッシング訓練などのシミュレートされたイベントは開始日の2週間前までに申請します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "中小企業はまず何を診断すればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "インターネットに出ているVPN機器、ルーター、リモートデスクトップ、公開しているサーバーの外部診断からです。警察庁によると、2025年のランサムウェアの侵入経路は有効回答92件のうち61件がVPN機器、19件がリモートデスクトップでした。社内の機器を調べる内部診断は、外の入口を固めたあとに行います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Windowsの「ネットワーク診断」とセキュリティのネットワーク診断は同じですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "別の物です。Windowsの「ネットワーク診断」は、インターネットにつながらないときに原因を探して直す機能です。セキュリティのネットワーク診断は、診断会社やツールがサーバーやネットワーク機器の脆弱性と設定の不備を調べるもので、プラットフォーム診断とも呼ばれます。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">PLATFORM ASSESSMENT</div>
+  <h1>【2026年11月最新】プラットフォーム診断とは？ネットワーク診断・ペネトレーションテストとの違いと、外部診断・内部診断</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>プラットフォーム診断は、サーバーとVPN機器・ルーターなどのネットワーク機器のOS・ソフトに、既知の脆弱性や危ない設定が残っていないかを調べる診断で、多くの会社が「ネットワーク診断」と呼ぶ物と同じです。インターネットから調べる外部診断と、社内ネットワークの中から調べる内部診断があり、NIST SP 800-115は両方行うなら外部を先にするとしています。中小企業は、2025年のランサムウェアの侵入経路の約66%（警察庁、92件中61件）を占めたVPN機器を含む、外から見える機器の外部診断から始めます。</div>
+
+<h2 data-en="WHAT IS PLATFORM ASSESSMENT" class="blue">プラットフォーム診断とは：サーバーとネットワーク機器のOS・ソフトの穴を調べる診断</h2>
+<p>プラットフォーム診断は、会社のサーバーやネットワーク機器に入っているOS、ミドルウェア（WebサーバーやメールサーバーのソフトなどOSの上で動く土台のソフト）、機器のファームウェアに、既知の脆弱性や危ない設定が残っていないかを調べる診断です。サイトの画面や入力欄の作りを調べるWebアプリケーション診断とは、調べる物が違います。</p>
+<p>経済産業省の「情報セキュリティサービス基準 第4版」（2024年4月4日）は、脆弱性診断サービスを「システムやソフトウェア等の脆弱性に関する一定の知見を有する者」が行う診断と定め、次の3つに分けています。プラットフォーム診断は、この2つ目の「プラットフォーム脆弱性診断」のことです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>基準の区分</th><th>調べる物</th><th>例</th></tr></thead><tbody>
+<tr><td class="n">Webアプリケーション脆弱性診断</td><td>サイトやWebシステムの画面・入力欄・ログインの作り</td><td>問い合わせフォーム、会員ページ、予約システム</td></tr>
+<tr><td class="n">プラットフォーム脆弱性診断</td><td>サーバーのOS・ミドルウェア、ネットワーク機器</td><td>Webサーバー、メールサーバー、VPN機器、ファイアウォール、ルーター</td></tr>
+<tr><td class="n">スマートフォン／タブレット端末アプリケーション脆弱性診断</td><td>スマートフォンのアプリと、アプリが話すサーバー</td><td>自社の会員アプリ</td></tr>
+</tbody></table></div>
+<p>三菱電機デジタルイノベーションの公式ページは、プラットフォーム診断の対象を「サーバのOS、ミドルウェア、ネットワーク機器」とし、診断の中身として、TCP・UDPのポートスキャンで開いている入口を調べること、OSと動いているサービスの版を集めること、既知の脆弱性の有無、悪用につながる設定の不備、バックドア（犯人が仕込んだ裏口）の検出を挙げています。中小企業で言えば、インターネットにつながったVPN機器、ルーター、レンタルサーバーやクラウドで動かしているサーバー、社内のファイルサーバーやNASが、プラットフォーム診断の対象になります。</p><h2 data-en="PLATFORM VS NETWORK" class="amber">プラットフォーム診断とネットワーク診断の違い：呼び方の違いで、調べる物はほぼ同じ</h2>
+<p>プラットフォーム診断とネットワーク診断は、多くの診断会社で同じ物を指しています。経済産業省の基準とIPAのリストは「プラットフォーム脆弱性診断」という名前を使い、診断会社の商品名は「ネットワーク診断」「ネットワーク脆弱性診断」「インフラ診断」「サーバー診断」などに分かれています。</p>
+<ul>
+<li>IPAが2026年10月9日に掲載した「情報セキュリティサービス基準適合サービスリスト（脆弱性診断サービス）」には、「ネットワーク脆弱性診断」という商品名のサービスが、プラットフォーム診断を含む脆弱性診断サービスとして載っています。</li>
+<li>ユービーセキュアは、公式ページのアドレスが「network」で、商品名は「プラットフォーム診断」です。</li>
+<li>ソフトクリエイトの「SCSmart プラットフォーム診断」は、サーバーとネットワーク機器のOS・ミドルウェア・ソフトウェアの既知の脆弱性を調べると説明しています。</li>
+</ul>
+<p>名前より、次の3つを見積もりの前に確かめるほうが、頼む中身を正しく比べられます。</p>
+<ol>
+<li>どの機器を数に入れるか（IPアドレスかFQDN（ドメイン名）の数で数える会社が多い）</li>
+<li>インターネットから調べる外部診断か、社内ネットワークの中から調べる内部診断か、その両方か</li>
+<li>ツールの自動の結果だけか、診断員が手で確かめるか</li>
+</ol>
+<p>なお、「ネットワーク診断」と検索すると、Windowsの「ネットワーク診断」（インターネットにつながらないときに原因を探す機能）も出てきます。このページで扱うのはセキュリティの診断で、つながらない原因を探す機能の話ではありません。</p><h2 data-en="THREE TYPES" class="blue">プラットフォーム診断、アプリケーション診断、ペネトレーションテストの違い</h2>
+<p>3つの違いは、何を調べるかと、何を答えるかです。プラットフォーム診断とアプリケーション診断は、調べる物が違う「穴の洗い出し」です。ペネトレーションテストは、見つかった穴や設定の不備を実際に使って、目的のところまで入れるかを試す試験です。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>プラットフォーム診断</th><th>アプリケーション診断（Web）</th><th>ペネトレーションテスト</th></tr></thead><tbody>
+<tr><td class="n">調べる物</td><td>サーバーのOS・ミドルウェア、VPN機器・ルーター・ファイアウォール</td><td>サイトの画面、入力欄、ログイン、API</td><td>会社のシステム全体の中で、決めた目的（例: 顧客データの持ち出し）</td></tr>
+<tr><td class="n">答える問い</td><td>古い版や開いたままの入口、危ない設定が残っていないか</td><td>作りの不備で、他人のデータを見られたり書き換えられたりしないか</td><td>実際に侵入した犯人と同じ手口で、目的まで届くか</td></tr>
+<tr><td class="n">数え方</td><td>IPアドレス・FQDNの数</td><td>画面・機能・リクエストの数</td><td>目的とシナリオの数、日数</td></tr>
+<tr><td class="n">基準での位置</td><td>脆弱性診断サービスの1区分</td><td>脆弱性診断サービスの1区分</td><td>脆弱性診断サービスのオプション（第4版で追加）</td></tr>
+</tbody></table></div>
+<p>経済産業省の基準は、ペネトレーションテストを、脆弱性診断の定義を満たすサービスのうち、侵入に使われる手法と同じ手法で「セキュリティ機能を回避して攻撃の目的を達成できるか」の観点から試験し、結果をもとに助言するものと定めています。費用と報告書の違いは<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>にまとめています。</p>
+<p>米国立標準技術研究所（NIST）の「SP 800-115 情報セキュリティのテストと評価の技術ガイド」は、脆弱性スキャンで見つかるのは、ほかの穴と切り離して1つずつ見た「表面の脆弱性」だと書いています。リスクの低い穴がいくつも重なって大きな穴になる場合、スキャナーは1つずつに低いリスクを付けてしまい、担当者が安心しきってしまうおそれがあります。重なりを含めて確かめる手段としてペネトレーションテストを挙げています。</p>
+<p>インターネットから見える会社の機器やドメインを洗い出す「ASM（アタックサーフェスマネジメント）」は、診断の前に「何を診断するか」を決める作業です。経済産業省のガイダンスにそった手順は<a href="./asm.html" style="color:#111111;text-decoration:underline;">ASM診断とは</a>にあります。</p><h2 data-en="EXTERNAL VS INTERNAL" class="amber">脆弱性診断の外部診断と内部診断の違い</h2>
+<p>外部診断はインターネットから会社の機器を調べ、内部診断は社内ネットワークの中から社内の機器を調べます。どちらも同じプラットフォーム診断ですが、診断員が立つ場所と、想定する犯人が違います。</p>
+<p>NIST SP 800-115の2.4.1節は、外部のテストを、会社の守りの境目（ファイアウォールなど）の外から、たいていはインターネットから見える姿で行うものと説明しています。公開の登録情報やDNSの情報など誰でも見られる情報から機器の名前やIPアドレスを集め、次に外から届く機器と、通信を待ち受けているサービスを数えていく順番です。内部のテストは、社内ネットワークの中から、信頼された社内の人か、守りの境目を既に越えた犯人の立場で行い、設定、認証、アクセス権、機器の堅さ（不要な機能を止めてあるか）まで見ます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>外部診断（リモート診断）</th><th>内部診断（オンサイト診断）</th></tr></thead><tbody>
+<tr><td class="n">診断員が立つ場所</td><td>インターネット（診断会社の環境）</td><td>社内ネットワークの中（事務所に来るか、踏み台のサーバーやVPN経由）</td></tr>
+<tr><td class="n">想定する犯人</td><td>インターネットから入ろうとする犯人</td><td>社内の人、またはVPN機器などから既に入り込んだ犯人</td></tr>
+<tr><td class="n">主な対象</td><td>VPN機器、ルーター、公開しているWebサーバー・メールサーバー</td><td>ファイルサーバー、NAS、社内の業務サーバー、社員のパソコン</td></tr>
+<tr><td class="n">見える範囲</td><td>ファイアウォールを通る入口だけ</td><td>社内で開いている入口のほとんど</td></tr>
+<tr><td class="n">料金の例</td><td>ソフトクリエイト リモート診断13万円〜</td><td>ソフトクリエイト オンサイト診断25万円〜（東京近郊以外は出張費が別）</td></tr>
+</tbody></table></div>
+<p>料金の例は、ソフトクリエイトの公式ページの「SCSmart プラットフォーム診断」の記載です（税の表記なし）。同じページは、社内ネットワークの診断をリモートで行う場合は、踏み台のサーバーかVPNの用意が要ると説明しています。</p>
+<h3>どちらから先にやるか</h3>
+<p>NIST SP 800-115は、外部と内部の両方を行うときは、ふつう外部を先にすると書いています。同じ診断員が両方を担当する場合、先に社内の構成を知ってしまうと、外の犯人が持っていない情報で外部診断をすることになり、結果の確からしさが下がるからです。</p>
+<p>同じガイドの4.4節は、認証情報を持たずにネットワーク越しに調べるスキャンは、外からでも中からでもでき、ふつうは中からのほうが多くの脆弱性が見つかるが、両方の視点が大事だとしています。外からのスキャンは、ファイアウォールが通す入口しか調べられないためです。</p>
+<h3>認証付きの診断（設定診断）</h3>
+<p>同じ4.4節は、スキャナーにサーバーの管理者の認証情報を渡して調べる方法と、サーバーに入れたスキャナーで調べる方法も挙げ、管理者の権限で調べるほうが、ネットワーク越しのスキャンより細かく設定の不備を見つけられるとしています。国内の診断会社では「設定診断」「認証付き診断」などの名前で、パッチの当て漏れ、動いているサービス、パスワードやログの設定を調べるメニューとして出ていることが多い方法です。</p><h2 data-en="WHY OUTSIDE FIRST" class="blue">中小企業がまず外部診断から始める理由：警察庁とIPAの数字</h2>
+<p>ランサムウェアの侵入口として最も多いのは、インターネットに出ているVPN機器とリモートデスクトップです。外部のプラットフォーム診断は、この入口を外から調べます。</p>
+<ul>
+<li>警察庁「令和7年におけるサイバー空間をめぐる脅威の情勢等について」によると、2025年にランサムウェアの被害に遭った企業・団体へのアンケートで、侵入経路は有効回答92件のうち61件（約66%）がVPN機器、19件がリモートデスクトップでした。</li>
+<li>2021年から2025年の5年間では、有効回答485件のうちVPN機器が293件、リモートデスクトップが105件です。</li>
+<li>2025年に侵入経路とされた機器71件のうち、40件には未適用のセキュリティパッチがありました。残りの31件は、最新のパッチを当てていた機器から入られています。</li>
+</ul>
+<p>IPAの「中小企業のための 実例で学ぶサイバーセキュリティリスク事例集」によると、経済産業省が令和7年度に中小企業126社へインターネットからの診断を行った結果、VPN装置の存在が外から確認できる会社が10社、FortiGateの管理用の通信（FGFM）がインターネットに公開されていた会社が8社、ログイン用のIDとパスワードがインターネット上に流出していた会社が101社ありました。</p>
+<p>パッチを当てていた機器からも入られている以上、外部診断で版の古さだけを見ても足りません。管理画面がインターネットに出ていないか、使っていないアカウントやVPNの設定が残っていないか、流出したパスワードが使われていないかもあわせて確かめます。VPN機器に絞った調べ方と、メーカーごとの注意喚起は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN脆弱性診断はどこに頼むか</a>にまとめています。</p>
+<p>一方で、入口を越えられた後に被害を広げるのは社内の機器です。大阪急性期・総合医療センターの事案（2022年）では、委託先のVPN機器から入った犯人が、リモートデスクトップで病院内のサーバーに広がりました（経緯は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">同じページ</a>の事例の項）。外部診断で入口を固めたあと、社内に管理者のパスワードを使い回したサーバーや古いOSが残っていないかを見るのが内部診断の役目です。</p><h2 data-en="CHECK ITEMS" class="amber">プラットフォーム診断で調べる項目</h2>
+<p>診断会社によって名前は違いますが、NIST SP 800-115の第4章と、診断会社の公式ページに出ている項目を合わせると、プラットフォーム診断はおおむね次の順で進みます。</p>
+<ol>
+<li>機器の発見：対象のIPアドレスの範囲に、応答する機器がいくつあるかを調べる。</li>
+<li>ポートとサービスの特定：機器ごとに開いているTCP・UDPのポートと、そこで動いているサービス（VPN、リモートデスクトップ、メール、Web、ファイル共有、管理画面など）を調べる。</li>
+<li>版の確認：OS、ミドルウェア、ファームウェアの版を集める。</li>
+<li>既知の脆弱性との照合：集めた版を、公表された脆弱性（CVE番号の付いたもの）の情報と照らす。</li>
+<li>設定の不備：初期のままのパスワード、暗号化の弱い設定や古い暗号の通信、インターネットに出ている管理画面、匿名で使えるファイル共有などを調べる。</li>
+<li>裏口の検出：犯人が仕込んだバックドアや、想定していないサービスが動いていないかを調べる。</li>
+<li>手での確認：ツールが出した結果のうち、本当に穴なのかを診断員が確かめ、危険度を付け直す。</li>
+</ol>
+<p>NIST SP 800-115は、スキャナーごとに危険度の付け方が違い（3段階の製品もあれば5段階の製品もある）、付けられた危険度がその会社の実際の危険と合わない場合があるとしています。例えば、パスワードを平文で送るFTPサーバーは中くらいの危険と出ますが、パスワードを使わない公開用のサーバーとしてだけ使っているなら、実際の危険はずっと低い、という例です。危険度は、スキャナーの表示をそのまま受け取らず、使い方を知っている人が付け直す必要があります。</p><h2 data-en="TOOLS" class="blue">プラットフォーム診断のツール</h2>
+<p>プラットフォーム診断のツールは、開いている入口を数えるポートスキャナーと、版を集めて既知の脆弱性と照らす脆弱性スキャナーの2種類に分かれます。代表的なものを、公式ページで確かめられる事実だけで並べます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>ツール</th><th>何をするか</th><th>使える条件（公式ページの記載）</th></tr></thead><tbody>
+<tr><td class="n">Nmap</td><td>機器の発見、ポートとサービスの特定、版の推定</td><td>無料のオープンソース。公式の解説書は、スキャンの前に対象のネットワークの担当者から必ず書面で許可を取るよう勧めている</td></tr>
+<tr><td class="n">Nessus Essentials（Tenable）</td><td>脆弱性スキャン</td><td>無料。スキャンできるのは5 IPまで。非商用の利用に限るとしており、会社の業務で使うなら有償のNessus Professionalが要る</td></tr>
+<tr><td class="n">Amazon Inspector（AWS）</td><td>EC2、ECRのコンテナイメージ、Lambda関数の脆弱性と、意図しないネットワークの露出を自動で調べ続ける</td><td>AWSの中のリソースだけが対象</td></tr>
+</tbody></table></div>
+<p>ツールで分かるのは、公表済みの脆弱性と、決まった型の設定の不備です。前の項で書いたとおり、穴が重なったときの危険や、その会社にとっての本当の危険度は、ツールだけでは決まりません。ユービーセキュアは自動診断だけのサービスについて、過検知（実際には穴ではないもの）の精査はしないと公式に書いています（料金とあわせて<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>に載せています）。</p>
+<p>自社の機器でも、借りているサーバーやクラウド、保守会社が置いたVPN機器をツールで調べるときは、持ち主や契約の条件を先に確かめます。許可のない検査が不正アクセス禁止法の問題になり得ることは<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>の最初の項に書いています。</p><h2 data-en="AWS" class="amber">プラットフォーム診断をAWSで行うとき</h2>
+<p>AWSで動かしているサーバーは、AWSの「侵入テスト」のポリシーの範囲なら、事前の承認なしで診断できます。AWSの公式ページ（日本語）が、事前の承認なしにセキュリティ評価や侵入テストをしてよいとしているのは、次のサービスです。</p>
+<ul>
+<li>Amazon EC2 インスタンス、WAF、NAT ゲートウェイ、Elastic Load Balancer</li>
+<li>Amazon RDS、Amazon Aurora、Amazon CloudFront、Amazon API Gateway、AWS AppSync</li>
+<li>AWS Lambda 関数と Lambda Edge 関数、Amazon Lightsail のリソース、Elastic Beanstalk の環境</li>
+<li>Amazon Elastic Container Service、AWS Fargate、Amazon OpenSearch Service、Amazon FSx、Transit Gateway、Amazon Bedrock AgentCore、AWS Global Accelerator</li>
+</ul>
+<p>同じページは、次の行為を禁じています。</p>
+<ul>
+<li>Route 53 のホストゾーンを使ったDNSゾーンウォーキング、DNSハイジャック、DNSファーミング</li>
+<li>DoS・DDoSと、そのシミュレーション</li>
+<li>ポートフラッディング、プロトコルフラッディング、ログインやAPIのリクエストフラッディング</li>
+<li>S3バケットの乗っ取り、サブドメインの乗っ取り</li>
+</ul>
+<p>AWSのインフラやAWSのサービスそのものを評価することは認めていません。フィッシングの訓練やマルウェアのテストなどの「シミュレートされたイベント」は、AWSサポートコンソールのフォームから、開始日の遅くとも2週間前までに申請し、AWSは受け取ってから2営業日以内に連絡すると書かれています。</p>
+<p>AWSの上では、外部のプラットフォーム診断に加えて、AWS自身の仕組みも使えます。Amazon Inspectorは、EC2などを自動で見つけて調べ続け、パッケージの追加やパッチの適用、新しいCVEの公表のたびに調べ直します。インターネットへの経路が開いていないEC2では、ネットワーク越しに使われる脆弱性の危険度を下げて表示します。セキュリティグループやS3の公開設定など、AWSの設定そのものの誤りを調べるのはクラウドの設定診断で、<a href="./cloud.html" style="color:#111111;text-decoration:underline;">クラウドのセキュリティ</a>で扱っています。</p><h2 data-en="HOW TO ORDER" class="blue">プラットフォーム診断を頼むときの流れと準備</h2>
+<p>診断会社に頼むときは、次の6つを先に決めておくと、見積もりを同じ条件で比べられ、当日の止まりも減ります。</p>
+<ol>
+<li>対象の一覧：インターネットに出しているIPアドレスとFQDN、社内の診断する機器を一覧にする。一覧の作り方は<a href="./asm.html" style="color:#111111;text-decoration:underline;">ASM診断</a>の手順が使える。</li>
+<li>外部か内部か：まず外部だけか、内部も行うか。内部ならオンサイトか、踏み台のサーバーやVPNを使ったリモートか。</li>
+<li>診断元の許可：診断会社のIPアドレスからの通信を、ファイアウォールやVPN機器で止めないよう設定する。ソフトクリエイトのページも、リモート診断では診断元IPアドレスからのアクセス許可やポートの開放が要る場合があると書いている。</li>
+<li>日時と影響：本番の機器を診断してよいか、業務の止まりが許される時間帯、何かあったときの連絡先を決める。</li>
+<li>持ち主の了解：レンタルサーバー、クラウド、保守会社が管理するVPN機器は、持ち主や管理者の規約・了解を確かめる。AWSは前の項のポリシーに従う。</li>
+<li>報告と再診断：報告書の項目、危険度の付け方、直したあとの再診断が料金に入っているかを確かめる。報告書に入る項目は<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストのページ</a>の「報告書に入る項目」と共通する部分が多い。</li>
+</ol>
+<p>料金は、PFUが1 IPあたり6万円（税別）、サイバーセキュリティクラウドが5 IP分で35万円から（税別）などで、会社ごとの比較と、どのくらいの頻度で診断するかは<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>にまとめています。どの料金にも、見つかった穴を直す作業は含まれていない会社が多く、直す作業を誰がするかも先に決めておきます。</p><h2 data-en="CHOOSING A VENDOR" class="amber">診断会社の選び方：IPAの「情報セキュリティサービス基準適合サービスリスト」</h2>
+<p>診断会社を選ぶときの公的な目安は、IPAが公開している「情報セキュリティサービス基準適合サービスリスト」です。経済産業省の「情報セキュリティサービス基準」に適合すると審査登録機関（日本セキュリティ監査協会、JASA）が認めたサービスが載っていて、脆弱性診断サービスのリストは2026年10月9日に最新版が掲載されました。</p>
+<ul>
+<li>リストには、サービス名、サービスのURL、事業者名と所在地、サービスの概要、主な顧客の業種、対象の地域、登録日と有効期限が載っている。</li>
+<li>ペネトレーションテストは脆弱性診断サービスのオプションとして扱われ、リストの「ペネトレ」の欄に星印が付く。</li>
+<li>掲載期間は、審査登録機関の登録の有効期間か2年間のうち短いほう。IPAは、掲載がIPAによる保証を意味しないと書いている。</li>
+</ul>
+<p>基準は、脆弱性診断サービスの会社に、次の技術要件と品質管理要件を求めています。リストに載っていない会社に頼む場合も、同じ点を聞けば比べられます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>要件</th><th>基準の中身（第4版）</th></tr></thead><tbody>
+<tr><td class="n">技術責任者</td><td>決められた資格を持つ人、専門家コミュニティや高等教育機関で講師などの経験がある人、過去3年間に合計5件以上の診断の実績がある人、決められた研修を修了した人のいずれかを技術責任者にし、要件ごとの人数を明らかにする</td></tr>
+<tr><td class="n">サービス仕様</td><td>決められた基準か同等のものに従って診断していることと、診断結果の取り扱いを明らかにする</td></tr>
+<tr><td class="n">報告書のレビュー</td><td>案件に携わった人以外の人が、検査実施報告書をレビューする</td></tr>
+<tr><td class="n">教育と顧客情報</td><td>診断員に教育・研修を行い、顧客の情報を守る手続を作って、担当者以外による監査で確かめる</td></tr>
+</tbody></table></div>
+<p>中小企業向けに、診断から直す作業まで一緒に頼める先を探す場合の比較は<a href="./hikaku.html" style="color:#111111;text-decoration:underline;">セキュリティ会社の比較</a>にあります。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=platform" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、穴を見つけて当社が直すセキュリティ担当の代行です。プラットフォーム診断のうち、承諾を得て外から見える機器（サイト・メールのサーバー、VPN機器）を調べる外部診断を引き受けます。社内ネットワークの中からの内部診断は個別の相談です。料金はスポット診断5万円〜（税別）です。</p>
+
+
+<h2>よくある質問</h2>
+<h3>プラットフォーム診断とは何ですか？</h3>
+<p>サーバーやネットワーク機器のOS、ミドルウェア、ファームウェアに、既知の脆弱性や危ない設定が残っていないかを調べる診断です。経済産業省の「情報セキュリティサービス基準」は、脆弱性診断をWebアプリケーション、プラットフォーム、スマートフォンアプリの3つに分けていて、その2つ目の区分です。中小企業ではVPN機器、ルーター、公開しているサーバー、社内のファイルサーバーが主な対象です。</p>
+<h3>プラットフォーム診断とネットワーク診断は何が違いますか？</h3>
+<p>多くの診断会社で同じ物を指す呼び方の違いです。経済産業省の基準とIPAのリストは「プラットフォーム脆弱性診断」と呼び、診断会社の商品名は「ネットワーク診断」「インフラ診断」などに分かれます。名前より、対象の数え方（IPアドレスの数）、外部か内部か、手での確認があるかを比べます。</p>
+<h3>プラットフォーム診断、アプリケーション診断、ペネトレーションテストの違いは？</h3>
+<p>プラットフォーム診断はサーバーと機器、アプリケーション診断はサイトの画面や入力欄の作りの穴を洗い出します。ペネトレーションテストは、見つかった穴や設定の不備を実際に使い、決めた目的まで入れるかを試す試験で、経済産業省の基準第4版では脆弱性診断サービスのオプションとして加えられました。</p>
+<h3>脆弱性診断の外部診断と内部診断はどう違いますか？</h3>
+<p>外部診断はインターネットから、内部診断は社内ネットワークの中から機器を調べます。NIST SP 800-115は、中からのスキャンのほうがふつう多くの脆弱性が見つかるが両方の視点が大事で、両方行うなら外部を先にすると書いています。ソフトクリエイトの例では、リモート診断が13万円から、オンサイト診断が25万円からです（税の表記なし）。</p>
+<h3>プラットフォーム診断のツールにはどんなものがありますか？</h3>
+<p>開いている入口を数えるNmap、脆弱性スキャナーのNessus、AWSの中を調べるAmazon Inspectorなどがあります。Nessus Essentialsは無料ですが5 IPまでで、非商用の利用に限るとTenableは書いています。ツールは公表済みの脆弱性との照合が中心で、本当に穴か、その会社にとっての危険度はどれくらいかは人が確かめます。</p>
+<h3>AWSでプラットフォーム診断をするのに申請は要りますか？</h3>
+<p>EC2、RDS、CloudFront、Lambda、Lightsailなど、AWSの侵入テストのポリシーに載っているサービスは事前の承認なしで診断できます。DoS・DDoSとそのシミュレーション、フラッディング、サブドメインの乗っ取りなどは禁止で、フィッシング訓練などのシミュレートされたイベントは開始日の2週間前までに申請します。</p>
+<h3>中小企業はまず何を診断すればいいですか？</h3>
+<p>インターネットに出ているVPN機器、ルーター、リモートデスクトップ、公開しているサーバーの外部診断からです。警察庁によると、2025年のランサムウェアの侵入経路は有効回答92件のうち61件がVPN機器、19件がリモートデスクトップでした。社内の機器を調べる内部診断は、外の入口を固めたあとに行います。</p>
+<h3>Windowsの「ネットワーク診断」とセキュリティのネットワーク診断は同じですか？</h3>
+<p>別の物です。Windowsの「ネットワーク診断」は、インターネットにつながらないときに原因を探して直す機能です。セキュリティのネットワーク診断は、診断会社やツールがサーバーやネットワーク機器の脆弱性と設定の不備を調べるもので、プラットフォーム診断とも呼ばれます。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>経済産業省 情報セキュリティサービス基準 第4版（2024年4月4日、PDF） <a href="https://www.meti.go.jp/policy/netsecurity/shinsatouroku/zyouhoukizyun4.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/shinsatouroku/zyouhoukizyun4.pdf</a></li>
+    <li>IPA 情報セキュリティサービス基準適合サービスリスト <a href="https://www.ipa.go.jp/security/it-service/service_list.html" target="_blank" rel="noopener">www.ipa.go.jp/security/it-service/service_list.html</a></li>
+    <li>IPA 情報セキュリティサービス基準適合サービスリスト 脆弱性診断サービス（2026年10月9日掲載、PDF） <a href="https://www.ipa.go.jp/security/ug65p90000019fc0-att/20261009_2.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/ug65p90000019fc0-att/20261009_2.pdf</a></li>
+    <li>NIST SP 800-115 Technical Guide to Information Security Testing and Assessment <a href="https://csrc.nist.gov/pubs/sp/800/115/final" target="_blank" rel="noopener">csrc.nist.gov/pubs/sp/800/115/final</a></li>
+    <li>NIST SP 800-115（PDF） <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf" target="_blank" rel="noopener">nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf</a></li>
+    <li>AWS 侵入テスト（ペネトレーションテスト） <a href="https://aws.amazon.com/jp/security/penetration-testing/" target="_blank" rel="noopener">aws.amazon.com/jp/security/penetration-testing/</a></li>
+    <li>AWS What is Amazon Inspector? <a href="https://docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html" target="_blank" rel="noopener">docs.aws.amazon.com/inspector/latest/user/what-is-inspector.html</a></li>
+    <li>警察庁 令和7年におけるサイバー空間をめぐる脅威の情勢等について（PDF） <a href="https://www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf" target="_blank" rel="noopener">www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf</a></li>
+    <li>IPA 中小企業のための 実例で学ぶサイバーセキュリティリスク事例集（PDF） <a href="https://www.ipa.go.jp/security/reports/sme/rcu1hd0000009k82-att/sme-jirei.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/reports/sme/rcu1hd0000009k82-att/sme-jirei.pdf</a></li>
+    <li>三菱電機デジタルイノベーション プラットフォーム診断 <a href="https://www.mitsubishielectric.co.jp/medigital/solution/security-shindan/platform/" target="_blank" rel="noopener">www.mitsubishielectric.co.jp/medigital/solution/security-shindan/platform/</a></li>
+    <li>ソフトクリエイト SCSmart プラットフォーム診断 <a href="https://www.softcreate.co.jp/solution/security/detail/scsmart-platform" target="_blank" rel="noopener">www.softcreate.co.jp/solution/security/detail/scsmart-platform</a></li>
+    <li>ユービーセキュア プラットフォーム診断 <a href="https://www.ubsecure.jp/assessment/network" target="_blank" rel="noopener">www.ubsecure.jp/assessment/network</a></li>
+    <li>Tenable Nessus Essentials <a href="https://www.tenable.com/products/nessus/nessus-essentials" target="_blank" rel="noopener">www.tenable.com/products/nessus/nessus-essentials</a></li>
+    <li>Nmap Network Scanning: Legal Issues <a href="https://nmap.org/book/legal-issues.html" target="_blank" rel="noopener">nmap.org/book/legal-issues.html</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=platform" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./vpn.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年11月最新】VPN脆弱性診断はどこに頼むか</div></a>
+    <a href="./asm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ASM診断とサブドメイン乗っ取り【2026年版】</div></a>
+    <a href="./pentest.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ペネトレーションテストを頼める会社の比較【2026年版】</div></a>
+    <a href="./ryokin.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">脆弱性診断の料金の比較【2026年版】</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=platform" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

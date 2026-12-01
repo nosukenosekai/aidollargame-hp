@@ -57,7 +57,7 @@
  "headline": "ChatGPTの情報漏洩対策【企業向け・2026年11月最新】｜漏れる3つの経路、事例、防ぐ設定、法人プラン、AIエージェント",
  "description": "ChatGPTの情報漏洩対策を企業向けに一次資料でまとめました。漏れる3つの経路（学習・アカウント盗難10万1,134台・不具合）、Samsungなど4つの事例、学習を止める設定、OpenAI・Microsoft・Googleの法人向けの扱い、AIエージェントとシャドーAIの対策、国とIPAの資料7本。",
  "datePublished": "2026-11-25",
- "dateModified": "2026-11-30",
+ "dateModified": "2026-12-01",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部"
@@ -184,6 +184,46 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "社員向けには「AI利用者のためのセキュリティ豆知識」（2026年4月）、会社のセキュリティ担当者向けには「生成AIおよびAIエージェントを安全に活用するための手引書」（2026年7月）があります。中小企業向けの「中小企業の情報セキュリティ対策ガイドライン」第4.0版にも、生成AIの利用の注意点4つを書いたコラムがあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ChatGPTに機密情報を入力できないようにする方法はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DLP（データ損失防止）という仕組みで、送ろうとしている中身に機密情報があれば止められます。MicrosoftPurviewのDLPはEdgeforBusinessに組み込まれていて、管理しているパソコンから個人向けのChatGPTやGeminiなどへの貼り付けやアップロードをブロックできます（MicrosoftLearn）。私物のスマホからの利用は止められません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ChatGPTのAPIなら入力した情報は学習されませんか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "OpenAIは、2023年3月1日からAPIに送ったデータをモデルの学習に使わないとしています（利用者が共有を選んだ場合を除く）。ただし不正利用の監視のためのログが既定で最大30日保存されます。事前に承認を受けた会社はZeroDataRetentionを選べます（OpenAIAPIの公式ドキュメント）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Azure OpenAIに入力したデータはOpenAIに渡りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftの公式ドキュメントは、Azure（MicrosoftFoundry）で使うAzureOpenAIなどのモデルに送ったプロンプトと出力はOpenAIに渡されず、許可なく基盤モデルの学習にも使われないと書いています。不正利用の疑いがある場合はMicrosoftの社員が確認することがあり、会社が申請して承認されれば止められます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ChatGPTの過去の会話も学習させないようにできますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "オプトアウトの設定が対象にするのは、設定したあとの新しい会話です（OpenAIのヘルプ）。既に入れた内容を消すにはチャットを削除します。削除したチャットは30日以内にOpenAIのシステムから完全に削除される予定になり、元には戻せません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ChatGPTの「Do not train on my content」と設定のオフは何が違いますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "OpenAIのヘルプでは、設定のDatacontrolsで「Improvethemodelforeveryone」をオフにすることと、PrivacyPortalで「Donottrainonmycontent」を選ぶことは、どちらか一方で足ります。どちらも、それ以降の会話を学習に使わないための操作です。"
    }
   }
  ]
@@ -320,7 +360,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">GENERATIVE AI</div>
   <h1>ChatGPTの情報漏洩対策【企業向け・2026年11月最新】｜漏れる3つの経路、事例、防ぐ設定、法人プラン、AIエージェント</h1>
-  <div class="meta"><span>2026 / 11 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約14分</span></div>
+  <div class="meta"><span>2026 / 12 / 01 更新</span><span>AIdollargame 編集部</span><span>読了 約14分</span></div>
 </div>
 <article class="body">
 
@@ -471,6 +511,30 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 
+<!-- round14 -->
+<h2 data-en="DLP">入力そのものを止める道具（DLP）</h2>
+<p>社内ルールで「個人情報を入れない」と決めても、社員が貼り付けるのを止めるのは社員本人です。DLP（Data Loss Prevention、データ損失防止）は、送ろうとしている中身を見て、マイナンバーやカード番号などの機密情報が含まれていれば送信を止める仕組みです。このページの上で触れたCASB・SWGが「どのAIへの通信か」で止めるのに対し、DLPは「何を送ろうとしているか」で止めます。</p>
+<p>例えば Microsoft の公式ドキュメント（Microsoft Learn「Edge for Business におけるクラウド アプリのデータ損失防止」、2026年9月1日更新）では、Microsoft Purview の DLP が Edge for Business に組み込まれていて、会社が管理するパソコンから、会社が管理していない AI アプリへの機密情報の共有を防げると書かれています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>公式ドキュメントに書かれていること</th></tr></thead><tbody>
+<tr><td>対象のAIアプリの例</td><td>ChatGPT（個人向け）、Google Gemini、Microsoft Copilot 365 Chat、Perplexity AI、DeepSeek、Grok、Meta AI、Notion AI など</td></tr>
+<tr><td>止められる操作</td><td>テキストのアップロード、ファイルのアップロード、貼り付け、コピー、印刷など。操作ごとに許可・ブロック・記録を選ぶ</td></tr>
+<tr><td>条件</td><td>Edge for Business のバージョン158以降。Intune で管理しているパソコンでは、仕事用・個人用・InPrivate のどのプロファイルにも適用。B2Bのゲストユーザーには適用されない</td></tr>
+</tbody></table></div>
+<p>Edge以外のブラウザーで使われると止められないため、公式ドキュメントは、保護されていないブラウザーで対象のアプリを開くとブロックしてEdge for Businessに誘導する設定も挙げています。必要なライセンスは同じページから案内される別のページにあり、このページでは確かめていません（未確認）。どの製品でも、会社が管理していない私物のスマホからの利用は止められません。</p>
+
+<h2 data-en="API AZURE">APIやAzureで社内専用の画面を作る場合のデータの扱い</h2>
+<p>個人向けのChatGPTを社員に使わせる代わりに、APIやMicrosoftのAzureを通して社内専用の画面を作る会社もあります。この場合のデータの扱いは、各社の公式ページで次のように書かれています（2026年12月1日確認）。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>使い方</th><th>学習に使われるか</th><th>保存のされ方</th></tr></thead><tbody>
+<tr><td>OpenAI の API</td><td>2023年3月1日から、APIに送ったデータはモデルの学習に使わない（自分で共有を選んだ場合を除く）</td><td>不正利用の監視のためのログが既定で最大30日保存される。事前の承認を受けた会社は、Zero Data Retention などで監視用ログから中身を外せる</td></tr>
+<tr><td>Azure（Microsoft Foundry）の Azure OpenAI など</td><td>許可や指示なしに生成AIの基盤モデルの学習には使われない。OpenAI など、モデルの提供元には渡されない</td><td>モデル自体には保存されない。不正利用の疑いがあると、Microsoftの認可された社員が確認のために見る場合がある。会社が申請して承認されると、この保存と確認を止められる</td></tr>
+</tbody></table></div>
+<p>OpenAIのヘルプには、API の一部の利用者（保存の条件を変えていない、営業担当が付いていない利用者）の内容を、不正利用を見つけるための安全用の分類の学習と評価に使う場合がある、とも書かれています。基盤モデルの学習とは別の扱いです。Microsoftのページは、2026年11月1日以降に出たモデルでは、監視の保存を止める仕組みを今後発表する日から使えなくする、と書いています（2026年11月26日更新）。どちらも条件が変わるので、契約の前と、使うモデルを変えるときに公式ページを見直します。</p>
+
+<h2 data-en="PAST CHATS">既に入力してしまった会話はどうなるか</h2>
+<p>「学習に使わせない」設定をあとからオンにしても、対象になるのはそれ以降の会話です。OpenAIのヘルプ（How your data is used to improve model performance）は、オプトアウトしたあとは新しい会話をモデルの改善に使わない、と書いています。方法は、設定の Data controls で「Improve the model for everyone」をオフにするか、OpenAI の Privacy Portal で「Do not train on my content」を選ぶかのどちらかで、両方やる必要はありません。</p>
+<p>既に入れてしまった内容を消したいときは、チャットを削除します。OpenAIのヘルプでは、削除したチャットはすぐ画面から消え、30日以内にOpenAIのシステムから完全に削除される予定になります。ただし、既に匿名化されてアカウントから切り離されたもの、安全や法律の理由で長く保存が必要なものは例外です。削除したチャットは戻せません。アーカイブしただけでは、学習の対象かどうかは変わりません。</p>
+<p>個人のアカウントで個人情報を入れてしまった場合は、チャットの削除と合わせて、会社として個人情報保護委員会への報告が必要かを判断します。考え方は <a href="./roei.html" style="color:#111111;text-decoration:underline;">報告の義務と期限</a> にあります。ChatGPT Business・Enterprise では、評価ボタンを押しても学習には使われず、管理者は評価ボタン自体を止められます。社員の誤操作を減らしたい会社は、個人向けのプランより法人向けのプランを使います。</p>
+
 <h2>よくある質問</h2>
 <h3>ChatGPTに入力した情報は漏れますか？</h3>
 <p>入力した内容は運営会社に渡り、個人向けの ChatGPT では設定によって学習に使われる場合があります。OpenAI の公式ヘルプでは、Settings → Data controls の「Improve the model for everyone」をオフにすると学習に使われなくなり、ChatGPT Business・Enterprise・Edu と API は既定で学習に使われません。</p>
@@ -496,6 +560,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>IPAのAIセキュリティの資料はどれを見ればいいですか？</h3>
 <p>社員向けには「AI利用者のためのセキュリティ豆知識」（2026年4月）、会社のセキュリティ担当者向けには「生成AIおよびAIエージェントを安全に活用するための手引書」（2026年7月）があります。中小企業向けの「中小企業の情報セキュリティ対策ガイドライン」第4.0版にも、生成AIの利用の注意点4つを書いたコラムがあります。</p>
 
+<h3>ChatGPTに機密情報を入力できないようにする方法はありますか？</h3>
+<p>DLP（データ損失防止）という仕組みで、送ろうとしている中身に機密情報があれば止められます。Microsoft Purview の DLP は Edge for Business に組み込まれていて、管理しているパソコンから個人向けの ChatGPT や Gemini などへの貼り付けやアップロードをブロックできます（Microsoft Learn）。私物のスマホからの利用は止められません。</p>
+<h3>ChatGPTのAPIなら入力した情報は学習されませんか？</h3>
+<p>OpenAIは、2023年3月1日からAPIに送ったデータをモデルの学習に使わないとしています（利用者が共有を選んだ場合を除く）。ただし不正利用の監視のためのログが既定で最大30日保存されます。事前に承認を受けた会社は Zero Data Retention を選べます（OpenAI API の公式ドキュメント）。</p>
+<h3>Azure OpenAIに入力したデータはOpenAIに渡りますか？</h3>
+<p>Microsoftの公式ドキュメントは、Azure（Microsoft Foundry）で使う Azure OpenAI などのモデルに送ったプロンプトと出力は OpenAI に渡されず、許可なく基盤モデルの学習にも使われないと書いています。不正利用の疑いがある場合はMicrosoftの社員が確認することがあり、会社が申請して承認されれば止められます。</p>
+<h3>ChatGPTの過去の会話も学習させないようにできますか？</h3>
+<p>オプトアウトの設定が対象にするのは、設定したあとの新しい会話です（OpenAIのヘルプ）。既に入れた内容を消すにはチャットを削除します。削除したチャットは30日以内にOpenAIのシステムから完全に削除される予定になり、元には戻せません。</p>
+<h3>ChatGPTの「Do not train on my content」と設定のオフは何が違いますか？</h3>
+<p>OpenAIのヘルプでは、設定の Data controls で「Improve the model for everyone」をオフにすることと、Privacy Portal で「Do not train on my content」を選ぶことは、どちらか一方で足ります。どちらも、それ以降の会話を学習に使わないための操作です。</p>
+
 <div class="sources">
   <h3>出典（総務省・個人情報保護委員会・IPA・OpenAI公式・RIZAPの公表。2026年11月25日・2026年11月30日確認）</h3>
   <ul>
@@ -520,6 +595,11 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>総務省 同ガイドラインの公表（報道資料） <a href="https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00282.html" target="_blank" rel="noopener">www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00282.html</a></li>
     <li>総務省・経済産業省 AI事業者ガイドライン（第1.2版） <a href="https://www.soumu.go.jp/main_content/001064279.pdf" target="_blank" rel="noopener">www.soumu.go.jp/main_content/001064279.pdf</a></li>
     <li>個人情報保護委員会 生成AIサービスの利用に関する注意喚起等（2023年6月2日） <a href="https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf" target="_blank" rel="noopener">www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf</a></li>
+      <li>Microsoft Learn「Edge for Business におけるクラウド アプリのデータ損失防止の詳細」（2026年9月1日更新） <a href="https://learn.microsoft.com/ja-jp/purview/dlp-browser-dlp-learn" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/purview/dlp-browser-dlp-learn</a></li>
+    <li>Microsoft Learn「Microsoft Foundry における Azure が販売する Foundry モデルのデータ、プライバシー、セキュリティ」（2026年11月26日更新） <a href="https://learn.microsoft.com/ja-jp/azure/ai-foundry/responsible-ai/openai/data-privacy" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/azure/ai-foundry/responsible-ai/openai/data-privacy</a></li>
+    <li>OpenAI API「Data controls in the OpenAI platform」 <a href="https://platform.openai.com/docs/guides/your-data" target="_blank" rel="noopener">platform.openai.com/docs/guides/your-data</a></li>
+    <li>OpenAI Help Center「How your data is used to improve model performance」 <a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance" target="_blank" rel="noopener">help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance</a></li>
+    <li>OpenAI Help Center「How to delete and archive chats in ChatGPT」 <a href="https://help.openai.com/en/articles/8809935-how-to-delete-and-archive-chats-in-chatgpt" target="_blank" rel="noopener">help.openai.com/en/articles/8809935-how-to-delete-and-archive-chats-in-chatgpt</a></li>
   </ul>
 </div>
 

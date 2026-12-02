@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【2026年12月最新】SaaSのセキュリティリスクと対策｜総務省・IPAのガイドラインと選び方のチェックシート15項目、シャドーIT | AIdollargame</title>
+<meta name="description" content="SaaSのセキュリティリスク6つを、当事者の発表した事例（社員情報14,762件、延べ約900万件など）と並べて整理。総務省・経済産業省・IPAのガイドライン6つ、IPAの選び方チェックシート15項目、使い始めたら確かめる6つの設定、シャドーITの見つけ方まで。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/saas.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="【2026年12月最新】SaaSのセキュリティリスクと対策｜総務省・IPAのガイドラインと選び方のチェックシート15項目、シャドーIT">
+<meta property="og:description" content="SaaSのセキュリティリスク6つを、当事者の発表した事例（社員情報14,762件、延べ約900万件など）と並べて整理。総務省・経済産業省・IPAのガイドライン6つ、IPAの選び方チェックシート15項目、使い始めたら確かめる6つの設定、シャドーITの見つけ方まで。">
+<meta property="og:url" content="https://aidollargame.com/security/saas.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SaaSのセキュリティリスクと対策">
+<meta name="twitter:description" content="SaaSのセキュリティリスク6つを、当事者の発表した事例（社員情報14,762件、延べ約900万件など）と並べて整理。総務省・経済産業省・IPAのガイドライン6つ、IPAの選び方チェックシート15項目、使い始めたら確かめる6つの設定、シャドーITの見つけ方まで。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "SaaSのセキュリティリスクと対策",
+   "item": "https://aidollargame.com/security/saas.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "【2026年12月最新】SaaSのセキュリティリスクと対策｜総務省・IPAのガイドラインと選び方のチェックシート15項目、シャドーIT",
+ "description": "SaaSのセキュリティリスク6つを、当事者の発表した事例（社員情報14,762件、延べ約900万件など）と並べて整理。総務省・経済産業省・IPAのガイドライン6つ、IPAの選び方チェックシート15項目、使い始めたら確かめる6つの設定、シャドーITの見つけ方まで。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  }
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/saas.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "SaaS セキュリティリスク"
+  },
+  {
+   "@type": "Thing",
+   "name": "SaaS セキュリティ 対策 中小企業"
+  },
+  {
+   "@type": "Thing",
+   "name": "SaaS セキュリティガイドライン"
+  },
+  {
+   "@type": "Thing",
+   "name": "SaaS 設定ミス 情報漏えい"
+  },
+  {
+   "@type": "Thing",
+   "name": "シャドーIT"
+  },
+  {
+   "@type": "Thing",
+   "name": "SaaS 選び方 セキュリティチェックシート"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "SaaSのセキュリティリスクには何がありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "アカウントの乗っ取り、設定ミスによる公開、退職者や権限の残り、SaaS事業者や委託先からの漏えい、サービスの停止とデータの消失、シャドーITの6つに分けられます。このうち4つは利用する会社の設定と運用で防ぐものです。2026年1月〜11月24日に当事者が発表した19件のうち、委託先やSaaS事業者が起点のものは9件でした。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SaaSのセキュリティについて国のガイドラインはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "「SaaSセキュリティガイドライン」という名前の国の文書は確認できませんでした。使う中小企業向けにはIPAの「中小企業のためのクラウドサービス安全利用の手引き」（ガイドライン第4.0版の付録7）、設定ミスについては総務省の「クラウドサービス利用・提供における適切な設定のためのガイドライン」（2022年10月）、提供する事業者向けには総務省の「クラウドサービス提供における情報セキュリティ対策ガイドライン（第3版）」（2021年9月）があります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SaaSを選ぶときのセキュリティチェックシートはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの手引きに「クラウドサービス安全利用チェックシート」があり、選ぶとき6項目、使うとき4項目、管理するとき5項目の合計15項目です。事業者の信頼性、SLA、公開されている対策、解約したときのデータの扱い、データを置く国などを確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SaaSの責任分界（責任共有モデル）はどうなっていますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "総務省の設定ガイドラインでは、SaaSの場合、利用する会社が受け持つのは利用者のアカウントと業務データの設定で、アプリの動作から下はSaaSの事業者が受け持ちます。共有の範囲、権限、多要素認証、退職者のアカウントは利用する会社の受け持ちです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "シャドーITとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "会社が認めていないまま、社員が私物の端末や個人で申し込んだクラウドのサービスを業務に使う状態です。会社が知らない場所にデータがあるため、権限の管理も、退職のときのデータの消去もできません。カード明細、登録確認のメール、Microsoft 365やGoogle Workspaceの連携アプリの一覧から見つけられます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "シャドーITを見つけるツールはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "CASBと呼ばれる種類の道具が使えます。Microsoft Defender for Cloud Apps は、端末やファイアウォールの通信の記録から使われているクラウドのアプリを見つけ、31,000を超えるアプリを90を超えるリスクの項目で評価したカタログと照らし合わせます。カタログに無いアプリは既定では見つけられません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SaaSの設定ミスで情報漏えいした事例はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "マイナビ（2025年10月発表）は社員の端末を管理するクラウドの権限の誤りで社員情報14,762件が約2年10か月、セゾンテクノロジー（2026年2月発表）は業務の自動化のクラウドの設定で申込書1,214件が約5年、見られる状態でした。NISCは2021年1月に、Salesforceの製品の設定の不備について利用者に見直しを呼びかけています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SaaSの事業者がISMSなどの認証を持っていれば安全ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "認証は、決められた管理の仕組みがその時点であったことを示すもので、事故が起きないことの約束ではありません。また、認証は事業者の受け持ちの範囲についてのもので、利用する会社の多要素認証、共有、権限の設定は対象外です。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">SAAS SECURITY</div>
+  <h1>【2026年12月最新】SaaSのセキュリティリスクと対策｜総務省・IPAのガイドラインと選び方のチェックシート15項目、シャドーIT</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/cloud-shogai-1007-2026-hero.jpg" alt="青い照明のデータセンターに並ぶサーバーのラック" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>SaaSのセキュリティで利用する会社が受け持つのは、アカウント、権限、共有の範囲、預けるデータの設定です。アプリやサーバーそのものの守りはSaaSの事業者が受け持ちますが、盗まれたパスワードでのログインや共有の設定ミスは事業者からは正規の利用に見えます（総務省の設定ガイドライン）。選ぶときはIPAの「クラウドサービス安全利用の手引き」の15項目、使い始めたら多要素認証、共有、退職者、記録、バックアップの設定を確かめます。</div>
+
+<h2 data-en="WHAT IS SAAS SECURITY" class="blue">SaaSのセキュリティとは：会社が受け持つのは「アカウント」と「データ」と「設定」</h2>
+<p>SaaSは、会計、勤怠、給与、メール、ファイル共有、顧客管理のようなソフトを、自社でサーバーを持たずにインターネット越しに使うサービスです。IPA（情報処理推進機構）の「中小企業のためのクラウドサービス安全利用の手引き」は、自社でシステムを持つ場合は自社が対策すればよいが、クラウドサービスではサービスを提供する事業者に任せる部分が出てくる、と書いています。任せた部分は利用する会社が直接は管理できないので、機能だけでなく、サービスに付いているセキュリティ対策を確かめてから使うよう求めています。</p>
+<p>同じ手引きは、クラウドサービスに特有のリスクとして次の3つを挙げています。</p>
+<ul>
+<li>インターネットを使うので、外から攻撃を受けやすい。</li>
+<li>1台のコンピュータを多くの利用者で共用するので、1か所の事故が多くの利用者に広がる。</li>
+<li>1つのサービスが、データセンター、回線、サーバー、ソフトなど複数の事業者の組み合わせでできているので、対策のすべてを把握しにくい。</li>
+</ul>
+<p>総務省の「クラウドサービス利用・提供における適切な設定のためのガイドライン」（2022年10月）は、クラウドの安全を事業者と利用者で分け合う「責任共有モデル」を前提にしています。SaaSの場合、利用する会社が受け持つのは、利用者のアカウントと業務データの設定です。アプリの動作から下はSaaSの事業者が受け持ちます。IaaS・PaaSとの違いと、SIerに設定を任せた場合の責任は <a href="./cloudshindan.html" style="color:#111111;text-decoration:underline;">クラウドセキュリティ診断のページ</a> にまとめています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>受け持つ人</th><th>SaaSで受け持つもの</th><th>具体的な例</th></tr></thead><tbody>
+<tr><td class="n">SaaSの事業者</td><td>建物、サーバー、ネットワーク、OS、アプリそのものの更新と守り</td><td>アプリの脆弱性を直す、データセンターの入退室を管理する、障害から復旧する</td></tr>
+<tr><td class="n">利用する会社</td><td>誰にアカウントを渡すか、どの権限を渡すか、ログインの方法、共有の範囲、預けるデータの中身</td><td>多要素認証を入れる、退職者のアカウントを止める、「リンクを知っている全員」の共有を閉じる、手元にバックアップを取る</td></tr>
+<tr><td class="n">両方で確かめる</td><td>契約、事故のときの連絡、データの返却と消去</td><td>利用規約、SLA（サービスの品質の約束）、解約したときのデータの扱い</td></tr>
+</tbody></table></div>
+<p>つまり、SaaSの事業者がどれだけ固く守っていても、社員のパスワードが盗まれて多要素認証が入っていなければ、正しいIDとパスワードでログインされた操作はSaaSから見れば正規の利用です。SaaSのセキュリティ対策は、事業者を選ぶ段階と、使い始めてからの自社の設定の2つに分かれます。</p>
+
+<h2 data-en="USAGE" class="amber">企業はどのくらいSaaSを使っているか（総務省の調査）</h2>
+<p>総務省の「令和6年通信利用動向調査」（2024年8月末時点、常用雇用者100人以上の企業2,330社が回答）では、クラウドサービスを一部でも使っている企業の割合が8割を超えました。使っているサービスの内容は次のとおりです（複数回答、クラウドサービスを使っている企業の回答）。</p>
+<ul>
+<li>ファイル保管・データ共有: 71.0%</li>
+<li>社内情報共有・ポータル: 57.6%</li>
+<li>電子メール: 56.8%</li>
+</ul>
+<p>使う理由で最も多かったのは「場所、機器を選ばずに利用できるから」（50.2%）、次が「資産、保守体制を社内に持つ必要がないから」（42.6%）でした。この調査の対象は100人以上の企業で、100人未満の会社の利用率は出ていません（未確認）。ファイル、社内の連絡、メールという、会社の中身の大部分がSaaSの上にある会社が多い、ということは言えます。</p>
+
+<h2 data-en="RISKS" class="blue">SaaSのセキュリティリスク6つと、実際に起きた例</h2>
+<p>SaaSで起きる事故は、どこが原因かで6つに分けられます。下の例は、当事者が公式に発表したものと、公的機関の公表資料だけです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>リスク</th><th>何が起きるか</th><th>公表された例・資料</th><th>主に防ぐ人</th></tr></thead><tbody>
+<tr><td class="n">1. アカウントの乗っ取り</td><td>盗まれたパスワードでログインされ、メールやファイルを抜かれる。偽のメールの送り元に使われる</td><td>ジャパン・アーツ（2026年10月）は知人を装ったメールのリンクにパスワードを入力し、連絡先5,376件</td><td>利用する会社</td></tr>
+<tr><td class="n">2. 設定ミスによる公開</td><td>共有や閲覧の範囲を誤り、社外や想定外の人から見える</td><td>マイナビ（2025年10月）は社員情報14,762件が約2年10か月、セゾンテクノロジー（2026年2月）は申込書1,214件が約5年、見られる状態だった</td><td>利用する会社</td></tr>
+<tr><td class="n">3. 退職者・権限の残り</td><td>辞めた人や異動した人のアカウントと権限が残り、使われる</td><td>総務省の設定ガイドラインは、退職者のIDを止めないと不正に使われると書いている</td><td>利用する会社</td></tr>
+<tr><td class="n">4. SaaS事業者・委託先からの漏えい</td><td>SaaSの事業者のシステムの脆弱性や、事業者の担当者の認証情報から、預けたデータが漏れる</td><td>ユミルリンク（2026年10月、メール配信SaaS、延べ約900万件の試算）、スカラ（2026年10月、FAQのSaaS、最大713,126件）</td><td>SaaSの事業者（選ぶのは利用する会社）</td></tr>
+<tr><td class="n">5. 停止・データの消失</td><td>障害やランサムウェアでサービスが止まる。データが戻らない</td><td>IDCフロンティア（2026年10月）は東日本リージョンが止まり、495の企業・自治体に影響</td><td>両方（手元のバックアップは利用する会社）</td></tr>
+<tr><td class="n">6. シャドーIT</td><td>会社が把握していないSaaSに、社員が業務のデータを入れる</td><td>このページの下の章</td><td>利用する会社</td></tr>
+</tbody></table></div>
+<p>2026年1月から11月24日までに当事者が公式に発表した事例19件のうち、委託先やSaaSの事業者が起点のものは9件でした（一覧は <a href="./jirei.html" style="color:#111111;text-decoration:underline;">2026年のサイバー攻撃・情報漏えいの事例</a>）。自社のパソコンやネットワークを固めても、預けた先から漏れることがあります。設定ミスの事例の詳しい中身は <a href="./cloud.html" style="color:#111111;text-decoration:underline;">クラウドの設定ミスによる情報漏えい</a> に、委託先から漏れたときの責任の分け方は <a href="./gaichu.html" style="color:#111111;text-decoration:underline;">セキュリティの外注・委託先の確認</a> にまとめています。</p>
+<p>SaaSの設定については、内閣サイバーセキュリティセンター（NISC）が2021年1月29日に、Salesforceの製品でデータのアクセス権などの設定に不備があると意図しない情報が外から見られる可能性があるとして、利用状況と設定の見直しを呼びかけたことがあります。SaaSの不具合ではなく、利用する会社の設定が原因になる例として知られています。</p>
+
+<h2 data-en="GUIDELINES" class="amber">SaaSのセキュリティガイドライン：総務省・経済産業省・IPAの公式資料</h2>
+<p>「SaaSセキュリティガイドライン」という名前の国の文書は、確認できず（未確認）です。SaaSを使う会社と提供する会社に向けた公式の資料は、次のものがあります。読む人によって、使う資料が違います。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>資料</th><th>出した機関・時期</th><th>読む人</th><th>中身</th></tr></thead><tbody>
+<tr><td class="n">中小企業のためのクラウドサービス安全利用の手引き</td><td>IPA。中小企業の情報セキュリティ対策ガイドライン第4.0版（2026年3月）の付録7</td><td>SaaSを使う中小企業</td><td>選ぶとき、使うとき、管理するときの15項目のチェックシートと解説。全8ページ</td></tr>
+<tr><td class="n">クラウドサービス利用・提供における適切な設定のためのガイドライン</td><td>総務省。2022年10月31日</td><td>使う会社と提供する会社</td><td>設定ミスを防ぐための考え方と、責任共有モデル。2024年4月26日に続編の「クラウドの設定ミス対策ガイドブック」</td></tr>
+<tr><td class="n">クラウドサービス提供における情報セキュリティ対策ガイドライン（第3版）</td><td>総務省。2021年9月30日</td><td>SaaS・PaaS・IaaSを提供する事業者</td><td>事業者がする対策を、全種類共通、SaaS、PaaS・IaaSの3つに分けて示す。第3版で責任分界の観点を追加</td></tr>
+<tr><td class="n">クラウドサービス利用のための情報セキュリティマネジメントガイドライン</td><td>経済産業省。2013年度版</td><td>クラウドを使う会社の管理者</td><td>JIS Q 27002 の管理策から、クラウドを使うときに選ぶ対策の手引き</td></tr>
+<tr><td class="n">SaaS向けSLAガイドライン</td><td>経済産業省。2008年1月21日</td><td>SaaSを使う会社と提供する会社</td><td>稼働率、障害の連絡、データの扱いなど、SLAに書く項目。中小企業のSaaS利用を想定</td></tr>
+<tr><td class="n">ISMAP・ISMAP-LIU</td><td>デジタル庁・NISC・総務省・経済産業省。ISMAP-LIUは2022年11月1日に運用開始</td><td>政府機関（民間が選ぶときの目安にもなる）</td><td>政府が求める基準を満たしたクラウドを評価して登録する制度。ISMAP-LIUはリスクの小さい業務に使うSaaS向け</td></tr>
+</tbody></table></div>
+<p>中小企業がまず開くのは、IPAの手引きです。8ページで、チェックシートと例が同じ冊子に入っています。総務省の第3版と経済産業省の2つは、事業者向けか、管理の担当者がいる会社向けの書き方です。</p>
+
+<h2 data-en="CHECKSHEET" class="blue">SaaSの選び方：IPAの15項目のチェックシート</h2>
+<p>IPAの手引きの「クラウドサービス安全利用チェックシート」は、15項目を3つの段階に分けています。下の表は、各項目の要点を短くまとめたものです。原文は手引きのPDFで確かめてください。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>段階</th><th>番号</th><th>確かめること（要点）</th></tr></thead><tbody>
+<tr><td class="n">選ぶとき</td><td>1</td><td>どの業務をSaaSで行い、どの情報を入れるかを決め、運用のルールを決めたか</td></tr>
+<tr><td class="n">選ぶとき</td><td>2</td><td>業務に合ったサービスか、何が良くなるかを確かめたか</td></tr>
+<tr><td class="n">選ぶとき</td><td>3</td><td>入れた情報が漏れる、書き換えられる、消える、サービスが止まるときの影響を確かめたか</td></tr>
+<tr><td class="n">選ぶとき</td><td>4</td><td>自社のルール（例えばマイナンバーの扱い）と矛盾しないか</td></tr>
+<tr><td class="n">選ぶとき</td><td>5</td><td>事業者は信頼できるか（財務情報、利用者数、セキュリティの方針、認証の取得）</td></tr>
+<tr><td class="n">選ぶとき</td><td>6</td><td>稼働率、障害の頻度、復旧の目標時間などの品質の約束（SLA）が示されているか</td></tr>
+<tr><td class="n">使うとき</td><td>7</td><td>サービスを分かっている管理の担当者を社内に決めたか</td></tr>
+<tr><td class="n">使うとき</td><td>8</td><td>使ってよい人だけが使えるように、アカウントと権限を管理しているか</td></tr>
+<tr><td class="n">使うとき</td><td>9</td><td>パスワードを共有しない、破られにくくする、2段階認証があれば使うなど、認証を厳しくしているか</td></tr>
+<tr><td class="n">使うとき</td><td>10</td><td>停止や消失に備えて、大事な情報を手元にも取り、複数の世代を残しているか</td></tr>
+<tr><td class="n">管理</td><td>11</td><td>通信の暗号化、侵入の検知、ウイルス対策、脆弱性への対応など、サービスの対策が具体的に公開されているか</td></tr>
+<tr><td class="n">管理</td><td>12</td><td>使い方が分からないときの窓口（受付時間、連絡方法、料金）があるか</td></tr>
+<tr><td class="n">管理</td><td>13</td><td>解約したとき、過去のデータを含めて返してもらえるか、残ったデータは消されるか</td></tr>
+<tr><td class="n">管理</td><td>14</td><td>事業者がデータに触れる条件、再委託先の監督、個人情報保護法への対応が規約に書かれているか</td></tr>
+<tr><td class="n">管理</td><td>15</td><td>データがどの国・地域のサーバーに置かれるか確かめたか</td></tr>
+</tbody></table></div>
+<p>手引きは、6・11・12・13番は中小企業庁の「スマートSMEサポーター」（情報処理支援機関）の開示情報で確かめられると書いています。</p>
+<h3>事業者の信頼性を見るときに使える認証と制度</h3>
+<p>チェックシートの5番（事業者の信頼性）を確かめるとき、IPAの手引きは次の制度を参考に挙げています。どれも、条件を満たすサービスを各制度のページで調べられます。</p>
+<ul>
+<li>ISMSクラウドセキュリティ認証（情報マネジメントシステム認定センター）: ISMS（JIS Q 27001）の認証に加えて、クラウドに固有の管理策（ISO/IEC 27017）を入れているかを認証する。</li>
+<li>クラウド情報セキュリティ監査制度（日本セキュリティ監査協会）: 監査の結果をCSマークで示す。外部監査の「ゴールド」と内部監査の「シルバー」の2種類。</li>
+<li>ASP・SaaS情報開示認定制度（日本クラウド産業協会）: 比べるために必要な情報を事業者が開示しているかを認定する。医療情報、特定個人情報など合計7種類のマーク。</li>
+<li>ISMAP: 政府が求める基準を満たしたクラウドを評価・登録する制度。</li>
+</ul>
+<p>認証は「その時点で、決められた管理の仕組みがあった」ことを示すもので、事故が起きないことの約束ではありません。認証を持つ事業者でも、利用する会社の設定（チェックシートの8〜10番）は自社で行います。取引先から届くセキュリティチェックシートに答える立場のときは、<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">セキュリティチェックシートが届いたら</a> に書き方をまとめています。</p>
+
+<h2 data-en="SETTINGS" class="amber">SaaSのセキュリティ対策：使い始めたら確かめる6つの設定</h2>
+<p>チェックシートの「使うとき」の項目を、管理画面で行う作業に置き換えると次のとおりです。会計、勤怠、ファイル共有など、どのSaaSでも名前は違っても同じ場所があります。</p>
+<ol>
+<li>管理者を2人までに絞る。管理者のアカウントは、ふだんのメールに使うアカウントと分ける（総務省の設定ガイドラインは、管理者と一般の利用者を分けないと乗っ取られやすいと書いています）。</li>
+<li>全員に多要素認証を入れる。SMSより、認証アプリやパスキーの方が偽サイトに強い方式です（<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証（MFA）のページ</a>）。</li>
+<li>共有の既定値を「社内のみ」にし、「リンクを知っている全員」の共有を一覧で数える。Microsoft 365 と Google Workspace の手順は <a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceのセキュリティ設定</a> に書いています。</li>
+<li>退職・異動の日にアカウントを止める手順を決める。どのSaaSにアカウントがあるかの一覧が無いと止めきれません（<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者のアカウント削除</a>）。</li>
+<li>ログイン記録と操作の記録を、何日残す設定かを確かめる。事故が分かるのは数か月後のことがあり、そのときに記録が消えていると、何が見られたか分かりません。</li>
+<li>大事なデータを手元にも取る。IPAの手引きは、SaaSのバックアップ機能に加えて社内の専用のハードディスクなどにも取り、2か月前、3か月前のように複数の世代を残すよう書いています（<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップの方法</a>）。</li>
+</ol>
+<p>SaaSの管理画面の設定を、機械で続けて確かめる道具をSSPM（SaaS Security Posture Management）と呼びます。総務省のガイドブックは、SSPMは世界で広く使われるSaaSには対応しているが、日本のSaaSには対応していないこともある、と注意しています。SSPMとCSPM・CASBの違いは <a href="./cloudshindan.html" style="color:#111111;text-decoration:underline;">クラウドセキュリティ診断・CSPMのページ</a> にまとめています。</p>
+
+<h2 data-en="SHADOW IT" class="blue">シャドーITとは：会社が把握していないSaaSの見つけ方</h2>
+<p>シャドーITは、会社が認めていないまま、社員が私物の端末や個人で申し込んだサービスを業務に使う状態のことです。ルールを決めて認めたうえで私物の端末を使うBYODとは区別されます（<a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODのページ</a>）。SaaSでは、社員が個人のアカウントで申し込んだファイル共有、翻訳、生成AI、議事録のサービスに、顧客の名簿や見積書を入れる形がよくあります。</p>
+<p>シャドーITの問題は、会社が知らない場所にデータがあることです。チェックシートの8番（使ってよい人だけが使える）も、13番（解約したときのデータ）も、会社が知っているSaaSにしか当てられません。社員が辞めたあと、個人のアカウントに入れた顧客の情報を消してもらう手段もありません。生成AIのサービスに入れる情報の決まりは <a href="./genai.html" style="color:#111111;text-decoration:underline;">生成AIのセキュリティ</a> にまとめています。</p>
+<h3>見つけ方：道具を使う方法</h3>
+<p>Microsoftの「Microsoft Defender for Cloud Apps」は、シャドーITの見つけ方を、見つけて特定する、評価して分析する、管理する、詳しい報告を作る、認めたアプリを制御する、の5つの段階に分けて説明しています。通信の記録（Microsoft Defender for Endpoint を入れたWindows 10・11の端末、ファイアウォールやプロキシのログ）から、社内で使われているクラウドのアプリを見つけ、31,000を超えるアプリを90を超えるリスクの項目で評価したカタログと照らし合わせます。カタログに無いアプリは、既定では見つけられません。同じページでMicrosoftは、組織で使われているクラウドのアプリは平均で1,000を超えると説明しています。</p>
+<p>この種類の道具はCASB（Cloud Access Security Broker）と呼ばれ、多くはSSE・SASEの製品の機能の1つとして売られています（<a href="./zerotrust.html" style="color:#111111;text-decoration:underline;">ゼロトラストのページ</a>）。</p>
+<h3>見つけ方：道具を使わない方法</h3>
+<p>社員が数十人までの会社では、道具を入れる前に、次の3つで大部分のSaaSが一覧になります。</p>
+<ul>
+<li>会社のクレジットカードの明細と経費精算から、毎月の少額の請求を拾う。</li>
+<li>会社のメールアドレス宛に届いた「アカウント登録の確認」「ようこそ」のメールを検索する。</li>
+<li>Microsoft 365 や Google Workspace の管理画面で、会社のアカウントでログインしている外部のアプリ（連携しているアプリ）の一覧を見る。</li>
+</ul>
+<p>見つけたSaaSは、禁止する前に、なぜ使っているのかを聞きます。Microsoftも同じ説明の中で、承認されていないアプリは正当な業務の目的で使われていることが多いので、ブロックする前にその部門と代わりの手段を話し合うよう勧めています。業務に要るものは会社の契約に切り替え、チェックシートを当てて、資産の一覧に載せます。</p>
+
+<h2 data-en="INCIDENT" class="amber">SaaSで事故が起きたとき、利用する会社がすること</h2>
+<p>SaaSの事業者から「不正アクセスがあった」と連絡が来たとき、または自社のアカウントで見覚えのない操作を見つけたときは、次の順で動きます。</p>
+<ol>
+<li>自社のどのアカウントとどのデータが関係するかを、事業者の発表と管理画面のログで確かめる。</li>
+<li>関係するアカウントのパスワードを変え、ログイン中のセッションを切り、多要素認証が入っているかを見直す。同じパスワードを使い回している他のサービスも変える（<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワードの管理</a>）。</li>
+<li>個人情報が含まれる場合は、個人情報保護委員会への報告と本人への通知が要るかを確かめる。IPAの手引きも、個人情報が漏れたときは個人情報保護委員会への報告が必要になることを挙げています。</li>
+<li>取引先の情報が含まれる場合は、契約で決めた連絡先と期限を確かめる。</li>
+</ol>
+<p>社内で誰が何をするかの手順は、<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応の手順</a> にまとめています。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=saas" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。SaaSについては、会社のドメインで使っているサービスの洗い出し、多要素認証と共有の設定の確認、なりすましメールを止める設定まで引き受けます。SSPM・CASBの製品の販売と運用、パソコンの監視（EDR）、WAFは引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。</p>
+
+
+<h2>よくある質問</h2>
+<h3>SaaSのセキュリティリスクには何がありますか？</h3>
+<p>アカウントの乗っ取り、設定ミスによる公開、退職者や権限の残り、SaaS事業者や委託先からの漏えい、サービスの停止とデータの消失、シャドーITの6つに分けられます。このうち4つは利用する会社の設定と運用で防ぐものです。2026年1月〜11月24日に当事者が発表した19件のうち、委託先やSaaS事業者が起点のものは9件でした。</p>
+<h3>SaaSのセキュリティについて国のガイドラインはありますか？</h3>
+<p>「SaaSセキュリティガイドライン」という名前の国の文書は確認できませんでした。使う中小企業向けにはIPAの「中小企業のためのクラウドサービス安全利用の手引き」（ガイドライン第4.0版の付録7）、設定ミスについては総務省の「クラウドサービス利用・提供における適切な設定のためのガイドライン」（2022年10月）、提供する事業者向けには総務省の「クラウドサービス提供における情報セキュリティ対策ガイドライン（第3版）」（2021年9月）があります。</p>
+<h3>SaaSを選ぶときのセキュリティチェックシートはありますか？</h3>
+<p>IPAの手引きに「クラウドサービス安全利用チェックシート」があり、選ぶとき6項目、使うとき4項目、管理するとき5項目の合計15項目です。事業者の信頼性、SLA、公開されている対策、解約したときのデータの扱い、データを置く国などを確かめます。</p>
+<h3>SaaSの責任分界（責任共有モデル）はどうなっていますか？</h3>
+<p>総務省の設定ガイドラインでは、SaaSの場合、利用する会社が受け持つのは利用者のアカウントと業務データの設定で、アプリの動作から下はSaaSの事業者が受け持ちます。共有の範囲、権限、多要素認証、退職者のアカウントは利用する会社の受け持ちです。</p>
+<h3>シャドーITとは何ですか？</h3>
+<p>会社が認めていないまま、社員が私物の端末や個人で申し込んだクラウドのサービスを業務に使う状態です。会社が知らない場所にデータがあるため、権限の管理も、退職のときのデータの消去もできません。カード明細、登録確認のメール、Microsoft 365やGoogle Workspaceの連携アプリの一覧から見つけられます。</p>
+<h3>シャドーITを見つけるツールはありますか？</h3>
+<p>CASBと呼ばれる種類の道具が使えます。Microsoft Defender for Cloud Apps は、端末やファイアウォールの通信の記録から使われているクラウドのアプリを見つけ、31,000を超えるアプリを90を超えるリスクの項目で評価したカタログと照らし合わせます。カタログに無いアプリは既定では見つけられません。</p>
+<h3>SaaSの設定ミスで情報漏えいした事例はありますか？</h3>
+<p>マイナビ（2025年10月発表）は社員の端末を管理するクラウドの権限の誤りで社員情報14,762件が約2年10か月、セゾンテクノロジー（2026年2月発表）は業務の自動化のクラウドの設定で申込書1,214件が約5年、見られる状態でした。NISCは2021年1月に、Salesforceの製品の設定の不備について利用者に見直しを呼びかけています。</p>
+<h3>SaaSの事業者がISMSなどの認証を持っていれば安全ですか？</h3>
+<p>認証は、決められた管理の仕組みがその時点であったことを示すもので、事故が起きないことの約束ではありません。また、認証は事業者の受け持ちの範囲についてのもので、利用する会社の多要素認証、共有、権限の設定は対象外です。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>IPA 中小企業の情報セキュリティ対策ガイドライン（第4.0版と付録の一覧） <a href="https://www.ipa.go.jp/security/guide/sme/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/about.html</a></li>
+    <li>IPA 中小企業のためのクラウドサービス安全利用の手引き（付録7、PDF） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0_app_7.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0_app_7.pdf</a></li>
+    <li>総務省 クラウドサービス利用・提供における適切な設定のためのガイドライン（2022年10月31日） <a href="https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00149.html" target="_blank" rel="noopener">www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00149.html</a></li>
+    <li>総務省 クラウドの設定ミス対策ガイドブック（2024年4月26日） <a href="https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00209.html" target="_blank" rel="noopener">www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00209.html</a></li>
+    <li>総務省 クラウドサービス提供における情報セキュリティ対策ガイドライン（第3版）の公表（2021年9月30日） <a href="https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00121.html" target="_blank" rel="noopener">www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00121.html</a></li>
+    <li>経済産業省 クラウドサービス利用のための情報セキュリティマネジメントガイドライン 2013年度版（PDF） <a href="https://www.meti.go.jp/policy/netsecurity/downloadfiles/cloudsec2013fy.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/downloadfiles/cloudsec2013fy.pdf</a></li>
+    <li>経済産業省 SaaS向けSLAガイドライン（2008年1月21日、PDF） <a href="https://www.meti.go.jp/policy/netsecurity/secdoc/contents/downloadfils/080121saasgl.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/secdoc/contents/downloadfils/080121saasgl.pdf</a></li>
+    <li>デジタル庁 ISMAP-LIUの運用を開始しました <a href="https://www.digital.go.jp/news/76af2f66-c63c-43ef-aa2d-90ab018d5a6c" target="_blank" rel="noopener">www.digital.go.jp/news/76af2f66-c63c-43ef-aa2d-90ab018d5a6c</a></li>
+    <li>総務省 令和6年通信利用動向調査の結果（2025年5月30日、PDF） <a href="https://www.soumu.go.jp/johotsusintokei/statistics/data/250530_1.pdf" target="_blank" rel="noopener">www.soumu.go.jp/johotsusintokei/statistics/data/250530_1.pdf</a></li>
+    <li>NISC Salesforceの製品の設定不備による意図しない情報が外部から参照される可能性について（2021年1月29日、PDF） <a href="https://www.cyber.go.jp/pdf/policy/infra/salesforce20210129.pdf" target="_blank" rel="noopener">www.cyber.go.jp/pdf/policy/infra/salesforce20210129.pdf</a></li>
+    <li>Microsoft Learn シャドウ IT の検出と管理（Microsoft Defender for Cloud Apps） <a href="https://learn.microsoft.com/ja-jp/defender-cloud-apps/tutorial-shadow-it" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-cloud-apps/tutorial-shadow-it</a></li>
+    <li>マイナビ 発表（2025年10月3日） <a href="https://www.mynavi.jp/topics/post_50495.html" target="_blank" rel="noopener">www.mynavi.jp/topics/post_50495.html</a></li>
+    <li>セゾンテクノロジー 発表（2026年2月9日） <a href="https://www.saison-technology.com/company/news/20260209_personal_information_leaked/" target="_blank" rel="noopener">www.saison-technology.com/company/news/20260209_personal_information_leaked/</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=saas" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./cloudshindan.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">クラウド設定診断とCSPMの基本</div></a>
+    <a href="./cloud.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">クラウドの設定ミスによる情報漏えい【2026年版】</div></a>
+    <a href="./m365.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">Microsoft 365・Google Workspaceのセキュリティ設定【</div></a>
+    <a href="./jirei.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">2026年のサイバー攻撃の被害事例【2026年版】</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=saas" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

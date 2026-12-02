@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【2026年12月最新】EDR・XDR・MDRとは？分かりやすく｜NDR・SIEM・SOARとの違いと、中小企業はどれを入れるか | AIdollargame</title>
+<meta name="description" content="XDR・MDR・NDR・SIEM・SOARの定義を、Microsoft・トレンドマイクロ・クラウドストライクの公式の説明で1枚の表に。XDRの4つの段階、ネイティブとオープンの違い、SOARのプレイブック、中小企業が入れるものを4つの問い（お助け隊の端末監視は1台月500〜2,000円）で決める方法まで。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/xdr.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="【2026年12月最新】EDR・XDR・MDRとは？分かりやすく｜NDR・SIEM・SOARとの違いと、中小企業はどれを入れるか">
+<meta property="og:description" content="XDR・MDR・NDR・SIEM・SOARの定義を、Microsoft・トレンドマイクロ・クラウドストライクの公式の説明で1枚の表に。XDRの4つの段階、ネイティブとオープンの違い、SOARのプレイブック、中小企業が入れるものを4つの問い（お助け隊の端末監視は1台月500〜2,000円）で決める方法まで。">
+<meta property="og:url" content="https://aidollargame.com/security/xdr.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="XDR・MDR・SOARとは（違い）">
+<meta name="twitter:description" content="XDR・MDR・NDR・SIEM・SOARの定義を、Microsoft・トレンドマイクロ・クラウドストライクの公式の説明で1枚の表に。XDRの4つの段階、ネイティブとオープンの違い、SOARのプレイブック、中小企業が入れるものを4つの問い（お助け隊の端末監視は1台月500〜2,000円）で決める方法まで。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "XDR・MDR・SOARとは（違い）",
+   "item": "https://aidollargame.com/security/xdr.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "【2026年12月最新】EDR・XDR・MDRとは？分かりやすく｜NDR・SIEM・SOARとの違いと、中小企業はどれを入れるか",
+ "description": "XDR・MDR・NDR・SIEM・SOARの定義を、Microsoft・トレンドマイクロ・クラウドストライクの公式の説明で1枚の表に。XDRの4つの段階、ネイティブとオープンの違い、SOARのプレイブック、中小企業が入れるものを4つの問い（お助け隊の端末監視は1台月500〜2,000円）で決める方法まで。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  }
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/xdr.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "EDR とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "XDR とは わかりやすく"
+  },
+  {
+   "@type": "Thing",
+   "name": "MDR とは"
+  },
+  {
+   "@type": "Thing",
+   "name": "NDR とは わかりやすく"
+  },
+  {
+   "@type": "Thing",
+   "name": "SIEM とは わかりやすく"
+  },
+  {
+   "@type": "Thing",
+   "name": "EDR XDR MDR 違い"
+  },
+  {
+   "@type": "Thing",
+   "name": "SOAR とは"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "XDRとは何ですか？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "XDR（Extended Detection and Response）は、パソコン、メール、アカウント、クラウド、ネットワークの記録を1か所で突き合わせ、攻撃を見つけて、調べて、止めるための道具です（Microsoftの説明）。EDRが見るのはパソコンの中だけですが、XDRは感染を運んだメールや、そのとき使われたアカウントのログインまで1つの出来事として並べます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDR・XDR・MDRの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EDRはパソコンの中の動きを見る道具、XDRはそれにメール・アカウント・クラウド・ネットワークの記録を足して突き合わせる道具、MDRはEDR（やXDR）の見張りと対応を外の専門チームが行うサービスです。EDRとXDRは警告を見る人が要り、MDRはその人を外から借りる形です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "MDRとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MDR（Managed Detection and Response）は、EDRを含む端末の守りを外の会社が運用し、監視、脅威の探索、調査、隔離などの対応までを行うサービスです（クラウドストライクの説明）。IPAのお助け隊サービスの端末監視型はこれに近い形で、1台月500円〜2,000円（税抜き）です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "NDRとは何ですか？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "NDR（Network Detection and Response）は、社内ネットワークを流れる通信のふるまいを見て、侵入した犯人が社内で広がる動きを探す道具です。パソコンに入れるEDRと違い、EDRを入れられない複合機やカメラの周りの通信も見られます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SIEMとは何ですか？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SIEM（Security Information and Event Management）は、ファイアウォール、サーバー、パソコン、クラウドのログを1か所に集め、組み合わせて異常を探す道具です。入れただけでは何も止めず、規則を作り警告を見る人がいて初めて動きます。中小企業では、監視サービスの会社が中で使う形が一般的です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOARとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SOAR（Security Orchestration, Automation and Response）は、別々のセキュリティの道具をつなぎ、見つけた後の対応をプレイブック（あらかじめ決めた手順）どおりに自動で進める道具です（Microsoftの説明）。悪いIPアドレスを止める、乗っ取られた疑いのあるアカウントを無効にする、などを自動で行います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "XDRとSIEMの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SIEMはどんな機器のログも取り込めますが、規則づくりと判断を人が担います。XDRは取り込める範囲が対応した製品に限られる代わりに、製品を作る会社の脅威の情報で判定し、対応まで自動でつなげます。トレンドマイクロは、XDRはSIEMの代わりではなく補うものと位置付けています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "中小企業にXDRは必要ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "社員が数十人までで担当者がいない会社では、XDRの製品を単独で入れるより、全台のウイルス対策、アカウントの多要素認証、EDRとMDR（お助け隊の端末監視型など）の組み合わせが先です。製品が5種類以上あり、警告を見る担当者がいる会社では、XDRで記録をつなげる意味が出てきます。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">XDR MDR SOAR</div>
+  <h1>【2026年12月最新】EDR・XDR・MDRとは？分かりやすく｜NDR・SIEM・SOARとの違いと、中小企業はどれを入れるか</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/cloud-shogai-1007-2026-hero.jpg" alt="青い照明のデータセンターに並ぶサーバーのラック" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>XDRは、パソコンに加えてメール、アカウント、クラウド、ネットワークの記録を突き合わせ、攻撃を見つけて止めるところまでつなげる道具です（Microsoft・トレンドマイクロ）。MDRはEDRやXDRの見張りと対応を外の専門チームに任せるサービス、SOARは見つけた後の対応の手順を自動で進める道具です。社員が数十人までの会社が契約を考えるのは主にEDRとMDRで、XDR・SIEM・SOARは社内に監視の担当者がいる会社か、監視サービスの会社が中で使う道具です。</div>
+
+<h2 data-en="SIX WORDS" class="blue">EDR・XDR・MDR・NDR・SIEM・SOARの違い：「何を見るか」と「誰が動かすか」で分ける</h2>
+<p>見積書や製品の説明に並ぶ英字6つは、同じ種類の言葉ではありません。3つの問いで分けると整理できます。</p>
+<ul>
+<li>どこの記録を見るか（パソコン、社内の通信、ログ全体、複数の場所）。</li>
+<li>見つけたあと、止めるところまで自動でするか。</li>
+<li>道具（製品）なのか、人が動くサービスなのか。</li>
+</ul>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>言葉</th><th>正式名</th><th>種類</th><th>見るもの</th><th>動かす人</th><th>中小企業での入り方</th></tr></thead><tbody>
+<tr><td class="n">EDR</td><td>Endpoint Detection and Response</td><td>道具</td><td>入れたパソコン・サーバーの中の動き</td><td>警告を見る人が要る</td><td>ウイルス対策ソフトの上に足す。お助け隊の端末監視や、Microsoft Defender for Business に入っている</td></tr>
+<tr><td class="n">XDR</td><td>Extended Detection and Response</td><td>道具</td><td>パソコンに加えて、メール、ID、クラウド、ネットワークの記録を突き合わせる</td><td>警告を見る人が要る</td><td>同じ会社の製品をそろえた結果として使うことが多い</td></tr>
+<tr><td class="n">MDR</td><td>Managed Detection and Response</td><td>サービス</td><td>主にEDRの記録</td><td>外の専門チーム</td><td>担当者がいない会社が、EDRと一緒に契約する形</td></tr>
+<tr><td class="n">NDR</td><td>Network Detection and Response</td><td>道具</td><td>社内ネットワークを流れる通信のふるまい</td><td>警告を見る人が要る</td><td>単独で入れる例は少ない。UTMの監視サービスで近い役目を担う</td></tr>
+<tr><td class="n">SIEM</td><td>Security Information and Event Management</td><td>道具</td><td>機器やクラウドのログ全体</td><td>SOCの担当者</td><td>自社で入れることは少ない。監視サービスの会社が中で使う</td></tr>
+<tr><td class="n">SOAR</td><td>Security Orchestration, Automation and Response</td><td>道具</td><td>（見るのではなく）見つけた後の対応の手順を自動で進める</td><td>手順を作る担当者</td><td>単独で入れることはまれ。XDRやMDRの自動の隔離の中に入っている</td></tr>
+</tbody></table></div>
+<p>EDR・EPP・UTM・ファイアウォールの違いは <a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a> に、SOC・SIEM・IDS/IPS・NDRの仕組みと料金は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> に詳しく書いています。このページでは、XDR・MDR・SOARの定義を足し、中小企業がこの中からどれを入れるかを扱います。</p>
+
+<h3>1つの事故で、6つがそれぞれ何をするか</h3>
+<p>言葉の違いは、1つの事故の流れに当てはめると分かりやすくなります。社員が偽の請求書メールの添付ファイルを開き、パソコンが感染した場合を例にします（各社の説明にある役割を、流れの順に並べたものです）。</p>
+<ol>
+<li>EDR: 開いたファイルが、ふだんと違うプログラムを起動したことを、そのパソコンの中の記録から見つけて警告を出す。</li>
+<li>XDR: その警告に、ファイルを運んだメールの送り主と件名、同じメールを受け取った他の社員、そのとき使われていたアカウントのログインを結び付けて、1つの出来事として示す。</li>
+<li>NDR: 感染したパソコンが、社内の別のパソコンやファイルサーバーに次々と接続を試みる通信を見つける。</li>
+<li>SIEM: ファイアウォール、メール、パソコン、クラウドのログを集めておき、いつ何が起きたかを後から並べられるようにする。</li>
+<li>SOAR: 決めた手順どおりに、乗っ取られた疑いのあるアカウントを無効にし、関係者に知らせ、した操作を記録する。</li>
+<li>MDR: ここまでの警告を外の専門チームが見て、パソコンをネットワークから切り離し、会社の連絡先に電話する。</li>
+</ol>
+<p>社員が数十人までの会社で、この6つを全部そろえることはまずありません。実際には、1と6（EDRとMDR）の組み合わせか、1と2が同じ会社の製品の中で動く形がほとんどです。</p>
+
+<h2 data-en="WHAT IS XDR" class="amber">XDRとは：分かりやすく言うと、別々の守りの記録を1つの画面でつなげる道具</h2>
+<p>Microsoftの説明では、XDR（Extended Detection and Response、拡張された検知と対応）は、エンドポイント（パソコン・サーバー）、ネットワーク、クラウド、メール、ID（アカウント）からデータを取り込み、サイバー攻撃を見つけて、調べて、対応するための統合された仕組みです。トレンドマイクロは、XDRは2018年に登場し、もともとEDRの発展形として考えられたと説明しています。</p>
+<h3>XDRの仕組み：4つの段階（Microsoftの説明）</h3>
+<ol>
+<li>集める: パソコン、クラウド、メール、アカウント、アプリの使われ方、ネットワークから記録を集める。</li>
+<li>見つける: 集めた記録を分析し、ふだんと違う動きや、知られた攻撃の手口を見つける。</li>
+<li>つなげる: 関係のある警告を1つの出来事にまとめ、優先して見るべきものを示す。</li>
+<li>止める: パソコンの切り離し、乗っ取られたアカウントの無効化、悪い通信やプログラムの遮断を行う。</li>
+</ol>
+<h3>EDRだけでは見えないもの</h3>
+<p>トレンドマイクロは、偽メールの添付ファイルから感染した場合を例に、EDRだけではメールの送り主や件名が見えず、メールの記録との突き合わせを人が手で行うことになると説明しています。XDRは、パソコンで見つけた不審なプログラムと、それを運んだメール、そのとき使われたアカウントのログインを、1つの出来事として並べます。同じ偽メールを受け取った他の社員を探して、まとめて消す操作まで1つの画面でできる製品もあります。</p>
+<h3>ネイティブXDRとオープンXDR</h3>
+<p>Microsoftは、XDRを2つの形に分けています。</p>
+<ul>
+<li>ネイティブXDR: 1つの会社の製品だけで組む形。同じ会社のメール、パソコン、IDの製品が最初からつながる。</li>
+<li>オープンXDR: 他社の製品をつないで使う形。今ある製品を残せる。</li>
+</ul>
+<p>中小企業で多いのは、ネイティブXDRに近い形です。例えば Microsoft 365 を使っている会社では、メール、アカウント、パソコンの守りを同じ会社の製品でそろえると、その管理画面の中で記録がつながります。反対に、パソコンの守りとメールの守りを別々の会社から買っていると、XDRの「つなげる」部分は製品をつなぐ設定次第になります。</p>
+<h3>XDRとSIEMの違い</h3>
+<p>トレンドマイクロは、XDRはSIEMの代わりではなく、SIEMを補うものと位置付けています。Microsoftも、SIEMは組織全体のログを集めて見えるようにする道具、XDRはそこにリアルタイムの検知、自動の対応、複数の場所をまたぐ突き合わせを足すもの、と説明しています。SIEMはどんな機器のログも取り込めますが、取り込んだ後の規則づくりと判断を人が担います。XDRは、取り込める範囲が対応した製品に限られる代わりに、製品を作る会社の脅威の情報で判定し、対応まで自動でつなげます。</p>
+<p>XDRの定義は製品を作る会社ごとに少しずつ違い、公的機関が定めたXDRの定義は確認できず（未確認）です。製品の説明を比べるときは、上の「どこの記録を取り込むか」と「どこまで自動で止めるか」の2つで見ると、同じ物差しで比べられます。</p>
+
+<h2 data-en="WHAT IS MDR" class="blue">MDRとは：EDR（やXDR）の見張りと対応を、外の専門チームに任せるサービス</h2>
+<p>クラウドストライクの整理では、MDR（Managed Detection and Response）はEDRを「サービスとして」提供するもので、EDRを含む端末の守りの技術を外の会社が運用し、続けての監視、脅威の探索、優先順位付け、調査と修復、対応の案内を行います。同社は、MDRが向くのは、検知と対応の体制が整っていない組織、技術の不足を補いたい組織、専門の人材の確保に苦労している組織だとしています。</p>
+<p>XDRを外の会社に運用してもらう形は、MXDR（Managed XDR）と呼ばれます。クラウドストライクはMXDRをXDRとMDRを組み合わせた形と説明し、トレンドマイクロも、SIEMとXDR（この場合はMXDR）がMDRサービスの中心の部品だと書いています。</p>
+<p>MDRとSOCの違い（見張って知らせるか、止めるところまでするか）と、国の基準でそろえた「サイバーセキュリティお助け隊サービス」との関係は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> の「SOCとMDRの違い」に書いています。このページでは繰り返しません。</p>
+
+<h2 data-en="WHAT IS NDR AND SIEM" class="amber">NDRとSIEMを短く：どちらも「読む人」がいて初めて動く</h2>
+<p>NDR（Network Detection and Response）は、社内ネットワークを流れる通信のふるまいを見て、侵入した犯人が社内で広がる動きを探す道具です。EDRを入れられない複合機やカメラの周りの通信も見られます。SIEM（Security Information and Event Management）は、ファイアウォール、サーバー、パソコン、クラウドのログを1か所に集め、組み合わせて異常を探す道具です。</p>
+<p>2つとも、見つけたことを知らせる道具で、知らせを読んで判断する人がいないと、記録がたまるだけになります。仕組み、NDRとIDS/IPSの違い、SIEMの料金の決まり方は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> にまとめています。</p>
+
+<h2 data-en="WHAT IS SOAR" class="blue">SOARとは：見つけた後の対応の手順を、決めたとおりに自動で進める道具</h2>
+<p>Microsoftは、SOAR（Security Orchestration, Automation and Response）を3つの要素で説明しています。</p>
+<ul>
+<li>オーケストレーション: SIEM、EDR、XDR、アカウントの守りなど、別々の道具をつなぐ。</li>
+<li>自動化: 繰り返しの作業を、種類ごとに決めた手順（ワークフロー）で自動で進める。</li>
+<li>インシデント対応: 複数の道具の情報を1つの画面に集め、対応を管理してそろえる。</li>
+</ul>
+<p>このときの手順書をプレイブックと呼びます。Microsoftは、プレイブックを特定の種類の事故をどう扱うかを示す、あらかじめ決めたワークフローと説明し、担当者が変わっても同じ対応ができる点を挙げています。自動で進める作業の例として、警告に脅威の情報を足す、パソコンやアカウントの情報を集める、悪いIPアドレスを止める、乗っ取られた疑いのあるアカウントを無効にする、関係者に知らせて記録を残す、を挙げています。</p>
+<h3>SIEMとSOARの違い</h3>
+<p>Microsoftの整理では、SIEMは「何が起きているか」を見つける道具で、SOARは見つけた後の対応を進める道具です。SOARは、つなぐ先の道具と、どの場合に何をするかの手順を先に作る必要があります。手順を作る担当者がいない会社が単独で入れても、動かす中身がありません。中小企業が自動の対応を使うのは、EDRやXDRの製品に入っている「パソコンを自動で切り離す」機能か、MDRの会社が持っている手順を通してのことがほとんどです。</p>
+
+<h2 data-en="WHICH ONE" class="amber">中小企業はどれを入れるか：4つの問いで決める</h2>
+<p>6つの言葉のうち、社員が数十人までの会社が自分で契約を考えるのは、主にEDRとMDR（またはその組み合わせのサービス）です。XDR・SIEM・SOAR・NDRは、社内にSOCの担当者がいる会社か、監視サービスの会社が中で使う道具です。次の4つの問いに順に答えると、入れるものが決まります。</p>
+<h3>問い1：ウイルス対策ソフトは全台に入っているか</h3>
+<p>IPAの2024年度の調査では、中小企業の80.0%がウイルス対策ソフト・サービスを入れています。まだ入っていないパソコンがあれば、EDRより先にそこを埋めます。Windowsに付いている Microsoft Defender ウイルス対策が動いているかを確かめるだけで済む場合もあります。</p>
+<h3>問い2：警告を、夜と休日に誰が見て、誰がパソコンを切り離すか</h3>
+<p>EDRもXDRも、警告を出すところまでが製品の仕事です。社内に読む人がいなければ、MDRの形（外の会社が見て、切り離しまでする）を選びます。IPAが公表している「お助け隊サービス」の価格一覧では、端末監視型21件が1台月500円〜2,000円、ネットワーク監視型33件が月1,300円〜10,000円です（税抜き、2026年10〜11月時点）。社内に読む人がいる会社は、EDRの製品だけを買い、警告の通知先と、切り離しを判断する人を決めます。</p>
+<h3>問い3：会社のデータと仕事の場所はどこか</h3>
+<ul>
+<li>メールとファイルが Microsoft 365 や Google Workspace にあり、社員がノートパソコンを持ち出す: 守る中心はパソコンとアカウント。EDRと、アカウントの多要素認証が先（<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceの設定</a>）。Microsoft Defender for Business は1ユーザー月449円相当（税別・年払い）でEDRを含みます。</li>
+<li>事務所にファイルサーバー、NAS、複合機があり、社員は主に事務所で働く: 出入口の監視（お助け隊のネットワーク監視型、UTM）と、パソコンのEDRの組み合わせ。</li>
+<li>AWSなどにサイトや業務のシステムがある: パソコンの監視とは別に、クラウドの設定と記録を見る（<a href="./aws.html" style="color:#111111;text-decoration:underline;">AWSのセキュリティ対策</a>）。</li>
+</ul>
+<h3>問い4：監視では塞がらない穴を誰が見ているか</h3>
+<p>EDR・XDR・MDRは、入ってきた後の動きを見つける仕組みです。入口そのものは塞ぎません。警察庁の令和8年版警察白書では、2025年のランサムウェアの被害でアンケートに答えた92件のうち、VPN機器から入られた事例が61件（66.3%）、リモートデスクトップから入られた事例が19件（20.7%）でした。VPN機器のファームウェアの更新と、外から見える管理画面を閉じる作業は、監視とは別の担当を決めます（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>）。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>会社の状態</th><th>入れるもの</th><th>入れなくてよいもの</th></tr></thead><tbody>
+<tr><td class="n">IT担当がいない。社員30人前後。Microsoft 365 中心</td><td>全台のウイルス対策の確認、アカウントの多要素認証、EDR＋MDR（お助け隊の端末監視型など）</td><td>SIEM・SOAR・NDRの単独の製品</td></tr>
+<tr><td class="n">IT担当が1人いる。事務所にサーバーがある</td><td>EDR（警告の通知先をIT担当に）、出入口の監視（UTM・お助け隊のネットワーク監視型）、夜間だけMDRに任せるかの検討</td><td>SIEM・SOARの自社運用</td></tr>
+<tr><td class="n">情報システム部門があり、製品が5種類以上ある</td><td>XDR（同じ会社の製品をそろえるか、他社製品をつなぐか）、外部SOCかMXDR</td><td>使い方の決まっていないSOARの単独導入</td></tr>
+</tbody></table></div>
+<p>この表は、各社の公式の説明とIPA・警察庁の資料から、当社が整理したものです。会社の事情によって変わります。</p>
+
+<h2 data-en="BEFORE YOU BUY" class="blue">EDR・MDRを入れる前に、社内で決めておく4つ</h2>
+<p>EDRやMDRは、契約した日から警告が届き始めます。警告が届いてから決めると、夜中に連絡を受けた人が判断できずに朝まで待つことになります。次の4つは、製品を選ぶ前に社内で決めておけます。</p>
+<ol>
+<li>パソコンの一覧。誰のパソコンが何台あり、どれにEDRを入れるか。私物のパソコンやスマートフォンで仕事をしている人がいるか（<a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODのページ</a>）。一覧に無いパソコンには、EDRもMDRも届きません。</li>
+<li>連絡を受ける人と順番。MDRの会社からの電話やメールを、平日の昼、夜、休日にそれぞれ誰が受けるか。1人目がつかまらないときの2人目。</li>
+<li>切り離してよい範囲。社長のパソコンや、受注を処理しているパソコンを、MDRの会社が自分の判断で切り離してよいか。業務が止まる操作を、事前に許すか、毎回電話で確かめるか。</li>
+<li>切り離した後の段取り。原因を調べる会社、代わりのパソコン、取引先への連絡、個人情報が関係するときの報告の窓口。社内の手順は <a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応の手順</a> にまとめています。</li>
+</ol>
+<p>この4つが決まっていれば、MDRの会社に見積もりを頼むときにも、台数、連絡の時間帯、自動で切り離す範囲を条件として伝えられます。条件がそろうと、2〜3社の見積もりを同じ物差しで比べられます。</p>
+<h3>自動でどこまで止めるか：Microsoft Defender の例</h3>
+<p>EDRの製品には、怪しいと判定したファイルを人の承認なしに処理するかを選べるものがあります。Microsoftの説明では、Microsoft Defender for Endpoint の自動の調査と修復は、完全に自動、一部に承認が要る半自動（3段階）、自動の対応なし、から選べます。半自動で承認待ちになった操作は7日で期限が切れ、拒否と同じ扱いになります。完全に自動で行った操作は、管理画面の記録から元に戻せます。中小企業向けの Microsoft Defender for Business は完全に自動が既定で、この設定は変えられません。</p>
+<p>社内で作った表計算のマクロや、古い業務ソフトの動きが怪しいと判定されることもあります。自動で処理される設定の製品では、どの業務ソフトを例外として登録するかを、入れた直後の数週間で洗い出します。製品ごとの設定の幅は、見積もりの段階で確かめます。</p>
+
+<h2 data-en="QUOTE CHECK" class="blue">XDR・MDRの見積もりで確かめる5つ</h2>
+<p>監視サービス全般で確かめること（何分以内に知らせるか、ログを何日残すかなど）は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> の「選ぶときに確かめる7つ」に書いています。XDR・MDRに特有の点は次の5つです。</p>
+<ol>
+<li>何の記録を取り込むか。「XDR」と書いてあっても、パソコンだけを見る製品もあります。メール、アカウント、クラウドのどれが入るかを一覧でもらいます。</li>
+<li>今使っている他社の製品とつながるか。メールの守りやUTMが別の会社の製品なら、その製品の記録を取り込めるかを確かめます。</li>
+<li>自動で何をするか。パソコンの切り離し、アカウントの停止、メールの削除のうち、どれを人の確認なしに行うか。業務が止まる操作を誰が許可するか。</li>
+<li>MDRなら、切り離したあと誰が戻すか。原因を調べて元に戻す作業が契約に入っているか、別料金か。</li>
+<li>解約したとき、記録と報告書を受け取れるか。事故の調査や、取引先のチェックシートへの回答に使います（<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">セキュリティチェックシートが届いたら</a>）。</li>
+</ol>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=xdr" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。EDR・XDRの導入と警告の監視、MDR・SOCの24時間の監視は引き受けていないため、監視はお助け隊サービスなどと組み合わせます。当社が受け持つのは、監視では塞がらない入口（VPN機器の古い版のままのファームウェア、外から見える管理画面、なりすましメールを止める設定）です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）。</p>
+
+
+<h2>よくある質問</h2>
+<h3>XDRとは何ですか？分かりやすく教えてください。</h3>
+<p>XDR（Extended Detection and Response）は、パソコン、メール、アカウント、クラウド、ネットワークの記録を1か所で突き合わせ、攻撃を見つけて、調べて、止めるための道具です（Microsoftの説明）。EDRが見るのはパソコンの中だけですが、XDRは感染を運んだメールや、そのとき使われたアカウントのログインまで1つの出来事として並べます。</p>
+<h3>EDR・XDR・MDRの違いは何ですか？</h3>
+<p>EDRはパソコンの中の動きを見る道具、XDRはそれにメール・アカウント・クラウド・ネットワークの記録を足して突き合わせる道具、MDRはEDR（やXDR）の見張りと対応を外の専門チームが行うサービスです。EDRとXDRは警告を見る人が要り、MDRはその人を外から借りる形です。</p>
+<h3>MDRとは何ですか？</h3>
+<p>MDR（Managed Detection and Response）は、EDRを含む端末の守りを外の会社が運用し、監視、脅威の探索、調査、隔離などの対応までを行うサービスです（クラウドストライクの説明）。IPAのお助け隊サービスの端末監視型はこれに近い形で、1台月500円〜2,000円（税抜き）です。</p>
+<h3>NDRとは何ですか？分かりやすく教えてください。</h3>
+<p>NDR（Network Detection and Response）は、社内ネットワークを流れる通信のふるまいを見て、侵入した犯人が社内で広がる動きを探す道具です。パソコンに入れるEDRと違い、EDRを入れられない複合機やカメラの周りの通信も見られます。</p>
+<h3>SIEMとは何ですか？分かりやすく教えてください。</h3>
+<p>SIEM（Security Information and Event Management）は、ファイアウォール、サーバー、パソコン、クラウドのログを1か所に集め、組み合わせて異常を探す道具です。入れただけでは何も止めず、規則を作り警告を見る人がいて初めて動きます。中小企業では、監視サービスの会社が中で使う形が一般的です。</p>
+<h3>SOARとは何ですか？</h3>
+<p>SOAR（Security Orchestration, Automation and Response）は、別々のセキュリティの道具をつなぎ、見つけた後の対応をプレイブック（あらかじめ決めた手順）どおりに自動で進める道具です（Microsoftの説明）。悪いIPアドレスを止める、乗っ取られた疑いのあるアカウントを無効にする、などを自動で行います。</p>
+<h3>XDRとSIEMの違いは何ですか？</h3>
+<p>SIEMはどんな機器のログも取り込めますが、規則づくりと判断を人が担います。XDRは取り込める範囲が対応した製品に限られる代わりに、製品を作る会社の脅威の情報で判定し、対応まで自動でつなげます。トレンドマイクロは、XDRはSIEMの代わりではなく補うものと位置付けています。</p>
+<h3>中小企業にXDRは必要ですか？</h3>
+<p>社員が数十人までで担当者がいない会社では、XDRの製品を単独で入れるより、全台のウイルス対策、アカウントの多要素認証、EDRとMDR（お助け隊の端末監視型など）の組み合わせが先です。製品が5種類以上あり、警告を見る担当者がいる会社では、XDRで記録をつなげる意味が出てきます。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>Microsoft XDRとは <a href="https://www.microsoft.com/ja-jp/security/business/security-101/what-is-xdr" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/security-101/what-is-xdr</a></li>
+    <li>Microsoft SOARとは <a href="https://www.microsoft.com/ja-jp/security/business/security-101/what-is-soar" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/security-101/what-is-soar</a></li>
+    <li>Microsoft SIEMとは <a href="https://www.microsoft.com/ja-jp/security/business/security-101/what-is-siem" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/security-101/what-is-siem</a></li>
+    <li>トレンドマイクロ XDR（Extended Detection and Response）とは <a href="https://www.trendmicro.com/ja_jp/what-is/xdr.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/what-is/xdr.html</a></li>
+    <li>トレンドマイクロ EDRとXDRの違い <a href="https://www.trendmicro.com/ja_jp/what-is/xdr/edr-vs-xdr.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/what-is/xdr/edr-vs-xdr.html</a></li>
+    <li>トレンドマイクロ NDRとは <a href="https://www.trendmicro.com/ja_jp/what-is/xdr/ndr.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/what-is/xdr/ndr.html</a></li>
+    <li>クラウドストライク EDR、MDR、XDRの違い <a href="https://www.crowdstrike.com/ja-jp/cybersecurity-101/endpoint-security/edr-vs-mdr-vs-xdr/" target="_blank" rel="noopener">www.crowdstrike.com/ja-jp/cybersecurity-101/endpoint-security/edr-vs-mdr-vs-xdr/</a></li>
+    <li>IPA 2024年度 中小企業における情報セキュリティ対策に関する実態調査 報告書（PDF） <a href="https://www.ipa.go.jp/security/reports/sme/nl10bi000000fbvc-att/sme-chousa-report2024r1.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/reports/sme/nl10bi000000fbvc-att/sme-chousa-report2024r1.pdf</a></li>
+    <li>IPA お助け隊サービス価格一覧表 ネットワーク監視（2026年11月6日時点、PDF） <a href="https://www.ipa.go.jp/security/otasuketai-pr/assets/pdf/networkkansigata.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/otasuketai-pr/assets/pdf/networkkansigata.pdf</a></li>
+    <li>IPA お助け隊サービス価格一覧表 端末監視（2026年10月31日時点、PDF） <a href="https://www.ipa.go.jp/security/otasuketai-pr/assets/pdf/tanmatukansigata.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/otasuketai-pr/assets/pdf/tanmatukansigata.pdf</a></li>
+    <li>Microsoft Learn 自動調査と修復の自動化レベル（Microsoft Defender for Endpoint） <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/automation-levels" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/automation-levels</a></li>
+    <li>Microsoft Defender for Business <a href="https://www.microsoft.com/ja-jp/security/business/endpoint-security/microsoft-defender-business" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/endpoint-security/microsoft-defender-business</a></li>
+    <li>警察庁 令和8年版警察白書 <a href="https://www.npa.go.jp/hakusyo/r08/honbun/html/cc3314000.html" target="_blank" rel="noopener">www.npa.go.jp/hakusyo/r08/honbun/html/cc3314000.html</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=xdr" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./soc.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SOC・MDR・SIEMの違いと費用</div></a>
+    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
+    <a href="./malware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">マルウェアとは・感染時の手順</div></a>
+    <a href="./ransomware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】ランサムウェア対策、中小企業はどこに相談するか</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=xdr" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

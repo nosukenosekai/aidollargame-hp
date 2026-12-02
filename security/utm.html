@@ -6,14 +6,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方 | AIdollargame</title>
+<title>【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方 | AIdollargame</title>
 <meta name="description" content="UTMとEDRの違いを、IPAの中小企業向けガイドライン第4.0版と各社公式の説明で整理。EPP・XDR・MDR・WAF・ファイアウォールとの違い、全機能を入れるとスループットが5Gbpsから600Mbpsに下がる例、ランサムウェアの侵入口の66.3%がVPN機器という警察庁の調査まで。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/security/utm.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
-<meta property="og:title" content="【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方">
+<meta property="og:title" content="【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方">
 <meta property="og:description" content="UTMとEDRの違いを、IPAの中小企業向けガイドライン第4.0版と各社公式の説明で整理。EPP・XDR・MDR・WAF・ファイアウォールとの違い、全機能を入れるとスループットが5Gbpsから600Mbpsに下がる例、ランサムウェアの侵入口の66.3%がVPN機器という警察庁の調査まで。">
 <meta property="og:url" content="https://aidollargame.com/security/utm.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
@@ -21,7 +21,7 @@
 <meta property="article:published_time" content="2026-11-25">
 <meta property="article:author" content="AIdollargame 編集部">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方">
+<meta name="twitter:title" content="【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方">
 <meta name="twitter:description" content="UTMとEDRは中小企業に必要か。違い・導入率・価格。">
 <meta name="twitter:image" content="https://aidollargame.com/og-default.png">
 <script type="application/ld+json">
@@ -54,10 +54,10 @@
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方",
+ "headline": "【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方",
  "description": "UTMとEDRの違いを、IPAの中小企業向けガイドライン第4.0版と各社公式の説明で整理。EPP・XDR・MDR・WAF・ファイアウォールとの違い、全機能を入れるとスループットが5Gbpsから600Mbpsに下がる例、ランサムウェアの侵入口の66.3%がVPN機器という警察庁の調査まで。",
  "datePublished": "2026-11-25",
- "dateModified": "2026-12-01",
+ "dateModified": "2026-12-03",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部"
@@ -273,6 +273,102 @@
     "@type": "Answer",
     "text": "IPAが2026年1月29日に公開した「情報セキュリティ10大脅威2026」の組織向けで、1位は「ランサム攻撃による被害」、2位は「サプライチェーンや委託先を狙った攻撃」、3位は初めて入った「AIの利用をめぐるサイバーリスク」です。警察庁によると、2025年のランサムウェア被害で入られた経路はVPN機器が66.3%でした。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMは何の略ですか？正式名称は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "UTMは「UnifiedThreatManagement」の略で、日本語では統合脅威管理と呼ばれます。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版は、ファイアウォール、IDS・IPS、メールフィルタリング、URLフィルタリングなど複数の守りを1つのハードウェアにまとめたものと説明しています。用途は、事務所のネットワークがインターネットにつながる出入口で、出入りする通信をまとめて調べることです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMのサンドボックス機能とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "サンドボックス機能は、メールの添付やダウンロードで届いた怪しいファイルを、社内のパソコンに届ける前に、切り離した仮想のパソコンの上で実際に動かして中身を確かめる機能です。フォーティネットの手引き（FortiGate6.0ハンドブック「FortiSandbox」）では、FortiGateが送ったファイルをFortiSandboxが複数のOSの仮想マシンで試し、悪いものと判定したら、その結果をFortiGateが定期的に取り込んで次から止めると書かれています。ソフォスもSophosFirewallの製品ページで、動的なサンドボックスでファイルを調べると説明しています。サンドボックスは追加のライセンスや別の機器が要る製品が多いので、見積もりに入っているかを確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMの出口対策とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "出口対策は、社内のパソコンにウイルスが入った後、そのウイルスが外の犯人のサーバーと通信してデータを持ち出すのを、出口で止める考え方です。IPAの「『新しいタイプの攻撃』の対策に向けた設計・運用ガイド」改訂第2版（2011年11月）は、入れないための入口対策には限界があるとし、外との通信を断つ出口対策で情報の窃取を防ぐよう書いています。UTMでは、怪しい宛先への通信を止めるURLフィルタリングや、感染したパソコンが外へ出す通信を見つける機能（アンチボットなど）が出口対策の役目を担います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "セキュリティゲートウェイとUTMの違いは何ですか？ファイヤーウォールとの違いは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "セキュリティゲートウェイは、ネットワークの出入口で通信を調べる装置やサービスを広く指す呼び方で、UTMもその1つとして売られています。チェック・ポイントは自社の製品群を「ファイアウォールとセキュリティゲートウェイ」と並べて呼んでおり、決まった定義で使い分けている公的な資料は確認できず（未確認）です。ファイヤーウォール（ファイアウォール）は通信を通すか止めるかを決める機能で、UTMはそこにIDS・IPSやメール・URLのフィルタリングを足して1台にした機器です（IPAガイドライン第4.0版）。名前ではなく、見積もりに書かれた機能の一覧で比べます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMを入れたら通信速度が遅くなりました。原因は何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "多くの場合、UTMで使っている機能を全部入れたときの処理の速さ（スループット）が、事務所の回線の速さに足りていないことが原因です。フォーティネットの小規模向けの機種FortiGate40Fのデータシートでは、ファイアウォールだけなら5Gbpsですが、ウイルス対策などを全部入れた脅威防御スループットは600Mbpsです。HTTPSの中身まで開けて調べる設定にすると、処理の量はさらに増えます。10Gの回線を引いている会社は、10Gのポートが付いているかだけでなく、使う機能を入れたときの数字が回線に見合うかをデータシートで確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMのライセンスが切れたらどうなりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "多くのUTMでは、ライセンスが切れると、ファイアウォールなどの基本の機能だけが残り、ウイルス対策やURLフィルタリングなどの守りが止まります。ヤマハのUTX100・UTX200のFAQでは、ライセンス期間が満了するとファイアウォールとサイト間VPN以外のセキュリティ機能が止まり、サポートも受けられなくなるため機器は無保証になると書かれています。同じFAQによると、月額のライセンスは無く、最長6年分まで買え、満了から1年たつと再開できません。インターネットにはつながったまま守りだけが止まるので、切れたことに気づきにくい点に注意します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMは買い切りと月額のどちらがよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "機器を買い取る形でも、機能を動かすライセンスの更新費は別にかかるので、何年使うかの合計で比べます。ヤマハのUTXは本体に1年分のライセンスが付き、2年目からは追加のライセンスを買う形で、月額のライセンスはありません（ヤマハのFAQ）。NTT東日本の「おまかせサイバーみまもりセキュリティパッケージ」はUTM1台と端末5台分の守りで初期20,350円・月20,350円（税込）の月額の形です。月額の形は、機器の交換や更新の手配まで料金に入っているかどうかで中身が変わるので、契約書でその範囲を確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMの耐用年数（法定耐用年数）は何年ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "国税庁の耐用年数表に「UTM」という名前の区分は無く、どの区分に当てはめるかで年数が変わるので、顧問の税理士に確かめます。国税庁の「LAN設備の耐用年数の取扱いに関する質疑応答」では、サーバーは「電子計算機」、ハブやルーターは「電話設備その他の通信機器」の「その他のもの」と、機器ごとに区分が分かれています。会計上の年数とは別に、メーカーのサポート終了日（フォーティネットでは一般に販売終了日から60か月後）を過ぎると穴を塞ぐ更新が届かなくなるので、入れ替えの時期はサポート終了日から決めます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "中古のUTMを買っても使えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "中古の本体が動いても、守りの機能を動かすライセンスを新しい持ち主が買えるかどうかで使えるかが決まります。ヤマハのUTXでは、専用のポータルに登録して機器とライセンスを結び付け、追加のライセンスは本体を買った販売店で買う仕組みで、満了から1年たつとライセンスを再開できません（ヤマハのFAQ）。中古品にライセンスを付け直せるかを各社が公開している資料は確認できず（未確認）なので、買う前にメーカーか販売店に型番と製造番号を伝えて確かめます。サポート終了日を過ぎた機種は、ライセンスがあっても穴を塞ぐ更新が届きません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMはもう古いのですか？代わりになるものはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "UTMは今も事務所の出入口を守る機器として使われていますが、事務所を通らない通信は見えないので、働き方によっては別の守りが要ります。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版（2026年3月）も、UTMを守りの手段の1つに挙げています。社員が自宅や外出先から直接クラウドにつなぐ会社では、パソコンに入れるEDRや、Microsoft365などの多要素認証、VPNに代わるZTNAが、UTMで見えない部分を受け持ちます。どれを選ぶかは、事務所にサーバーやNAS、複合機が残っているかで決まります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMのシェアや普及率は分かりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "UTMのメーカー別のシェアや、中小企業のUTMの普及率を示す公的な統計は、確認できず（未確認）です。IPAの2024年度の中小企業の調査では、選択肢にUTMが無く、ファイアウォールを入れている会社が37.3%、ウイルス対策ソフト・サービスが80.0%という数字が出ています。製品の人気やおすすめの順位は付けず、事務所の回線の速さ、つなぐ台数、ライセンスの年数と費用、警告を誰が見るかで選びます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "UTMの設定方法は？最初に何をすればよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "最初に、UTMをルーターモードで使うかブリッジモードで使うかを決め、メーカーの初期設定の手順書に沿って設定します。ヤマハのUTXのFAQでは、初期設定ウィザードで設定するときはWANポートに何もつながないよう書かれています。初期設定のあとは、管理者のパスワードを初期値から変える、管理画面をインターネット側から開けないようにする、ファームウェアを最新にする、の3つを確かめます。つなぎ方はこのページの「UTMのつなぎ方」の節にまとめました。"
+   }
   }
  ]
 }
@@ -407,8 +503,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </nav>
 <div class="hero">
   <div class="en">UTM / EDR</div>
-  <h1>【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方</h1>
-  <div class="meta"><span>2026 / 12 / 01 更新</span><span>AIdollargame 編集部</span><span>読了 約13分</span></div>
+  <h1>【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイアウォールとの違いと中小企業の選び方</h1>
+  <div class="meta"><span>2026 / 12 / 03 更新</span><span>AIdollargame 編集部</span><span>読了 約13分</span></div>
 </div>
 <article class="body">
 
@@ -562,6 +658,33 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>新類型の中で、UTMやEDRをどう扱うかは、IPAのページでは実証全体の決まりとしては書かれていません（未確認）。一部の事業者の説明に、SOCによる監視や24時間の監視が載っています。参加を考えるときは、その事業者のサービスに、出入口の機器（UTM）と端末の監視（EDR）のどちらが入るか、実証が終わった後の月額はいくらかを、申し込む前に事業者に確かめます。</p>
 
+<!-- round16 -->
+<h2 data-en="WIRING">UTMのつなぎ方：ルーターとの位置、ブリッジモードとルーターモード</h2>
+<p>UTMを入れるときに最初に決めるのは、今あるルーターの下にUTMを足すのか、UTMをルーターとして使うのかです。メーカーはこの2つを「ブリッジモード（トランスペアレントモード）」と「ルーターモード（NATモード）」と呼び分けています。どちらでも、事務所の通信がすべてUTMを通る位置に置くことは同じです。</p>
+<h3>ブリッジモードとは：今のルーターの下に、そのまま挟む</h3>
+<p>フォーティネットの手引き（FortiGate 6.0 ハンドブック）は、トランスペアレントモードを、今のネットワークの設定を変えにくいときに守りを足すための使い方と説明しています。この動き方では、UTMは管理用のIPアドレスを1つ持つだけで、通信を橋渡し（ブリッジ）しながら中身を調べます。ネットワークの設定を変えなくてよい代わりに、ルーターとしての機能の多くは使えないとも書かれています。ヤマハのUTX100・UTX200のFAQでも、ブリッジモードではUTXの上にヤマハのルーターを置き、ルーターの画面からUTXの状態やUTXが見つけた出来事を確かめられるとしています。</p>
+<h3>ルーターモードとは：UTMがルーターの役目も引き受ける</h3>
+<p>フォーティネットはNAT/ルートモードを初期の動き方とし、UTMがネットワークとネットワークの間の出入口（ルーター）として働く使い方としています。ヤマハのUTXでは、ルーターモードのときにヤマハのルーターや同社のVPNソフトとVPNでつなげると書かれています。UTMがルーターを兼ねるので、ポート開放（外からの通信を社内の決まった機器へ通す設定）や在宅勤務のVPNの設定も、UTMの管理画面で行います。</p>
+<h3>どの順につなぐか（配線の並び）</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>使い方</th><th>インターネット側から社内側への並び</th><th>ポート開放とVPNを設定する機器</th></tr></thead><tbody>
+<tr><td>ブリッジモード</td><td>回線の終端装置（ONU）→ 今のルーター → UTM → ハブ → パソコン・NAS・複合機・無線のアクセスポイント</td><td>今のルーター（UTMでもその通信を通す設定が要るかを確かめる）</td></tr>
+<tr><td>ルーターモード</td><td>回線の終端装置（ONU）→ UTM（WANポート）→ UTM（LANポート）→ ハブ → パソコン・NAS・複合機・無線のアクセスポイント</td><td>UTM</td></tr>
+</tbody></table></div>
+<p>UTMより外（インターネット寄り）につないだ機器の通信は、UTMを通らないので調べられません。無線ルーター（Wi-Fiのルーター）はUTMの代わりにはならず、UTMの下に置いて社内のパソコンを電波でつなぐ役目を受け持ちます。無線の端末の通信もUTMを通すために、無線ルーターをUTMより社内寄りにつなぎ、ルーターとして動かすかアクセスポイントとして動かすかを販売店に確かめます。</p>
+<h3>ポート開放をするときに確かめること</h3>
+<p>ポート開放は、外から社内の機器へ入る道を開ける設定です。警察庁の調べでランサムウェアの侵入口の66.3%がVPN機器だったように、外から入れる道を開けた機器は、ファームウェアの更新が止まると入口になります。開けたポートの一覧を作り、使わなくなったものを閉じ、開けた先の機器を最新に保ちます。外からどう見えているかは、<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>のページの方法で確かめられます。</p>
+<h2 data-en="MAKERS">UTMの主なメーカーと、買う窓口</h2>
+<p>中小企業向けのUTMは、海外のセキュリティ製品の会社と、日本のネットワーク機器の会社が出しています。下の表は、各社の公式サイトに中小企業向けの機種が載っていることを確かめたものだけです。メーカー別のシェアを示す公的な統計は確認できず（未確認）なので、順位は付けていません。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>メーカー</th><th>製品の名前</th><th>公式サイトで確かめたこと</th></tr></thead><tbody>
+<tr><td>フォーティネット</td><td>FortiGate（フォーティゲート）</td><td>次世代ファイアウォールとして販売。小規模向けにFortiGate 40Fなどの機種がある</td></tr>
+<tr><td>ソフォス</td><td>Sophos Firewall（XGSシリーズ）</td><td>暗号化の通信の検査、動的なサンドボックスでのファイルの検査</td></tr>
+<tr><td>チェック・ポイント</td><td>Check Point Spark Firewall</td><td>従業員1,000人までの会社向けの次世代ファイアウォール</td></tr>
+<tr><td>ウォッチガード</td><td>Firebox</td><td>ネットワークセキュリティの製品として販売</td></tr>
+<tr><td>ソニックウォール</td><td>TZシリーズ</td><td>小規模向け（エントリー）のファイアウォールとして販売</td></tr>
+<tr><td>ヤマハ</td><td>UTX100・UTX200</td><td>ハードウェアとソフトウェアの一部にチェック・ポイントの1500シリーズを使い、ヤマハのルーターとつなぐ機能を足した製品。同時につなぐ端末の目安はUTX100が50台、UTX200が100台</td></tr>
+</tbody></table></div>
+<p>中小企業がUTMを買う窓口は、メーカーから直接ではなく、販売店、通信会社、複合機やビジネスフォンの販売会社であることが多くあります。NTT東日本の「おまかせサイバーみまもり」やNTT西日本の「セキュリティおまかせプラン」のように、UTMと監視をまとめて月額で売る形もあります。同じ機種でも、窓口によってライセンスの年数、警告を誰が見るか、故障したときの交換の早さが違います。見積もりを比べるときは、機種名より、この3つが書かれているかを見ます。</p>
+
 <h2>よくある質問</h2>
 <h3>UTMとEDRの違いは何ですか？</h3>
 <p>UTM は会社のネットワークの出入口に置き、ファイアウォールやウイルス対策などをまとめる機器です。EDR はパソコンなど端末1台ずつで、入られた後の怪しい動きを見つけて隔離します。</p>
@@ -611,6 +734,31 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>ランサムウェアは、今も会社にとって一番大きな脅威ですか？</h3>
 <p>IPAが2026年1月29日に公開した「情報セキュリティ<a href="./10dai.html" style="color:#111111;text-decoration:underline;">10大脅威</a> 2026」の組織向けで、1位は「ランサム攻撃による被害」、2位は「サプライチェーンや委託先を狙った攻撃」、3位は初めて入った「AIの利用をめぐるサイバーリスク」です。警察庁によると、2025年のランサムウェア被害で入られた経路はVPN機器が66.3%でした。</p>
 
+<h3>UTMは何の略ですか？正式名称は？</h3>
+<p>UTMは「Unified Threat Management」の略で、日本語では統合脅威管理と呼ばれます。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版は、ファイアウォール、IDS・IPS、メールフィルタリング、URLフィルタリングなど複数の守りを1つのハードウェアにまとめたものと説明しています。用途は、事務所のネットワークがインターネットにつながる出入口で、出入りする通信をまとめて調べることです。</p>
+<h3>UTMのサンドボックス機能とは何ですか？</h3>
+<p>サンドボックス機能は、メールの添付やダウンロードで届いた怪しいファイルを、社内のパソコンに届ける前に、切り離した仮想のパソコンの上で実際に動かして中身を確かめる機能です。フォーティネットの手引き（FortiGate 6.0 ハンドブック「FortiSandbox」）では、FortiGateが送ったファイルをFortiSandboxが複数のOSの仮想マシンで試し、悪いものと判定したら、その結果をFortiGateが定期的に取り込んで次から止めると書かれています。ソフォスもSophos Firewallの製品ページで、動的なサンドボックスでファイルを調べると説明しています。サンドボックスは追加のライセンスや別の機器が要る製品が多いので、見積もりに入っているかを確かめます。</p>
+<h3>UTMの出口対策とは何ですか？</h3>
+<p>出口対策は、社内のパソコンにウイルスが入った後、そのウイルスが外の犯人のサーバーと通信してデータを持ち出すのを、出口で止める考え方です。IPAの「『新しいタイプの攻撃』の対策に向けた設計・運用ガイド」改訂第2版（2011年11月）は、入れないための入口対策には限界があるとし、外との通信を断つ出口対策で情報の窃取を防ぐよう書いています。UTMでは、怪しい宛先への通信を止めるURLフィルタリングや、感染したパソコンが外へ出す通信を見つける機能（アンチボットなど）が出口対策の役目を担います。</p>
+<h3>セキュリティゲートウェイとUTMの違いは何ですか？ファイヤーウォールとの違いは？</h3>
+<p>セキュリティゲートウェイは、ネットワークの出入口で通信を調べる装置やサービスを広く指す呼び方で、UTMもその1つとして売られています。チェック・ポイントは自社の製品群を「ファイアウォールとセキュリティ ゲートウェイ」と並べて呼んでおり、決まった定義で使い分けている公的な資料は確認できず（未確認）です。ファイヤーウォール（ファイアウォール）は通信を通すか止めるかを決める機能で、UTMはそこにIDS・IPSやメール・URLのフィルタリングを足して1台にした機器です（IPA ガイドライン第4.0版）。名前ではなく、見積もりに書かれた機能の一覧で比べます。</p>
+<h3>UTMを入れたら通信速度が遅くなりました。原因は何ですか？</h3>
+<p>多くの場合、UTMで使っている機能を全部入れたときの処理の速さ（スループット）が、事務所の回線の速さに足りていないことが原因です。フォーティネットの小規模向けの機種FortiGate 40Fのデータシートでは、ファイアウォールだけなら5Gbpsですが、ウイルス対策などを全部入れた脅威防御スループットは600Mbpsです。HTTPSの中身まで開けて調べる設定にすると、処理の量はさらに増えます。10Gの回線を引いている会社は、10Gのポートが付いているかだけでなく、使う機能を入れたときの数字が回線に見合うかをデータシートで確かめます。</p>
+<h3>UTMのライセンスが切れたらどうなりますか？</h3>
+<p>多くのUTMでは、ライセンスが切れると、ファイアウォールなどの基本の機能だけが残り、ウイルス対策やURLフィルタリングなどの守りが止まります。ヤマハのUTX100・UTX200のFAQでは、ライセンス期間が満了するとファイアウォールとサイト間VPN以外のセキュリティ機能が止まり、サポートも受けられなくなるため機器は無保証になると書かれています。同じFAQによると、月額のライセンスは無く、最長6年分まで買え、満了から1年たつと再開できません。インターネットにはつながったまま守りだけが止まるので、切れたことに気づきにくい点に注意します。</p>
+<h3>UTMは買い切りと月額のどちらがよいですか？</h3>
+<p>機器を買い取る形でも、機能を動かすライセンスの更新費は別にかかるので、何年使うかの合計で比べます。ヤマハのUTXは本体に1年分のライセンスが付き、2年目からは追加のライセンスを買う形で、月額のライセンスはありません（ヤマハのFAQ）。NTT東日本の「おまかせサイバーみまもり セキュリティパッケージ」はUTM 1台と端末5台分の守りで初期20,350円・月20,350円（税込）の月額の形です。月額の形は、機器の交換や更新の手配まで料金に入っているかどうかで中身が変わるので、契約書でその範囲を確かめます。</p>
+<h3>UTMの耐用年数（法定耐用年数）は何年ですか？</h3>
+<p>国税庁の耐用年数表に「UTM」という名前の区分は無く、どの区分に当てはめるかで年数が変わるので、顧問の税理士に確かめます。国税庁の「LAN設備の耐用年数の取扱いに関する質疑応答」では、サーバーは「電子計算機」、ハブやルーターは「電話設備その他の通信機器」の「その他のもの」と、機器ごとに区分が分かれています。会計上の年数とは別に、メーカーのサポート終了日（フォーティネットでは一般に販売終了日から60か月後）を過ぎると穴を塞ぐ更新が届かなくなるので、入れ替えの時期はサポート終了日から決めます。</p>
+<h3>中古のUTMを買っても使えますか？</h3>
+<p>中古の本体が動いても、守りの機能を動かすライセンスを新しい持ち主が買えるかどうかで使えるかが決まります。ヤマハのUTXでは、専用のポータルに登録して機器とライセンスを結び付け、追加のライセンスは本体を買った販売店で買う仕組みで、満了から1年たつとライセンスを再開できません（ヤマハのFAQ）。中古品にライセンスを付け直せるかを各社が公開している資料は確認できず（未確認）なので、買う前にメーカーか販売店に型番と製造番号を伝えて確かめます。サポート終了日を過ぎた機種は、ライセンスがあっても穴を塞ぐ更新が届きません。</p>
+<h3>UTMはもう古いのですか？代わりになるものはありますか？</h3>
+<p>UTMは今も事務所の出入口を守る機器として使われていますが、事務所を通らない通信は見えないので、働き方によっては別の守りが要ります。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版（2026年3月）も、UTMを守りの手段の1つに挙げています。社員が自宅や外出先から直接クラウドにつなぐ会社では、パソコンに入れるEDRや、Microsoft 365などの多要素認証、VPNに代わるZTNAが、UTMで見えない部分を受け持ちます。どれを選ぶかは、事務所にサーバーやNAS、複合機が残っているかで決まります。</p>
+<h3>UTMのシェアや普及率は分かりますか？</h3>
+<p>UTMのメーカー別のシェアや、中小企業のUTMの普及率を示す公的な統計は、確認できず（未確認）です。IPAの2024年度の中小企業の調査では、選択肢にUTMが無く、ファイアウォールを入れている会社が37.3%、ウイルス対策ソフト・サービスが80.0%という数字が出ています。製品の人気やおすすめの順位は付けず、事務所の回線の速さ、つなぐ台数、ライセンスの年数と費用、警告を誰が見るかで選びます。</p>
+<h3>UTMの設定方法は？最初に何をすればよいですか？</h3>
+<p>最初に、UTMをルーターモードで使うかブリッジモードで使うかを決め、メーカーの初期設定の手順書に沿って設定します。ヤマハのUTXのFAQでは、初期設定ウィザードで設定するときはWANポートに何もつながないよう書かれています。初期設定のあとは、管理者のパスワードを初期値から変える、管理画面をインターネット側から開けないようにする、ファームウェアを最新にする、の3つを確かめます。つなぎ方はこのページの「UTMのつなぎ方」の節にまとめました。</p>
+
 <div class="sources">
   <h3>出典（IPA・NTT東日本・NTT西日本・Microsoft。2026年11月25日・2026年11月30日確認）</h3>
   <ul>
@@ -639,6 +787,18 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>フォーティネット Technical Tip: Product Life Cycle Information on Fortinet products <a href="https://community.fortinet.com/t5/Customer-Service/Technical-Tip-Product-Life-Cycle-Information-on-Fortinet/ta-p/194438" target="_blank" rel="noopener">community.fortinet.com/t5/Customer-Service/Technical-Tip-Product-Life-Cycle-Information-on-Fortinet/ta-p/194438</a></li>
     <li>IPA サイバーセキュリティお助け隊サービス（新類型）実証事業 <a href="https://www.ipa.go.jp/security/sme/otasuke-scs.html" target="_blank" rel="noopener">www.ipa.go.jp/security/sme/otasuke-scs.html</a></li>
     <li>IPA 情報セキュリティ10大脅威 2026 <a href="https://www.ipa.go.jp/security/10threats/10threats2026.html" target="_blank" rel="noopener">www.ipa.go.jp/security/10threats/10threats2026.html</a></li>
+      <li>IPA 中小企業の情報セキュリティ対策ガイドライン 第4.0版 <a href="https://www.ipa.go.jp/security/guide/sme/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/about.html</a></li>
+    <li>IPA「新しいタイプの攻撃」の対策に向けた設計・運用ガイド 改訂第2版（2011年11月） <a href="https://www.ipa.go.jp/files/000017308.pdf" target="_blank" rel="noopener">www.ipa.go.jp/files/000017308.pdf</a></li>
+    <li>Fortinet FortiGate 6.0 Handbook: What is transparent mode? <a href="https://docs.fortinet.com/document/fortigate/6.0.0/handbook/354989" target="_blank" rel="noopener">docs.fortinet.com/document/fortigate/6.0.0/handbook/354989</a></li>
+    <li>Fortinet FortiGate 6.0 Handbook: FortiSandbox <a href="https://docs.fortinet.com/document/fortigate/6.0.0/handbook/769930/fortisandbox" target="_blank" rel="noopener">docs.fortinet.com/document/fortigate/6.0.0/handbook/769930/fortisandbox</a></li>
+    <li>フォーティネット 次世代ファイアウォール（FortiGate） <a href="https://www.fortinet.com/jp/products/next-generation-firewall" target="_blank" rel="noopener">www.fortinet.com/jp/products/next-generation-firewall</a></li>
+    <li>ヤマハ UTX100/UTX200のFAQ（ライセンス） <a href="https://www.rtpro.yamaha.co.jp/UTM/FAQ/utx/license.html" target="_blank" rel="noopener">www.rtpro.yamaha.co.jp/UTM/FAQ/utx/license.html</a></li>
+    <li>ヤマハ UTX100/UTX200のFAQ（UTM） <a href="https://www.rtpro.yamaha.co.jp/UTM/FAQ/utx/utm.html" target="_blank" rel="noopener">www.rtpro.yamaha.co.jp/UTM/FAQ/utx/utm.html</a></li>
+    <li>ソフォス Sophos Firewall <a href="https://www.sophos.com/ja-jp/products/next-gen-firewall" target="_blank" rel="noopener">www.sophos.com/ja-jp/products/next-gen-firewall</a></li>
+    <li>チェック・ポイント Quantum（ファイアウォールとセキュリティ ゲートウェイ） <a href="https://www.checkpoint.com/jp/quantum/" target="_blank" rel="noopener">www.checkpoint.com/jp/quantum/</a></li>
+    <li>WatchGuard Network Security（Firebox） <a href="https://www.watchguard.com/wgrd-products/network-security" target="_blank" rel="noopener">www.watchguard.com/wgrd-products/network-security</a></li>
+    <li>SonicWall エントリーレベルのファイアウォール <a href="https://www.sonicwall.com/ja-jp/products/firewalls/entry-level" target="_blank" rel="noopener">www.sonicwall.com/ja-jp/products/firewalls/entry-level</a></li>
+    <li>国税庁 LAN設備の耐用年数の取扱いに関する質疑応答 <a href="https://www.nta.go.jp/law/joho-zeikaishaku/hojin/020215/01.htm" target="_blank" rel="noopener">www.nta.go.jp/law/joho-zeikaishaku/hojin/020215/01.htm</a></li>
   </ul>
 </div>
 

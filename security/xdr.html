@@ -57,7 +57,7 @@
  "headline": "【2026年12月最新】EDR・XDR・MDRとは？分かりやすく｜NDR・SIEM・SOARとの違いと、中小企業はどれを入れるか",
  "description": "XDR・MDR・NDR・SIEM・SOARの定義を、Microsoft・トレンドマイクロ・クラウドストライクの公式の説明で1枚の表に。XDRの4つの段階、ネイティブとオープンの違い、SOARのプレイブック、中小企業が入れるものを4つの問い（お助け隊の端末監視は1台月500〜2,000円）で決める方法まで。",
  "datePublished": "2026-11-30",
- "dateModified": "2026-11-30",
+ "dateModified": "2026-12-03",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部"
@@ -80,7 +80,7 @@
   },
   {
    "@type": "Thing",
-   "name": "XDR とは わかりやすく"
+   "name": "XDR とは 分かりやすく"
   },
   {
    "@type": "Thing",
@@ -88,11 +88,11 @@
   },
   {
    "@type": "Thing",
-   "name": "NDR とは わかりやすく"
+   "name": "NDR とは 分かりやすく"
   },
   {
    "@type": "Thing",
-   "name": "SIEM とは わかりやすく"
+   "name": "SIEM とは 分かりやすく"
   },
   {
    "@type": "Thing",
@@ -172,6 +172,166 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "社員が数十人までで担当者がいない会社では、XDRの製品を単独で入れるより、全台のウイルス対策、アカウントの多要素認証、EDRとMDR（お助け隊の端末監視型など）の組み合わせが先です。製品が5種類以上あり、警告を見る担当者がいる会社では、XDRで記録をつなげる意味が出てきます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRとは何の略ですか？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EDRはEndpointDetectionandResponseの略で、パソコンやサーバーの中で起きた動きを記録し続け、怪しい動きを見つけて知らせ、そのパソコンを切り離すなどの対応まで遠隔で行う道具です。ウイルス対策ソフトが悪いファイルを入る前に止めるのに対し、EDRは入った後に何が起きたかを見つけて追います。言葉は、ガートナーにいたアントン・チュバキン氏が2013年7月に「EndpointThreatDetection&Response」と名付けたのが始まりです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRは何ができますか？何が分かりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EDRで分かるのは、そのパソコンで、いつ、どのプログラムが起動し、何を呼び出し、どこへ通信したかです。できることは、怪しい動きの検知、関係する警告のまとめ、パソコンのネットワークからの切り離し、遠隔でのファイルの削除やプロセスの停止、記録からの脅威の探索です（MicrosoftDefenderforEndpointの説明）。どこまでできるかは製品と契約のプランで変わります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRはなぜ必要なのですか？ウイルス対策ソフトだけではだめですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ウイルス対策ソフトは知られた悪いファイルを入る前に止める道具で、盗んだIDとパスワードで入られた場合や、Windowsに元からある管理用の道具を使われた場合は、悪いファイルが無いため止められないことがあります。EDRは、入られた後の動きを記録して見つけ、切り離すために使います。どちらか1つではなく、ウイルス対策ソフトで入り口を減らし、EDRで入られた後に気づく、という重ね方をします。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRとEPPの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EPP（EndpointProtectionPlatform）は、パソコンに入ってくる悪いファイルやプログラムを入る前に止める道具で、ウイルス対策ソフトがこれです。EDRは、入った後の動きを記録して見つけ、切り離しや調査をする道具です。今はEPPとEDRを1つの製品にまとめて売る会社が多く、契約書ではどちらの機能が入っているかを確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "振る舞い検知とEDRの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "振る舞い検知は、ファイルの形ではなくプログラムが動いたときのふるまいで悪いものを見分ける機能の名前で、ウイルス対策ソフト（EPP）にもEDRにも入っています。振る舞い検知はその場で止める機能、EDRは止めた後も含めて記録を残し、何が起きたかを人が調べられるようにする道具です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRとNDRの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EDRはパソコンやサーバーに入れて、その中の動きを見ます。NDR（NetworkDetectionandResponse）は社内ネットワークを流れる通信を見る道具で、EDRを入れられない複合機、カメラ、VPN機器の周りの通信も見られます。反対に、NDRにはパソコンの中でどのプログラムが動いたかは見えません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ITDRとは何ですか？EDRとの違いは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ITDR（IdentityThreatDetectionandResponse）は、アカウント（ID）の使われ方を見て、盗まれたIDでのログインや管理者の権限の乗っ取りを見つけて対応する仕組みです。Microsoftは、ITDRをIDとアクセスの管理（IAM）とXDRが交わる場所と説明しています。EDRがパソコンの中を見るのに対し、ITDRはログインと権限の動きを見ます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRのネットワーク隔離（遮断）とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "感染の疑いがあるパソコンを、管理画面の操作でネットワークから切り離す機能です。MicrosoftDefenderforEndpointでは、切り離した後もEDRのクラウドとの通信だけは残り、監視と調査を続けられます。製品によっては、攻撃と判定したときに人の操作を待たずに自動で切り離す設定もあります。社長のパソコンなど止まると困る機器を自動で切り離してよいかは、入れる前に決めておきます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRキラーとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "パソコンに入った犯人が、ファイルを暗号化する直前にEDRやウイルス対策ソフトを止めるために使う道具です。ESETは2026年3月19日、実際の攻撃で使われているEDRキラーを90種近く追跡していると公表し、脆弱性のある正規のドライバーを持ち込んで止める方法（BYOVD）が主な手口だとしています。管理画面で記録が急に届かなくなったパソコンに気づける体制が要ります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRで検知できない攻撃はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "あります。EDRを入れられないVPN機器、ルーター、複合機、NASの中で起きたこと、EDRを入れ忘れたパソコン、除外の設定で監視から外した場所は見えません。EDRそのものを止めるEDRキラーも使われています。警察庁の令和8年版警察白書では、2025年のランサムウェアの被害のうちVPN機器から入られた事例が66.3%で、入口の機器はEDRとは別に守ります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRがきちんと動いているか、テストする方法はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "製品の会社が用意している検出テストを使います。MicrosoftDefenderforEndpointでは、パソコンを登録した後に、管理者として決められたPowerShellのコマンドを実行すると、悪いダウンロードと実行に似た動きが起き、約10分で管理画面に警告が出るとMicrosoftは説明しています。警告が出なければ、そのパソコンの記録が届いていないので、登録をやり直します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRのテレメトリとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EDRがパソコンから集めて製品の会社のクラウドに送り続ける記録のことです。プログラムの起動、ファイルの作成、通信の相手、設定の変更などが時刻の順に残り、事故の後に「どこから入って何をされたか」をたどる材料になります。記録を何日残すかは製品と契約で違うため、見積もりで確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脅威ハンティングとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "警告が出ていなくても、EDRが集めた記録に問い合わせの文を書いて、怪しい動きを人が自分から探すことです。MicrosoftDefenderでは「高度な検出（advancedhunting）」という名前の機能です。記録を読める担当者がいないと使えないため、中小企業ではMDRの会社が代わりに行う形が多くなります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ラテラルムーブメントとは何ですか？EDRで見つかりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ラテラルムーブメント（横移動）は、1台のパソコンに入った犯人が、社内の別のパソコンやサーバーに次々と入っていく動きです。MITREATT&CKは、リモートサービスの悪用や、盗んだ認証情報の使い回しなどの手口をこの分類にまとめています。EDRは、パソコン同士の不自然なリモート接続やログオンを記録から見つけ、そのパソコンを切り離して広がりを止めるために使います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Windowsに入っている Microsoft Defender はEDRですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Windowsに最初から入っているのはMicrosoftDefenderウイルス対策で、悪いファイルを止めるEPPです。EDRの機能は、別の契約のMicrosoftDefenderforEndpointか、中小企業向けのMicrosoftDefenderforBusinessに入っています。DefenderforEndpointのプラン1でできる対応は、スキャン、デバイスの分離、ファイルの停止と隔離などに限られ、すべての対応を使うにはプラン2が要るとMicrosoftは書いています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRの値段はいくらですか？安いものはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EDRは、パソコン1台か社員1人ごとに月額で払うライセンスの形が一般的です。MicrosoftDefenderforBusinessは1ユーザー月449円相当（税別・年払い）でEDRを含みます。警告を外の会社に見てもらう形では、IPAが公表しているお助け隊サービスの端末監視型が1台月500円〜2,000円（税抜き）です。製品だけ安く入れても、警告を確かめる人がいなければ切り離しは誰もしないため、監視の費用も合わせて比べます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRの主な製品と、シェアのランキングはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "各社の公式サイトでEDRを提供していると書いている製品には、MicrosoftDefenderforEndpoint、CrowdStrikeFalcon、SentinelOne、トレンドマイクロのTrendVisionOne、サイバーリーズン、Sophos、ESET、WithSecureなどがあります（順不同）。国内の導入の割合を公的機関がまとめた統計は確認できず（未確認）で、当社は順位を付けません。比べるときは、このページの「XDR・MDRの見積もりで確かめる5つ」と、今使っているメールやパソコンの管理の製品とつながるかで見ます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRはサーバーやLinuxにも入れられますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "入れられる製品があります。MicrosoftDefenderforEndpointのLinux版は、サーバーの上でウイルス対策、EDR、脆弱性の管理を行い、x64とARM64のLinuxに対応し、カーネルモジュールを使わないeBPFのセンサーで動くとMicrosoftは説明しています。対応する配布版と版の一覧は、製品ごとの前提条件のページで確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "閉域網（インターネットにつながらない環境）でEDRは使えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "クラウドで記録を集めて判定する型のEDRは、パソコンから製品の会社のクラウドへの通信が要るため、完全に閉じた網ではそのままでは使えません。MicrosoftDefenderforEndpointでは、定義ファイルのオフラインでの更新はできますが、警告と記録はクラウドの管理画面に送られます。閉域網では、記録を社内のサーバーで管理する型の製品か、必要な宛先だけを外に通す設定を、製品の会社に確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EDRの検知率を比較した資料はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "公的機関がEDRの検知率を比べて公表した資料は確認できず（未確認）です。製品を比べるときは、検知率の数字より、何の記録を何日残すか、自動で切り離すか、警告を誰が見るか、他の製品とつながるか、解約時に記録を受け取れるかを見積もりで確かめます。"
    }
   }
  ]
@@ -308,7 +468,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">XDR MDR SOAR</div>
   <h1>【2026年12月最新】EDR・XDR・MDRとは？分かりやすく｜NDR・SIEM・SOARとの違いと、中小企業はどれを入れるか</h1>
-  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
+  <div class="meta"><span>2026 / 12 / 03 更新</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
 </div>
 <article class="body">
 
@@ -449,6 +609,34 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=xdr" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
 </div>
 
+<!-- round16 -->
+<h2 data-en="WHAT IS EDR">EDRとは何の略で、何ができるか：記録、切り離し、ハンティング</h2>
+<p>EDRは Endpoint Detection and Response の略で、日本語にすると「エンドポイント（パソコン・サーバー）での検知と対応」です。パソコンの中で起きた動きを記録し続け、怪しい動きを見つけて知らせ、そのパソコンを切り離すなどの対応まで遠隔で行う道具です。言葉は、当時米国の調査会社ガートナーにいたアントン・チュバキン氏が2013年7月に自分のブログで「Endpoint Threat Detection &amp; Response」と名付けたのが始まりで、その後 EDR と短く呼ばれるようになりました。</p>
+<h3>EDRが記録するもの（テレメトリ）</h3>
+<p>EDRがパソコンから集めて製品の会社のクラウドに送り続ける記録を、テレメトリと呼びます。Microsoft Defender for Endpoint の説明では、デバイスのタイムラインとして、どのプログラムがいつ起動し、どのプログラムを呼び出したか、どこへ通信したか、どのファイルを作ったか、などを時刻の順に並べて見られます。調査のときに集める記録の例として、Microsoftは、実行中のプロセス、ネットワークの接続、スケジュールされたタスク、サービス、自動で起動する設定、ログオンの記録などを挙げています。ウイルス対策ソフトが「このファイルは悪いか」を判定するのに対し、EDRは「このパソコンで何が起きたか」を後から追える形で残します。</p>
+<h3>EDRができること：Microsoft Defender for Endpoint の例</h3>
+<ul><li>検知：ふだんと違う動きを見つけて警告を出す。Microsoftは、検知を MITRE ATT&amp;CK（米国の非営利組織MITREがまとめた攻撃の手口の一覧）の手口に対応づけて表示すると説明している。</li><li>関連づけ：同じ事故に関わる複数の警告を1つのインシデントにまとめる。</li><li>切り離し（ネットワーク隔離）：感染の疑いがあるパソコンをネットワークから切り離す。切り離した後も、EDRの管理画面との通信だけは残るので、監視と調査を続けられる。</li><li>遠隔での調査と修復：管理画面からそのパソコンに接続して、ファイルの削除、プロセスの停止、証拠の収集を行う。</li><li>ハンティング（脅威ハンティング）：警告が出ていなくても、集めた記録に問い合わせの文を書いて、怪しい動きを自分から探す。Microsoftはこの機能を「高度な検出（advanced hunting）」と呼んでいる。</li></ul>
+<p>Microsoft Defender for Endpoint のプラン1でできる対応は、ウイルス対策スキャンの実行、デバイスの分離、ファイルの停止と隔離、ファイルのブロックまたは許可の登録に限られ、上に挙げた対応のすべてを使うにはプラン2が要るとMicrosoftは書いています。製品の名前に「Defender」と付いていても、どこまでできるかは契約のプランで変わります。</p>
+<h2 data-en="EDR VS OTHERS">EDRとEPP・振る舞い検知・NDR・ITDRの違い</h2>
+<p>EDRと並べて出てくる言葉は、「どこを見るか」と「入る前に止めるか、入った後に見つけるか」で分けられます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>言葉</th><th>正式名</th><th>見るもの</th><th>EDRとの違い</th></tr></thead><tbody>
+<tr><td>EPP</td><td>Endpoint Protection Platform</td><td>パソコンに入ってくるファイルやプログラム</td><td>悪いものを入る前に止める。ウイルス対策ソフトがこれ。EDRは入った後の動きを記録して見つける</td></tr>
+<tr><td>振る舞い検知</td><td>（機能の名前）</td><td>プログラムが動いたときのふるまい</td><td>ファイルの形でなく動きで悪いものを見分ける機能で、EPPにもEDRにも入っている。振る舞い検知はその場で止める機能、EDRは止めた後も含めて記録を残し調べる道具</td></tr>
+<tr><td>NDR</td><td>Network Detection and Response</td><td>社内ネットワークを流れる通信</td><td>EDRを入れられない複合機、カメラ、VPN機器の周りの通信も見られる。パソコンの中で何が動いたかは見えない</td></tr>
+<tr><td>ITDR</td><td>Identity Threat Detection and Response</td><td>アカウント（ID）の使われ方</td><td>盗まれたIDと<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>でのログインや、管理者の権限の乗っ取りを見つける。Microsoftは、IDとアクセスの管理とXDRが交わる場所と説明している</td></tr>
+</tbody></table></div>
+<p>中小企業で多いのは、ウイルス対策ソフト（EPP）とEDRを同じ会社の製品で1つにまとめた形です。EPP・EDR・UTM・ファイアウォールの関係は<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a>に、NDRとIDS/IPSの仕組みは<a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a>にあります。</p>
+<h2 data-en="EDR LIMITS">EDRで検知できないもの：EDRキラー、入っていない機器、除外の設定</h2>
+<p>EDRを入れても、見えない場所と止められない場面があります。契約の前に、次の3つを知っておくと、EDRの外で何を守るかを決められます。</p>
+<h3>1. EDRキラー：EDRそのものを止める道具</h3>
+<p>EDRキラーは、パソコンに入った犯人が、ファイルを暗号化する直前にEDRやウイルス対策ソフトを止めるために使う道具です。スロバキアのセキュリティ会社ESETは2026年3月19日、実際の攻撃で使われているEDRキラーを90種近く追跡していると公表しました。主な手口は、脆弱性のある正規のドライバー（パソコンの部品を動かすためのプログラム）を持ち込んで、OSの深い権限でEDRを止める方法（BYOVD）です。ESETは、脆弱なドライバーの読み込みを止めることが大事だとしつつ、ドライバーを使わない手口もあるため、それだけに頼らないよう書いています。EDRの管理画面で「急に記録が届かなくなったパソコン」に気づける人がいるかが、ここで分かれます。</p>
+<h3>2. EDRを入れられない機器</h3>
+<p>EDRはパソコンとサーバーに入れるソフトなので、VPN機器、ルーター、複合機、NAS、カメラの中は見えません。警察庁の令和8年版警察白書では、2025年のランサムウェアの被害でアンケートに答えた92件のうち、VPN機器から入られた事例が61件（66.3%）でした。犯人が最初に入ってくる機器にEDRが無いことが多く、EDRが警告を出すのは、そこから社内のパソコンに広がった後になります。VPN機器の更新と外から見える管理画面を閉じる作業は、<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>のように、監視とは別に担当を決めます。</p>
+<h3>3. 除外の設定と、入れ忘れたパソコン</h3>
+<p>業務ソフトが誤って止められないように、特定のフォルダやプログラムを監視の対象から外す「除外」を設定することがあります。除外した場所は、EDRにとって見えない場所になります。除外は必要な分だけにし、誰がいつ何を外したかを記録しておきます。パソコンの一覧に無い私物のパソコンや、EDRを入れ忘れたパソコンも、同じように見えません。</p>
+<h3>カーネルモードとユーザーモード：EDRの動く場所が変わりつつある</h3>
+<p>多くのEDRとウイルス対策ソフトは、深い権限で動く必要があるため、Windowsのカーネル（OSの中心部分）の中で動く部品を持っています。カーネルの中の不具合は、パソコン全体の停止につながります。Microsoftは2024年11月に「Windows Resiliency Initiative」を発表し、2025年6月26日のブログで、ウイルス対策やエンドポイントの保護の製品を、一般のアプリと同じユーザーモードで動かせる仕組みを作り、翌月にMicrosoft Virus Initiativeの参加企業に非公開のプレビューを出すと書いています。Linux向けの Microsoft Defender for Endpoint は、カーネルモジュールを使わないeBPFという仕組みのセンサーを使うとMicrosoftは説明しています。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。EDR・XDRの導入と警告の監視、MDR・SOCの24時間の監視は引き受けていないため、監視はお助け隊サービスなどと組み合わせます。当社が受け持つのは、監視では塞がらない入口（VPN機器の古い版のままのファームウェア、外から見える管理画面、なりすましメールを止める設定）です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）。</p>
 
@@ -471,6 +659,47 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>中小企業にXDRは必要ですか？</h3>
 <p>社員が数十人までで担当者がいない会社では、XDRの製品を単独で入れるより、全台のウイルス対策、アカウントの多要素認証、EDRとMDR（お助け隊の端末監視型など）の組み合わせが先です。製品が5種類以上あり、警告を見る担当者がいる会社では、XDRで記録をつなげる意味が出てきます。</p>
 
+<h3>EDRとは何の略ですか？分かりやすく教えてください。</h3>
+<p>EDRは Endpoint Detection and Response の略で、パソコンやサーバーの中で起きた動きを記録し続け、怪しい動きを見つけて知らせ、そのパソコンを切り離すなどの対応まで遠隔で行う道具です。ウイルス対策ソフトが悪いファイルを入る前に止めるのに対し、EDRは入った後に何が起きたかを見つけて追います。言葉は、ガートナーにいたアントン・チュバキン氏が2013年7月に「Endpoint Threat Detection & Response」と名付けたのが始まりです。</p>
+<h3>EDRは何ができますか？何が分かりますか？</h3>
+<p>EDRで分かるのは、そのパソコンで、いつ、どのプログラムが起動し、何を呼び出し、どこへ通信したかです。できることは、怪しい動きの検知、関係する警告のまとめ、パソコンのネットワークからの切り離し、遠隔でのファイルの削除やプロセスの停止、記録からの脅威の探索です（Microsoft Defender for Endpoint の説明）。どこまでできるかは製品と契約のプランで変わります。</p>
+<h3>EDRはなぜ必要なのですか？ウイルス対策ソフトだけではだめですか？</h3>
+<p>ウイルス対策ソフトは知られた悪いファイルを入る前に止める道具で、盗んだIDとパスワードで入られた場合や、Windowsに元からある管理用の道具を使われた場合は、悪いファイルが無いため止められないことがあります。EDRは、入られた後の動きを記録して見つけ、切り離すために使います。どちらか1つではなく、ウイルス対策ソフトで入り口を減らし、EDRで入られた後に気づく、という重ね方をします。</p>
+<h3>EDRとEPPの違いは何ですか？</h3>
+<p>EPP（Endpoint Protection Platform）は、パソコンに入ってくる悪いファイルやプログラムを入る前に止める道具で、ウイルス対策ソフトがこれです。EDRは、入った後の動きを記録して見つけ、切り離しや調査をする道具です。今はEPPとEDRを1つの製品にまとめて売る会社が多く、契約書ではどちらの機能が入っているかを確かめます。</p>
+<h3>振る舞い検知とEDRの違いは何ですか？</h3>
+<p>振る舞い検知は、ファイルの形ではなくプログラムが動いたときのふるまいで悪いものを見分ける機能の名前で、ウイルス対策ソフト（EPP）にもEDRにも入っています。振る舞い検知はその場で止める機能、EDRは止めた後も含めて記録を残し、何が起きたかを人が調べられるようにする道具です。</p>
+<h3>EDRとNDRの違いは何ですか？</h3>
+<p>EDRはパソコンやサーバーに入れて、その中の動きを見ます。NDR（Network Detection and Response）は社内ネットワークを流れる通信を見る道具で、EDRを入れられない複合機、カメラ、VPN機器の周りの通信も見られます。反対に、NDRにはパソコンの中でどのプログラムが動いたかは見えません。</p>
+<h3>ITDRとは何ですか？EDRとの違いは？</h3>
+<p>ITDR（Identity Threat Detection and Response）は、アカウント（ID）の使われ方を見て、盗まれたIDでのログインや管理者の権限の乗っ取りを見つけて対応する仕組みです。Microsoftは、ITDRをIDとアクセスの管理（IAM）とXDRが交わる場所と説明しています。EDRがパソコンの中を見るのに対し、ITDRはログインと権限の動きを見ます。</p>
+<h3>EDRのネットワーク隔離（遮断）とは何ですか？</h3>
+<p>感染の疑いがあるパソコンを、管理画面の操作でネットワークから切り離す機能です。Microsoft Defender for Endpoint では、切り離した後もEDRのクラウドとの通信だけは残り、監視と調査を続けられます。製品によっては、攻撃と判定したときに人の操作を待たずに自動で切り離す設定もあります。社長のパソコンなど止まると困る機器を自動で切り離してよいかは、入れる前に決めておきます。</p>
+<h3>EDRキラーとは何ですか？</h3>
+<p>パソコンに入った犯人が、ファイルを暗号化する直前にEDRやウイルス対策ソフトを止めるために使う道具です。ESETは2026年3月19日、実際の攻撃で使われているEDRキラーを90種近く追跡していると公表し、脆弱性のある正規のドライバーを持ち込んで止める方法（BYOVD）が主な手口だとしています。管理画面で記録が急に届かなくなったパソコンに気づける体制が要ります。</p>
+<h3>EDRで検知できない攻撃はありますか？</h3>
+<p>あります。EDRを入れられないVPN機器、ルーター、複合機、NASの中で起きたこと、EDRを入れ忘れたパソコン、除外の設定で監視から外した場所は見えません。EDRそのものを止めるEDRキラーも使われています。警察庁の令和8年版警察白書では、2025年のランサムウェアの被害のうちVPN機器から入られた事例が66.3%で、入口の機器はEDRとは別に守ります。</p>
+<h3>EDRがきちんと動いているか、テストする方法はありますか？</h3>
+<p>製品の会社が用意している検出テストを使います。Microsoft Defender for Endpoint では、パソコンを登録した後に、管理者として決められたPowerShellのコマンドを実行すると、悪いダウンロードと実行に似た動きが起き、約10分で管理画面に警告が出るとMicrosoftは説明しています。警告が出なければ、そのパソコンの記録が届いていないので、登録をやり直します。</p>
+<h3>EDRのテレメトリとは何ですか？</h3>
+<p>EDRがパソコンから集めて製品の会社のクラウドに送り続ける記録のことです。プログラムの起動、ファイルの作成、通信の相手、設定の変更などが時刻の順に残り、事故の後に「どこから入って何をされたか」をたどる材料になります。記録を何日残すかは製品と契約で違うため、見積もりで確かめます。</p>
+<h3>脅威ハンティングとは何ですか？</h3>
+<p>警告が出ていなくても、EDRが集めた記録に問い合わせの文を書いて、怪しい動きを人が自分から探すことです。Microsoft Defender では「高度な検出（advanced hunting）」という名前の機能です。記録を読める担当者がいないと使えないため、中小企業ではMDRの会社が代わりに行う形が多くなります。</p>
+<h3>ラテラルムーブメントとは何ですか？EDRで見つかりますか？</h3>
+<p>ラテラルムーブメント（横移動）は、1台のパソコンに入った犯人が、社内の別のパソコンやサーバーに次々と入っていく動きです。MITRE ATT&CK は、リモートサービスの悪用や、盗んだ認証情報の使い回しなどの手口をこの分類にまとめています。EDRは、パソコン同士の不自然なリモート接続やログオンを記録から見つけ、そのパソコンを切り離して広がりを止めるために使います。</p>
+<h3>Windowsに入っている Microsoft Defender はEDRですか？</h3>
+<p>Windowsに最初から入っているのは Microsoft Defender ウイルス対策で、悪いファイルを止めるEPPです。EDRの機能は、別の契約の Microsoft Defender for Endpoint か、中小企業向けの Microsoft Defender for Business に入っています。Defender for Endpoint のプラン1でできる対応は、スキャン、デバイスの分離、ファイルの停止と隔離などに限られ、すべての対応を使うにはプラン2が要るとMicrosoftは書いています。</p>
+<h3>EDRの値段はいくらですか？安いものはありますか？</h3>
+<p>EDRは、パソコン1台か社員1人ごとに月額で払うライセンスの形が一般的です。Microsoft Defender for Business は1ユーザー月449円相当（税別・年払い）でEDRを含みます。警告を外の会社に見てもらう形では、IPAが公表しているお助け隊サービスの端末監視型が1台月500円〜2,000円（税抜き）です。製品だけ安く入れても、警告を確かめる人がいなければ切り離しは誰もしないため、監視の費用も合わせて比べます。</p>
+<h3>EDRの主な製品と、シェアのランキングはありますか？</h3>
+<p>各社の公式サイトでEDRを提供していると書いている製品には、Microsoft Defender for Endpoint、CrowdStrike Falcon、SentinelOne、トレンドマイクロの Trend Vision One、サイバーリーズン、Sophos、ESET、WithSecure などがあります（順不同）。国内の導入の割合を公的機関がまとめた統計は確認できず（未確認）で、当社は順位を付けません。比べるときは、このページの「XDR・MDRの見積もりで確かめる5つ」と、今使っているメールやパソコンの管理の製品とつながるかで見ます。</p>
+<h3>EDRはサーバーやLinuxにも入れられますか？</h3>
+<p>入れられる製品があります。Microsoft Defender for Endpoint のLinux版は、サーバーの上でウイルス対策、EDR、脆弱性の管理を行い、x64とARM64のLinuxに対応し、カーネルモジュールを使わないeBPFのセンサーで動くとMicrosoftは説明しています。対応する配布版と版の一覧は、製品ごとの前提条件のページで確かめます。</p>
+<h3>閉域網（インターネットにつながらない環境）でEDRは使えますか？</h3>
+<p>クラウドで記録を集めて判定する型のEDRは、パソコンから製品の会社のクラウドへの通信が要るため、完全に閉じた網ではそのままでは使えません。Microsoft Defender for Endpoint では、定義ファイルのオフラインでの更新はできますが、警告と記録はクラウドの管理画面に送られます。閉域網では、記録を社内のサーバーで管理する型の製品か、必要な宛先だけを外に通す設定を、製品の会社に確かめます。</p>
+<h3>EDRの検知率を比較した資料はありますか？</h3>
+<p>公的機関がEDRの検知率を比べて公表した資料は確認できず（未確認）です。製品を比べるときは、検知率の数字より、何の記録を何日残すか、自動で切り離すか、警告を誰が見るか、他の製品とつながるか、解約時に記録を受け取れるかを見積もりで確かめます。</p>
+
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
   <ul>
@@ -487,6 +716,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Microsoft Learn 自動調査と修復の自動化レベル（Microsoft Defender for Endpoint） <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/automation-levels" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/automation-levels</a></li>
     <li>Microsoft Defender for Business <a href="https://www.microsoft.com/ja-jp/security/business/endpoint-security/microsoft-defender-business" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/endpoint-security/microsoft-defender-business</a></li>
     <li>警察庁 令和8年版警察白書 <a href="https://www.npa.go.jp/hakusyo/r08/honbun/html/cc3314000.html" target="_blank" rel="noopener">www.npa.go.jp/hakusyo/r08/honbun/html/cc3314000.html</a></li>
+      <li>Anton Chuvakin「Named: Endpoint Threat Detection & Response」（2013年7月、Gartnerブログの控え） <a href="https://chuvakin.blogspot.com/2013/07" target="_blank" rel="noopener">chuvakin.blogspot.com/2013/07</a></li>
+    <li>Microsoft Learn Microsoft Defender for Endpoint のデバイスで応答アクションを実行する <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/respond-machine-alerts" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/respond-machine-alerts</a></li>
+    <li>Microsoft Learn Linux 用 Microsoft Defender for Endpoint <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/microsoft-defender-endpoint-linux" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/microsoft-defender-endpoint-linux</a></li>
+    <li>Microsoft Learn 最近オンボードされたデバイスで検出テストを実行する <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/run-detection-test" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/run-detection-test</a></li>
+    <li>Microsoft ID 脅威検出と対応（ITDR） <a href="https://www.microsoft.com/ja-jp/security/business/solutions/identity-threat-detection-response" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/solutions/identity-threat-detection-response</a></li>
+    <li>Microsoft Windows Experience Blog The Windows Resiliency Initiative（2025年6月26日） <a href="https://blogs.windows.com/windowsexperience/2025/06/26/the-windows-resiliency-initiative-building-resilience-for-a-future-ready-enterprise/" target="_blank" rel="noopener">blogs.windows.com/windowsexperience/2025/06/26/the-windows-resiliency-initiative-building-resilience-for-a-future-ready-enterprise/</a></li>
+    <li>ESET Research: A deep dive into EDR killers（2026年3月19日） <a href="https://www.eset.com/us/about/newsroom/research/eset-research-deep-dive-edr-killers-ransomware/" target="_blank" rel="noopener">www.eset.com/us/about/newsroom/research/eset-research-deep-dive-edr-killers-ransomware/</a></li>
+    <li>MITRE ATT&CK Lateral Movement（TA0008） <a href="https://attack.mitre.org/tactics/TA0008/" target="_blank" rel="noopener">attack.mitre.org/tactics/TA0008/</a></li>
   </ul>
 </div>
 
@@ -501,7 +738,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <h3>RELATED ARTICLES</h3>
   <div class="rgrid">
     <a href="./soc.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SOC・MDR・SIEMの違いと費用</div></a>
-    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
+    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
     <a href="./malware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">マルウェアとは・感染時の手順</div></a>
     <a href="./ransomware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】ランサムウェア対策、中小企業はどこに相談するか</div></a>
   </div>

@@ -6,14 +6,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年11月最新】 | AIdollargame</title>
+<title>SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年12月最新】 | AIdollargame</title>
 <meta name="description" content="SOC・MDR・SIEM・IDS/IPS・NDRの違いを、IPAのガイドライン第4.0版と各社公式の説明で1枚の表に整理。IPAのお助け隊サービス価格一覧（ネットワーク監視33件は月1,300〜10,000円、端末監視21件は1台月500〜2,000円）から、中小企業が監視を外に任せるときの料金と選び方まで。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/security/soc.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
-<meta property="og:title" content="SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年11月最新】">
+<meta property="og:title" content="SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年12月最新】">
 <meta property="og:description" content="SOC・MDR・SIEM・IDS/IPS・NDRの違いを、IPAのガイドライン第4.0版と各社公式の説明で1枚の表に整理。IPAのお助け隊サービス価格一覧（ネットワーク監視33件は月1,300〜10,000円、端末監視21件は1台月500〜2,000円）から、中小企業が監視を外に任せるときの料金と選び方まで。">
 <meta property="og:url" content="https://aidollargame.com/security/soc.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
@@ -54,10 +54,10 @@
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年11月最新】",
+ "headline": "SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年12月最新】",
  "description": "SOC・MDR・SIEM・IDS/IPS・NDRの違いを、IPAのガイドライン第4.0版と各社公式の説明で1枚の表に整理。IPAのお助け隊サービス価格一覧（ネットワーク監視33件は月1,300〜10,000円、端末監視21件は1台月500〜2,000円）から、中小企業が監視を外に任せるときの料金と選び方まで。",
  "datePublished": "2026-11-30",
- "dateModified": "2026-11-30",
+ "dateModified": "2026-12-03",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部"
@@ -229,6 +229,78 @@
     "@type": "Answer",
     "text": "日本シーサート協議会の「CSIRT人材の定義と確保」Ver.2.1（2020年12月）は、CSIRTの役割を18に分けています。技術の担当として、セキュリティ機器の知らせや予兆を調べるリサーチャー、集めた情報を分析するキュレーター、自社のシステムの穴を検査する脆弱性診断士、セキュリティ機器の全体設計と導入を行うソリューションアナリスト、起きたインシデントに対応するインシデントハンドラー、証拠を保全して足跡を調べるフォレンジック担当が並んでいます。同じ資料は、1人が複数の役割を兼ねる組み方や、一部の役割を外部に任せる例も示しています。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "SOCは何の略ですか？読み方は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IT用語のSOCは「SecurityOperationCenter」の略で、読み方は「ソック」です。会社のネットワークや機器の記録（ログ）を交代で見張り、怪しい動きを見つけて分析し、担当者に知らせる組織を指します（トレンドマイクロの説明）。同じ3文字でも、半導体の「SystemonaChip」や電池の充電率（StateofCharge）、監査の報告書の「SOCレポート」は別の意味です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOCとNOCの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SOCがサイバー攻撃などのセキュリティの脅威を見張るのに対し、NOC（NetworkOperationsCenter、ノック）はネットワークが止まらず速さを保てているかを見張る運用の拠点です。チェック・ポイントの説明では、NOCはサービスの品質の約束（SLA）を守ることと障害への備えが中心で、SOCは攻撃を見つけて止めることが中心です。同社は、どちらか一方を選ぶものではなく両方が要るとしています。ISOG-Jの「セキュリティ対応組織の教科書」第3.1版は、別の組織に24時間365日のNOCがあれば、手順にしやすい一次対応の一部をNOCに任せて補い合う形を挙げています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOCのTier1・Tier2・Tier3（L1・L2・L3）とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tier1（L1）は届いた警告を見分けて優先度を付ける担当、Tier2（L2）は攻撃の範囲と影響を調べる担当、Tier3（L3）は今の検知をすり抜けた動きを自分から探す担当という分け方です。Microsoftは、Tier1・Tier2・Tier3という呼び名は人の配置の1つの型で、決まった階層ではないと書いています。外部のSOCと契約するときは、Tierの名前より、どの段階まで相手がして、どこから自社が判断するかを契約書で確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOCのL1が行うアラートトリアージとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "アラートトリアージは、監視の道具が出した警告（アラート）が本物の攻撃か誤った警告かを確かめ、急ぐ順に並べる作業です。Microsoftは、トリアージを「検知を確かめて優先度を付け、手順の決まった調査と対処を行い、さらに知識や権限が要るものを次へ回す」仕事と説明しています。ISOG-Jの教科書も、何をどの順に対応するかの基準（トリアージ基準）を決めて管理することを、セキュリティ対応の組織の役割に挙げています。L1が次の担当や利用者に知らせる報告（アラートレポーティング）では、いつ、どの機器で、何が起きて、どの深刻さと判断したかを書きます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "自社でSOCを作るには、どのくらいの要員と体制が要りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ISOG-Jの「セキュリティ対応組織の教科書」第3.1版は、セキュリティ専門の24時間365日の体制を持つ形（Level2）を、自社にSOC（プライベートSOC）を置く場合のスタートラインとしています。24時間365日の対応をしない最低限の形（Level1）も示しており、その場合は別の組織のNOCなどに一次対応の一部を任せるとしています。必要な人数を示した公的な資料は確認できず（未確認）です。社内にセキュリティ担当がいない中小企業では、外部のSOCやお助け隊サービスを月額で使う形が一般的です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOCレポート（SOC報告書）とは何ですか？監視のSOCと同じですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SOCレポートは、クラウドサービスなどの業務を引き受ける会社の内部統制を、監査法人などが確かめて書く報告書で、監視の拠点のSOCとは別のものです。こちらのSOCは「SystemandOrganizationControls」の略で、米国公認会計士協会（AICPA）の枠組みです。日本では日本公認会計士協会が、セキュリティ、可用性、処理のインテグリティ、機密保持、プライバシーに係る内部統制の保証報告書について、保証業務実務指針3702を定めています。取引先のクラウドサービスを選ぶときに、相手が出している報告書として目にすることがあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOC2のタイプ1とタイプ2の違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "タイプ1は決まった1日（基準日）の時点で内部統制が適切に作られているかを、タイプ2はある期間を通して内部統制が実際に運用されていたかまでを確かめた報告書です。日本公認会計士協会の保証業務実務指針3702は、タイプ1を「内部統制のデザインに関する報告書」、タイプ2を「内部統制のデザイン及び運用状況に関する報告書」と定め、タイプ2には監査人が行った運用評価の手続とその結果の記述が入ります。取引先からSOC2を見せてもらうときは、どちらのタイプか、対象の期間がいつまでかを確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOC1とSOC2の違いは？内部統制とどう関係しますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SOC1は委託した会社の財務報告に関係する内部統制を、SOC2はセキュリティや可用性など情報システムの信頼性に関する内部統制を対象にした報告書です。日本では、SOC1に当たるものを保証業務実務指針3402、SOC2に当たるものを保証業務実務指針3702が扱い、3702は3402が対象とする保証業務を扱わないと書いています。どちらも、業務を外に任せた会社が、任せた先の内部統制を自分で調べに行かずに確かめるための報告書です。中小企業が自社でSOCレポートを取る場面は、大手の取引先から求められたときに限られます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOCサービスのシェアは分かりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "国内のSOCサービスの会社別のシェアを示す公的な統計は、確認できず（未確認）です。公的な資料で確かめられるのは、IPAが公表しているお助け隊サービスの一覧と価格で、2026年11月6日時点のネットワーク監視型33件の月額は1,300円〜10,000円（税抜き）です。比べるときはシェアより、夜間と休日に誰が何分以内に連絡するか、端末の切り離しまで行うかを見ます。"
+   }
   }
  ]
 }
@@ -364,8 +436,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </nav>
 <div class="hero">
   <div class="en">SOC AND MDR</div>
-  <h1>SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年11月最新】</h1>
-  <div class="meta"><span>2026 / 11 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
+  <h1>SOC・MDR・SIEMとは？IDS/IPS・NDRとの違いと中小企業の選び方・費用【2026年12月最新】</h1>
+  <div class="meta"><span>2026 / 12 / 03 更新</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
 </div>
 <article class="body">
 
@@ -543,6 +615,33 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>どの製品でも、SIEMが見つけられるのは取り込んだログの中の動きだけです。入れる前に、今どの機械がどんなログを何日残しているかを一覧にすると、SIEMで何が見えるようになるかを先に決められます。</p>
 
+<!-- round16 -->
+<h2 data-en="SOC WORKFLOW">SOCの業務の流れ：警告が出てから対処までと、Tier1・Tier2・Tier3の分担</h2>
+<p>SOCの中の仕事は、警告を受けてからの順番で並べると分かりやすくなります。ここでは、日本のセキュリティ監視の事業者が集まるISOG-J（日本セキュリティオペレーション事業者協議会）の「セキュリティ対応組織の教科書」第3.1版（2023年、ITU-T勧告X.1060に沿って改版）と、Microsoftの「Understand SecOps roles」（2026年11月更新）の説明だけを使います。</p>
+<ol>
+<li>集めて見張る：ネットワークの装置、サーバー、セキュリティ製品のログを常に見て分析する。ISOG-Jは「即時分析（リアルタイムアナリシス）」と呼び、脅威をその場で見つけて対応につなげることを目的に挙げています。</li>
+<li>見分けて並べる（トリアージ）：出た警告が本物か誤りかを確かめ、急ぐ順に並べる。手順の決まったものはこの段階で対処し、判断できないものを次へ回す（Microsoft）。</li>
+<li>深く調べる：被害を受けたシステムの調査、漏れたデータの確認、使われた道具や手口の分析をする。ISOG-Jは「深掘分析（ディープアナリシス）」と呼び、全体像と影響を明らかにすることを目的に挙げています。</li>
+<li>対処する：広がりを止め、原因を取り除く。関係者との調整と報告も含みます（ISOG-Jの「インシデント対応」）。</li>
+<li>次に生かす：調べた結果を検知の規則に戻し、同じ手口を次は早く見つけられるようにする。ISOG-Jは、即時分析の担当への結果の戻しを忘れやすい点として挙げています。</li>
+</ol>
+<h3>Tier1・Tier2・Tier3（L1・L2・L3）との対応</h3>
+<p>SOCの求人や営業資料では、この流れを担当の段階で分けて、Tier1（L1）、Tier2（L2）、Tier3（L3）と呼ぶことがあります。Microsoftの説明に沿って並べると次のようになります。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>呼び名</th><th>Microsoftの仕事の名前</th><th>していること</th></tr></thead><tbody>
+<tr><td>Tier1（L1）</td><td>Triage（トリアージ）</td><td>検知を確かめて優先度を付け、手順の決まった調査と対処をし、知識や権限が要るものを次へ回す</td></tr>
+<tr><td>Tier2（L2）</td><td>Investigation（調査）</td><td>攻撃の範囲、影響、目的、居座りの仕掛けを調べ、複雑な封じ込めと復旧をまとめる</td></tr>
+<tr><td>Tier3（L3）</td><td>Threat hunting（脅威ハンティング）</td><td>仮説と脅威の情報を使い、今の検知をすり抜けた動きを探して、見えていない部分を明らかにする</td></tr>
+</tbody></table></div>
+<p>Microsoftは、Tier1・Tier2・Tier3は人の配置の1つの型にすぎず、決まった階層として扱わないよう書いています。危険の大きさや必要な権限で仕事を回すこと、自動化やAIに作業を任せても、業務を止めるような判断は権限を持つ人が行うことを求めています。外部のSOCと契約する中小企業にとって大事なのは最後の点で、パソコンを切り離す、ネットワークを止めるといった判断を、夜中に誰がするかを契約の前に決めておきます（<a href="./csirt.html" style="color:#111111;text-decoration:underline;">CSIRTの作り方</a>）。</p>
+<h2 data-en="SOC REPORT">SOCレポート（SOC1・SOC2）とは：監視のSOCとは別のもの</h2>
+<p>「SOC」で調べると、監視の拠点のSOCとは別に、「SOCレポート」「SOC2 タイプ2」という言葉が出てきます。こちらは見張りの組織ではなく、業務を引き受ける会社（受託会社）の内部統制を、監査法人などの第三者が確かめて書く報告書です。米国公認会計士協会（AICPA）の枠組みで、SOCは「System and Organization Controls」の略です。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>種類</th><th>何を確かめるか</th><th>日本の実務指針</th></tr></thead><tbody>
+<tr><td>SOC1</td><td>委託した会社の財務報告に関係する、受託会社の内部統制</td><td>保証業務実務指針3402</td></tr>
+<tr><td>SOC2</td><td>セキュリティ、可用性、処理のインテグリティ、機密保持、プライバシーに関する、受託会社の内部統制</td><td>保証業務実務指針3702（2021年4月制定、2023年3月最終改正）</td></tr>
+</tbody></table></div>
+<p>日本公認会計士協会の保証業務実務指針3702は、報告書を2つに分けています。タイプ1は基準日の時点で内部統制が適切に作られているかを、タイプ2は特定の期間にわたって内部統制が適切に作られ、実際に運用されていたかを確かめ、監査人が行った運用評価の手続とその結果も書きます。同じ指針は、報告書の作成にAICPAの「Trustサービス規準」を使う例を示しています。</p>
+<p>中小企業がこの報告書に出会うのは、主に2つの場面です。1つは、クラウドサービスを選ぶときに、相手が出しているSOC2の報告書を見る場面です。このときは、タイプ2か、対象の期間がいつまでか、自社が使うサービスが対象に入っているかを確かめます。もう1つは、大手の取引先から自社の内部統制の説明を求められる場面で、多くの場合はSOC2そのものではなく、取引先の質問票への回答や<a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMS</a>の認証で足りるかを先に確かめます。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。24時間のSOC・MDR、パソコンの監視（EDR）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていないため、監視はお助け隊サービスなどと組み合わせます。</p>
 
@@ -580,6 +679,25 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>セキュリティエンジニアはCSIRTで何をしますか？</h3>
 <p>日本シーサート協議会の「CSIRT人材の定義と確保」Ver.2.1（2020年12月）は、CSIRTの役割を18に分けています。技術の担当として、セキュリティ機器の知らせや予兆を調べるリサーチャー、集めた情報を分析するキュレーター、自社のシステムの穴を検査する脆弱性診断士、セキュリティ機器の全体設計と導入を行うソリューションアナリスト、起きたインシデントに対応するインシデントハンドラー、証拠を保全して足跡を調べる<a href="./forensic.html" style="color:#111111;text-decoration:underline;">フォレンジック</a>担当が並んでいます。同じ資料は、1人が複数の役割を兼ねる組み方や、一部の役割を外部に任せる例も示しています。</p>
 
+<h3>SOCは何の略ですか？読み方は？</h3>
+<p>IT用語のSOCは「Security Operation Center」の略で、読み方は「ソック」です。会社のネットワークや機器の記録（ログ）を交代で見張り、怪しい動きを見つけて分析し、担当者に知らせる組織を指します（トレンドマイクロの説明）。同じ3文字でも、半導体の「System on a Chip」や電池の充電率（State of Charge）、監査の報告書の「SOCレポート」は別の意味です。</p>
+<h3>SOCとNOCの違いは何ですか？</h3>
+<p>SOCがサイバー攻撃などのセキュリティの脅威を見張るのに対し、NOC（Network Operations Center、ノック）はネットワークが止まらず速さを保てているかを見張る運用の拠点です。チェック・ポイントの説明では、NOCはサービスの品質の約束（SLA）を守ることと障害への備えが中心で、SOCは攻撃を見つけて止めることが中心です。同社は、どちらか一方を選ぶものではなく両方が要るとしています。ISOG-Jの「セキュリティ対応組織の教科書」第3.1版は、別の組織に24時間365日のNOCがあれば、手順にしやすい一次対応の一部をNOCに任せて補い合う形を挙げています。</p>
+<h3>SOCのTier1・Tier2・Tier3（L1・L2・L3）とは何ですか？</h3>
+<p>Tier1（L1）は届いた警告を見分けて優先度を付ける担当、Tier2（L2）は攻撃の範囲と影響を調べる担当、Tier3（L3）は今の検知をすり抜けた動きを自分から探す担当という分け方です。Microsoftは、Tier1・Tier2・Tier3という呼び名は人の配置の1つの型で、決まった階層ではないと書いています。外部のSOCと契約するときは、Tierの名前より、どの段階まで相手がして、どこから自社が判断するかを契約書で確かめます。</p>
+<h3>SOCのL1が行うアラートトリアージとは何ですか？</h3>
+<p>アラートトリアージは、監視の道具が出した警告（アラート）が本物の攻撃か誤った警告かを確かめ、急ぐ順に並べる作業です。Microsoftは、トリアージを「検知を確かめて優先度を付け、手順の決まった調査と対処を行い、さらに知識や権限が要るものを次へ回す」仕事と説明しています。ISOG-Jの教科書も、何をどの順に対応するかの基準（トリアージ基準）を決めて管理することを、セキュリティ対応の組織の役割に挙げています。L1が次の担当や利用者に知らせる報告（アラートレポーティング）では、いつ、どの機器で、何が起きて、どの深刻さと判断したかを書きます。</p>
+<h3>自社でSOCを作るには、どのくらいの要員と体制が要りますか？</h3>
+<p>ISOG-Jの「セキュリティ対応組織の教科書」第3.1版は、セキュリティ専門の24時間365日の体制を持つ形（Level 2）を、自社にSOC（プライベートSOC）を置く場合のスタートラインとしています。24時間365日の対応をしない最低限の形（Level 1）も示しており、その場合は別の組織のNOCなどに一次対応の一部を任せるとしています。必要な人数を示した公的な資料は確認できず（未確認）です。社内にセキュリティ担当がいない中小企業では、外部のSOCやお助け隊サービスを月額で使う形が一般的です。</p>
+<h3>SOCレポート（SOC報告書）とは何ですか？監視のSOCと同じですか？</h3>
+<p>SOCレポートは、クラウドサービスなどの業務を引き受ける会社の内部統制を、監査法人などが確かめて書く報告書で、監視の拠点のSOCとは別のものです。こちらのSOCは「System and Organization Controls」の略で、米国公認会計士協会（AICPA）の枠組みです。日本では日本公認会計士協会が、セキュリティ、可用性、処理のインテグリティ、機密保持、プライバシーに係る内部統制の保証報告書について、保証業務実務指針3702を定めています。取引先のクラウドサービスを選ぶときに、相手が出している報告書として目にすることがあります。</p>
+<h3>SOC2のタイプ1とタイプ2の違いは何ですか？</h3>
+<p>タイプ1は決まった1日（基準日）の時点で内部統制が適切に作られているかを、タイプ2はある期間を通して内部統制が実際に運用されていたかまでを確かめた報告書です。日本公認会計士協会の保証業務実務指針3702は、タイプ1を「内部統制のデザインに関する報告書」、タイプ2を「内部統制のデザイン及び運用状況に関する報告書」と定め、タイプ2には監査人が行った運用評価の手続とその結果の記述が入ります。取引先からSOC2を見せてもらうときは、どちらのタイプか、対象の期間がいつまでかを確かめます。</p>
+<h3>SOC1とSOC2の違いは？内部統制とどう関係しますか？</h3>
+<p>SOC1は委託した会社の財務報告に関係する内部統制を、SOC2はセキュリティや可用性など情報システムの信頼性に関する内部統制を対象にした報告書です。日本では、SOC1に当たるものを保証業務実務指針3402、SOC2に当たるものを保証業務実務指針3702が扱い、3702は3402が対象とする保証業務を扱わないと書いています。どちらも、業務を外に任せた会社が、任せた先の内部統制を自分で調べに行かずに確かめるための報告書です。中小企業が自社でSOCレポートを取る場面は、大手の取引先から求められたときに限られます。</p>
+<h3>SOCサービスのシェアは分かりますか？</h3>
+<p>国内のSOCサービスの会社別のシェアを示す公的な統計は、確認できず（未確認）です。公的な資料で確かめられるのは、IPAが公表しているお助け隊サービスの一覧と価格で、2026年11月6日時点のネットワーク監視型33件の月額は1,300円〜10,000円（税抜き）です。比べるときはシェアより、夜間と休日に誰が何分以内に連絡するか、端末の切り離しまで行うかを見ます。</p>
+
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
   <ul>
@@ -602,6 +720,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>CrowdStrike「次世代SIEMとは」 <a href="https://www.crowdstrike.com/ja-jp/cybersecurity-101/next-gen-siem/" target="_blank" rel="noopener">www.crowdstrike.com/ja-jp/cybersecurity-101/next-gen-siem/</a></li>
     <li>トレンドマイクロ「Agentic SIEMとは」 <a href="https://www.trendmicro.com/ja_jp/what-is/security-operations/agentic-siem.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/what-is/security-operations/agentic-siem.html</a></li>
     <li>日本シーサート協議会「CSIRT人材の定義と確保（Ver.2.1）」 <a href="https://www.nca.gr.jp/activity/PDF/recruit-hr20201211.pdf" target="_blank" rel="noopener">www.nca.gr.jp/activity/PDF/recruit-hr20201211.pdf</a></li>
+      <li>ISOG-J「セキュリティ対応組織の教科書」第3.1版（2023年） <a href="https://www.jnsa.org/isog-j/output/2023/Textbook_soc-csirt_v3.1.pdf" target="_blank" rel="noopener">www.jnsa.org/isog-j/output/2023/Textbook_soc-csirt_v3.1.pdf</a></li>
+    <li>Microsoft Learn: Understand SecOps roles and operating models <a href="https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-security-operations-roles" target="_blank" rel="noopener">learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-security-operations-roles</a></li>
+    <li>チェック・ポイント NOCとSOCの違い <a href="https://www.checkpoint.com/jp/cyber-hub/threat-prevention/what-is-soc/noc-vs-soc-whats-the-difference/" target="_blank" rel="noopener">www.checkpoint.com/jp/cyber-hub/threat-prevention/what-is-soc/noc-vs-soc-whats-the-difference/</a></li>
+    <li>日本公認会計士協会 保証業務実務指針3702 <a href="https://jicpa.or.jp/specialized_field/2-24-3702-3-20230316.pdf" target="_blank" rel="noopener">jicpa.or.jp/specialized_field/2-24-3702-3-20230316.pdf</a></li>
+    <li>AICPA & CIMA: SOC 2 <a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2" target="_blank" rel="noopener">www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2</a></li>
+    <li>EY 受託業務に係る内部統制の保証業務（SOCR） <a href="https://www.ey.com/ja_jp/services/technology-risk/system-and-organization-controls-reporting-socr" target="_blank" rel="noopener">www.ey.com/ja_jp/services/technology-risk/system-and-organization-controls-reporting-socr</a></li>
   </ul>
 </div>
 
@@ -615,9 +739,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="related">
   <h3>RELATED ARTICLES</h3>
   <div class="rgrid">
-    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
+    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
     <a href="./komon.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">セキュリティ顧問・SOC・運用代行の比較【2026年版】</div></a>
-    <a href="./gaichu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のセキュリティ外注【2026年11月最新】外注できる7業務と費用相場、情</div></a>
+    <a href="./gaichu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のセキュリティ外注【2026年12月最新】外注できる7業務と費用相場、情</div></a>
     <a href="./hiyo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のセキュリティ対策の費用と補助金【2026年版】</div></a>
   </div>
 </div>

@@ -57,7 +57,7 @@
  "headline": "【2026年12月最新】WAFとは？分かりやすく解説｜費用・誤検知の対策・検知方法・AWS WAF、中小企業に必要か",
  "description": "WAFとは何かをIPAのWAF読本で分かりやすく解説。防げる攻撃と防げない攻撃、検知方法3つ、クラウド型など3種類、AWS WAF（ウェブACL月5ドル）など5サービスの公式料金、誤検知を減らす5つの手順、中小企業に必要かの判断まで。",
  "datePublished": "2026-11-30",
- "dateModified": "2026-11-30",
+ "dateModified": "2026-12-03",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部"
@@ -168,6 +168,142 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "ファイアウォールはIPアドレスとポート番号で通信を通すか止めるかを決め、通信の中身は見ません。WAFはサイトあてのHTTP・HTTPSの通信の中身を調べ、ウェブアプリケーションの穴を狙う通信を止めます。IPAの読本は、名前が似ていても機能が違うと説明しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFは何の略ですか？読み方は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "WAFはWebApplicationFirewall（ウェブ・アプリケーション・ファイアウォール）の略で、「ワフ」と読みます。ホームページや予約フォーム、ECサイトなどのウェブアプリケーションあての通信の中身を調べ、サイトの穴を狙う通信を止める仕組みです（IPAの「WebApplicationFirewall読本」）。名前に「ファイアウォール」と付きますが、会社の出入口に置くファイアウォールとは調べる物が違います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFで何ができますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "主に5つのことができます。SQLインジェクションなど攻撃の形をした通信を止める、IPアドレスや国で通信を許可・ブロックする、同じ送り元からの回数が多すぎる通信を止める、人間かボットかを確かめる、止めた通信を記録に残す、です（AWSWAFの公式の説明）。一方で、サイトのソフトの穴そのものは直せないので、更新と脆弱性診断は別に要ります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFのシグネチャとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "攻撃に特徴的な文字列や形を書いた見分け方のことで、WAFはこれに当てはまる通信を攻撃と判定します。IPAの読本はこの方式を「ブラックリスト」と呼び、どのサイトにも同じ一覧を使える一方、新しい手口が分かるたびに更新が要るとしています。シグネチャの更新は、クラウド型のWAFでは提供会社が行い、保守契約が切れたWAFでは止まります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFのホワイトリストとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "2つの意味で使われます。1つは検知方法の名前で、サイトの入力欄ごとに正しい値の形を決め、それ以外を止める方式です（IPAの読本、「ポジティブセキュリティモデル」とも呼ぶ）。もう1つは、社内や取引先のIPアドレスの一覧を作り、その送り元からの通信を許可する設定のことで、AWSWAFではIPセットと許可のルールで作ります。どちらの意味かは、設定画面のどこの話かで見分けます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFのフォールスポジティブとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "正常な通信を攻撃と判定して止めてしまうことで、日本語では偽陽性、誤検知、過検知と呼びます（IPAの読本）。反対に、攻撃の通信を正常と判定して通してしまうことはフォールスネガティブ（偽陰性、検知漏れ）です。フォールスポジティブが出ると、お客様の注文や問い合わせの送信が止まります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFはどの層（レイヤー）を守りますか？AWS ShieldやDDoS対策との違いは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "WAFが守るのは、HTTPとHTTPSの通信、いわゆるL7（アプリケーション層）です（IPAの読本）。回線をあふれさせる大量の通信など、ネットワーク層とトランスポート層（L3・L4）を狙うDDoS攻撃は、AWSではAWSShieldStandardが全ての利用者に追加の料金なしで防いでいます（AWSの公式の説明）。AWSWAFは、そのうえでサイトあての通信の中身と回数を調べる役目です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "CDNとWAFの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "CDNはサイトの画面や画像を利用者の近くのサーバーから配って表示を速くする仕組みで、WAFは通信の中身を調べて攻撃を止める仕組みです。AWSでは、CDNのAmazonCloudFrontにAWSWAFを付けて、配信の手前で通信を調べる使い方が公式に用意されています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "リバースプロキシとWAFの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "リバースプロキシは、サイトの手前で通信を受けて、裏のサーバーに中継する置き方の名前で、WAFは通信の中身を調べる機能の名前です。IPAの資料によると、クラウド型（サービス型）のWAFは、提供会社のサーバーを経由させて検査し、サイトのサーバーへ中継する形で、導入はサイトへの通信をその経由に切り替える設定の変更が中心です。リバースプロキシ自体には攻撃を見分ける機能が無いので、中継するだけでは守りになりません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFの仮想パッチとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "サイトのソフトに穴が見つかったとき、ソフトそのものは直さずに、その穴を狙う通信だけをWAFなどで止める対策のことです（OWASPの「VirtualPatchingCheatSheet」）。正式な修正版を当てるまでの間を埋める目的で使い、穴そのものは残るので、修正は並行して進めます。IPAの資料には、2017年のApacheStruts2の穴で、公表の翌日に複数のWAFの提供会社が攻撃を止める見分け方を配った例が載っています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFのフェイルオープンとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "WAFが故障したり応答できなかったりしたときに、検査をせずに通信をそのままサイトに通す動き方のことです。AWSのApplicationLoadBalancerには、AWSWAFに通信を渡せないときにサイトへ通すかを決める設定（waf.fail_open.enabled）があり、初期の設定は「通さない」です。サイトを止めないことと、守りの無い時間を作らないことのどちらを取るかを、前もって決めておきます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "無料のオープンソースのWAF（ModSecurity）は使えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "使えます。ModSecurityは無料で使えるオープンソースのWAFで、Apache、IIS、Nginxで動き、2024年に開発の母体がTrustwaveからOWASPに移りました（OWASPの公式サイト）。見分け方のルールには、OWASPが公開しているCRS（CoreRuleSet）を組み合わせるのが一般的です。IPAの読本は、オープンソースのWAFは提供元の保守が無いことがあり、運用に知識が要るとしています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WordPressのサイトにWAFは要りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "WordPressの本体、テーマ、プラグインの更新を先にやり、更新が間に合わない間の守りとしてWAFを使います。レンタルサーバーで動かしている場合は、まずサーバーの管理画面にWAFの設定があるかを確かめます。エックスサーバーの公式マニュアルは、WAFはWordPressなどの安全性を高める最低限の予防策で、最新版への更新などの根本の対応が必ず要ると書いています。更新と保守のやり方はWordPressの脆弱性診断・保守のページにあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFでファイルのアップロードや大きなフォームの送信が止まるのはなぜですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "理由は主に2つです。1つは、ファイルや長い文章の中身がシグネチャに似てしまい、誤検知になることです（IPAの読本）。もう1つは、WAFが調べられる大きさの上限で、AWSWAFではApplicationLoadBalancerの場合、本文の先頭8KBまでしか調べられず、上限を超えた通信を止める設定にしていると正常な送信も止まります。どちらが原因かは、WAFの記録で当てはまったルールを見て分けます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFの国制限（特定の国からのアクセスを止める）はできますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "できます。AWSWAFでは、送り元のIPアドレスから国と地域を判定する「地理的一致」のルールで、国ごとに許可やブロックを決められます（AWSの公式の説明）。国はIPアドレスから判定するので、海外の利用者がVPNで日本のIPアドレスを使えば日本として扱われ、海外出張中の社員は止まります。海外から使う取引先や社員がいないかを確かめてから設定します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "AWS WAFはNetwork Load Balancer（NLB）に付けられますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "付けられません。AWSWAFの公式の説明で、守れる対象として挙がっているのは、CloudFront、APIGatewayのRESTAPI、ApplicationLoadBalancer（ALB）、AppSync、Cognitoのユーザープール、AppRunner、VerifiedAccess、Amplifyなどで、NLBは入っていません。NLBの裏にあるサイトをAWSWAFで守るには、手前にCloudFrontを置くか、ALBに置き換える構成にします。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WafCharm（ワフチャーム）とは何ですか？AWS WAFとの違いは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "AWSWAFはAWSが提供するWAFそのもので、WafCharmは株式会社サイバーセキュリティクラウドが提供する、AWSWAFのルールの設定と運用を自動で行うサービスです（WafCharmの公式サイト）。公式サイトによると、独自のルールセットの適用、IPアドレスのブロックの一覧の自動更新、誤検知の調整のサポートが含まれ、Azure、GoogleCloudにも対応しています。料金はリクエスト数に応じた従量課金と書かれていますが、金額は公式ページで確認できず（未確認）です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFのログはどこで見られますか？何を見ればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "WAFの記録には、止めた通信とその処理を記録する監査ログと、WAF自身が正常に動いているかを記録する動作ログがあります（IPAの読本）。AWSWAFでは、ログをCloudWatchLogs、AmazonS3、Firehoseのどれかに送る設定をし、管理画面のサンプルリクエストでも直近3時間の見本を見られます。IPAの読本は、監査ログで誤検知が出ていないかを、動作ログで故障の兆しが無いかを、決めた頻度で確かめるよう勧めています。"
    }
   }
  ]
@@ -304,7 +440,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">WEB APPLICATION FIREWALL</div>
   <h1>【2026年12月最新】WAFとは？分かりやすく解説｜費用・誤検知の対策・検知方法・AWS WAF、中小企業に必要か</h1>
-  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
+  <div class="meta"><span>2026 / 12 / 03 更新</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
 </div>
 <article class="body">
 
@@ -347,7 +483,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">コマンド（コマンドアクセス・実行）</td><td>kill・ping・lsなど、サーバーの命令に関係する文字列を含むアクセス</td></tr>
 <tr><td class="n">PHP（PHP関数の脆弱性）</td><td>sessionやファイル操作の関数などを含むアクセス</td></tr>
 </tbody></table></div>
-<p><a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a> WAFの公式の説明も、送り元のIPアドレス、送信元の国、ヘッダーの値、リクエストに含まれる文字列と長さ、SQLインジェクションとクロスサイトスクリプティングの有無を、ルールの条件に使えるとしています。1分間か5分間に決めた回数を超えて同じ送り元から来るリクエストを止めることもできます。クレジットカード・セキュリティガイドラインの別紙「セキュリティ対策一覧」も、カード番号を総当たりで試す通信（クレジットマスター）への対策の例に、同じ送り元から一定時間に受け付けるリクエストの数を制限することを挙げています。</p>
+<p><a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a> WAFの公式の説明も、送り元のIPアドレス、送信元の国、ヘッダーの値、リクエストに含まれる文字列と長さ、SQLインジェクションとクロスサイトスクリプティングの有無を、ルールの条件に使えるとしています。1分・2分・5分・10分のいずれかの間に決めた回数を超えて同じ送り元から来るリクエストを止めることもできます。クレジットカード・セキュリティガイドラインの別紙「セキュリティ対策一覧」も、カード番号を総当たりで試す通信（クレジットマスター）への対策の例に、同じ送り元から一定時間に受け付けるリクエストの数を制限することを挙げています。</p>
 <h3>防げない攻撃</h3>
 <p>IPAは2019年3月の補足資料「Web Application Firewallの導入に向けた検討項目」で、「WAFを導入すれば、すべての攻撃を防御できる」という理解は誤りだとしています。同じ資料と読本から、WAFで止められない物を並べます。</p>
 <ul>
@@ -466,6 +602,62 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=waf" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
 </div>
 
+<!-- round16 -->
+<h2 data-en="WAF SETTINGS">WAFの設定の基本：ルールの順番、デフォルトアクション、検知モードと遮断モード</h2>
+<p>WAFの設定は、どの製品でも「どの通信に当てはまったら（条件）」「どうするか（処理）」を決めたルールの集まりです。ここでは、AWS WAFの公式の説明を例に、設定の画面に出てくる言葉の意味を並べます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>用語</th><th>意味（AWS WAFの公式の説明）</th></tr></thead><tbody>
+<tr><td class="n">ルールセット（マネージドルール）</td><td>AWSや販売会社が作り、更新しているルールの束。SQLインジェクションなど、よくある攻撃の見分け方がまとめて入っている</td></tr>
+<tr><td class="n">カスタムルール</td><td>自社で書くルール。送り元のIPアドレス、国、ヘッダー（ユーザーエージェントなど）、URL、文字列、正規表現、回数などを条件にできる</td></tr>
+<tr><td class="n">優先度（ルールの順番）</td><td>数字の小さいルールから順に調べ、許可かブロックの処理が決まった時点で残りのルールは調べない</td></tr>
+<tr><td class="n">デフォルトアクション</td><td>どのルールにも当てはまらなかった通信の扱い。普通のサイトは「許可」にして、止めたい通信をルールで書く。社内向けの画面などは「ブロック」にして、通したい通信だけをルールで書く</td></tr>
+<tr><td class="n">カウント（検知モード）</td><td>当てはまった通信を数えるだけで、許可もブロックもしない。残りのルールの検査は続く</td></tr>
+<tr><td class="n">ブロック（遮断モード）</td><td>通信を止める。初期設定では、サイトは「403 Forbidden」を返す。返す画面やステータスコードは変えられる</td></tr>
+<tr><td class="n">IPセット</td><td>IPアドレスとその範囲の一覧。ルールから参照して、一覧の送り元を許可したりブロックしたりする。一覧を直すと、参照する全てのルールに反映される</td></tr>
+<tr><td class="n">サンプルリクエスト</td><td>ルールに当てはまった通信の見本。管理画面で、過去3時間の中から、ルールに当てはまった最大100件と、どれにも当てはまらなかった最大100件を見られる</td></tr>
+</tbody></table></div>
+<h3>検知モードと遮断モードの使い分け</h3>
+<p>「検知モード」は通信を止めずに記録だけ残す動かし方、「遮断モード」は当てはまった通信を止める動かし方の、一般的な呼び名です。IPAの「Web Application Firewall 読本」では、記録だけして通す処理を「通過」、エラー画面を返す処理を「エラー」、通信を捨てる処理を「遮断」と呼んでいます。新しいルールや新しく入れたWAFは、まず検知モードで動かし、正常な通信が当てはまっていないかを記録で確かめてから遮断モードに切り替えます（AWS WAFの公式の説明）。誤検知が出たときの直し方は、このページの「WAFの誤検知の対策」の節にあります。</p>
+<h3>例外設定（除外）は、ルールと場所を絞って書く</h3>
+<p>正常な通信が止まったときに、WAF全体を切ったり、ルールセットを丸ごと外したりすると、そのサイトの守りがなくなります。例外は「どのルールを」「どのURLの、どの入力欄で」外すかを絞って書きます。IPAの読本は、IPAが自分のサイトにWAFを入れたとき、偽陽性が出やすい別のサービスあての通信を、検査の対象から外した例を載せています。</p>
+<h3>WAFが調べられる大きさには上限がある</h3>
+<p>WAFは、送られてきた通信の全部を調べるとは限りません。AWS WAFの公式の説明では、調べられる大きさは次のとおりで、上限を超えた部分は検査されないまま通ることがあります。上限を超えた通信を「当てはまった」として扱い、止める設定もできます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>調べる場所</th><th>AWS WAFが調べられる大きさ</th></tr></thead><tbody>
+<tr><td class="n">本文（フォームの入力やJSON）</td><td>Application Load BalancerとAWS AppSyncでは先頭の8KB。CloudFront、API Gatewayなどでは初期設定で先頭の16KB、設定で最大64KBまで増やせる</td></tr>
+<tr><td class="n">ヘッダー</td><td>先頭の8KB（8,192バイト）まで、最初の200個まで</td></tr>
+<tr><td class="n">Cookie</td><td>先頭の8KB（8,192バイト）まで、最初の200個まで</td></tr>
+</tbody></table></div>
+<p>ファイルのアップロードや長い文章を送るフォームは、この上限を超えやすい場所です。上限で止める設定にすると正常な送信も止まり、止めない設定にすると上限より後ろに書かれた攻撃は調べられません。どちらにするかは、そのURLで送られる大きさを確かめて、URLごとに決めます。</p>
+<h2 data-en="RATE LIMIT AND BOTS">WAFのレートリミット（流量制限）とボット対策：大量アクセスとスクレイピングを止める</h2>
+<p>WAFには、通信の中身だけでなく、同じ送り元から来る回数を数えて止める機能があります。一般にレートリミット（流量制限）と呼ばれ、AWS WAFでは「レートベースのルール」という名前です。ログイン画面への総当たり、問い合わせフォームへの連続投稿、商品ページの自動収集（スクレイピング）など、1回ずつ見ると正常な形の通信を、回数で止めるときに使います。</p>
+<h3>AWS WAFのレートベースのルールで決めること</h3>
+<ul>
+<li>数える時間（評価ウィンドウ）：1分、2分、5分、10分から選ぶ。初期の設定は5分</li>
+<li>上限の回数（レート制限）：その時間の中で許す回数。一番小さい設定は10回</li>
+<li>何ごとに数えるか（集約）：送り元のIPアドレスごとが基本。CDNやロードバランサーの後ろでは、X-Forwarded-Forなどのヘッダーに入ったIPアドレスで数える設定もある</li>
+<li>どの通信を数えるか（スコープダウン）：例えば「/login だけ」のように、数える対象を絞る</li>
+<li>上限を超えたときの処理：ブロック、カウント、CAPTCHA、チャレンジから選ぶ（許可は選べない）</li>
+</ul>
+<p>上限の回数は、正常な利用者が使うときの回数を、サンプルリクエストやログで確かめてから決めます。社内や取引先が1つのIPアドレスからまとめて使う場合は、そのIPアドレスを先にIPセットで許可しておかないと、正常な利用者が止まります。</p>
+<h3>CAPTCHAとチャレンジの違い</h3>
+<p>AWS WAFの公式の説明では、CAPTCHAは利用者にパズルを解かせて人間であることを確かめる処理、チャレンジ（Challenge）は利用者に何もさせず、裏側でブラウザから来た通信かを確かめる処理です。どちらも、ブロックだと正常な利用者まで止めてしまうが、全部許可するとボットの通信が多すぎる場面で使います。ブラウザがHTTPSでサイトを開いているときにだけ動き、使うと追加の料金がかかります。ボット対策の専用のルールセット（Bot Control）も別料金です。</p>
+<h3>DDoS攻撃とWAFの守る範囲</h3>
+<p>WAFが調べるのは、HTTPとHTTPSの通信、つまりサイトの画面やフォームあての通信です（IPAの読本）。回線をあふれさせるような大量の通信や、HTTPより下の層を狙う攻撃は、WAFより手前で止めます。AWSでは、ネットワークと通信の層への一般的なDDoS攻撃を止めるAWS Shield Standardが、全ての利用者に追加の料金なしで付いています（AWSの公式の説明）。AWS WAFのレートベースのルールは、そのうえでサイトあての通信の回数を制限する役目です。</p>
+<h2 data-en="403 AND MAINTENANCE">WAFの403エラーとメンテナンス画面：止められたときの見分け方と直し方</h2>
+<p>WAFが通信を止めると、サイトを見ている人の画面には、多くの場合「403 Forbidden」などのエラーが出ます。IPAの読本は、WAFの処理の1つとして、通信の代わりに403などのエラーの画面を返す動きを挙げています。AWS WAFも、ブロックしたときの初期の応答は403です。エックスサーバーの公式マニュアルも、WAFが検知したときはアクセスが拒否されてエラーページが表示されると説明しています。</p>
+<h3>サイトを見ている人が403エラーになったとき</h3>
+<p>見ている人ができることは、入力した文章に記号やプログラムのような文字列（例えば &lt;script&gt; やSQLの命令に似た言葉）が入っていないかを確かめて送り直すことと、そのサイトの問い合わせ先に、日時と開いたURLを伝えることです。WAFの設定を直せるのはサイトの運営者だけです。</p>
+<h3>サイトの運営者が確かめる順番</h3>
+<ol>
+<li>止まった日時、URL、利用者のIPアドレスを聞き取る。</li>
+<li>WAFの記録（ログやサンプルリクエスト）で、その時刻にどのルールが当てはまったかを探す。AWS WAFのログは、CloudWatch Logs、Amazon S3、Firehoseのどれかに送る設定にしておく。</li>
+<li>攻撃ではなく正常な操作だった場合は、そのルールを、そのURLと入力欄に限って例外にする。</li>
+<li>正常な操作をもう一度実行して、止まらないことを確かめる。</li>
+<li>WAFの記録に当てはまったルールが無いときは、WAFではなくサーバーの設定（アクセス制限のファイルなど）や、サイトのプログラムが403を返していないかを確かめる。</li>
+</ol>
+<p>エックスサーバーのマニュアルは、WAFの設定を変えてから反映されるまで最大30分程度かかる場合があるとしています。直した直後に確かめて止まったままでも、少し時間を置いてもう一度確かめます。</p>
+<h3>メンテナンス画面（sorryページ）をWAFで出す</h3>
+<p>AWS WAFでは、ブロックしたときの応答を自分で決められます（カスタムレスポンス）。公式の説明では、ステータスコード、ヘッダー、応答の本文を決められ、静的なエラーページを返すことも、301や302のステータスコードとLocationヘッダーで別のURLに転送（リダイレクト）することもできます。これを使うと、サイトの改修中に、社内のIPアドレスだけをIPセットで許可し、それ以外の人にはメンテナンス中の画面を返す、という切り替えをWAFの設定だけでできます。終わったら、許可とブロックの設定を必ず元に戻します。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。WAFの販売・設定・運用は引き受けていません。サイトの穴を診断し、WAFに頼らずに済むよう、プラグインやソフトの更新、設定の修正で穴そのものを塞ぎます。WAFが必要な場合は、上の表のような提供会社と組み合わせてください。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
 
@@ -488,6 +680,41 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>WAFとファイアウォールの違いは何ですか？</h3>
 <p>ファイアウォールはIPアドレスとポート番号で通信を通すか止めるかを決め、通信の中身は見ません。WAFはサイトあてのHTTP・HTTPSの通信の中身を調べ、ウェブアプリケーションの穴を狙う通信を止めます。IPAの読本は、名前が似ていても機能が違うと説明しています。</p>
 
+<h3>WAFは何の略ですか？読み方は？</h3>
+<p>WAFはWeb Application Firewall（ウェブ・アプリケーション・ファイアウォール）の略で、「ワフ」と読みます。ホームページや予約フォーム、ECサイトなどのウェブアプリケーションあての通信の中身を調べ、サイトの穴を狙う通信を止める仕組みです（IPAの「Web Application Firewall 読本」）。名前に「ファイアウォール」と付きますが、会社の出入口に置くファイアウォールとは調べる物が違います。</p>
+<h3>WAFで何ができますか？</h3>
+<p>主に5つのことができます。SQLインジェクションなど攻撃の形をした通信を止める、IPアドレスや国で通信を許可・ブロックする、同じ送り元からの回数が多すぎる通信を止める、人間かボットかを確かめる、止めた通信を記録に残す、です（AWS WAFの公式の説明）。一方で、サイトのソフトの穴そのものは直せないので、更新と脆弱性診断は別に要ります。</p>
+<h3>WAFのシグネチャとは何ですか？</h3>
+<p>攻撃に特徴的な文字列や形を書いた見分け方のことで、WAFはこれに当てはまる通信を攻撃と判定します。IPAの読本はこの方式を「ブラックリスト」と呼び、どのサイトにも同じ一覧を使える一方、新しい手口が分かるたびに更新が要るとしています。シグネチャの更新は、クラウド型のWAFでは提供会社が行い、保守契約が切れたWAFでは止まります。</p>
+<h3>WAFのホワイトリストとは何ですか？</h3>
+<p>2つの意味で使われます。1つは検知方法の名前で、サイトの入力欄ごとに正しい値の形を決め、それ以外を止める方式です（IPAの読本、「ポジティブセキュリティモデル」とも呼ぶ）。もう1つは、社内や取引先のIPアドレスの一覧を作り、その送り元からの通信を許可する設定のことで、AWS WAFではIPセットと許可のルールで作ります。どちらの意味かは、設定画面のどこの話かで見分けます。</p>
+<h3>WAFのフォールスポジティブとは何ですか？</h3>
+<p>正常な通信を攻撃と判定して止めてしまうことで、日本語では偽陽性、誤検知、過検知と呼びます（IPAの読本）。反対に、攻撃の通信を正常と判定して通してしまうことはフォールスネガティブ（偽陰性、検知漏れ）です。フォールスポジティブが出ると、お客様の注文や問い合わせの送信が止まります。</p>
+<h3>WAFはどの層（レイヤー）を守りますか？AWS ShieldやDDoS対策との違いは？</h3>
+<p>WAFが守るのは、HTTPとHTTPSの通信、いわゆるL7（アプリケーション層）です（IPAの読本）。回線をあふれさせる大量の通信など、ネットワーク層とトランスポート層（L3・L4）を狙うDDoS攻撃は、AWSではAWS Shield Standardが全ての利用者に追加の料金なしで防いでいます（AWSの公式の説明）。AWS WAFは、そのうえでサイトあての通信の中身と回数を調べる役目です。</p>
+<h3>CDNとWAFの違いは何ですか？</h3>
+<p>CDNはサイトの画面や画像を利用者の近くのサーバーから配って表示を速くする仕組みで、WAFは通信の中身を調べて攻撃を止める仕組みです。AWSでは、CDNのAmazon CloudFrontにAWS WAFを付けて、配信の手前で通信を調べる使い方が公式に用意されています。</p>
+<h3>リバースプロキシとWAFの違いは何ですか？</h3>
+<p>リバースプロキシは、サイトの手前で通信を受けて、裏のサーバーに中継する置き方の名前で、WAFは通信の中身を調べる機能の名前です。IPAの資料によると、クラウド型（サービス型）のWAFは、提供会社のサーバーを経由させて検査し、サイトのサーバーへ中継する形で、導入はサイトへの通信をその経由に切り替える設定の変更が中心です。リバースプロキシ自体には攻撃を見分ける機能が無いので、中継するだけでは守りになりません。</p>
+<h3>WAFの仮想パッチとは何ですか？</h3>
+<p>サイトのソフトに穴が見つかったとき、ソフトそのものは直さずに、その穴を狙う通信だけをWAFなどで止める対策のことです（OWASPの「Virtual Patching Cheat Sheet」）。正式な修正版を当てるまでの間を埋める目的で使い、穴そのものは残るので、修正は並行して進めます。IPAの資料には、2017年のApache Struts 2の穴で、公表の翌日に複数のWAFの提供会社が攻撃を止める見分け方を配った例が載っています。</p>
+<h3>WAFのフェイルオープンとは何ですか？</h3>
+<p>WAFが故障したり応答できなかったりしたときに、検査をせずに通信をそのままサイトに通す動き方のことです。AWSのApplication Load Balancerには、AWS WAFに通信を渡せないときにサイトへ通すかを決める設定（waf.fail_open.enabled）があり、初期の設定は「通さない」です。サイトを止めないことと、守りの無い時間を作らないことのどちらを取るかを、前もって決めておきます。</p>
+<h3>無料のオープンソースのWAF（ModSecurity）は使えますか？</h3>
+<p>使えます。ModSecurityは無料で使えるオープンソースのWAFで、Apache、IIS、Nginxで動き、2024年に開発の母体がTrustwaveからOWASPに移りました（OWASPの公式サイト）。見分け方のルールには、OWASPが公開しているCRS（Core Rule Set）を組み合わせるのが一般的です。IPAの読本は、オープンソースのWAFは提供元の保守が無いことがあり、運用に知識が要るとしています。</p>
+<h3>WordPressのサイトにWAFは要りますか？</h3>
+<p>WordPressの本体、テーマ、プラグインの更新を先にやり、更新が間に合わない間の守りとしてWAFを使います。レンタルサーバーで動かしている場合は、まずサーバーの管理画面にWAFの設定があるかを確かめます。エックスサーバーの公式マニュアルは、WAFはWordPressなどの安全性を高める最低限の予防策で、最新版への更新などの根本の対応が必ず要ると書いています。更新と保守のやり方は<a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPressの脆弱性診断・保守のページ</a>にあります。</p>
+<h3>WAFでファイルのアップロードや大きなフォームの送信が止まるのはなぜですか？</h3>
+<p>理由は主に2つです。1つは、ファイルや長い文章の中身がシグネチャに似てしまい、誤検知になることです（IPAの読本）。もう1つは、WAFが調べられる大きさの上限で、AWS WAFではApplication Load Balancerの場合、本文の先頭8KBまでしか調べられず、上限を超えた通信を止める設定にしていると正常な送信も止まります。どちらが原因かは、WAFの記録で当てはまったルールを見て分けます。</p>
+<h3>WAFの国制限（特定の国からのアクセスを止める）はできますか？</h3>
+<p>できます。AWS WAFでは、送り元のIPアドレスから国と地域を判定する「地理的一致」のルールで、国ごとに許可やブロックを決められます（AWSの公式の説明）。国はIPアドレスから判定するので、海外の利用者がVPNで日本のIPアドレスを使えば日本として扱われ、海外出張中の社員は止まります。海外から使う取引先や社員がいないかを確かめてから設定します。</p>
+<h3>AWS WAFはNetwork Load Balancer（NLB）に付けられますか？</h3>
+<p>付けられません。AWS WAFの公式の説明で、守れる対象として挙がっているのは、CloudFront、API GatewayのREST API、Application Load Balancer（ALB）、AppSync、Cognitoのユーザープール、App Runner、Verified Access、Amplifyなどで、NLBは入っていません。NLBの裏にあるサイトをAWS WAFで守るには、手前にCloudFrontを置くか、ALBに置き換える構成にします。</p>
+<h3>WafCharm（ワフチャーム）とは何ですか？AWS WAFとの違いは？</h3>
+<p>AWS WAFはAWSが提供するWAFそのもので、WafCharmは株式会社サイバーセキュリティクラウドが提供する、AWS WAFのルールの設定と運用を自動で行うサービスです（WafCharmの公式サイト）。公式サイトによると、独自のルールセットの適用、IPアドレスのブロックの一覧の自動更新、誤検知の調整のサポートが含まれ、Azure、Google Cloudにも対応しています。料金はリクエスト数に応じた従量課金と書かれていますが、金額は公式ページで確認できず（未確認）です。</p>
+<h3>WAFのログはどこで見られますか？何を見ればいいですか？</h3>
+<p>WAFの記録には、止めた通信とその処理を記録する監査ログと、WAF自身が正常に動いているかを記録する動作ログがあります（IPAの読本）。AWS WAFでは、ログをCloudWatch Logs、Amazon S3、Firehoseのどれかに送る設定をし、管理画面のサンプルリクエストでも直近3時間の見本を見られます。IPAの読本は、監査ログで誤検知が出ていないかを、動作ログで故障の兆しが無いかを、決めた頻度で確かめるよう勧めています。</p>
+
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
   <ul>
@@ -506,6 +733,23 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Cloudbric WAF+ <a href="https://www.cloudbric.jp/cloudbric-waf/" target="_blank" rel="noopener">www.cloudbric.jp/cloudbric-waf/</a></li>
     <li>日本クレジット協会 クレジットカード・セキュリティガイドライン 6.1版（PDF） <a href="https://www.j-credit.or.jp/security/pdf/Creditcardsecurityguidelines_6.1_published.pdf" target="_blank" rel="noopener">www.j-credit.or.jp/security/pdf/Creditcardsecurityguidelines_6.1_published.pdf</a></li>
     <li>日本クレジット協会 別紙a セキュリティ対策一覧（PDF） <a href="https://www.j-credit.or.jp/security/pdf/supporting_document_a.pdf" target="_blank" rel="noopener">www.j-credit.or.jp/security/pdf/supporting_document_a.pdf</a></li>
+      <li>AWS ルールの優先度を設定する <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/web-acl-processing-order.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/web-acl-processing-order.html</a></li>
+    <li>AWS 保護パック（ウェブACL）のデフォルトアクション <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/web-acl-default-action.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/web-acl-default-action.html</a></li>
+    <li>AWS IPセット一致ルールステートメント <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/waf-rule-statement-type-ipset-match.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/waf-rule-statement-type-ipset-match.html</a></li>
+    <li>AWS 地理的一致ルールステートメント <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/waf-rule-statement-type-geo-match.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/waf-rule-statement-type-geo-match.html</a></li>
+    <li>AWS レートベースのルールの高レベル設定 <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/waf-rule-statement-type-rate-based-high-level-settings.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/waf-rule-statement-type-rate-based-high-level-settings.html</a></li>
+    <li>AWS CAPTCHA および Challenge <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/waf-captcha-and-challenge.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/waf-captcha-and-challenge.html</a></li>
+    <li>AWS ウェブリクエストコンポーネントのオーバーサイズ化（検査のサイズ制限） <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/web-request-body-inspection.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/web-request-body-inspection.html</a></li>
+    <li>AWS Block アクションのカスタムレスポンスの送信 <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/customizing-the-response-for-blocked-requests.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/customizing-the-response-for-blocked-requests.html</a></li>
+    <li>AWS ウェブリクエストのサンプルの表示 <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/web-acl-testing-view-sample.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/web-acl-testing-view-sample.html</a></li>
+    <li>AWS AWS WAF ログ記録の送信先 <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/logging-destinations.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/logging-destinations.html</a></li>
+    <li>AWS Shield Standard の概要 <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/ddos-standard-summary.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/ddos-standard-summary.html</a></li>
+    <li>AWS Application Load Balancer（ロードバランサーの属性 waf.fail_open.enabled） <a href="https://docs.aws.amazon.com/ja_jp/elasticloadbalancing/latest/application/application-load-balancers.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/elasticloadbalancing/latest/application/application-load-balancers.html</a></li>
+    <li>AWS Amazon CloudFront とは <a href="https://docs.aws.amazon.com/ja_jp/AmazonCloudFront/latest/DeveloperGuide/Introduction.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/AmazonCloudFront/latest/DeveloperGuide/Introduction.html</a></li>
+    <li>OWASP ModSecurity <a href="https://owasp.org/www-project-modsecurity/" target="_blank" rel="noopener">owasp.org/www-project-modsecurity/</a></li>
+    <li>OWASP CRS（Core Rule Set） <a href="https://coreruleset.org/" target="_blank" rel="noopener">coreruleset.org/</a></li>
+    <li>OWASP Virtual Patching Cheat Sheet <a href="https://cheatsheetseries.owasp.org/cheatsheets/Virtual_Patching_Cheat_Sheet.html" target="_blank" rel="noopener">cheatsheetseries.owasp.org/cheatsheets/Virtual_Patching_Cheat_Sheet.html</a></li>
+    <li>WafCharm 公式サイト（株式会社サイバーセキュリティクラウド） <a href="https://www.wafcharm.com/jp/" target="_blank" rel="noopener">www.wafcharm.com/jp/</a></li>
   </ul>
 </div>
 
@@ -521,7 +765,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="rgrid">
     <a href="./webapp.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">Webアプリケーション診断とは</div></a>
     <a href="./hikaku.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】中小企業におすすめのサイバーセキュリティ会社・サービス2</div></a>
-    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年11月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
+    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
     <a href="./wordpress.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">WordPressの脆弱性診断・保守の比較【2026年版】</div></a>
   </div>
 </div>

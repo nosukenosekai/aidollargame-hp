@@ -6,14 +6,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器 | AIdollargame</title>
+<title>中小企業に脆弱性診断は必要？【2026年12月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器 | AIdollargame</title>
 <meta name="description" content="中小企業に脆弱性診断は必要か。IPAの調査で約2割が被害、ランサムウェアの入口の6割以上はVPN機器（警察庁）。脆弱性診断とは何か（3つの区分）、頼むときの5つの手順、無料ツール、IPAの適合サービスリストでの会社選び、CVSS 7.0以上を14日以内に直す目安まで。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/security/hitsuyo.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
-<meta property="og:title" content="中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器">
+<meta property="og:title" content="中小企業に脆弱性診断は必要？【2026年12月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器">
 <meta property="og:description" content="中小企業に脆弱性診断は必要か。IPAの調査で約2割が被害、ランサムウェアの入口の6割以上はVPN機器（警察庁）。脆弱性診断とは何か（3つの区分）、頼むときの5つの手順、無料ツール、IPAの適合サービスリストでの会社選び、CVSS 7.0以上を14日以内に直す目安まで。">
 <meta property="og:url" content="https://aidollargame.com/security/hitsuyo.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
@@ -21,7 +21,7 @@
 <meta property="article:published_time" content="2026-11-30">
 <meta property="article:author" content="AIdollargame 編集部">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器">
+<meta name="twitter:title" content="中小企業に脆弱性診断は必要？【2026年12月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器">
 <meta name="twitter:description" content="中小企業に脆弱性診断は必要？被害の実態・費用・頻度・選び方。">
 <meta name="twitter:image" content="https://aidollargame.com/og-default.png">
 <script type="application/ld+json">
@@ -54,10 +54,10 @@
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器",
+ "headline": "中小企業に脆弱性診断は必要？【2026年12月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器",
  "description": "中小企業に脆弱性診断は必要か。IPAの調査で約2割が被害、ランサムウェアの入口の6割以上はVPN機器（警察庁）。脆弱性診断とは何か（3つの区分）、頼むときの5つの手順、無料ツール、IPAの適合サービスリストでの会社選び、CVSS 7.0以上を14日以内に直す目安まで。",
  "datePublished": "2026-11-30",
- "dateModified": "2026-12-01",
+ "dateModified": "2026-12-03",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部"
@@ -217,6 +217,102 @@
     "@type": "Answer",
     "text": "IPAの「サイバーセキュリティお助け隊サービス」制度があります。見守り・駆付け・保険などを1つにまとめた民間のサービスを、IPAが要件に照らして登録・公表しています。導入にはデジタル化・AI導入補助金の支援もあります。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "DASTとSASTの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DASTは動いているサイトに外から検査の通信を送って調べる方法、SASTはプログラムのソースコードを読んで穴になる書き方を探す方法です。OWASPは、DAST（動的アプリケーションセキュリティテスト）のツールを「普通は外からウェブアプリケーションを調べる自動ツール」、SAST（静的アプリケーションセキュリティテスト）をソースコード解析のツールと説明しています。SASTは設定の誤りのようにコードに書かれていない穴を見つけにくく、DASTはコードのどの行が原因かまでは示しません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ブラックボックスの脆弱性診断とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ソースコードや内部の設計を見ずに、外から利用者と同じ立場で検査の通信を送って調べる方法です。一般的なウェブアプリケーション診断やDASTはこの形で、自社が外に出しているサイトがどう見えるかを確かめるのに向きます。ソースコードも渡して調べる方法は、ソースコード診断（SAST）として別のメニューと見積もりになります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断のファジングとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "わざと異常なデータを大量に送り込み、ソフトウェアが異常終了するなどの動きから脆弱性を見つける技術です。IPAは「何万種類もの問題を起こしそうなデータ（例：極端に長い文字列）を送り込み」動作の状態から脆弱性を発見する技術と説明し、「ファジング活用の手引き」（第1版第7刷、2024年8月7日更新）を公開しています。IPAは製品の開発の工程に組み込んで脆弱性を減らす目的を挙げており、自社サイトの定期的な診断とは目的が違います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断のクローリングとは何ですか？ツールはどこまで調べられますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "クローリング（クロール）は、診断ツールがサイトのリンクやフォームをたどって、検査する画面の一覧を自動で集める工程です。集めた画面にしか検査の通信は送られないため、リンクのない画面や、ログインした後の画面は漏れやすくなります。会員ページや管理画面まで調べるには、検査用のアカウントを渡してログインした状態で調べてもらう（認証が要る画面の診断）よう、見積もりの段階で範囲を決めておきます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断のリクエスト数とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "診断の見積もりで、検査する画面や機能の量を数えるための単位です。パナソニックの脆弱性診断の見積もり案内は、実際に送信されるHTTPリクエストの数を数えるとし、ツール診断と手動診断の対象にするURL（API）の数で金額が変わると書いています。会社によって画面数や機能数で数えるところもあるので、見積もりを比べるときは同じ数え方にそろえます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "PCI DSSでは、脆弱性診断についてどんな要件がありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "PCIDSSv4.0は、外部からの脆弱性スキャンを認定スキャンベンダー（ASV）が3か月に1回以上行うこと（要件11.3.2）と、外部からのペネトレーションテストを12か月に1回以上と大きな変更の後に行うこと（要件11.4.3）を求めています。カード情報を扱うECサイトや決済の画面がある会社は、この頻度に合わせて診断の予定を組みます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断はいつやるべきですか？実施のタイミングの基準は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "サイトや機器を公開する前、大きな改修の後、そして定期的に、の3つです。PCIDSSv4.0は、ペネトレーションテストを12か月に1回以上に加えて大きな変更の後にも行うよう求めています。公開した後に見つかった穴は、直すまでの間ずっと外から届く状態になるため、新しいサイトや会員ページは公開日の前に診断と再診断が終わる日程にします。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断の対象範囲はどう決めればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "インターネットから直接届く物を先に入れ、個人データやカード情報を扱う画面、止まると業務が止まるシステムの順に広げます。警察庁によると、2025年のランサムウェア被害の侵入経路は回答92件のうち61件がVPN機器でした。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版の資産の一覧表のサンプル（付録6）で、ドメイン、サイト、VPN機器、メールサーバー、クラウドの管理画面を書き出してから決めると漏れが減ります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断の契約は請負と準委任のどちらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "どちらの形もあり、契約書で何を約束するかで決まります。民法では、請負は仕事を完成させることを約束して結果に報酬を払う契約（632条）、準委任は事務の処理を任せる契約（656条で委任の規定を準用）です。診断は「全ての穴を見つけた」という完成を約束しにくい作業なので、契約の前に、対象の範囲、報告書の中身、再診断の有無、見落としがあったときの扱いを書面で確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断を内製化するためのガイドはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの産業サイバーセキュリティセンターの中核人材育成プログラムの修了生のプロジェクトが「脆弱性診断内製化ガイド」を公開しています（初版2025年7月31日、改訂2025年8月29日）。外部への発注と内製の特徴やコストの比較、組織体制、導入の進め方、ツールの選び方を扱っています。社内に診断と修正を担う人を置けない中小企業では、ツールの自動診断で見張り、専門家の診断と修正は外部に頼む分け方が現実的です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断の練習ができるやられサイト（テストサイト）はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの「AppGoat」は、わざと脆弱性を入れたウェブアプリケーションで、脆弱性の発見と修正を実習形式で学べるツールです。申請フォームから個人学習モードを申し込み、自分のパソコン（Windows11）にダウンロードして使います。練習は自分のパソコンや自社の検査用の環境だけで行い、自社が管理していないサイトに許可なく検査の通信を送ってはいけません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "AIやClaude Codeで脆弱性診断はできますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ソースコードの見直しにAIを使う方法は既にあります。Anthropicの公式ドキュメントでは、ClaudeCodeの「/security-review」コマンドが、作業中のブランチの変更に対して必要なときにセキュリティの点検をすると説明されています。これはプログラムの中身を確かめる点検で、動いているサイトやVPN機器に外から検査をかける脆弱性診断とは別物です。AIの結果も穴の候補なので、本当に危ないか、どう直すかは人が確かめます。"
+   }
   }
  ]
 }
@@ -351,8 +447,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </nav>
 <div class="hero">
   <div class="en">DO WE NEED IT</div>
-  <h1>中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器</h1>
-  <div class="meta"><span>2026 / 12 / 01 更新</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
+  <h1>中小企業に脆弱性診断は必要？【2026年12月最新】脆弱性診断とは・やり方・無料ツール・会社の選び方。入口の6割はVPN機器</h1>
+  <div class="meta"><span>2026 / 12 / 03 更新</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
 </div>
 <article class="body">
 
@@ -457,7 +553,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>IPAは、項番は対策の優先順位を示すものではなく、優先順位はサイトの状況に合わせて決めるよう書いています。</p>
 <h3>VPN機器・ネットワーク機器（プラットフォーム）</h3>
-<p>プラットフォームの診断では、機器のソフトの版が、修正の出ている古い版のままになっていないかを主に調べます。IPAの「重要なセキュリティ情報」には、2025年度から2026年度にかけて、Fortinet製品（CVE-2025-59718など）、WatchGuard Firebox（CVE-2025-14733）、Palo Alto Networks製PAN-OS（CVE-2026-0300）、Check Point Software Technologies製品（CVE-2026-50751）、NetScaler ADCとNetScaler Gateway（CVE-2026-88771など）といった、会社の出入口に置く機器の脆弱性が並んでいます。自社の機器の機種名と版が分かっていれば、この一覧と突き合わせるだけでも、急いで更新すべき機器が分かります。</p>
+<p>プラットフォームの診断では、機器のソフトの版が、修正の出ている古い版のままになっていないかを主に調べます。IPAの「重要なセキュリティ情報」には、2025年度から2026年度にかけて、Fortinet製品（<a href="./zeijakusei.html" style="color:#111111;text-decoration:underline;">CVE</a>-2025-59718など）、WatchGuard Firebox（CVE-2025-14733）、Palo Alto Networks製PAN-OS（CVE-2026-0300）、Check Point Software Technologies製品（CVE-2026-50751）、NetScaler ADCとNetScaler Gateway（CVE-2026-88771など）といった、会社の出入口に置く機器の脆弱性が並んでいます。自社の機器の機種名と版が分かっていれば、この一覧と突き合わせるだけでも、急いで更新すべき機器が分かります。</p>
 <h2 data-en="VENDOR">脆弱性診断の会社の選び方</h2>
 <ul>
 <li>公的な一覧で探す。IPAは、経済産業省の情報セキュリティサービス基準に合うと審査登録機関（日本セキュリティ監査協会）が判定したサービスを、「情報セキュリティサービス基準適合サービスリスト」として公開しています。脆弱性診断の一覧（2026年10月9日掲載）には、サービスごとに概要、主な顧客の業種、対象の地域、ペネトレーションテストの有無が載っています。IPAは、掲載がIPAによる保証を意味しないとしています。</li>
@@ -497,6 +593,19 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <!-- round14 -->
 <h2 data-en="NO IT STAFF">社内に情シスがいない会社の役割分担</h2><p>社内に情報システムの担当者（情シス）がいない会社でも、セキュリティ対策の責任は会社に残ります。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版（2026年3月）は、経営者が認識すべき3原則として、1つ目に経営者のリーダーシップで対策を進めること、2つ目に委託先の対策まで考えること、3つ目に関係者と常にセキュリティについて話しておくことを挙げています。2つ目について同ガイドラインは、委託先に渡した情報が漏れた場合、原因が委託先の不備でも、委託元として管理責任を問われると書いています。</p><p>同ガイドラインは、経営者が責任者や担当者に指示する「重要7項目の取組」を挙げています。情シスがいない会社で誰が何をするかに置き換えると、次のとおりです（右の2列は当社の整理です）。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>取組（IPA）</th><th>経営者が決めること</th><th>兼任の担当者や外部に任せられること</th></tr></thead><tbody><tr><td>1. 組織全体の対応方針を定める</td><td>どの情報を守るか、最も避けたい事態は何か</td><td>基本方針の文書の下書き</td></tr><tr><td>2. 予算や人材を確保する</td><td>対策の予算と担当者。事故の後の復旧の費用も含める</td><td>専門の外部サービスの候補集め</td></tr><tr><td>3. 対策を検討させて実行を指示する</td><td>実行の指示。月次や四半期ごとに報告を受ける</td><td>対策の実施と、社内ルールの文書化</td></tr><tr><td>4. 見直しを指示する</td><td>方針に沿って進んでいるかの評価</td><td>実施状況の点検</td></tr><tr><td>5. 緊急時の体制を整える</td><td>事故のときに業務を止めるかを決める人</td><td>復旧の手順書と、被害を想定した訓練</td></tr><tr><td>6. 委託や外部サービスの責任を明確にする</td><td>契約書に委託先の責任と対策を書くこと</td><td>利用規約と付随する対策の確認</td></tr><tr><td>7. 最新動向を集める</td><td>情報を集める担当を決めること</td><td>IPA・国家サイバー統括室・警察庁の発信の確認</td></tr></tbody></table></div><p>同ガイドラインは「体制の整備」として、セキュリティを担当する役職員や部署を決めて役割と責任を文書にし、平時と有事の連絡先リストを作るよう求めています。退職や派遣社員の契約満了のときは、情報・機器・ID・鍵を回収し、チェックリストで実行状況を確かめるとしています（<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者のアカウント削除</a>）。社内に人を置くか外に頼むかの比べ方は <a href="./jinzai.html" style="color:#111111;text-decoration:underline;">セキュリティ人材がいない会社の選択肢</a> にまとめました。</p><h2 data-en="OUTSOURCING">外部に任せるときに、契約で決めておくこと</h2><p>情シスがいない会社は、診断や監視を外部の会社に頼むことになります。IPAのガイドライン第4.0版は、委託先や取引先との関係について次のことを求めています。</p><ul><li>委託先でも少なくとも自社と同じ水準の対策が行われるよう、契約書に委託先の責任と実施すべき対策を書き、合意する。</li><li>事故が起きたときの通知の義務と連絡先を文書にし、役割分担と連絡体制を相手と合意したうえで、訓練で確かめる。</li><li>自社以外の会社が管理していて、自社の資産がつながっている主要なシステムを把握し、問題が起きたときに誰に何を確かめるかを決める。</li><li>契約が終わるときは、責任者と期限を決めて、機密性の高い情報とアクセス権を回収または破棄し、記録を残す。</li></ul><p>脆弱性診断を頼む場合は、これに加えて、見つかった穴を直すのは誰か（診断の会社、制作会社、保守会社のどれか）を契約の前に決めておきます。依頼先を探すときに使える公的な一覧と制度は次のとおりです。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>一覧・制度（運営）</th><th>中身</th></tr></thead><tbody><tr><td>情報セキュリティサービス基準適合サービスリスト（IPA）</td><td>経済産業省の情報セキュリティサービス基準に合うと判定された、脆弱性診断・監視・監査などのサービスの一覧</td></tr><tr><td>中小企業向けサイバーセキュリティ対策支援者リスト（IPA）</td><td>IPAのガイドライン第4.0版が、専門の外部サービスを探すときに使えるとして挙げている一覧</td></tr><tr><td>サイバーセキュリティお助け隊サービス制度（IPA）</td><td>中小企業に要る「見守り」「駆付け」「保険」などを1つにまとめた民間のサービスを、IPAが要件に照らして登録・公表する制度。2021年春に始まり、デジタル化・AI導入補助金による導入の支援もある</td></tr></tbody></table></div><p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて当社が直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。外に頼める業務の一覧は <a href="./gaichu.html" style="color:#111111;text-decoration:underline;">中小企業のセキュリティ外注</a> にまとめました。</p><h2 data-en="TIME TO EXPLOIT">脆弱性が悪用されるまでの日数は短くなっている</h2><p>Google Cloud（Mandiant）の分析「How Low Can You Go? An Analysis of 2023 Time-to-Exploit Trends」は、脆弱性が悪用されるまでの平均日数（修正版の公開の前後を通して数えた値）を、期間ごとに出しています。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>期間</th><th>悪用までの平均日数</th></tr></thead><tbody><tr><td>2018〜2019年</td><td>63日</td></tr><tr><td>2020年〜2021年初め</td><td>44日</td></tr><tr><td>2021〜2022年</td><td>32日</td></tr><tr><td>2023年</td><td>5日</td></tr></tbody></table></div><p>2023年の5日は、統計上の外れ値15件を除いた平均で、外れ値を含めると47日になると同社は注記しています。年1回の診断で見つけた穴を直しても、次の診断までに新しい穴が公表されれば、その間は開いたままです。このページで、外に出しているサイトやVPN機器を自動診断で継続して見張るよう書いているのは、このためです。直す期限の目安（SCS評価制度の星3は、CVSS 7.0以上の穴を直す更新を公開から14日以内）は「報告書の見方と、直す順番」に書きました。</p>
 
+<!-- round16 -->
+<h2 data-en="METHODS">脆弱性診断の方式：DAST・SAST・ファジング・ペネトレーションテストの違い</h2>
+<p>「脆弱性診断」と一口に言っても、調べ方によって見つかる穴と、頼む相手が変わります。検索でよく並ぶ方式を、何を見て、何を見つけやすいかで分けました。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>方式</th><th>何を見て調べるか</th><th>見つけやすい穴</th><th>見つけにくい穴</th></tr></thead><tbody>
+<tr><td>DAST（動的診断。ウェブアプリケーション診断の多く）</td><td>動いているサイトに、外から検査の通信を送る</td><td>入力欄からのSQLインジェクション、クロスサイト・スクリプティング、サーバーの設定の誤り</td><td>リンクのない画面、ログイン後の画面（検査用アカウントを渡さない場合）</td></tr>
+<tr><td>SAST（静的解析。ソースコード診断）</td><td>プログラムのソースコードを調べる</td><td>穴になる書き方の場所（ファイルと行）</td><td>設定の誤りなど、コードに書かれていない穴。OWASPは誤検出が多いことも挙げている</td></tr>
+<tr><td>プラットフォーム診断</td><td>サーバーやVPN機器のソフトの版、開いているポート</td><td>修正の出ている古い版のまま動いている機器</td><td>業務の流れに沿ったサイトの穴</td></tr>
+<tr><td>ファジング</td><td>製品やソフトに異常なデータを大量に送り、止まり方を見る</td><td>まだ知られていない、異常な入力で壊れる穴</td><td>設定の誤り。IPAの手引きは製品の開発の工程での活用を想定</td></tr>
+<tr><td>ペネトレーションテスト</td><td>見つけた穴を使って、実際に中まで入れるかを試す</td><td>複数の穴を組み合わせた侵入の道筋</td><td>網羅的な穴の一覧（目的が違う）</td></tr>
+</tbody></table></div>
+<p>経済産業省の「情報セキュリティサービス基準」が脆弱性診断として区分しているのは、ウェブアプリケーション、プラットフォーム、スマートフォンアプリケーションの3つで、ペネトレーションテストはそのオプションです。ソースコード診断とファジングは、この3区分には入っていません。</p>
+<p>中小企業が自社サイトとVPN機器を守る目的なら、まずDASTとプラットフォーム診断で外から見える穴を確かめ、自社でプログラムを作っている場合にSASTを足す、という順になります。ペネトレーションテストは、取引先や監査から求められたときや、侵入の道筋まで確かめたいときに検討します（<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストとの違い</a>）。</p>
+
 <h2>よくある質問</h2>
 <h3>中小企業に脆弱性診断は必要ですか？</h3>
 <p>必要です。IPAの調査で中小企業の約2割が1年の間に被害に遭い、被害額は平均約73万円・最大1億円でした。2025年のランサムウェア被害の約6割は中小企業で、侵入経路の6割以上はVPN機器でした（警察庁）。外から入れる穴が残っているかは、診断しないと分かりません。</p>
@@ -531,6 +640,31 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>情シスがいない中小企業向けの公的な制度はありますか？</h3>
 <p>IPAの「サイバーセキュリティお助け隊サービス」制度があります。見守り・駆付け・保険などを1つにまとめた民間のサービスを、IPAが要件に照らして登録・公表しています。導入にはデジタル化・AI導入補助金の支援もあります。</p>
 
+<h3>DASTとSASTの違いは何ですか？</h3>
+<p>DASTは動いているサイトに外から検査の通信を送って調べる方法、SASTはプログラムのソースコードを読んで穴になる書き方を探す方法です。OWASPは、DAST（動的アプリケーションセキュリティテスト）のツールを「普通は外からウェブアプリケーションを調べる自動ツール」、SAST（静的アプリケーションセキュリティテスト）をソースコード解析のツールと説明しています。SASTは設定の誤りのようにコードに書かれていない穴を見つけにくく、DASTはコードのどの行が原因かまでは示しません。</p>
+<h3>ブラックボックスの脆弱性診断とは何ですか？</h3>
+<p>ソースコードや内部の設計を見ずに、外から利用者と同じ立場で検査の通信を送って調べる方法です。一般的なウェブアプリケーション診断やDASTはこの形で、自社が外に出しているサイトがどう見えるかを確かめるのに向きます。ソースコードも渡して調べる方法は、ソースコード診断（SAST）として別のメニューと見積もりになります。</p>
+<h3>脆弱性診断のファジングとは何ですか？</h3>
+<p>わざと異常なデータを大量に送り込み、ソフトウェアが異常終了するなどの動きから脆弱性を見つける技術です。IPAは「何万種類もの問題を起こしそうなデータ（例：極端に長い文字列）を送り込み」動作の状態から脆弱性を発見する技術と説明し、「ファジング活用の手引き」（第1版第7刷、2024年8月7日更新）を公開しています。IPAは製品の開発の工程に組み込んで脆弱性を減らす目的を挙げており、自社サイトの定期的な診断とは目的が違います。</p>
+<h3>脆弱性診断のクローリングとは何ですか？ツールはどこまで調べられますか？</h3>
+<p>クローリング（クロール）は、診断ツールがサイトのリンクやフォームをたどって、検査する画面の一覧を自動で集める工程です。集めた画面にしか検査の通信は送られないため、リンクのない画面や、ログインした後の画面は漏れやすくなります。会員ページや管理画面まで調べるには、検査用のアカウントを渡してログインした状態で調べてもらう（認証が要る画面の診断）よう、見積もりの段階で範囲を決めておきます。</p>
+<h3>脆弱性診断のリクエスト数とは何ですか？</h3>
+<p>診断の見積もりで、検査する画面や機能の量を数えるための単位です。パナソニックの脆弱性診断の見積もり案内は、実際に送信されるHTTPリクエストの数を数えるとし、ツール診断と手動診断の対象にするURL（API）の数で金額が変わると書いています。会社によって画面数や機能数で数えるところもあるので、見積もりを比べるときは同じ数え方にそろえます。</p>
+<h3>PCI DSSでは、脆弱性診断についてどんな要件がありますか？</h3>
+<p>PCI DSS v4.0は、外部からの脆弱性スキャンを認定スキャンベンダー（ASV）が3か月に1回以上行うこと（要件11.3.2）と、外部からのペネトレーションテストを12か月に1回以上と大きな変更の後に行うこと（要件11.4.3）を求めています。カード情報を扱うECサイトや決済の画面がある会社は、この頻度に合わせて診断の予定を組みます。</p>
+<h3>脆弱性診断はいつやるべきですか？実施のタイミングの基準は？</h3>
+<p>サイトや機器を公開する前、大きな改修の後、そして定期的に、の3つです。PCI DSS v4.0は、ペネトレーションテストを12か月に1回以上に加えて大きな変更の後にも行うよう求めています。公開した後に見つかった穴は、直すまでの間ずっと外から届く状態になるため、新しいサイトや会員ページは公開日の前に診断と再診断が終わる日程にします。</p>
+<h3>脆弱性診断の対象範囲はどう決めればいいですか？</h3>
+<p>インターネットから直接届く物を先に入れ、個人データやカード情報を扱う画面、止まると業務が止まるシステムの順に広げます。警察庁によると、2025年のランサムウェア被害の侵入経路は回答92件のうち61件がVPN機器でした。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版の資産の一覧表のサンプル（付録6）で、ドメイン、サイト、VPN機器、メールサーバー、クラウドの管理画面を書き出してから決めると漏れが減ります。</p>
+<h3>脆弱性診断の契約は請負と準委任のどちらですか？</h3>
+<p>どちらの形もあり、契約書で何を約束するかで決まります。民法では、請負は仕事を完成させることを約束して結果に報酬を払う契約（632条）、準委任は事務の処理を任せる契約（656条で委任の規定を準用）です。診断は「全ての穴を見つけた」という完成を約束しにくい作業なので、契約の前に、対象の範囲、報告書の中身、再診断の有無、見落としがあったときの扱いを書面で確かめます。</p>
+<h3>脆弱性診断を内製化するためのガイドはありますか？</h3>
+<p>IPAの産業サイバーセキュリティセンターの中核人材育成プログラムの修了生のプロジェクトが「脆弱性診断内製化ガイド」を公開しています（初版2025年7月31日、改訂2025年8月29日）。外部への発注と内製の特徴やコストの比較、組織体制、導入の進め方、ツールの選び方を扱っています。社内に診断と修正を担う人を置けない中小企業では、ツールの自動診断で見張り、専門家の診断と修正は外部に頼む分け方が現実的です。</p>
+<h3>脆弱性診断の練習ができるやられサイト（テストサイト）はありますか？</h3>
+<p>IPAの「AppGoat」は、わざと脆弱性を入れたウェブアプリケーションで、脆弱性の発見と修正を実習形式で学べるツールです。申請フォームから個人学習モードを申し込み、自分のパソコン（Windows 11）にダウンロードして使います。練習は自分のパソコンや自社の検査用の環境だけで行い、自社が管理していないサイトに許可なく検査の通信を送ってはいけません。</p>
+<h3>AIやClaude Codeで脆弱性診断はできますか？</h3>
+<p>ソースコードの見直しにAIを使う方法は既にあります。Anthropicの公式ドキュメントでは、Claude Codeの「/security-review」コマンドが、作業中のブランチの変更に対して必要なときにセキュリティの点検をすると説明されています。これはプログラムの中身を確かめる点検で、動いているサイトやVPN機器に外から検査をかける脆弱性診断とは別物です。AIの結果も穴の候補なので、本当に危ないか、どう直すかは人が確かめます。</p>
+
 <div class="sources">
   <h3>出典（IPA・警察庁・各社の公式料金ページ。2026年11月30日確認）</h3>
   <ul>
@@ -547,6 +681,16 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>ZAP（Zed Attack Proxy）公式サイト <a href="https://www.zaproxy.org/" target="_blank" rel="noopener">www.zaproxy.org/</a></li>
       <li>IPA サイバーセキュリティお助け隊サービス制度 <a href="https://www.ipa.go.jp/security/sme/otasuketai-about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/sme/otasuketai-about.html</a></li>
     <li>Google Cloud（Mandiant） How Low Can You Go? An Analysis of 2023 Time-to-Exploit Trends <a href="https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023" target="_blank" rel="noopener">cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023</a></li>
+      <li>OWASP Vulnerability Scanning Tools（DAST） <a href="https://community.owasp.org/Vulnerability_Scanning_Tools" target="_blank" rel="noopener">community.owasp.org/Vulnerability_Scanning_Tools</a></li>
+    <li>OWASP Source Code Analysis Tools（SAST） <a href="https://community.owasp.org/Source_Code_Analysis_Tools" target="_blank" rel="noopener">community.owasp.org/Source_Code_Analysis_Tools</a></li>
+    <li>IPA ファジング <a href="https://www.ipa.go.jp/security/vuln/fuzzing/contents.html" target="_blank" rel="noopener">www.ipa.go.jp/security/vuln/fuzzing/contents.html</a></li>
+    <li>IPA 脆弱性体験学習ツール AppGoat <a href="https://www.ipa.go.jp/security/vuln/appgoat/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/vuln/appgoat/about.html</a></li>
+    <li>IPA 中核人材育成プログラム 卒業プロジェクト 脆弱性診断内製化ガイド（2025年7月31日、改訂2025年8月29日） <a href="https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2025/Vulnerability-assessment.html" target="_blank" rel="noopener">www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2025/Vulnerability-assessment.html</a></li>
+    <li>パナソニック 脆弱性診断のお見積もりに必要な情報 <a href="https://www.panasonic.com/jp/business/its/vulnerability/estimate.html" target="_blank" rel="noopener">www.panasonic.com/jp/business/its/vulnerability/estimate.html</a></li>
+    <li>PCI SSC Approved Scanning Vendors Program Guide（ASV Resource Guide、PDF） <a href="https://www.pcisecuritystandards.org/wp-content/uploads/2024/07/PCI_SSC_ASV_Resource_Guide_v12.pdf" target="_blank" rel="noopener">www.pcisecuritystandards.org/wp-content/uploads/2024/07/PCI_SSC_ASV_Resource_Guide_v12.pdf</a></li>
+    <li>PCI DSS v4.0 SAQ D for Merchants（PDF。要件11.3.2・11.4.3） <a href="https://listings.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-D-Merchant.pdf" target="_blank" rel="noopener">listings.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-D-Merchant.pdf</a></li>
+    <li>e-Gov法令検索 民法（632条・643条・656条） <a href="https://laws.e-gov.go.jp/law/129AC0000000089" target="_blank" rel="noopener">laws.e-gov.go.jp/law/129AC0000000089</a></li>
+    <li>Claude Code Docs Security（/security-review） <a href="https://code.claude.com/docs/en/security" target="_blank" rel="noopener">code.claude.com/docs/en/security</a></li>
   </ul>
 </div>
 

@@ -376,7 +376,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="WHAT IS MDR" class="blue">MDRとは：EDR（やXDR）の見張りと対応を、外の専門チームに任せるサービス</h2>
 <p>クラウドストライクの整理では、MDR（Managed Detection and Response）はEDRを「サービスとして」提供するもので、EDRを含む端末の守りの技術を外の会社が運用し、続けての監視、脅威の探索、優先順位付け、調査と修復、対応の案内を行います。同社は、MDRが向くのは、検知と対応の体制が整っていない組織、技術の不足を補いたい組織、専門の人材の確保に苦労している組織だとしています。</p>
 <p>XDRを外の会社に運用してもらう形は、MXDR（Managed XDR）と呼ばれます。クラウドストライクはMXDRをXDRとMDRを組み合わせた形と説明し、トレンドマイクロも、SIEMとXDR（この場合はMXDR）がMDRサービスの中心の部品だと書いています。</p>
-<p>MDRとSOCの違い（見張って知らせるか、止めるところまでするか）と、国の基準でそろえた「サイバーセキュリティお助け隊サービス」との関係は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> の「SOCとMDRの違い」に書いています。このページでは繰り返しません。</p>
+<p>MDRとSOCの違い（見張って知らせるか、止めるところまでするか）と、国の基準でそろえた「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>お助け隊サービス」との関係は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> の「SOCとMDRの違い」に書いています。このページでは繰り返しません。</p>
 
 <h2 data-en="WHAT IS NDR AND SIEM" class="amber">NDRとSIEMを短く：どちらも「読む人」がいて初めて動く</h2>
 <p>NDR（Network Detection and Response）は、社内ネットワークを流れる通信のふるまいを見て、侵入した犯人が社内で広がる動きを探す道具です。EDRを入れられない<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>やカメラの周りの通信も見られます。SIEM（Security Information and Event Management）は、ファイアウォール、サーバー、パソコン、クラウドのログを1か所に集め、組み合わせて異常を探す道具です。</p>
@@ -406,7 +406,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>AWSなどにサイトや業務のシステムがある: パソコンの監視とは別に、クラウドの設定と記録を見る（<a href="./aws.html" style="color:#111111;text-decoration:underline;">AWSのセキュリティ対策</a>）。</li>
 </ul>
 <h3>問い4：監視では塞がらない穴を誰が見ているか</h3>
-<p>EDR・XDR・MDRは、入ってきた後の動きを見つける仕組みです。入口そのものは塞ぎません。警察庁の令和8年版警察白書では、2025年のランサムウェアの被害でアンケートに答えた92件のうち、VPN機器から入られた事例が61件（66.3%）、リモートデスクトップから入られた事例が19件（20.7%）でした。VPN機器のファームウェアの更新と、外から見える管理画面を閉じる作業は、監視とは別の担当を決めます（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>）。</p>
+<p>EDR・XDR・MDRは、入ってきた後の動きを見つける仕組みです。入口そのものは塞ぎません。警察庁の令和8年版警察白書では、2025年の<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>の被害でアンケートに答えた92件のうち、VPN機器から入られた事例が61件（66.3%）、リモートデスクトップから入られた事例が19件（20.7%）でした。VPN機器のファームウェアの更新と、外から見える管理画面を閉じる作業は、監視とは別の担当を決めます（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>会社の状態</th><th>入れるもの</th><th>入れなくてよいもの</th></tr></thead><tbody>
 <tr><td class="n">IT担当がいない。社員30人前後。Microsoft 365 中心</td><td>全台のウイルス対策の確認、アカウントの多要素認証、EDR＋MDR（お助け隊の端末監視型など）</td><td>SIEM・SOAR・NDRの単独の製品</td></tr>
 <tr><td class="n">IT担当が1人いる。事務所にサーバーがある</td><td>EDR（警告の通知先をIT担当に）、出入口の監視（UTM・お助け隊のネットワーク監視型）、夜間だけMDRに任せるかの検討</td><td>SIEM・SOARの自社運用</td></tr>

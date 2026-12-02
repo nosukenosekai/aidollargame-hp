@@ -283,7 +283,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事は、IPA「情報セキュリティ10大脅威 2026」と、その解説書［組織編］（2026年3月）を基に、株式会社AIdollargameが作成しました。脅威の名前はIPAの表記のままです。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している会社です。
 </div>
 
-<p>IPA（情報処理推進機構）は2026年1月29日、「情報セキュリティ10大脅威 2026」を公表しました。2025年に起きた事案からIPAが候補を選び、約250名の選考会が審議と投票で決めたものです。IPAは、順位は危険度でも対策の優先順位でもないと書いています。この記事では、組織編の10の脅威と、解説書に書かれた対策の要点を、中小企業が読める形でまとめます。</p>
+<p>IPA（情報処理推進機構）は2026年1月29日、「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>10大脅威 2026」を公表しました。2025年に起きた事案からIPAが候補を選び、約250名の選考会が審議と投票で決めたものです。IPAは、順位は危険度でも対策の優先順位でもないと書いています。この記事では、組織編の10の脅威と、解説書に書かれた対策の要点を、中小企業が読める形でまとめます。</p>
 
 <h2 data-en="RANKING">組織編の10大脅威 2026</h2>
 <div class="tblwrap">
@@ -297,7 +297,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">5</td><td>機密情報を狙った標的型攻撃</td><td>5</td><td>保存する情報の暗号化、<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応</a>の定期訓練、添付ファイルやURLを安易に開かない</td></tr>
 <tr><td class="n">6</td><td>地政学的リスクに起因する<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>（情報戦を含む）</td><td>7</td><td>DDoS対策、多要素認証、Webサイトが止まったときの手順書と代わりの告知手段</td></tr>
 <tr><td class="n">7</td><td><a href="./naibu.html" style="color:#111111;text-decoration:underline;">内部不正</a>による<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>等</td><td>4</td><td>アクセス権を最小にし、異動・退職した人のIDをすぐ消す。操作の履歴を残す</td></tr>
-<tr><td class="n">8</td><td>リモートワーク等の環境や仕組みを狙った攻撃</td><td>6</td><td>サポートが切れた機器を使わない、多要素認証。2025年のランサムウェアの感染経路はVPN機器66.3%、リモートデスクトップ20.7%（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>）</td></tr>
+<tr><td class="n">8</td><td>リモートワーク等の環境や仕組みを狙った攻撃</td><td>6</td><td>サポートが切れた機器を使わない、多要素認証。2025年の<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>の感染経路はVPN機器66.3%、リモートデスクトップ20.7%（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>）</td></tr>
 <tr><td class="n">9</td><td>DDoS攻撃（分散型サービス妨害攻撃）</td><td>8</td><td>CDN・<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>の利用、冗長化。把握していないIT資産をASMで洗い出す</td></tr>
 <tr><td class="n">10</td><td><a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺</a></td><td>9</td><td>振込や口座変更は別の経路で確認する。送信ドメイン認証（DMARC・SPF・DKIM）を入れる（<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">なりすましメール対策の設定代行</a>）</td></tr>
 </tbody>
@@ -315,7 +315,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>当社は、AIの導入支援と、AIを使う社員の数え方（送信前に通る入口を1本置く）も扱っています。AIの利用規程の雛形などは<a href="../ai-consulting.html" style="color:#111111;text-decoration:underline;">AI導入支援</a>からご相談ください。</p>
 
 <h2 data-en="FOR SMALL COMPANIES" class="amber">中小企業が最初にやること</h2>
-<p>解説書の共通の対策（42〜59ページ）は、インシデント対応体制、機器とWebサイトの対策、バックアップ、報告・連絡・相談、情報リテラシー、認証の運用、添付ファイルやURLを安易に開かない、の7つです。中小企業向けとして名前が出てくるのは、IPAの「サイバーセキュリティお助け隊サービス」です。社内に担当者がいない会社が、まず手を付けやすい順に並べると次のとおりです。</p>
+<p>解説書の共通の対策（42〜59ページ）は、インシデント対応体制、機器とWebサイトの対策、バックアップ、報告・連絡・相談、情報リテラシー、認証の運用、添付ファイルやURLを安易に開かない、の7つです。中小企業向けとして名前が出てくるのは、IPAの「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>お助け隊サービス」です。社内に担当者がいない会社が、まず手を付けやすい順に並べると次のとおりです。</p>
 <ol>
   <li>多要素認証を全員のメールと管理画面に入れる（1位・3位・8位・10位に共通）。</li>
   <li>VPN機器・Webサイトのソフトを最新にし、外に出ている機器を把握する（4位・8位・9位）。</li>

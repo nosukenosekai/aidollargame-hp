@@ -429,7 +429,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>Microsoft 365を使っている会社は、SIEMを入れていなくても、操作の記録（監査ログ）が自動で残っています。Microsoftの技術文書によると、監査（Standard）の既定の保持期間は2023年10月17日以降に作られた記録から180日です。E5などのライセンスでは1年、追加のライセンスで最大10年まで延ばせます。事故が分かるのは侵入から時間が経ってからのことが多いため、どのログが何日分残るかを先に確かめておきます（<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceのセキュリティ設定</a>）。</p>
 
 <h2 data-en="IDS VS IPS" class="amber">IDSとIPSの違い：知らせるか、止めるか</h2>
-<p>IPA（情報処理推進機構）の「中小企業の情報セキュリティ対策ガイドライン」第4.0版は、IDSを「システムやネットワークに対する不正なアクセスなどを検知して管理者に通知する技術」、IPSを不正なアクセスなどを「検知して自動的に遮断する技術」と説明しています。違いは、見つけたあとに知らせるだけか、通信を止めるところまでするかです。</p>
+<p>IPA（情報処理推進機構）の「中小企業の<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>対策ガイドライン」第4.0版は、IDSを「システムやネットワークに対する不正なアクセスなどを検知して管理者に通知する技術」、IPSを不正なアクセスなどを「検知して自動的に遮断する技術」と説明しています。違いは、見つけたあとに知らせるだけか、通信を止めるところまでするかです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>IDS</th><th>IPS</th></tr></thead><tbody>
 <tr><td class="n">見つけたあと</td><td>管理者に知らせる。通信は止めない</td><td>自動で通信を止める</td></tr>
 <tr><td class="n">IPAの置き場所の例</td><td>インターネットとファイアウォールの間</td><td>インターネットとファイアウォールの間</td></tr>
@@ -470,7 +470,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>併用型: 上の2つを合わせる。</li>
 </ul>
 <h3>お助け隊サービスの価格一覧（IPAの公表資料）</h3>
-<p>IPAは、国の基準を満たした「サイバーセキュリティお助け隊サービス」の価格を一覧にして公表しています。数えた結果は次のとおりです（金額は税抜き）。</p>
+<p>IPAは、国の基準を満たした「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>お助け隊サービス」の価格を一覧にして公表しています。数えた結果は次のとおりです（金額は税抜き）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>一覧</th><th>時点</th><th>載っている数</th><th>月額</th><th>初年度の合計（月額×12＋初期費用）</th></tr></thead><tbody>
 <tr><td class="n">ネットワーク監視</td><td>2026年11月6日</td><td>33件</td><td>1,300円〜10,000円</td><td>64,000円〜620,000円</td></tr>
 <tr><td class="n">端末監視</td><td>2026年10月31日</td><td>21件</td><td>1台500円〜2,000円</td><td>6,000円〜（監視するパソコン1台で計算）</td></tr>
@@ -510,7 +510,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>誰が止めるか。通知だけか、パソコンの切り離しや通信の遮断まで行うか。夜中の連絡を社内の誰が受けるか。</li>
 <li>ログを何日残すか。事故の調査では、侵入した日までさかのぼってログが要ります。保存期間と、解約したときにログを返してもらえるか。</li>
 <li>報告の形。毎月の報告書を、取引先から届くセキュリティチェックシートの回答に使えるか（<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">チェックシートが届いたら</a>）。</li>
-<li>監視の外にある穴を誰が見るか。VPN機器やサイトの古い版のままのソフトは、監視では塞がりません。警察庁の調べでは、ランサムウェアの侵入口の6割以上がVPN機器です（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>）。</li>
+<li>監視の外にある穴を誰が見るか。VPN機器やサイトの古い版のままのソフトは、監視では塞がりません。警察庁の調べでは、<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>の侵入口の6割以上がVPN機器です（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>）。</li>
 </ol>
 
 <div class="wh-box">

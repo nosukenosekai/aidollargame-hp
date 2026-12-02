@@ -341,7 +341,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">1</td><td>1つは社外（家や事業所の外）に置く</td><td>火災、水害、盗難など、建物ごと失う出来事</td></tr>
 </tbody></table></div>
 
-<p>3-2-1ルールは、もともと機器の故障や災害に備える考え方です。ランサムウェアのように、社内に入った犯人がネットワークでつながった写しを探して壊す出来事は、2012年の資料では想定の中心ではありません。IPAは「情報セキュリティ<a href="./10dai.html" style="color:#111111;text-decoration:underline;">10大脅威</a> 2026」の解説書で、3-2-1に「書き換えられない写しかオフラインの写しを1つ」と「戻せるかの確認でエラー0」を足した3-2-1-1-0ルールにも触れています。中身は<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策のページ</a>に表でまとめています。</p>
+<p>3-2-1ルールは、もともと機器の故障や災害に備える考え方です。<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>のように、社内に入った犯人がネットワークでつながった写しを探して壊す出来事は、2012年の資料では想定の中心ではありません。IPAは「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a><a href="./10dai.html" style="color:#111111;text-decoration:underline;">10大脅威</a> 2026」の解説書で、3-2-1に「書き換えられない写しかオフラインの写しを1つ」と「戻せるかの確認でエラー0」を足した3-2-1-1-0ルールにも触れています。中身は<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策のページ</a>に表でまとめています。</p>
 <h3>社員10〜30人の会社での3-2-1の例</h3>
 <ul><li>元のデータ：社内のNAS（共有フォルダ）と、会計ソフトの入ったパソコン</li><li>写し1：NASの中のスナップショット（数時間前、昨日の状態に戻すための写し）</li><li>写し2：クラウドのバックアップ（社外。書き換えられない設定にする）か、曜日ごとに入れ替えて持ち帰る外付けHDD（社外・オフライン）</li></ul>
 <p>この形では、NASの故障はスナップショットかクラウドで、社屋の火災はクラウドか持ち帰ったHDDで、ランサムウェアは書き換えられないクラウドかオフラインのHDDで戻します。どの写しがどの出来事から守られているかを1行ずつ確かめると、穴が見つかります。NAS自体の守り方は<a href="./nas.html" style="color:#111111;text-decoration:underline;">NASのランサムウェア対策</a>にメーカー5社の公式の案内を並べています。</p>

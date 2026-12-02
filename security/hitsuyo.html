@@ -370,7 +370,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="WHY" class="blue">なぜ中小企業にも必要か</h2>
 <ul>
   <li>被害に遭っている: IPA の調査（中小企業4,191社）で、2023年度に被害に遭った（可能性が高い）会社は約2割。被害額は過去3期の平均約73万円、最大1億円、復旧は平均5.8日（<a href="./higai.html" style="color:#111111;text-decoration:underline;">被害の実態</a>）。</li>
-  <li>入口は古い機器とソフト: 2025年のランサムウェア被害では、侵入経路の6割以上が VPN 機器で、侵入経路とされた機器の71件中40件に未適用のパッチがありました（警察庁）。</li>
+  <li>入口は古い機器とソフト: 2025年の<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>被害では、侵入経路の6割以上が VPN 機器で、侵入経路とされた機器の71件中40件に未適用のパッチがありました（警察庁）。</li>
   <li>取引先から聞かれる: 取引先のセキュリティチェックシートや、2027年に始まる SCS 評価制度で、診断や対策の記録を求められる場面が増えています（<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">チェックシート</a>・<a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度</a>）。</li>
   <li>カード決済のある EC サイトは、クレジットカード・セキュリティガイドラインで脆弱性診断が求められています（<a href="./ec.html" style="color:#111111;text-decoration:underline;">ECサイトの脆弱性診断</a>）。</li>
 </ul>
@@ -381,7 +381,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <thead><tr><th>やり方</th><th>向いている会社</th><th>費用の例（公式）</th></tr></thead>
 <tbody>
 <tr><td class="n">無料の外部チェック</td><td>まず自社の状態を知りたい</td><td>0円（whitehack.jp など。<a href="./muryo.html" style="color:#111111;text-decoration:underline;">無料ツール10選</a>）</td></tr>
-<tr><td class="n">自動診断ツール（毎日・毎月）</td><td>サイトや VPN を外に出していて、継続して見張りたい</td><td>月330円〜（お名前.com）、1ドメイン月4,280円（税抜、GMOサイバーセキュリティ byイエラエ）</td></tr>
+<tr><td class="n">自動診断ツール（毎日・毎月）</td><td>サイトや VPN を外に出していて、継続して見張りたい</td><td>月330円〜（お名前.com）、1ドメイン月4,280円（税抜、GMO<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a> byイエラエ）</td></tr>
 <tr><td class="n">専門家の脆弱性診断（1回）</td><td>取引先や監査に出す報告書が要る、ECサイト</td><td>1 IPあたり6万円・Webアプリ24万円（税別、PFU）</td></tr>
 <tr><td class="n">ペネトレーションテスト</td><td>本当に中まで入れるかを確かめたい</td><td>見積もり中心（<a href="./pentest.html" style="color:#111111;text-decoration:underline;">依頼先と費用</a>）</td></tr>
 <tr><td class="n">診断＋修正の代行（月額）</td><td>社内に直す人がいない</td><td>ホワイトハック ライト月3万円・スタンダード月15万円（税別）</td></tr>
@@ -394,7 +394,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <!-- round11 -->
 <h2 data-en="WHAT IS">脆弱性診断とは</h2>
-<p>脆弱性診断は、サイト・サーバー・VPN機器・スマートフォンアプリなどに、既に知られている穴（脆弱性）や設定の誤りが残っていないかを調べる検査です。経済産業省の「情報セキュリティサービス基準」は、脆弱性診断サービスを、システムやソフトウェアの脆弱性について一定の知見を持つ人が行う、次の3つのいずれか、または全てのサービスとしています。</p>
+<p>脆弱性診断は、サイト・サーバー・VPN機器・スマートフォンアプリなどに、既に知られている穴（脆弱性）や設定の誤りが残っていないかを調べる検査です。経済産業省の「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>サービス基準」は、脆弱性診断サービスを、システムやソフトウェアの脆弱性について一定の知見を持つ人が行う、次の3つのいずれか、または全てのサービスとしています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>種類（基準の区分）</th><th>調べる物</th><th>中小企業で対象になりやすい物</th></tr></thead><tbody>
 <tr><td class="n">ウェブアプリケーション脆弱性診断</td><td>サイトの入力欄、ログイン、会員ページ、問い合わせフォーム、決済までの画面</td><td>WordPressのサイト、ECサイト、予約フォーム（<a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPressの診断</a>・<a href="./ec.html" style="color:#111111;text-decoration:underline;">ECサイトの診断</a>）</td></tr>
 <tr><td class="n">プラットフォーム脆弱性診断</td><td>サーバーやネットワーク機器のOS・ソフトの版、開いているポート、設定</td><td>VPN機器、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTM</a>、メールサーバー、<a href="./nas.html" style="color:#111111;text-decoration:underline;">NAS</a>（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>）</td></tr>

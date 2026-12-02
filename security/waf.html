@@ -354,7 +354,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>HTTP・HTTPS以外の通信：一般的なWAFは、SSHでのサーバーへの不正なログインや、FTPでのファイルのアップロードを見ていません。</li>
 <li>見分け方（シグネチャ）がまだ無い新しい攻撃：WAFの提供元が新しい攻撃に合わせた見分け方を配るまでは、見つけられない場合があります。保守契約が切れて見分け方の更新が止まったWAFも同じです。</li>
 <li>通信の形が正常な不正：読本は、本来は一部の人にだけ許す機能を誰でも使えてしまう穴（認可の不備）を例に挙げ、その通信はWAFから見ると正常な通信と判定されると説明しています。</li>
-<li>サイト以外の入口：VPN機器、メール、社員のパソコンからの侵入は、WAFの守る範囲の外です。ランサムウェアの侵入口の6割以上はVPN機器です（警察庁、<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN脆弱性診断</a>）。</li>
+<li>サイト以外の入口：VPN機器、メール、社員のパソコンからの侵入は、WAFの守る範囲の外です。<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>の侵入口の6割以上はVPN機器です（警察庁、<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN脆弱性診断</a>）。</li>
 </ul>
 <p>IPAは、WAFを脆弱性による被害の「緩和策」と位置付け、ソフトウェアの修正などの根本の対策と、WAFなどの保険の対策の両方から検討するよう勧めています。WAFを入れても、サイトのソフトの更新と<a href="./webapp.html" style="color:#111111;text-decoration:underline;">Webアプリケーション診断</a>は別に要ります。</p>
 
@@ -401,7 +401,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="tblwrap"><table class="cmp"><thead><tr><th>サービス</th><th>公式に載っている料金</th></tr></thead><tbody>
 <tr><td class="n">AWS WAF</td><td>ウェブACL 1つ月5.00ドル、ルール1つ月1.00ドル、マネージドルールグループ1つ月1.00ドル、リクエスト100万件あたり0.60ドル。公式の計算例では、ルール19件・月1,000万リクエストで月30.00ドル。ボット対策（Bot Control）などは別料金</td></tr>
 <tr><td class="n">Cloudflare</td><td>Freeプラン（0ドル）でも「Cloudflare Free Managed Ruleset」を使える。「Cloudflare Managed Ruleset」と「OWASP Core Ruleset」はPro以上。Proは月20ドル（年払い）</td></tr>
-<tr><td class="n">攻撃遮断くん（サイバーセキュリティクラウド）</td><td>WebセキュリティタイプNeoは1サイト月10,000円から、DDoSタイプNeoは1サイト月15,000円から（税抜）。初期費用の金額は公式ページに記載なし</td></tr>
+<tr><td class="n">攻撃遮断くん（<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>クラウド）</td><td>WebセキュリティタイプNeoは1サイト月10,000円から、DDoSタイプNeoは1サイト月15,000円から（税抜）。初期費用の金額は公式ページに記載なし</td></tr>
 <tr><td class="n">Scutum（セキュアスカイ・テクノロジー）</td><td>通信量500kbpsまでのプランは初期費用110,000円・月額32,780円（税抜）</td></tr>
 <tr><td class="n">Cloudbric WAF+（Penta Security）</td><td>月額28,000円から（税別、20FQDN・データ転送量60GBまで）、初期導入費用98,000円から（税の表記なし）</td></tr>
 </tbody></table></div>

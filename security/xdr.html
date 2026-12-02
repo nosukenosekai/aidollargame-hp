@@ -490,14 +490,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>道具（製品）なのか、人が動くサービスなのか。</li>
 </ul>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>言葉</th><th>正式名</th><th>種類</th><th>見るもの</th><th>動かす人</th><th>中小企業での入り方</th></tr></thead><tbody>
-<tr><td class="n">EDR</td><td>Endpoint Detection and Response</td><td>道具</td><td>入れたパソコン・サーバーの中の動き</td><td>警告を見る人が要る</td><td>ウイルス対策ソフトの上に足す。お助け隊の端末監視や、Microsoft Defender for Business に入っている</td></tr>
+<tr><td class="n">EDR</td><td>Endpoint Detection and Response</td><td>道具</td><td>入れたパソコン・サーバーの中の動き</td><td>警告を見る人が要る</td><td><a href="./antivirus.html" style="color:#111111;text-decoration:underline;">ウイルス対策ソフト</a>の上に足す。お助け隊の端末監視や、Microsoft Defender for Business に入っている</td></tr>
 <tr><td class="n">XDR</td><td>Extended Detection and Response</td><td>道具</td><td>パソコンに加えて、メール、ID、クラウド、ネットワークの記録を突き合わせる</td><td>警告を見る人が要る</td><td>同じ会社の製品をそろえた結果として使うことが多い</td></tr>
 <tr><td class="n">MDR</td><td>Managed Detection and Response</td><td>サービス</td><td>主にEDRの記録</td><td>外の専門チーム</td><td>担当者がいない会社が、EDRと一緒に契約する形</td></tr>
 <tr><td class="n">NDR</td><td>Network Detection and Response</td><td>道具</td><td>社内ネットワークを流れる通信のふるまい</td><td>警告を見る人が要る</td><td>単独で入れる例は少ない。UTMの監視サービスで近い役目を担う</td></tr>
 <tr><td class="n">SIEM</td><td>Security Information and Event Management</td><td>道具</td><td>機器やクラウドのログ全体</td><td>SOCの担当者</td><td>自社で入れることは少ない。監視サービスの会社が中で使う</td></tr>
 <tr><td class="n">SOAR</td><td>Security Orchestration, Automation and Response</td><td>道具</td><td>（見るのではなく）見つけた後の対応の手順を自動で進める</td><td>手順を作る担当者</td><td>単独で入れることはまれ。XDRやMDRの自動の隔離の中に入っている</td></tr>
 </tbody></table></div>
-<p>EDR・EPP・UTM・ファイアウォールの違いは <a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a> に、SOC・SIEM・IDS/IPS・NDRの仕組みと料金は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> に詳しく書いています。このページでは、XDR・MDR・SOARの定義を足し、中小企業がこの中からどれを入れるかを扱います。</p>
+<p>EDR・EPP・UTM・<a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>の違いは <a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a> に、SOC・SIEM・IDS/IPS・NDRの仕組みと料金は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> に詳しく書いています。このページでは、XDR・MDR・SOARの定義を足し、中小企業がこの中からどれを入れるかを扱います。</p>
 
 <h3>1つの事故で、6つがそれぞれ何をするか</h3>
 <p>言葉の違いは、1つの事故の流れに当てはめると分かりやすくなります。社員が偽の請求書メールの添付ファイルを開き、パソコンが感染した場合を例にします（各社の説明にある役割を、流れの順に並べたものです）。</p>

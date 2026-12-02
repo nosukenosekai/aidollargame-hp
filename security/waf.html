@@ -464,7 +464,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>サイトからの返事（レスポンス）を調べ、サイトの中の情報が外に出ていかないようにする機能を持つWAFもあります。どこまで調べるかは製品によって違います。</p>
 <h3>ファイアウォール・IPSとの違い</h3>
-<p>名前に「ファイアウォール」と入っていますが、会社の出入口に置くファイアウォールとは調べる物が違います。ファイアウォールはIPアドレスとポート番号で通信を通すか止めるかを決め、通信の中身は見ません（詳しくは<a href="./network.html" style="color:#111111;text-decoration:underline;">ファイアウォールとは</a>と<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a>）。</p>
+<p>名前に「<a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>」と入っていますが、会社の出入口に置くファイアウォールとは調べる物が違います。ファイアウォールはIPアドレスとポート番号で通信を通すか止めるかを決め、通信の中身は見ません（詳しくは<a href="./network.html" style="color:#111111;text-decoration:underline;">ファイアウォールとは</a>と<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a>）。</p>
 <p>IPS（侵入防止システム）は通信の中身まで調べますが、守る範囲はサーバーやネットワーク全体です。IPAの読本は、IPSが攻撃の特徴を書いた「ブラックリスト」で検査するのに対し、WAFは守る範囲をウェブアプリケーションに絞り、ブラックリストに加えて、正常な通信の形を書いた「ホワイトリスト」でも検査できる、と違いを説明しています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>仕組み</th><th>主に見る物</th><th>止める物の例</th></tr></thead><tbody>
 <tr><td class="n">ファイアウォール</td><td>IPアドレス、ポート番号</td><td>使っていないポートへの接続、許可していない送り元からの通信</td></tr>

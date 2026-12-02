@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ウイルス対策は法人で何を入れるか｜Defenderで足りるか、EPPとEDRの違い、費用と選び方【2026年12月最新】 | AIdollargame</title>
+<meta name="description" content="法人のウイルス対策ソフトの選び方を、IPAの6か条とMicrosoft公式の説明で整理。中小企業の導入率80.0%、Windows標準のDefenderとDefender for Business（月449円）の違い、EPPとEDRの違い、ESET等の公式価格、除外設定の注意まで。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/antivirus.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="ウイルス対策は法人で何を入れるか｜Defenderで足りるか、EPPとEDRの違い、費用と選び方【2026年12月最新】">
+<meta property="og:description" content="法人のウイルス対策ソフトの選び方を、IPAの6か条とMicrosoft公式の説明で整理。中小企業の導入率80.0%、Windows標準のDefenderとDefender for Business（月449円）の違い、EPPとEDRの違い、ESET等の公式価格、除外設定の注意まで。">
+<meta property="og:url" content="https://aidollargame.com/security/antivirus.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="法人のウイルス対策・選び方">
+<meta name="twitter:description" content="法人のウイルス対策ソフトの選び方を、IPAの6か条とMicrosoft公式の説明で整理。中小企業の導入率80.0%、Windows標準のDefenderとDefender for Business（月449円）の違い、EPPとEDRの違い、ESET等の公式価格、除外設定の注意まで。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "法人のウイルス対策・選び方",
+   "item": "https://aidollargame.com/security/antivirus.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "ウイルス対策は法人で何を入れるか｜Defenderで足りるか、EPPとEDRの違い、費用と選び方【2026年12月最新】",
+ "description": "法人のウイルス対策ソフトの選び方を、IPAの6か条とMicrosoft公式の説明で整理。中小企業の導入率80.0%、Windows標準のDefenderとDefender for Business（月449円）の違い、EPPとEDRの違い、ESET等の公式価格、除外設定の注意まで。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  }
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/antivirus.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "ウイルス対策 法人"
+  },
+  {
+   "@type": "Thing",
+   "name": "ウイルス対策ソフト 選び方 会社"
+  },
+  {
+   "@type": "Thing",
+   "name": "Microsoft Defender 法人 十分か"
+  },
+  {
+   "@type": "Thing",
+   "name": "ウイルス対策 EPP EDR 違い"
+  },
+  {
+   "@type": "Thing",
+   "name": "ウイルス対策ソフト 費用 法人"
+  },
+  {
+   "@type": "Thing",
+   "name": "ウイルス対策 除外設定"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "法人のウイルス対策ソフトは何を基準に選べばいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "検知の強さより先に、守りたい機器（Windows、Mac、サーバー）がすべて対象か、全台の状態を1つの管理画面で見られるか、ライセンスが1台ごとか1ユーザーごとか、社員が勝手に止められない設定にできるか、を確かめます。EDRが含まれるか、後から足せるかも契約の前に確かめておきます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "会社のパソコンはMicrosoft Defenderだけで足りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Windows標準のMicrosoft Defender ウイルス対策は、マルウェアの検知と駆除、動作に基づくブロックを行います。ただしMicrosoftの説明では、全台をまとめて見る集中管理、EDR、調査の自動化、Mac・iOS・Androidの保護は、法人向けのMicrosoft Defender for Business（300ユーザーまで、1ユーザー月449円相当、税別・年払い）に含まれる機能です。台数が少なく自社で1台ずつ確かめられるうちは標準のものを全台で有効にし、全台を見たくなったら法人向けを比べます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EPPとEDRの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EPPは、マルウェアがパソコンに入る前、動き出す前に止めるウイルス対策ソフトのことです。EDRは、パソコンの中の動きを記録し続け、入られた後の怪しい動きを見つけて知らせ、切り離します。役目が違うので、EDRは今のウイルス対策ソフトの上に足すものです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "法人向けウイルス対策ソフトの費用はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "公式に出ている例では、Microsoft Defender for Businessが1ユーザー月449円相当（税別・年払い）、キヤノンマーケティングジャパンのESET PROTECT Entryが6〜10ライセンスで1ライセンス年5,950円（税抜、2026年12月1日改定）、ウイルスバスター ビジネスセキュリティサービス V5がNECの販売ページで新規1ライセンス6,791円（税別、1年）です。Windows標準のDefender ウイルス対策はWindowsに含まれています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "中小企業はどのくらいウイルス対策ソフトを入れていますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの「2024年度 中小企業における情報セキュリティ対策に関する実態調査」では、ウイルス対策ソフト・サービスを入れている中小企業は80.0%でした。同じ調査でファイアウォールは37.3%、特に導入しているものはないは6.5%です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ウイルス対策をしないとどうなりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの6か条の解説編は、IDやパスワードを盗む、遠隔操作をする、ファイルを勝手に暗号化するウイルスが増えているとし、メールの添付ファイルやURL、ウェブサイト、USBメモリを主な入り口に挙げています。止める仕組みが無いと、こうした被害がそのまま進み、共有フォルダなどを通じて他のパソコンにも広がることがあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ウイルス対策ソフトを2つ入れてもいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftの説明では、Windows 10・11でMicrosoft以外のウイルス対策ソフトを使うと、Defender ウイルス対策は主な守りの役目を降ります。待機して検知を報告するパッシブモードは、Microsoft Defender for Endpointに登録した端末だけで使えます。2本を同時に主な守りとして動かす前提で選ばず、切り替えのときは古いソフトを外す手順を確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "自分のパソコンにウイルス対策が入っているか確認する方法は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Windows セキュリティを開き、「ウイルスと脅威の防止」から「プロバイダーの管理」を開くと、動いているウイルス対策ソフトの名前が出ます。管理者はPowerShellの Get-MpComputerStatus で、AMRunningMode の行が「通常」かどうかを確かめられます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ウイルス対策の除外設定はしても大丈夫ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftは、除外を作ると守りに穴ができるとし、問題の原因を突き止めた後にだけ使うよう書いています。Windows Server 2016以降ではHyper-VやActive Directoryなどの役割の除外は自動で入り、SQL ServerやExchange Serverなどは各製品の文書に沿って除外を作ります。範囲を狭くし、誰が何のために作ったかを記録しておきます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Windows 10のパソコンはウイルス対策ソフトがあれば使い続けられますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Windows 10のサポートは2025年10月14日に終わりました。Microsoftは、Defender ウイルス対策の定義の更新を2028年10月まで続けるとしていますが、Windows 10そのものの弱点の修正は、有償のESUを除いて届きません。ウイルス対策ソフトはOSの更新の代わりにならないため、移行の予定と並べて考えます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ネットにつながっていないパソコンにもウイルス対策は必要ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAはUSBメモリや納品物のCD-ROMからの感染を挙げており、つながっていない端末も対象です。Microsoftは、自動で更新を受け取れない端末向けに、Defender ウイルス対策の定義の更新ファイルを公式サイトから手動で取ってきて入れる方法を用意しています。更新の担当者と頻度を決めておきます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ウイルス対策ソフトで振る舞い検知とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ファイルの見た目（既に知られているマルウェアの特徴）と照らし合わせるのではなく、動き出したプログラムが何をしているかを見て止める仕組みです。Microsoftは、Defender ウイルス対策が、動き出した後でもプログラムの動き方とプロセスのつながりを見て止められると説明しています。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">ANTIVIRUS FOR BUSINESS</div>
+  <h1>ウイルス対策は法人で何を入れるか｜Defenderで足りるか、EPPとEDRの違い、費用と選び方【2026年12月最新】</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" width="1024" height="683" fetchpriority="high" decoding="async" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さってからまっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>会社のウイルス対策は、全部のパソコンにウイルス対策ソフトを入れ、定義ファイルを自動で最新にしたうえで、会社が全台の状態を見られるようにすることが基本です（IPAの情報セキュリティ6か条）。Windows標準のMicrosoft Defender ウイルス対策はマルウェアの検知と駆除を行いますが、全台をまとめて見る管理画面とEDRは含まれず、Microsoftはそれらを法人向けのDefender for Business（1ユーザー月449円相当、税別）で提供しています。</div>
+
+<h2 data-en="ANTIVIRUS FOR BUSINESS" class="blue">法人のウイルス対策とは：個人のパソコンとの違いは「会社が全台を見られるか」</h2>
+<p>ウイルス対策ソフトは、パソコンやサーバーに入ってくるファイルや、動き出したプログラムを調べ、ウイルスなどの悪意のあるプログラム（マルウェア）を見つけて止めるソフトです。IPA（情報処理推進機構）の「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>6か条」（解説編、2026年9月）は、2つ目に「ウイルス対策ソフトを導入しよう！」を挙げ、IDや<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を盗む、遠隔操作をする、ファイルを勝手に暗号化するウイルスが増えているとして、次の対策例を示しています。</p>
+<ul>
+<li>パソコンなどの情報機器にウイルス対策ソフトを入れ、ウイルス定義ファイル（パターンファイル）を最新にする</li>
+<li>ウイルス定義ファイルが自動で更新されるように設定する</li>
+<li><a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>や脆弱性対策など、複数の機能を持つ統合型のセキュリティ対策ソフトを入れる</li>
+</ul>
+<p>会社のウイルス対策が個人のパソコンと違うのは、守る台数が多く、社員が自分で設定を変えたり、更新を止めたりできる点です。1台ずつ見て回る方法では、「どのパソコンの定義ファイルが古い版のままか」「誰がウイルス対策を切ったか」が分かりません。法人向けの製品の多くは、管理画面で全台の状態をまとめて見られることを中心にしています。製品を選ぶときも、検知の強さより先に、この「全台を会社が見られるか」を確かめます。</p>
+<p>ウイルスとマルウェアの違い、感染したときの手順、駆除の方法は <a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェアとは</a> にまとめています。このページでは、会社として何を入れ、どう管理するかを扱います。</p>
+
+<h2 data-en="ADOPTION AND RISK" class="amber">中小企業の導入率と、ウイルス対策をしないとどうなるか</h2>
+<p>IPAの「2024年度 中小企業における情報セキュリティ対策に関する実態調査」では、ウイルス対策ソフト・サービスを入れている中小企業は80.0%でした。同じ調査で、ファイアウォールは37.3%、特に導入しているものはないは6.5%です。この設問の回答の中で、ウイルス対策ソフトは最も多く選ばれています。</p>
+<p>裏を返すと、5社に1社は入れていない、または入れていると把握していないことになります。IPAの6か条の解説編は、ウイルスの主な入り口として次の3つを挙げています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>入り口</th><th>例（IPAの解説編）</th></tr></thead><tbody>
+<tr><td class="n">メール</td><td>添付ファイルを開く、本文のURLを開く</td></tr>
+<tr><td class="n">ウェブサイト</td><td>ウイルスが仕掛けられたサイトを見る、サイトから取ってきたファイルを開く</td></tr>
+<tr><td class="n">外部記憶媒体</td><td>出所の分からないUSBメモリをつなぐ、納品物のCD-ROMを読み込む</td></tr>
+</tbody></table></div>
+<p>ウイルス対策ソフトが入っていないパソコンでこれらが起きると、止める仕組みが何も無い状態で、ファイルの暗号化やパスワードの盗み出しが進みます。会社のパソコンは共有フォルダや業務のシステムにつながっているため、1台の感染が他のパソコンやサーバーに広がることもあります。</p>
+<p>一方でIPAは同じ解説編で、ウイルス対策ソフトは新種のウイルスを見つけられない場合があり、ファイルが壊された後はウイルス対策ソフトだけでは元に戻せないため、<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>による復旧の対策も要ると書いています。ウイルス対策ソフトは「入れれば終わり」ではなく、OSの更新やバックアップと組み合わせる前提の道具です。</p>
+
+<h2 data-en="IS DEFENDER ENOUGH" class="blue">Microsoft Defenderで足りるか：Microsoftの公式の説明から分かること</h2>
+<p>Windows 10・11には、最初からMicrosoft Defender ウイルス対策が入っています。「会社でもこれで足りるのか」は最も多い質問の1つですが、ここではMicrosoftの技術文書と公式ページに書かれていることだけで整理します。</p>
+<h3>Windowsに入っているMicrosoft Defender ウイルス対策ができること</h3>
+<p>Microsoftの技術文書は、Microsoft Defender ウイルス対策はWindows 10・11とWindows Serverで使え、機械学習やクラウドの情報を組み合わせて端末を守ると説明しています。決まった形に当てはまらないマルウェアを見つける異常検出が初期状態で有効で、動き出した後でも、プログラムの動き方を見て止める仕組み（動作のブロック）を持っています。Microsoftは、2015年に、決まった特徴（署名）と照らし合わせるだけの方式から、機械学習などで予測する方式へ移ったとしています。</p>
+<h3>標準のままでは足りない部分</h3>
+<p>Microsoftの公式ページを並べると、Windowsに入っているものと、法人向けの有料の製品との違いは次のとおりです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>Windows標準のDefender ウイルス対策</th><th>Microsoft Defender for Business</th></tr></thead><tbody>
+<tr><td class="n">マルウェアの検知と駆除（次世代の保護）</td><td>あり</td><td>あり</td></tr>
+<tr><td class="n">全台の状態を1つの画面で見る（集中管理）</td><td>標準のままでは1台ずつ（Intuneなどの管理の道具を別に使えば可）</td><td>あり</td></tr>
+<tr><td class="n">入られた後の動きを記録して知らせる（EDR）</td><td>なし</td><td>あり</td></tr>
+<tr><td class="n">調査と修復の自動化、脆弱性の管理</td><td>なし</td><td>あり</td></tr>
+<tr><td class="n">Mac・iPhone・Androidの保護</td><td>なし（Windowsのみ）</td><td>あり</td></tr>
+<tr><td class="n">対象の規模</td><td>パソコン1台ごと</td><td>300ユーザーまで、1ユーザー5台まで</td></tr>
+<tr><td class="n">費用</td><td>Windowsに含まれる</td><td>1ユーザー月449円相当（税別・年払い）</td></tr>
+</tbody></table></div>
+<p>表の右の列は、Microsoftの「Defender for Business とは」と製品ページの記載です。<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365</a> Business Premium（1ユーザー月3,298円相当、Teams無しは2,817円相当、税別・年払い）にはDefender for Businessが含まれています。WindowsサーバーとLinuxサーバーの保護は、Defender for Businessでも追加のライセンスが要るとMicrosoftは書いています。</p>
+<p>まとめると、社員が数人でパソコンをそれぞれ自分で管理している会社は、Windows標準のDefender ウイルス対策を全台で有効にし、更新が止まっていないかを定期的に確かめることから始められます。台数が増え、「全台の状態を会社が見たい」「入られた後に気付きたい」という段階になったら、Defender for Businessや他社の法人向け製品を比べる段階です。</p>
+<h3>他社のウイルス対策ソフトを入れたときの動き</h3>
+<p>Microsoftの説明では、Windows 10・11でMicrosoft以外のウイルス対策ソフトを使うと、Defender ウイルス対策は主な守りの役目を降ります。待機したまま検知だけを報告するパッシブモードは、Microsoft Defender for Endpointに登録された端末だけで使えます。ソフトを2本とも主な守りとして動かす形はとりません。Microsoftは、Defender ウイルス対策を無効にしたりアンインストールしたりすることは一般に勧めないとしています。</p>
+<h3>どのソフトが守っているかを確かめる方法</h3>
+<ol>
+<li>Windows セキュリティを開き、「ウイルスと脅威の防止」を選ぶ</li>
+<li>「プロバイダーの管理」を開くと、今動いているウイルス対策ソフトの名前が出る</li>
+<li>管理者はPowerShellで Get-MpComputerStatus を実行し、AMRunningMode の行を見る（「通常」は主な守りとして動作中、「パッシブ モード」は待機、「SxS パッシブ モード」は他社のソフトと並んで限られた定期スキャンだけを行う状態）</li>
+</ol>
+<p>体験版のウイルス対策ソフトの期限が切れたときに出る通知と、偽の「有効期限切れ」の警告の見分け方は <a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェアとは</a> にあります。</p>
+
+<h2 data-en="EPP AND EDR" class="amber">EPPとEDRの違い：ウイルス対策ソフトは「入らせない」、EDRは「入られた後に気付く」</h2>
+<p>法人向けの製品の説明では、ウイルス対策ソフトをEPP（Endpoint Protection Platform）と呼ぶことが多くあります。EPPはマルウェアがパソコンに入る前、動き出す前に止めるもので、EDR（Endpoint Detection and Response）はパソコンの中の動きを記録し続け、入られた後の怪しい動きを見つけて知らせ、切り離すものです。2つは役目が違い、EDRは今のウイルス対策ソフトの上に足すもの、という順番になります。言葉の違いと各社の説明は <a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a>、EDRの見張りを外に任せるMDRまでの比べ方は <a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR・XDR・MDRの違い</a> にまとめています。</p>
+<h3>ウイルス対策ソフトの見つけ方の言葉</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>言葉</th><th>中身</th></tr></thead><tbody>
+<tr><td class="n">パターンマッチング（シグネチャ、定義ファイル）</td><td>既に知られているマルウェアの特徴の一覧と照らし合わせる。一覧を常に最新にする必要がある（IPAの6か条が定義ファイルの自動更新を求める理由）</td></tr>
+<tr><td class="n">振る舞い検知（動作のブロック）</td><td>ファイルの見た目ではなく、動き出したプログラムが何をしているか（大量のファイルを書き換える等）で止める</td></tr>
+<tr><td class="n">リアルタイムスキャン（リアルタイム保護）</td><td>ファイルを開く、保存する、実行するたびに調べる。常に動いている見張り</td></tr>
+<tr><td class="n">クイックスキャン・フルスキャン</td><td>決まった時間や手動で、パソコンの中をまとめて調べる。フルスキャンは全部のファイルを調べるので時間がかかる</td></tr>
+<tr><td class="n">クラウドによる保護</td><td>見慣れないファイルの情報を製品の会社のクラウドに問い合わせ、最新の判定を受け取る</td></tr>
+</tbody></table></div>
+
+<h2 data-en="HOW TO CHOOSE" class="blue">法人のウイルス対策ソフトの選び方：契約の前に確かめる8つ</h2>
+<p>ウイルス対策ソフトの検知の強さを、会社が自分で比べるのは現実的ではありません。中小企業が選ぶときは、次の8つを販売店や製品の公式ページで確かめます。</p>
+<ol>
+<li>守りたい機器がすべて対象か。Windowsのパソコンだけか、Mac、Windowsサーバー、Linuxのサーバー、スマートフォンも入るか。サーバーは別の製品や追加のライセンスになることがあります（MicrosoftのDefender for Businessも、サーバーは追加のライセンス）。</li>
+<li>管理画面があるか。全台の定義ファイルの日付、最後にスキャンした日、検知の履歴を1つの画面で見られるか。管理画面がクラウド型か、社内にサーバーを置く型か。</li>
+<li>ライセンスの数え方。1台ごとか、1ユーザーごと（1人で何台まで）か。最低の購入数はいくつか。</li>
+<li>社員が勝手に止められないか。設定の変更やアンインストールに管理者のパスワードが要るか。</li>
+<li>EDRが含まれるか、後から足せるか。含まれない製品を選ぶなら、それを分かった上で選ぶ。</li>
+<li>検知したときに誰に知らせが届くか。管理者のメールに届くのか、画面を見に行かないと分からないのか。休みの日はどうなるか。</li>
+<li>誤検知のときの手順。業務のソフトが止められたときに、販売店やメーカーに問い合わせる窓口が日本語であるか。</li>
+<li>今のソフトからの切り替え方。2本を同時に主な守りとして動かさないよう、古いソフトを外す手順が示されているか。</li>
+</ol>
+<p>「台数無制限」「最強」といった言葉で選ぶより、上の2〜4（管理画面、数え方、勝手に止められないこと）が会社の運用に合うかの方が、後の手間を大きく左右します。</p>
+
+<h2 data-en="PRICE" class="amber">法人向けウイルス対策ソフトの費用：公式に出ている価格の例</h2>
+<p>各社の公式ページ、または販売元の公式ページに載っている価格だけを並べます。順位や評価は付けていません。価格は改定されることがあるので、契約の前に必ず公式ページで確かめてください。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>製品</th><th>中身</th><th>公式に出ている価格</th></tr></thead><tbody>
+<tr><td class="n">Microsoft Defender ウイルス対策</td><td>Windows 10・11に標準で入っているウイルス対策</td><td>Windowsに含まれる</td></tr>
+<tr><td class="n">Microsoft Defender for Business</td><td>次世代のウイルス対策、EDR、集中管理。300ユーザーまで、1ユーザー5台まで</td><td>1ユーザー月449円相当（税別・年払い）</td></tr>
+<tr><td class="n">ESET PROTECT Entry（キヤノンマーケティングジャパン）</td><td>ウイルス・スパイウェア対策、ファイアウォール、迷惑メール対策、管理の道具</td><td>6〜10ライセンスで1ライセンス年5,950円（税抜、2026年12月1日改定の希望小売価格）</td></tr>
+<tr><td class="n">ESET PROTECT Advanced（同）</td><td>Entryに<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>の暗号化からの修復、クラウドサンドボックス、ディスクの暗号化を足したもの</td><td>6〜10ライセンスで1ライセンス年7,740円（税抜）</td></tr>
+<tr><td class="n">ウイルスバスター ビジネスセキュリティサービス V5（トレンドマイクロ）</td><td>クラウド型の法人向けウイルス対策</td><td>新規1ライセンス6,791円（税別、1年。NECの販売ページの希望小売価格）</td></tr>
+<tr><td class="n">たよれーる らくらくEDR（大塚商会）</td><td>端末の監視（EDR）。危険な端末の隔離まで</td><td>1台月290円（税別）</td></tr>
+</tbody></table></div>
+<p>ESETの価格は台数が増えるほど1ライセンスあたりが下がり、Entryは50〜99ライセンスで4,490円、100〜249ライセンスで3,570円です。トレンドマイクロのメーカーの標準価格表は資料請求の形で配られており、このページでは確認できませんでした（未確認）。EDRやMDR、お助け隊サービスの価格の上限は <a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a> と <a href="./hikaku.html" style="color:#111111;text-decoration:underline;">セキュリティ対策サービスの比較</a> に並べています。</p>
+<p>費用の比べ方の例として、社員10人・パソコン10台の会社で、Defender for Businessを全員に入れると月4,490円（税別）、ESET PROTECT Entryを10台に入れると年59,500円（税抜、月あたり約4,958円）です。どちらも、設定と日々の確認は自社で行う前提の価格です。</p>
+
+<h2 data-en="WHEN IT DETECTS" class="blue">ウイルス対策ソフトが検知したとき、社員と管理者がすること</h2>
+<p>ウイルス対策ソフトの画面に「脅威が見つかりました」「隔離しました」と出たとき、社員が「消えたから大丈夫」と判断して誰にも言わないことが、会社にとっては一番困ります。隔離は、見つかったファイルを動かせない場所に移した、という意味です。そのファイルがどこから来たのか、他にも届いていないか、既に何かを実行した後ではないかは、隔離の知らせだけでは分かりません。</p>
+<h3>社員がすること</h3>
+<ul>
+<li>画面の表示を写真に撮るか、表示された名前と時刻を書き留める</li>
+<li>直前に開いたメール、取ってきたファイル、つないだUSBメモリを思い出して書く</li>
+<li>決められた連絡先（責任者、または管理を任せている業者）にすぐ伝える。自分でファイルを消したり、パソコンを初期化したりしない</li>
+</ul>
+<h3>管理者がすること</h3>
+<ul>
+<li>Windowsでは、Windows セキュリティの「保護の履歴」で、何が、いつ、どう処理されたかを確かめる。法人向けの製品では、管理画面の検知の履歴で、同じものが他の端末でも見つかっていないかを見る</li>
+<li>メールの添付ファイルが原因なら、同じメールが他の社員にも届いていないかを確かめ、社内に知らせる</li>
+<li>知らせが「隔離できなかった」「削除に失敗した」の場合や、パスワードを盗むマルウェアの名前が出ている場合は、ネットワークから外して <a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェアに感染したときの手順</a> に進む</li>
+</ul>
+<p>検知が出た日時、端末、処理の結果、取った対応を1行ずつ残しておくと、同じことが繰り返されたときや、取引先から対策の状況を聞かれたときに説明できます。</p>
+<h2 data-en="EXCLUSIONS" class="amber">ウイルス対策の除外設定：入れる前に知っておく「穴」の話</h2>
+<p>業務のソフトがウイルス対策ソフトに止められる、データベースやバックアップの処理が極端に遅くなる、ということがあります。そのときに使うのが、特定のファイル、フォルダー、プログラムを検査から外す「除外設定」です。</p>
+<p>Microsoftは、除外や許可の設定を作ると守りに穴ができるとし、問題の原因を突き止めてからだけ使うよう書いています。誤検知のときは、まず知らせの中身を確かめ、ファイルをMicrosoftに送って判定を見直してもらうなど、除外の前に試す手順を挙げています。</p>
+<h3>自分で除外を作らなくてよいもの</h3>
+<p>Microsoftの説明では、Defender ウイルス対策はWindowsのOSのファイルを最初から除外しており、Windows Server 2016以降では、Hyper-V、Active Directory、DNSサーバーなどのサーバーの役割を入れると、その役割の除外も自動で入ります。一方、SQL Server、Exchange Server、SharePoint Serverなど、Windows Serverに最初から入っている役割以外の業務のソフトは、自動では除外されません。Microsoftはそれぞれの除外の文書を用意しており、バックアップのソフトなど他社の製品は、その会社の文書を見るよう案内しています。</p>
+<h3>除外を作るときの注意</h3>
+<ul>
+<li>範囲を狭くする。ドライブ全体や「C:\Users」のような広いフォルダーを外すと、そこに置かれたマルウェアが検査されなくなります。</li>
+<li>プログラム（プロセス）の除外は影響が大きい。Microsoftは、プロセスを除外すると、そのプロセスが開くすべてのファイルが検査から外れ、ネットワークの保護もかからなくなると書いています。</li>
+<li>除外はEDRには及ばないことがある。MicrosoftのWindows向けの除外はウイルス対策のスキャンだけに当たり、EDRの知らせは引き続き出るとされています。</li>
+<li>誰が、いつ、何のために作ったかを記録する。業者が導入のときに作った除外が、理由の分からないまま残ることがあります。</li>
+</ul>
+
+<h2 data-en="SPECIAL CASES" class="blue">ネットにつながないパソコン、古いOS、サーバー、Linuxのウイルス対策</h2>
+<h3>ネットにつながっていないパソコン</h3>
+<p>工場の制御用や検査機器につないだパソコンなど、インターネットにつながない端末でも、USBメモリやCD-ROMから感染することはIPAの解説編が挙げているとおりです。Microsoftは、自動で更新を受け取れない端末向けに、Defender ウイルス対策の定義（セキュリティ インテリジェンス）の更新ファイルを公式サイトから手動で取ってきて入れる方法を用意しています。つながっていない端末ほど、更新の担当者と頻度を決めておく必要があります。</p>
+<h3>サポートが終わった古いWindows</h3>
+<p>Windows 10のサポートは2025年10月14日に終わりました。Microsoftは、Windows 10の端末向けに、Defender ウイルス対策の定義の更新を2028年10月まで続けると発表しています。ただし、ウイルス対策の定義が更新されても、Windows 10そのものの弱点の修正は届きません（有償の拡張セキュリティ更新プログラム（ESU）を除く）。Microsoftも、古いOSの上のセキュリティ製品は本来安全性が低いと書いています。ウイルス対策ソフトはOSの更新の代わりにはならないので、買い替えや移行の予定と並べて考えます。</p>
+<h3>Windowsサーバー、Linux、仮想化の環境</h3>
+<p>Defender ウイルス対策はWindows Serverでも使えます。Linuxのサーバーには標準のウイルス対策は入っておらず、Microsoftの製品で守る場合はMicrosoft Defender for EndpointのLinux版（追加のライセンス）を使います。Hyper-Vなどの仮想化の土台のサーバーや、クラウドの仮想マシン（AWS、Azure）にウイルス対策を入れるときは、上の除外設定の考え方がそのまま当てはまります。AWS上のサーバーの守り方は <a href="./aws.html" style="color:#111111;text-decoration:underline;">AWSのセキュリティ対策</a> にあります。</p>
+
+<h2 data-en="SMB STEPS" class="amber">中小企業のウイルス対策の進め方：5つの手順</h2>
+<ol>
+<li>会社の端末を一覧にする。パソコン、サーバー、<a href="./nas.html" style="color:#111111;text-decoration:underline;">NAS</a>など、社員の私物を業務に使っている端末も含めて、OSの版と、入っているウイルス対策ソフトを書き出します（私物の扱いは <a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODの対策</a>）。</li>
+<li>全台で、ウイルス対策が「動いているか」を確かめる。上の「プロバイダーの管理」で名前を見て、定義ファイルの日付が古くないかを見ます。体験版の期限が切れたまま放置されている端末が見つかることがあります。</li>
+<li>1種類にそろえ、管理画面で見られるようにする。製品が端末ごとにばらばらだと、全台の状態を確かめる手間が台数分かかります。</li>
+<li>社員が止められない設定にし、検知の知らせが届く先を決める。知らせを受けた人が、ネットワークから外す、責任者に連絡する、までの手順を紙1枚にしておきます（<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応の手順</a>）。</li>
+<li>ウイルス対策ソフトの外にある入口を確かめる。偽メールに入力されたパスワード、古い版のままの<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>やホームページは、パソコンのウイルス対策ソフトの守りの外です。メールの訓練は <a href="./phishing.html" style="color:#111111;text-decoration:underline;">フィッシング対策</a>、会社全体の対策の順番は <a href="./checklist.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ対策チェックリスト</a> にまとめています。</li>
+</ol>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=antivirus" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。ウイルス対策ソフトの販売、パソコンの監視（EDR）、感染したパソコンの駆除は引き受けていません。ソフトの守りの外にあるVPN機器やサイト、メールの設定を外から調べて塞ぎます。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
+
+
+<h2>よくある質問</h2>
+<h3>法人のウイルス対策ソフトは何を基準に選べばいいですか？</h3>
+<p>検知の強さより先に、守りたい機器（Windows、Mac、サーバー）がすべて対象か、全台の状態を1つの管理画面で見られるか、ライセンスが1台ごとか1ユーザーごとか、社員が勝手に止められない設定にできるか、を確かめます。EDRが含まれるか、後から足せるかも契約の前に確かめておきます。</p>
+<h3>会社のパソコンはMicrosoft Defenderだけで足りますか？</h3>
+<p>Windows標準のMicrosoft Defender ウイルス対策は、マルウェアの検知と駆除、動作に基づくブロックを行います。ただしMicrosoftの説明では、全台をまとめて見る集中管理、EDR、調査の自動化、Mac・iOS・Androidの保護は、法人向けのMicrosoft Defender for Business（300ユーザーまで、1ユーザー月449円相当、税別・年払い）に含まれる機能です。台数が少なく自社で1台ずつ確かめられるうちは標準のものを全台で有効にし、全台を見たくなったら法人向けを比べます。</p>
+<h3>EPPとEDRの違いは何ですか？</h3>
+<p>EPPは、マルウェアがパソコンに入る前、動き出す前に止めるウイルス対策ソフトのことです。EDRは、パソコンの中の動きを記録し続け、入られた後の怪しい動きを見つけて知らせ、切り離します。役目が違うので、EDRは今のウイルス対策ソフトの上に足すものです。</p>
+<h3>法人向けウイルス対策ソフトの費用はいくらですか？</h3>
+<p>公式に出ている例では、Microsoft Defender for Businessが1ユーザー月449円相当（税別・年払い）、キヤノンマーケティングジャパンのESET PROTECT Entryが6〜10ライセンスで1ライセンス年5,950円（税抜、2026年12月1日改定）、ウイルスバスター ビジネスセキュリティサービス V5がNECの販売ページで新規1ライセンス6,791円（税別、1年）です。Windows標準のDefender ウイルス対策はWindowsに含まれています。</p>
+<h3>中小企業はどのくらいウイルス対策ソフトを入れていますか？</h3>
+<p>IPAの「2024年度 中小企業における情報セキュリティ対策に関する実態調査」では、ウイルス対策ソフト・サービスを入れている中小企業は80.0%でした。同じ調査でファイアウォールは37.3%、特に導入しているものはないは6.5%です。</p>
+<h3>ウイルス対策をしないとどうなりますか？</h3>
+<p>IPAの6か条の解説編は、IDやパスワードを盗む、遠隔操作をする、ファイルを勝手に暗号化するウイルスが増えているとし、メールの添付ファイルやURL、ウェブサイト、USBメモリを主な入り口に挙げています。止める仕組みが無いと、こうした被害がそのまま進み、共有フォルダなどを通じて他のパソコンにも広がることがあります。</p>
+<h3>ウイルス対策ソフトを2つ入れてもいいですか？</h3>
+<p>Microsoftの説明では、Windows 10・11でMicrosoft以外のウイルス対策ソフトを使うと、Defender ウイルス対策は主な守りの役目を降ります。待機して検知を報告するパッシブモードは、Microsoft Defender for Endpointに登録した端末だけで使えます。2本を同時に主な守りとして動かす前提で選ばず、切り替えのときは古いソフトを外す手順を確かめます。</p>
+<h3>自分のパソコンにウイルス対策が入っているか確認する方法は？</h3>
+<p>Windows セキュリティを開き、「ウイルスと脅威の防止」から「プロバイダーの管理」を開くと、動いているウイルス対策ソフトの名前が出ます。管理者はPowerShellの Get-MpComputerStatus で、AMRunningMode の行が「通常」かどうかを確かめられます。</p>
+<h3>ウイルス対策の除外設定はしても大丈夫ですか？</h3>
+<p>Microsoftは、除外を作ると守りに穴ができるとし、問題の原因を突き止めた後にだけ使うよう書いています。Windows Server 2016以降ではHyper-VやActive Directoryなどの役割の除外は自動で入り、SQL ServerやExchange Serverなどは各製品の文書に沿って除外を作ります。範囲を狭くし、誰が何のために作ったかを記録しておきます。</p>
+<h3>Windows 10のパソコンはウイルス対策ソフトがあれば使い続けられますか？</h3>
+<p>Windows 10のサポートは2025年10月14日に終わりました。Microsoftは、Defender ウイルス対策の定義の更新を2028年10月まで続けるとしていますが、Windows 10そのものの弱点の修正は、有償のESUを除いて届きません。ウイルス対策ソフトはOSの更新の代わりにならないため、移行の予定と並べて考えます。</p>
+<h3>ネットにつながっていないパソコンにもウイルス対策は必要ですか？</h3>
+<p>IPAはUSBメモリや納品物のCD-ROMからの感染を挙げており、つながっていない端末も対象です。Microsoftは、自動で更新を受け取れない端末向けに、Defender ウイルス対策の定義の更新ファイルを公式サイトから手動で取ってきて入れる方法を用意しています。更新の担当者と頻度を決めておきます。</p>
+<h3>ウイルス対策ソフトで振る舞い検知とは何ですか？</h3>
+<p>ファイルの見た目（既に知られているマルウェアの特徴）と照らし合わせるのではなく、動き出したプログラムが何をしているかを見て止める仕組みです。Microsoftは、Defender ウイルス対策が、動き出した後でもプログラムの動き方とプロセスのつながりを見て止められると説明しています。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>IPA 情報セキュリティ6か条 解説編（2026年9月、PDF） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/jouhousecurity6kajou(kaisetsuhen)_r16.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/jouhousecurity6kajou(kaisetsuhen)_r16.pdf</a></li>
+    <li>IPA 中小企業の情報セキュリティ対策ガイドライン <a href="https://www.ipa.go.jp/security/guide/sme/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/about.html</a></li>
+    <li>IPA 2024年度 中小企業における情報セキュリティ対策に関する実態調査 報告書（PDF） <a href="https://www.ipa.go.jp/security/reports/sme/nl10bi000000fbvc-att/sme-chousa-report2024r1.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/reports/sme/nl10bi000000fbvc-att/sme-chousa-report2024r1.pdf</a></li>
+    <li>Microsoft Learn Windows でのMicrosoft Defenderウイルス対策の概要 <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/microsoft-defender-antivirus-windows" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/microsoft-defender-antivirus-windows</a></li>
+    <li>Microsoft Learn Microsoft Defender ウイルス対策の互換性 <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/microsoft-defender-antivirus-compatibility" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/microsoft-defender-antivirus-compatibility</a></li>
+    <li>Microsoft Learn Defender for Business とは <a href="https://learn.microsoft.com/ja-jp/defender-business/mdb-overview" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-business/mdb-overview</a></li>
+    <li>Microsoft Defender for Business 製品ページ（プランと価格） <a href="https://www.microsoft.com/ja-jp/security/business/endpoint-security/microsoft-defender-business" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/endpoint-security/microsoft-defender-business</a></li>
+    <li>Microsoft Learn Microsoft Defender for Endpointの除外とインジケーターの概要 <a href="https://learn.microsoft.com/ja-jp/defender-endpoint/defender-endpoint-exclusions-overview" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-endpoint/defender-endpoint-exclusions-overview</a></li>
+    <li>Microsoft Tech Community End of Windows 10 support: What Defender customers need to know（2025年10月14日） <a href="https://techcommunity.microsoft.com/blog/microsoftdefenderatpblog/end-of-windows-10-support-what-defender-customers-need-to-know/4461349" target="_blank" rel="noopener">techcommunity.microsoft.com/blog/microsoftdefenderatpblog/end-of-windows-10-support-what-defender-customers-need-to-know/4461349</a></li>
+    <li>Microsoft Security intelligence updates for Microsoft Defender Antivirus（手動の更新） <a href="https://www.microsoft.com/en-us/wdsi/defenderupdates" target="_blank" rel="noopener">www.microsoft.com/en-us/wdsi/defenderupdates</a></li>
+    <li>キヤノンマーケティングジャパン ESET PROTECT Entry 価格 <a href="https://canon.jp/biz/solution/security/it-sec/lineup/eset/product/ep-entry-c/price" target="_blank" rel="noopener">canon.jp/biz/solution/security/it-sec/lineup/eset/product/ep-entry-c/price</a></li>
+    <li>キヤノンマーケティングジャパン ESET PROTECT Advanced 価格 <a href="https://canon.jp/biz/solution/security/it-sec/lineup/eset/product/ep-advanced-c/price" target="_blank" rel="noopener">canon.jp/biz/solution/security/it-sec/lineup/eset/product/ep-advanced-c/price</a></li>
+    <li>NEC ウイルスバスター ビジネスセキュリティサービス 価格 <a href="https://jpn.nec.com/soft/trendmicro/vbbss/price.html" target="_blank" rel="noopener">jpn.nec.com/soft/trendmicro/vbbss/price.html</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=antivirus" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./malware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">マルウェアとは・感染時の手順</div></a>
+    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
+    <a href="./xdr.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">XDR・MDR・SOARとは（違い）</div></a>
+    <a href="./hikaku.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】中小企業におすすめのサイバーセキュリティ会社・サービス2</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=antivirus" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

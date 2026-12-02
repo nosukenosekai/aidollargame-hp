@@ -335,7 +335,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>会社が認めていないまま私物の端末やサービスを使う状態はシャドーITと呼ばれ、BYOD とは区別されます。BYOD は会社がルールを決めて認めたうえで私物を使う形で、シャドーITはルールも把握もない形です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>会社が配る端末</th><th>BYOD（私物の端末）</th></tr></thead><tbody>
 <tr><td class="n">端末の代金</td><td>会社が払う</td><td>社員が払う（通信費の一部を会社が払う形が多い）</td></tr>
-<tr><td class="n">ウイルス対策ソフトの導入</td><td>会社が入れて、外せないようにできる</td><td>総務省のガイドラインは「インストールを強制できない」としている</td></tr>
+<tr><td class="n"><a href="./antivirus.html" style="color:#111111;text-decoration:underline;">ウイルス対策ソフト</a>の導入</td><td>会社が入れて、外せないようにできる</td><td>総務省のガイドラインは「インストールを強制できない」としている</td></tr>
 <tr><td class="n">端末にデータを残すか</td><td>会社が設定で決められる</td><td>残せてしまうため、仕組みで止める必要がある</td></tr>
 <tr><td class="n">紛失したときの消去</td><td>端末ごと消せる</td><td>仕事のアプリ・仕事用の領域だけを消すのが基本</td></tr>
 <tr><td class="n">退職するとき</td><td>端末を返してもらう</td><td>端末は本人の物なので、仕事のデータとアカウントだけを消す</td></tr>
@@ -469,7 +469,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>物理分離：業務用と来訪者用で、ルーターや回線を物理的に別にする。</li>
 <li>論理分離：VLAN などの技術で、同じ機器の中に別のネットワークを作る。SSID ごとに別のネットワークを割り当てる設定ができる機種があります。</li>
 </ul>
-<p>インターネットの回線を共用する場合は、パケットフィルタやファイアウォールで、来訪者用のネットワークから業務用のネットワークに通信できないことを確実にするよう、手引きは求めています。業務用ルーターの「ゲスト用SSID」機能を使う場合も、ゲスト用につないだ端末から社内のパソコン・<a href="./nas.html" style="color:#111111;text-decoration:underline;">NAS</a>・<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>が見えないかを、実際にゲスト用につないだ端末で確かめます。</p>
+<p>インターネットの回線を共用する場合は、パケットフィルタや<a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>で、来訪者用のネットワークから業務用のネットワークに通信できないことを確実にするよう、手引きは求めています。業務用ルーターの「ゲスト用SSID」機能を使う場合も、ゲスト用につないだ端末から社内のパソコン・<a href="./nas.html" style="color:#111111;text-decoration:underline;">NAS</a>・<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>が見えないかを、実際にゲスト用につないだ端末で確かめます。</p>
 <h3>来訪者同士の通信も止める</h3>
 <p>オフィス用のルーターは、同じネットワークにつないだ端末同士が通信できる設定になっていることがあります。総務省の手引きは、不特定多数がつなぐ Wi-Fi では端末同士の通信を禁止する機能（プライバシーセパレータ、クライアントアイソレーションなどの名前で呼ばれる）を使うよう書いています。同じ Wi-Fi につないだ他人に、パソコンの中のファイルを見られた例も載っています。</p>
 <h3>私物の端末はどちらにつなぐか</h3>

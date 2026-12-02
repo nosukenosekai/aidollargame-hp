@@ -469,7 +469,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>トレンドマイクロは、SOCを「ネットワークやログを常時監視し、<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>や不審な挙動を検知・分析し、<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応</a>を行う専門組織」と説明しています。SOCは製品の名前ではなく、見張る人と仕組みをまとめた呼び名です。社内に置く場合も、外の会社に任せる場合もあります。</p>
 <h3>SOCが毎日していること</h3>
 <ol>
-<li>集める: UTMやファイアウォール、サーバー、パソコン、クラウドサービスのログを1か所に集める。</li>
+<li>集める: UTMや<a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>、サーバー、パソコン、クラウドサービスのログを1か所に集める。</li>
 <li>見つける: 決めておいた規則や、ふだんと違う動きの検知で、怪しい出来事に印を付ける。</li>
 <li>見分ける: 印の付いた出来事を担当者が調べ、本物の攻撃か、誤った警告かを判断する。</li>
 <li>知らせる: 本物と判断したら、深刻さを付けて利用者の担当者に連絡する。</li>
@@ -565,7 +565,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>IPAのガイドライン第4.0版は、外に頼めるサービスの種類の1つに「セキュリティ監視・運用サービス」を挙げ、セキュリティ事故やその兆しの検知と防御を目的とする「マネージドセキュリティサービス」と、セキュリティ製品が出すログの分析・通知・レポートを続けて提供する「セキュリティ監視サービス」に分けています。IPAの「情報セキュリティサービス基準適合サービスリスト」でこの区分を選ぶと、基準に合うと確認されたSOCのサービスを探せます。</p>
 
 <h2 data-en="OTASUKETAI" class="amber">お助け隊サービスとSOC・MDRの関係</h2>
-<p>お助け隊サービスは、中小企業向けのSOC・MDRを、国の基準で価格と中身をそろえたパッケージと見ることができます。IPAのサービス基準は、<a href="./soudan.html" style="color:#111111;text-decoration:underline;">相談窓口</a>、異常の監視、緊急時の駆け付け、簡易サイバー保険の4つを1つにまとめることを求めています。4つの中身と価格の上限（ネットワーク監視は月1万円、端末監視は1台月2,000円、いずれも税抜き）は<a href="./gaichu.html" style="color:#111111;text-decoration:underline;">セキュリティ外注のページ</a>に書いています。</p>
+<p>お助け隊サービスは、中小企業向けのSOC・MDRを、国の基準で価格と中身をそろえたパッケージと見ることができます。IPAのサービス基準は、<a href="./soudan.html" style="color:#111111;text-decoration:underline;">相談窓口</a>、異常の監視、緊急時の駆け付け、簡易<a href="./hoken.html" style="color:#111111;text-decoration:underline;">サイバー保険</a>の4つを1つにまとめることを求めています。4つの中身と価格の上限（ネットワーク監視は月1万円、端末監視は1台月2,000円、いずれも税抜き）は<a href="./gaichu.html" style="color:#111111;text-decoration:underline;">セキュリティ外注のページ</a>に書いています。</p>
 <ul>
 <li>ネットワーク監視型は、UTMのログを外のSOCが見る形と同じです。IPAの利用者向けサイトは、パソコンの設定は要らず、出入口に監視装置（UTMなど）を置いて社内ネットワークをまとめて見張ると説明しています。</li>
 <li>端末監視型は、EDRを外の会社が見張るMDRと同じ形です。IPAのサイトは、パソコンを社外に持ち出しても見張れると説明しています。</li>

@@ -327,7 +327,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>同じページは、サービスの種類で利用する会社の範囲がどう変わるかを、仮想サーバーのAmazon EC2と、ファイル置き場のAmazon S3の例で説明しています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>Amazon EC2（仮想サーバー）</th><th>Amazon S3・DynamoDB（AWSが中まで運用するサービス）</th></tr></thead><tbody>
 <tr><td class="n">AWSが受け持つ</td><td>物理的な設備（インフラストラクチャ）</td><td>設備に加えて、OSとプラットフォーム</td></tr>
-<tr><td class="n">利用する会社が受け持つ</td><td>ゲストOSの更新とパッチ、入れたアプリ、セキュリティグループによるファイアウォールの設定</td><td>データの管理（暗号化の設定を含む）、データの分類、IAMによる権限の設定</td></tr>
+<tr><td class="n">利用する会社が受け持つ</td><td>ゲストOSの更新とパッチ、入れたアプリ、セキュリティグループによる<a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>の設定</td><td>データの管理（暗号化の設定を含む）、データの分類、IAMによる権限の設定</td></tr>
 </tbody></table></div>
 <p>AWSは、両方が関わる管理として、パッチ（AWSは設備、利用する会社はゲストOSとアプリ）、設定（AWSは設備の機器、利用する会社はゲストOS・データベース・アプリ）、社員の教育（それぞれが自社の社員に行う）の3つを挙げています。建物や電源などの物理的な管理は、利用する会社がAWSからそのまま引き継ぎます。</p>
 <p>この分け方では、EC2の上で動くWordPressの更新が止まっていても、S3のファイル置き場が誰でも見られる設定になっていても、それは利用する会社の受け持ちです。総務省の設定ガイドラインも同じ考え方で、SIerなどに設定作業を任せた場合も最終的な責任は利用する会社にあると書いています（<a href="./cloudshindan.html" style="color:#111111;text-decoration:underline;">クラウドセキュリティ診断のページ</a>の「誰が設定に責任を持つか」）。</p>

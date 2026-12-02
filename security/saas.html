@@ -414,7 +414,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>シャドーITは、会社が認めていないまま、社員が私物の端末や個人で申し込んだサービスを業務に使う状態のことです。ルールを決めて認めたうえで私物の端末を使うBYODとは区別されます（<a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODのページ</a>）。SaaSでは、社員が個人のアカウントで申し込んだファイル共有、翻訳、生成AI、議事録のサービスに、顧客の名簿や見積書を入れる形がよくあります。</p>
 <p>シャドーITの問題は、会社が知らない場所にデータがあることです。チェックシートの8番（使ってよい人だけが使える）も、13番（解約したときのデータ）も、会社が知っているSaaSにしか当てられません。社員が辞めたあと、個人のアカウントに入れた顧客の情報を消してもらう手段もありません。生成AIのサービスに入れる情報の決まりは <a href="./genai.html" style="color:#111111;text-decoration:underline;">生成AIのセキュリティ</a> にまとめています。</p>
 <h3>見つけ方：道具を使う方法</h3>
-<p>Microsoftの「Microsoft Defender for Cloud Apps」は、シャドーITの見つけ方を、見つけて特定する、評価して分析する、管理する、詳しい報告を作る、認めたアプリを制御する、の5つの段階に分けて説明しています。通信の記録（Microsoft Defender for Endpoint を入れたWindows 10・11の端末、ファイアウォールやプロキシのログ）から、社内で使われているクラウドのアプリを見つけ、31,000を超えるアプリを90を超えるリスクの項目で評価したカタログと照らし合わせます。カタログに無いアプリは、既定では見つけられません。同じページでMicrosoftは、組織で使われているクラウドのアプリは平均で1,000を超えると説明しています。</p>
+<p>Microsoftの「Microsoft Defender for Cloud Apps」は、シャドーITの見つけ方を、見つけて特定する、評価して分析する、管理する、詳しい報告を作る、認めたアプリを制御する、の5つの段階に分けて説明しています。通信の記録（Microsoft Defender for Endpoint を入れたWindows 10・11の端末、<a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>やプロキシのログ）から、社内で使われているクラウドのアプリを見つけ、31,000を超えるアプリを90を超えるリスクの項目で評価したカタログと照らし合わせます。カタログに無いアプリは、既定では見つけられません。同じページでMicrosoftは、組織で使われているクラウドのアプリは平均で1,000を超えると説明しています。</p>
 <p>この種類の道具はCASB（Cloud Access Security Broker）と呼ばれ、多くはSSE・SASEの製品の機能の1つとして売られています（<a href="./zerotrust.html" style="color:#111111;text-decoration:underline;">ゼロトラストのページ</a>）。</p>
 <h3>見つけ方：道具を使わない方法</h3>
 <p>社員が数十人までの会社では、道具を入れる前に、次の3つで大部分のSaaSが一覧になります。</p>

@@ -517,7 +517,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">4（中）</td><td>重大な事故が起きる可能性有</td></tr>
 <tr><td class="n">3〜1（小）</td><td>事故が起きる可能性小、起きても被害は受容範囲</td></tr>
 </tbody></table></div>
-<p>対策の決め方は4つに分けられています。リスクを低減する（対策を入れて弱みを減らす）、保有する（費用が損害を上回るなら何もしない）、回避する（例えば発送後に住所データを消し、持ち続けない）、移転する（決済を外部の決済代行に任せる、サイバー保険に入る）。全部を自社の対策で減らそうとせず、持たない・任せるという選び方もある、という整理です。ISMSのリスクアセスメントの事例は<a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMSとPマークの違いと費用</a>にも書いています。</p>
+<p>対策の決め方は4つに分けられています。リスクを低減する（対策を入れて弱みを減らす）、保有する（費用が損害を上回るなら何もしない）、回避する（例えば発送後に住所データを消し、持ち続けない）、移転する（決済を外部の決済代行に任せる、<a href="./hoken.html" style="color:#111111;text-decoration:underline;">サイバー保険</a>に入る）。全部を自社の対策で減らそうとせず、持たない・任せるという選び方もある、という整理です。ISMSのリスクアセスメントの事例は<a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMSとPマークの違いと費用</a>にも書いています。</p>
 
 <h2 data-en="THREATS" class="blue">情報セキュリティの脅威の分類</h2>
 <p>脅威は、起こり方で3つに分けると整理しやすくなります。下の分け方は説明のために当社がまとめたもので、例はいずれもIPAのガイドラインと自社診断の設問に出てくるものです。</p>
@@ -535,13 +535,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="MEASURES" class="amber">情報セキュリティ対策：技術・物理・人の3つ</h2>
 <p>情報セキュリティ対策は、何で守るかによって、技術的対策（ソフトや機器の設定で守る）、物理的対策（鍵や部屋で守る）、人的・組織的対策（決まりと教育で守る）の3つに分けられます。IPAの「5分でできる！情報セキュリティ自社診断」（ガイドラインの付録3）の25項目を、当社がこの3つに振り分けると次のようになります。番号は自社診断の設問の番号です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>分類</th><th>自社診断の項目（番号）</th><th>やることの例</th></tr></thead><tbody>
-<tr><td class="n">技術的対策</td><td>1 OS・ソフトを最新に／2 ウイルス対策ソフト／3 長く複雑なパスワード／4 共有設定を必要な人に限る／5 定期的なバックアップ／9 重要情報の受け渡しを暗号化／10 無線LANの暗号化／18 社内ネットワークの不正アクセス対策／19 公開すべきでない情報をサイトに出さない</td><td>Windows Updateを自動にする。VPNや重要なシステムには多要素認証を付ける。外付けHDDのバックアップを毎週取る</td></tr>
+<tr><td class="n">技術的対策</td><td>1 OS・ソフトを最新に／2 <a href="./antivirus.html" style="color:#111111;text-decoration:underline;">ウイルス対策ソフト</a>／3 長く複雑なパスワード／4 共有設定を必要な人に限る／5 定期的なバックアップ／9 重要情報の受け渡しを暗号化／10 無線LANの暗号化／18 社内ネットワークの不正アクセス対策／19 公開すべきでない情報をサイトに出さない</td><td>Windows Updateを自動にする。VPNや重要なシステムには多要素認証を付ける。外付けHDDのバックアップを毎週取る</td></tr>
 <tr><td class="n">物理的対策</td><td>12 書類や媒体を机に放置しない／13 持ち出し時の盗難・紛失対策／14 復元できない形で破棄／15 離席時の画面ロック／16 部外者の立ち入り制限／17 退社時にノートパソコンを施錠保管</td><td>書庫に鍵を掛ける。廃棄するハードディスクは物理的に壊すか専門業者に出す。来客は受付から先に通さない</td></tr>
 <tr><td class="n">人的・組織的対策</td><td>6 脅威や手口を社内で共有／7 添付ファイルやURLに注意／8 宛先の送信ミス防止／11 ネットやSNSのトラブル対策／20 社員教育／21 私物の機器の決まり／22 取引先との秘密保持条項／23 外部サービスの選定／24 事故の備え（体制・手順）／25 対策をルールにして示す</td><td>年1回の研修と、不審メールの訓練。取引先との契約書に秘密保持条項を入れる。事故の連絡先を1枚にまとめる</td></tr>
 </tbody></table></div>
 <p>自社診断は、各設問に「実施している4点」「一部実施している2点」「実施していない0点」「わからない−1点」で答え、合計点で全体の状況を見ます。「わからない」が付いた項目は、誰も把握していない場所なので、点数より先に担当を決めます。</p>
 <h3>技術的対策：何を入れるか</h3>
-<p>IPAのガイドライン第4.0版は、技術的対策の例として、ネットワークの境目に置くファイアウォール、IDS・IPS（不正な通信の検知・遮断）、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTM</a>（複数の機能を1台にまとめた機器）、端末に入れる<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>、ウェブアプリケーションを守る<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>、通信を暗号化するVPN、ウイルス対策、メールフィルタリング、URLフィルタリングを挙げています。道具ごとの役割は<a href="./yougo.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ用語集</a>に、パスワードと多要素認証は<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード管理</a>と<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>に書きました。道具は入れて終わりではなく、更新と、警告を誰が見るかまで決めて初めて動きます。</p>
+<p>IPAのガイドライン第4.0版は、技術的対策の例として、ネットワークの境目に置く<a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>、IDS・IPS（不正な通信の検知・遮断）、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTM</a>（複数の機能を1台にまとめた機器）、端末に入れる<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>、ウェブアプリケーションを守る<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>、通信を暗号化するVPN、ウイルス対策、メールフィルタリング、URLフィルタリングを挙げています。道具ごとの役割は<a href="./yougo.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ用語集</a>に、パスワードと多要素認証は<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード管理</a>と<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>に書きました。道具は入れて終わりではなく、更新と、警告を誰が見るかまで決めて初めて動きます。</p>
 <h3>物理的対策：紙と持ち出し</h3>
 <p>物理的対策で起きやすい事故は、持ち出しと紛失です。IPAのガイドラインは、建設業の会社（従業員101〜300名）で、顧客情報の入ったパソコンを社員が持ち出して紛失し、顧客の信用を失った例を載せています。原因は、持ち出しの決まりと手続きが無く、パソコンを自由に持ち出せたことでした。その会社は後から、機器の暗号化と、持ち出しの決まりを含む規程を整え、教育を行っています。</p>
 <h3>人的・組織的対策：決まりと教育</h3>

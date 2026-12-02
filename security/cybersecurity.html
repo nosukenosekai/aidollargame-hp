@@ -453,7 +453,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="tblwrap"><table class="cmp"><thead><tr><th>定義の部分</th><th>分かりやすく言うと</th><th>会社での例</th></tr></thead><tbody>
 <tr><td class="n">電磁的方式の情報の安全管理</td><td>電子データが漏れない、消えない、壊れないようにする</td><td>顧客データの暗号化、アクセスできる人を限る、バックアップ</td></tr>
 <tr><td class="n">情報システムとネットワークの安全性・信頼性の確保</td><td>システムと通信が、決められたとおりに止まらず動く</td><td>VPN機器やサーバーの更新、障害の監視、通信の暗号化</td></tr>
-<tr><td class="n">不正な活動による被害の防止（括弧書き）</td><td>ネットワークやUSBメモリなどを通じた、コンピュータへの不正な活動による被害を防ぐ</td><td>ウイルス対策ソフト、<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>の検知、USBメモリの持ち込みの決まり</td></tr>
+<tr><td class="n">不正な活動による被害の防止（括弧書き）</td><td>ネットワークやUSBメモリなどを通じた、コンピュータへの不正な活動による被害を防ぐ</td><td><a href="./antivirus.html" style="color:#111111;text-decoration:underline;">ウイルス対策ソフト</a>、<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>の検知、USBメモリの持ち込みの決まり</td></tr>
 </tbody></table></div>
 <p>定義の終わりが「措置が講じられ、その状態が適切に維持管理されていること」になっている点に注意が必要です。対策を1回入れただけでは足りず、その状態を保ち続けることまでを、法律はサイバーセキュリティと呼んでいます。</p>
 
@@ -557,7 +557,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="LAYERS" class="blue">サイバーセキュリティ対策の種類：守る場所で分ける</h2>
 <p>サイバーセキュリティの対策は、どこを守るかで分けると、抜けている場所が見つけやすくなります。IPAのガイドライン第4.0版の「技術的対策例」に出てくる道具を、守る場所ごとに並べました。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>守る場所</th><th>主な道具・やること</th><th>何を止めるか</th></tr></thead><tbody>
-<tr><td class="n">ネットワークの境目</td><td>ファイアウォール、IDS・IPS、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTM</a>、VPN機器の更新</td><td>社外からの不正な通信、社内への侵入</td></tr>
+<tr><td class="n">ネットワークの境目</td><td><a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>、IDS・IPS、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTM</a>、VPN機器の更新</td><td>社外からの不正な通信、社内への侵入</td></tr>
 <tr><td class="n">端末（パソコン・サーバー）</td><td>OSの更新、ウイルス対策ソフト、<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a></td><td>ウイルスの実行、入られた後の不審な動き</td></tr>
 <tr><td class="n">ID・認証</td><td>長く使い回さないパスワード、多要素認証、管理者権限を絞る</td><td>盗まれたパスワードでのログイン</td></tr>
 <tr><td class="n">メール・ウェブ閲覧</td><td>メールフィルタリング、URLフィルタリング、送信ドメイン認証（SPF・DKIM・<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC</a>）</td><td>ウイルス付きメール、偽サイト、なりすましメール</td></tr>

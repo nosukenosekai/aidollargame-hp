@@ -391,7 +391,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   このページは、ホワイトハックを提供している株式会社AIdollargame（法人番号 1011101111386）が書いています。
 </div>
 
-<p>ホワイトハック（WHITEHACK）は、株式会社AIdollargameが2026年11月に始めたセキュリティのサービスの名前です。社内に情シスやセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の脆弱性診断とペネトレーションテストを行い、見つけた穴を当社が直します。</p>
+<p>ホワイトハック（WHITEHACK）は、株式会社AIdollargameが2026年11月に始めたセキュリティのサービスの名前です。社内に情シスやセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の脆弱性診断とペネトレーションテストを行い、見つけた穴を当社が直します。</p>
 
 <h2 data-en="WHAT IT DOES" class="blue">ホワイトハックがやること</h2>
 <ol>
@@ -406,8 +406,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>ホワイトハック診断で確かめること</h3>
 <ul>
   <li>サイト: お問い合わせフォームやログイン画面から入られないか、古い版のまま公開されているソフトが無いか、管理画面が外から開けないか。</li>
-  <li>メール: 会社のドメインをかたった偽メールを止める設定（SPF・DKIM・DMARC）が入っているか。</li>
-  <li>VPN機器: 社外から入るための機器に、修正の出ている穴が残っていないか、パスワードだけで入れる状態になっていないか。</li>
+  <li>メール: 会社のドメインをかたった偽メールを止める設定（SPF・DKIM・<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC</a>）が入っているか。</li>
+  <li>VPN機器: 社外から入るための機器に、修正の出ている穴が残っていないか、<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>だけで入れる状態になっていないか。</li>
   <li>外に出ている入口: 会社が把握していないサブドメインや、使い終わったのに残っているサーバーが無いか。</li>
 </ul>
 <h3>ホワイトハック診断の流れ</h3>
@@ -447,18 +447,18 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 <h2 data-en="ON REQUEST" class="amber">ご相談に応じて引き受けること</h2>
-<p>社員のパソコンの管理、24時間の監視、事故が起きたときの駆けつけ、フォレンジック調査も、ご相談に応じて個別にお見積りします。何をどこまで引き受けるかは、契約の前に書面でお伝えします。</p>
+<p>社員のパソコンの管理、24時間の監視、事故が起きたときの駆けつけ、<a href="./forensic.html" style="color:#111111;text-decoration:underline;">フォレンジック</a>調査も、ご相談に応じて個別にお見積りします。何をどこまで引き受けるかは、契約の前に書面でお伝えします。</p>
 
 <h2 data-en="OUR OWN SECURITY" class="blue">当社自身のセキュリティ対策</h2>
 <div style="background:#ffffff;display:inline-block;padding:8px;margin:4px 0 12px"><img src="./security_action_futatsuboshi.png" width="96" height="96" alt="SECURITY ACTION セキュリティ対策自己宣言 二つ星" style="display:block;width:96px;height:96px"></div>
-<p>当社は2026年11月に、IPA の SECURITY ACTION で二つ星を自己宣言しました。「5分でできる！情報セキュリティ自社診断」を実施し、<a href="./policy.html" style="color:#111111;text-decoration:underline;">情報セキュリティ基本方針</a>を公開しています。社内のメールのドメインには、なりすましメールを受け取り拒否させる DMARC（p=reject）を入れています。</p>
+<p>当社は2026年11月に、IPA の <a href="./action.html" style="color:#111111;text-decoration:underline;">SECURITY ACTION</a> で二つ星を自己宣言しました。「5分でできる！情報セキュリティ自社診断」を実施し、<a href="./policy.html" style="color:#111111;text-decoration:underline;">情報セキュリティ基本方針</a>を公開しています。社内のメールのドメインには、なりすましメールを受け取り拒否させる DMARC（p=reject）を入れています。</p>
 
 <h2 data-en="NAMES" class="blue">似た言葉との違い</h2>
 <ul>
   <li>ホワイトハック: 株式会社AIdollargameのサービスの名前です。ホワイトハック診断は、その中で行う診断の呼び名です。検査に加えて、見つけた穴を直し、記録を残すところまでを含みます。</li>
   <li>ペネトレーションテスト: 許可を得て、外から実際に入れるかを試す検査のことです。ホワイトハックはその検査を含みます（<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストを頼める会社の比較</a>）。</li>
   <li>株式会社ホワイトハック（東京都渋谷区、法人番号 7010701040015）: 名前が同じ別の会社です。当社とは資本・人的な関係はありません。</li>
-<li>ホワイトハッカー: 守る目的で攻撃の技術を使う人を指す言葉です。ホワイトハックは人や技術者の集団の呼び名ではなく、中小企業のセキュリティ担当を代行し、見つけた穴を直すところまで引き受ける当社のサービスの名前です。</li>
+<li><a href="./hacker.html" style="color:#111111;text-decoration:underline;">ホワイトハッカー</a>: 守る目的で攻撃の技術を使う人を指す言葉です。ホワイトハックは人や技術者の集団の呼び名ではなく、中小企業のセキュリティ担当を代行し、見つけた穴を直すところまで引き受ける当社のサービスの名前です。</li>
 </ul>
 
 <div class="wh-box">

@@ -304,7 +304,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <h2 data-en="WHAT TO DO">送る側（自社）がやること</h2>
 <ol>
-  <li>自社のドメインに SPF が入っているか確かめる。メールを送っているサービス（Microsoft 365、Google Workspace、レンタルサーバー、メール配信サービスなど）を全部含めて1つのレコードに書く。auは「1つのドメインに複数のSPFは置かない」「+allや広すぎる範囲は受信できない場合がある」としています。</li>
+  <li>自社のドメインに SPF が入っているか確かめる。メールを送っているサービス（<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365</a>、Google Workspace、レンタルサーバー、メール配信サービスなど）を全部含めて1つのレコードに書く。auは「1つのドメインに複数のSPFは置かない」「+allや広すぎる範囲は受信できない場合がある」としています。</li>
   <li>DKIM の署名を有効にする。使っているメールサービスの管理画面で設定します。</li>
   <li>DMARC を入れる。まずは p=none で入れ、レポート（rua）で自社の名前で送っている仕組みを洗い出してから、quarantine、reject と上げます。Google は、1日5,000件以上を送る送信者に SPF・DKIM・DMARC をすべて求めています。</li>
   <li>メール配信サービスや予約システムが自社のドメインで送っている場合は、そのサービスの案内に従って SPF と DKIM に加えます。漏れると、そのメールだけ警告が出たり届かなくなったりします。</li>

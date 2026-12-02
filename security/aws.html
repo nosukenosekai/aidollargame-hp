@@ -367,7 +367,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>AWSで起きる情報漏えいの多くは、AWSの設備が破られたのではなく、利用する会社の設定から起きます。下の表は、AWSの公式の説明と総務省の設定ガイドラインに書かれている範囲で、起きやすい設定ミスを並べたものです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>設定ミス</th><th>何が起きるか</th><th>確かめる場所</th></tr></thead><tbody>
 <tr><td class="n">1. S3のファイル置き場を公開</td><td>保存したファイルを誰でも見られる</td><td>S3のブロックパブリックアクセス、IAM Access Analyzer</td></tr>
-<tr><td class="n">2. セキュリティグループで22・3389・データベースのポートを全開</td><td>パスワードの総当たりや、古い版のままのソフトの穴を突かれる</td><td>上のEC2.13・EC2.14・EC2.19</td></tr>
+<tr><td class="n">2. セキュリティグループで22・3389・データベースのポートを全開</td><td><a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>の総当たりや、古い版のままのソフトの穴を突かれる</td><td>上のEC2.13・EC2.14・EC2.19</td></tr>
 <tr><td class="n">3. ルートユーザーを日常の作業に使う、多要素認証が無い</td><td>パスワードが漏れると、アカウントのすべてを操作される</td><td>IAMの画面のルートユーザーの多要素認証</td></tr>
 <tr><td class="n">4. アクセスキーをプログラムや設定ファイルに書いたまま</td><td>コードの公開や持ち出しでキーが漏れ、APIで操作される。総務省のガイドラインはシステム全体を乗っ取られるリスクと書く</td><td>IAMの「最後にアクセスした情報」、使っていないキー</td></tr>
 <tr><td class="n">5. 操作の記録を長く残していない</td><td>CloudTrailのイベント履歴は90日分。それより前に入られていたかが分からない</td><td>CloudTrailの証跡（トレイル）を作っているか</td></tr>
@@ -403,7 +403,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <h2 data-en="PENETRATION TEST" class="amber">AWSで侵入テスト・脆弱性診断をするのに申請は要るか</h2>
 <p>AWSの公式の「侵入テスト」のポリシーでは、EC2、RDS、Aurora、CloudFront、API Gateway、Lambda、Lightsail、Elastic Beanstalk などの決められたサービスについては、事前の承認なしにセキュリティの評価や侵入テストをしてよいとされています。DoS・DDoSとその模擬、ポートやリクエストを大量に送る行為、Route 53 を使ったDNSゾーンウォーキング、S3バケットやサブドメインの乗っ取りは禁止です。AWSの設備やAWSのサービスそのものを評価することも認められていません。</p>
-<p>フィッシングの訓練やマルウェアのテストのような「シミュレートされたイベント」は、AWSサポートコンソールのフォームから、始める日の遅くとも2週間前までに申請します。AWSは受け取ってから2営業日以内に連絡すると書いています。対象のサービスの一覧と、外から行う診断の中身は <a href="./platform.html" style="color:#111111;text-decoration:underline;">プラットフォーム診断のページ</a> に、費用は <a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用</a> にまとめています。</p>
+<p><a href="./phishing.html" style="color:#111111;text-decoration:underline;">フィッシング</a>の訓練や<a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェア</a>のテストのような「シミュレートされたイベント」は、AWSサポートコンソールのフォームから、始める日の遅くとも2週間前までに申請します。AWSは受け取ってから2営業日以内に連絡すると書いています。対象のサービスの一覧と、外から行う診断の中身は <a href="./platform.html" style="color:#111111;text-decoration:underline;">プラットフォーム診断のページ</a> に、費用は <a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用</a> にまとめています。</p>
 <p>診断を外の会社に頼むときは、診断の対象が自社のAWSアカウントのリソースであること、対象のIPアドレスとホスト名、日時を書面で決めます。EC2のIPアドレスは止めて起動し直すと変わることがあるので、診断の前日に一覧を確かめ直します。</p>
 
 <h2 data-en="FIRST DAY" class="blue">中小企業のAWSセキュリティ：最初にやる順番</h2>
@@ -441,7 +441,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。AWSについては、外から見えるサーバーと開いているポートの確認、セキュリティグループとルートユーザー・IAMの設定の点検、見つけた穴の修正（スタンダード）を引き受けます。24時間の監視（SOC・MDR）、パソコンの監視（EDR）、WAFの運用、AWSの構築そのものは引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）。</p>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を見つけて直すセキュリティ担当の代行です。AWSについては、外から見えるサーバーと開いているポートの確認、セキュリティグループとルートユーザー・IAMの設定の点検、見つけた穴の修正（スタンダード）を引き受けます。24時間の監視（SOC・MDR）、パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>の運用、AWSの構築そのものは引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）。</p>
 
 
 <h2>よくある質問</h2>

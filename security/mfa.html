@@ -390,7 +390,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="tblwrap"><table class="cmp">
 <thead><tr><th>要素</th><th>中身</th><th>会社で使われる例</th></tr></thead>
 <tbody>
-<tr><td class="n">知識情報（知っているもの）</td><td>本人だけが覚えている情報</td><td>パスワード、PIN、秘密の質問の答え</td></tr>
+<tr><td class="n">知識情報（知っているもの）</td><td>本人だけが覚えている情報</td><td><a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>、PIN、秘密の質問の答え</td></tr>
 <tr><td class="n">所持情報（持っているもの）</td><td>本人だけが手元に持っている物</td><td>会社支給のスマートフォン、認証アプリ、セキュリティキー、ICカード</td></tr>
 <tr><td class="n">生体情報（本人自身の特徴）</td><td>体の特徴</td><td>指紋、顔、静脈、虹彩</td></tr>
 </tbody></table></div>
@@ -415,7 +415,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <thead><tr><th>IDとパスワードの入手のしかた</th><th>2025年</th><th>2024年</th></tr></thead>
 <tbody>
 <tr><td class="n">パスワードの設定・管理の甘さにつけ込んで入手</td><td>84件</td><td>174件</td></tr>
-<tr><td class="n">フィッシングサイトから入手</td><td>77件</td><td>41件</td></tr>
+<tr><td class="n"><a href="./phishing.html" style="color:#111111;text-decoration:underline;">フィッシング</a>サイトから入手</td><td>77件</td><td>41件</td></tr>
 <tr><td class="n">IDを知り得る立場にあった元従業員や知人等による犯行</td><td>61件</td><td>107件</td></tr>
 </tbody></table></div>
 <p>推測しやすいパスワードや使い回しにつけ込む手口は減った一方、偽サイトでIDとパスワードを入力させる手口は前年の41件から77件へ増えました。不正に使われたサービスで最も多かったのは「社員・会員用等の専用サイト」（122件）でした。会社の業務システムや会員サイトは、狙われる入口の1つ目です。</p>
@@ -451,7 +451,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>1. 偽サイトでコードまで入力させる</h3>
 <p>偽のログイン画面でIDとパスワードを入力させ、続けて表示した入力欄にSMSや認証アプリのコードも入力させます。犯人は受け取ったコードを、有効なうちに本物のサイトへ入力します。証券口座の乗っ取りを受けて、金融庁が証券会社に「フィッシングに耐性のある」多要素認証を求めたのは、この手口があるためです。</p>
 <h3>2. 認証コードを人に教えさせる</h3>
-<p>IPAの安心相談窓口の注意喚起（2025年8月28日）には、SMSで届いた認証コードを、メッセージを送ってきた犯人に教えてしまい、不正にログインされる流れが載っています。会社では「システム部です。確認のためにコードを教えてください」という電話やチャットの形を取ります。認証コードは誰にも伝えない、社内の担当者も聞かない、と決めておきます。</p>
+<p>IPAの安心<a href="./soudan.html" style="color:#111111;text-decoration:underline;">相談窓口</a>の注意喚起（2025年8月28日）には、SMSで届いた認証コードを、メッセージを送ってきた犯人に教えてしまい、不正にログインされる流れが載っています。会社では「システム部です。確認のためにコードを教えてください」という電話やチャットの形を取ります。認証コードは誰にも伝えない、社内の担当者も聞かない、と決めておきます。</p>
 <h3>3. 登録情報を書き換えて、犯人がMFAを設定する</h3>
 <p>同じIPAの注意喚起では、ログインした犯人が、登録している電話番号やメールアドレスを変え、犯人の手元で多要素認証を設定してしまう流れが書かれています。こうなると本人が取り戻せなくなります。管理者が、MFAの登録の変更を通知で受け取れるようにしておくことと、変更の手順に本人確認を挟むことが要ります。</p>
 <h3>4. MFAを通らない古い入口が残っている</h3>
@@ -494,10 +494,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="HOW TO START" class="amber">会社での多要素認証の導入手順（8段階）</h2>
 <p>ここでは、社員数十人規模の会社が、情報システムの専任者がいない状態でMFAを入れる順番を書きます。Microsoft 365 と Google Workspace の画面での設定は<a href="./m365.html" style="color:#111111;text-decoration:underline;">設定のページ</a>に分けて載せています。</p>
 <ol>
-<li>ログインする場所を全部書き出す：メール（Microsoft 365・Google Workspace）、ファイル共有、会計・給与・銀行、VPN、サイトの管理画面（WordPress等）、ドメインとDNSの管理画面、SNSの会社アカウント。誰のIDで入っているかも横に書きます。</li>
+<li>ログインする場所を全部書き出す：メール（Microsoft 365・Google Workspace）、ファイル共有、会計・給与・銀行、VPN、サイトの管理画面（<a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPress</a>等）、ドメインとDNSの管理画面、SNSの会社アカウント。誰のIDで入っているかも横に書きます。</li>
 <li>順番を決める：管理者の権限を持つアカウント、社外から入れる入口（メール、VPN、クラウド）、お金が動くもの（ネットバンキング、会計）を先にします。管理者が乗っ取られると、ほかの全員の設定を変えられるためです。</li>
 <li>方式を決める：管理者はパスキーかセキュリティキー、一般の社員は認証アプリ（番号照合つき）から始め、SMSは他の手段が無い人だけにします。</li>
-<li>例外のアカウントを洗い出す：共有のID、複合機やシステムが使うID、緊急用のアカウント。共有のIDは個人のIDに分け、システム用のIDはパスワードでなく専用の仕組みに移します。Microsoftも、自動処理に人のアカウントを使うことは勧めないと書いています。</li>
+<li>例外のアカウントを洗い出す：共有のID、<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>やシステムが使うID、緊急用のアカウント。共有のIDは個人のIDに分け、システム用のIDはパスワードでなく専用の仕組みに移します。Microsoftも、自動処理に人のアカウントを使うことは勧めないと書いています。</li>
 <li>社員に伝える：始める日、登録のやり方、身に覚えのない通知は拒否して報告すること、認証コードは誰にも教えないことを、紙1枚で配ります。</li>
 <li>なくしたとき・機種変更のときの手順を決める：連絡先、本人確認の方法、再登録をする人を決めます。</li>
 <li>強制に切り替える：「使える」状態から「使わないとログインできない」状態に切り替え、登録していない人を一覧で確かめます。</li>
@@ -540,8 +540,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>中小企業で使う主なクラウドのサービスについて、各社の公式ヘルプに書かれた設定の場所をまとめます（2026年11月30日確認）。どのサービスも、社員が自分で登録する作業と、管理者が全員に使わせる設定の2つがあります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>サービス</th><th>管理者が入れる設定</th><th>使える確認の手段</th><th>公式に書かれている注意</th></tr></thead><tbody>
 <tr><td>Microsoft 365</td><td>Microsoft Entra 管理センターの「Entra ID」→「概要」→「プロパティ」→「セキュリティの既定値群の管理」を「有効」</td><td>Microsoft Authenticator（通知）、他社の認証アプリのコード</td><td>有効にすると、IMAP・SMTP・POP3 などの古い方式のログインが止まる。複合機やソフトからのメール送信を先に確かめる</td></tr>
-<tr><td>Google アカウント</td><td>本人が「セキュリティとログイン」→「2段階認証プロセスを有効にする」。職場や学校のアカウントは管理者が決めている場合がある</td><td>パスキー、通知、認証アプリ、SMS・音声通話、バックアップコード、セキュリティキー</td><td>SMSのコードは電話番号を狙った手口に弱い面がある</td></tr>
-<tr><td>AWS</td><td>IAMコンソール→「ユーザー」→ユーザー名→「セキュリティ認証情報」→「MFAデバイスの割り当て」</td><td>パスキー、セキュリティキー、認証アプリ、ハードウェアのトークン</td><td>ルートユーザーはMFAが必須。SMSのMFAは新規の有効化を終了。1ユーザー最大8台</td></tr>
+<tr><td>Google アカウント</td><td>本人が「セキュリティとログイン」→「2段階認証プロセスを有効にする」。職場や学校のアカウントは管理者が決めている場合がある</td><td>パスキー、通知、認証アプリ、SMS・音声通話、<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>コード、セキュリティキー</td><td>SMSのコードは電話番号を狙った手口に弱い面がある</td></tr>
+<tr><td><a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a></td><td>IAMコンソール→「ユーザー」→ユーザー名→「セキュリティ認証情報」→「MFAデバイスの割り当て」</td><td>パスキー、セキュリティキー、認証アプリ、ハードウェアのトークン</td><td>ルートユーザーはMFAが必須。SMSのMFAは新規の有効化を終了。1ユーザー最大8台</td></tr>
 <tr><td>Salesforce</td><td>「設定」→「ID検証」→「Salesforce 組織へのすべての直接 UI ログインに多要素認証 (MFA) が必要」</td><td>Salesforce Authenticator、認証アプリ、セキュリティキー、端末の生体認証</td><td>利用規約で、画面からのログインにMFAが求められている</td></tr>
 </tbody></table></div>
 <p>Microsoft 365 で有料の Microsoft Entra ID P1 以上を持っている会社は、セキュリティの既定値群の代わりに「条件付きアクセス」で、人や場所ごとに細かく決められます（Microsoft Learn）。設定を入れた後は、管理者のアカウントで全員の登録の状況を確かめ、登録していない人を残さないようにします。</p>
@@ -558,7 +558,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargame の「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、社外から入れるメール・VPN機器・サイトの管理画面を調べ、多要素認証が掛かっていない入口を見つけて当社が設定を直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、直す作業はスタンダード）。パソコンの監視（EDR）とWAFは引き受けていません。</p>
+<p>株式会社AIdollargame の「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、社外から入れるメール・VPN機器・サイトの管理画面を調べ、多要素認証が掛かっていない入口を見つけて当社が設定を直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、直す作業はスタンダード）。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
 
 <h2>よくある質問</h2>

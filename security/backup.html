@@ -341,7 +341,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">1</td><td>1つは社外（家や事業所の外）に置く</td><td>火災、水害、盗難など、建物ごと失う出来事</td></tr>
 </tbody></table></div>
 
-<p>3-2-1ルールは、もともと機器の故障や災害に備える考え方です。ランサムウェアのように、社内に入った犯人がネットワークでつながった写しを探して壊す出来事は、2012年の資料では想定の中心ではありません。IPAは「情報セキュリティ10大脅威 2026」の解説書で、3-2-1に「書き換えられない写しかオフラインの写しを1つ」と「戻せるかの確認でエラー0」を足した3-2-1-1-0ルールにも触れています。中身は<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策のページ</a>に表でまとめています。</p>
+<p>3-2-1ルールは、もともと機器の故障や災害に備える考え方です。ランサムウェアのように、社内に入った犯人がネットワークでつながった写しを探して壊す出来事は、2012年の資料では想定の中心ではありません。IPAは「情報セキュリティ<a href="./10dai.html" style="color:#111111;text-decoration:underline;">10大脅威</a> 2026」の解説書で、3-2-1に「書き換えられない写しかオフラインの写しを1つ」と「戻せるかの確認でエラー0」を足した3-2-1-1-0ルールにも触れています。中身は<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策のページ</a>に表でまとめています。</p>
 <h3>社員10〜30人の会社での3-2-1の例</h3>
 <ul><li>元のデータ：社内のNAS（共有フォルダ）と、会計ソフトの入ったパソコン</li><li>写し1：NASの中のスナップショット（数時間前、昨日の状態に戻すための写し）</li><li>写し2：クラウドのバックアップ（社外。書き換えられない設定にする）か、曜日ごとに入れ替えて持ち帰る外付けHDD（社外・オフライン）</li></ul>
 <p>この形では、NASの故障はスナップショットかクラウドで、社屋の火災はクラウドか持ち帰ったHDDで、ランサムウェアは書き換えられないクラウドかオフラインのHDDで戻します。どの写しがどの出来事から守られているかを1行ずつ確かめると、穴が見つかります。NAS自体の守り方は<a href="./nas.html" style="color:#111111;text-decoration:underline;">NASのランサムウェア対策</a>にメーカー5社の公式の案内を並べています。</p>
@@ -351,14 +351,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="tblwrap"><table class="cmp"><thead><tr><th>作り方</th><th>仕組み</th><th>手間と弱いところ</th></tr></thead><tbody>
 <tr><td class="n">オフライン</td><td>外付けHDDやテープに写し、写し終えたら抜いて保管する。ネットワークにつながっていない間は、侵入した犯人から届かない</td><td>差し替えと持ち出しを人が毎回行う。忘れると最新の写しが古い版のままになる</td></tr>
 <tr><td class="n">イミュータブル（書き換えできない）</td><td>決めた期間は、管理者の権限でも消せない・書き換えられない設定のストレージに置く（WORM）</td><td>保管期間中は消せないので、その分の保管料がかかり続ける</td></tr>
-<tr><td class="n">論理的な分離</td><td>本番と別のアカウント、別の管理者パスワード、別の認証で守られた場所に置く</td><td>本番の管理者の権限を盗まれても届かないように、ログイン情報を本当に分ける必要がある</td></tr>
+<tr><td class="n">論理的な分離</td><td>本番と別のアカウント、別の管理者<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>、別の認証で守られた場所に置く</td><td>本番の管理者の権限を盗まれても届かないように、ログイン情報を本当に分ける必要がある</td></tr>
 </tbody></table></div>
 
 <p>3つに共通する考え方は、本番のシステムを乗っ取った犯人が、同じ権限でバックアップまで消せないようにすることです。バックアップの管理画面に本番と同じパスワードでログインできる状態では、どの方式を選んでも守れません。バックアップの管理アカウントには本番と別のパスワードと2段階認証を付けます（<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証のページ</a>）。何世代、何日分を残すかは、<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策のページ</a>のIPAの考え方の表を見てください。</p>
 <h2 data-en="IMMUTABLE BACKUP" class="amber">イミュータブルバックアップとは・費用はいくらか</h2>
 <p>イミュータブルバックアップは、一度書き込んだら決めた期間が過ぎるまで変更も削除もできない形で保存するバックアップです。「一度書いて何度も読む」という意味でWORM（Write Once Read Many）とも呼びます。クラウドの大手2社とNASのメーカーは、次の名前でこの仕組みを出しています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>提供元</th><th>機能の名前</th><th>公式の説明の要点</th></tr></thead><tbody>
-<tr><td class="n">AWS</td><td>AWS Backup ボールトロック</td><td>ガバナンスモードは十分な権限のある利用者が解除できる。コンプライアンスモードは、猶予期間（最短3日・72時間）が過ぎると、利用者もAWSも設定の変更や削除ができない。ボールトロック自体は追加料金なし</td></tr>
+<tr><td class="n"><a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a></td><td>AWS Backup ボールトロック</td><td>ガバナンスモードは十分な権限のある利用者が解除できる。コンプライアンスモードは、猶予期間（最短3日・72時間）が過ぎると、利用者もAWSも設定の変更や削除ができない。ボールトロック自体は追加料金なし</td></tr>
 <tr><td class="n">AWS</td><td>論理エアギャップボールト</td><td>コンプライアンスモードのボールトロックが最初から付いた保管庫。バックアップはAWS Backupのサービスが持つアカウントに保存され、別のアカウントと共有して戻せる</td></tr>
 <tr><td class="n">Microsoft Azure</td><td>Azure Backup の不変コンテナー（Immutable Vault）</td><td>「有効」の状態は解除できる。「有効化済み、ロック済み」にすると元に戻せない。日本東部・日本西部はWORMストレージに対応</td></tr>
 <tr><td class="n">NASメーカー</td><td><a href="./nas.html" style="color:#111111;text-decoration:underline;">書き換えできないスナップショット</a></td><td>Synologyやバッファローの一部機種などで、指定期間は削除も変更もできないスナップショットを作れる</td></tr>
@@ -453,7 +453,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。ランサムウェアの入口になるVPN機器などの穴は塞ぎますが、バックアップ製品の販売・保管の代行、EDR、WAFは引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。</p>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。ランサムウェアの入口になるVPN機器などの穴は塞ぎますが、バックアップ製品の販売・保管の代行、<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。</p>
 
 
 <h2>よくある質問</h2>

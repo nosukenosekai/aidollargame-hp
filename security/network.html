@@ -334,8 +334,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ネットワークセキュリティは、会社の機器どうしと、会社とインターネットをつなぐ通信の道筋を、勝手に入られたり、盗み見られたり、乗っ取られたりしないように守ることです。中小企業の事務所で守る場所は、次の3つに分けると整理できます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>場所</th><th>置いてある物</th><th>主な対策</th><th>このサイトの詳しいページ</th></tr></thead><tbody>
 <tr><td class="n">インターネットとの出入口</td><td>光回線のルーター、ファイアウォール、UTM、VPN機器</td><td>許可する通信を絞る、ファームウェアの更新、管理画面を外に出さない</td><td>このページ、<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a></td></tr>
-<tr><td class="n">社内の無線（Wi-Fi）</td><td>Wi-Fiルーター、アクセスポイント</td><td>WPA2・WPA3での暗号化、来客用と業務用の分離</td><td>このページ、<a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODと会社のWi-Fiの対策</a></td></tr>
-<tr><td class="n">社内の機器</td><td>パソコン、NAS、複合機、防犯カメラ、POSレジ</td><td>OSの更新、ウイルス対策、機器ごとの管理用パスワード</td><td><a href="./nas.html" style="color:#111111;text-decoration:underline;">NASのセキュリティ</a>、<a href="./checklist.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ対策チェックリスト</a></td></tr>
+<tr><td class="n">社内の無線（<a href="./wifi.html" style="color:#111111;text-decoration:underline;">Wi-Fi</a>）</td><td>Wi-Fiルーター、アクセスポイント</td><td>WPA2・WPA3での暗号化、来客用と業務用の分離</td><td>このページ、<a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODと会社のWi-Fiの対策</a></td></tr>
+<tr><td class="n">社内の機器</td><td>パソコン、NAS、<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>、防犯カメラ、POSレジ</td><td>OSの更新、ウイルス対策、機器ごとの管理用<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a></td><td><a href="./nas.html" style="color:#111111;text-decoration:underline;">NASのセキュリティ</a>、<a href="./checklist.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ対策チェックリスト</a></td></tr>
 </tbody></table></div>
 <p>IPA（情報処理推進機構）の2024年度の中小企業の調査では、ファイアウォールを入れている会社は37.3%、ウイルス対策ソフト・サービスは80.0%でした（<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a>に同じ調査の数字を並べています）。ウイルス対策ソフトはパソコン1台ずつを守る道具で、出入口のファイアウォールとは別の物です。</p>
 <p>出入口が狙われていることは、警察庁の統計にも出ています。警察庁の令和8年版警察白書では、2025年にランサムウェアの被害を受けた企業・団体の有効回答92件のうち、VPN機器から入られた事例が61件（66.3%）でした。VPN機器の多くは、ルーターやUTMと同じ出入口に置かれ、ルーターそのものがVPNの機能を持っていることもあります。VPN機器の扱いは<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>、出入口に頼り切らない考え方は<a href="./zerotrust.html" style="color:#111111;text-decoration:underline;">ゼロトラストとは</a>にまとめています。</p>
@@ -407,8 +407,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 
 <h3>レジデンシャルプロキシ：数字で見る踏み台</h3>
-<p>警察庁の2026年9月7日の資料によると、2024年のインターネットバンキングの不正送金の被害4,369件のうち少なくとも1,918件（44%）、被害額約86.9億円のうち少なくとも約28.9億円（33%）で、レジデンシャルプロキシが使われていました。犯人は一般の家庭や会社の回線を経由することで、接続元を普通の利用者に見せかけ、銀行のセキュリティの仕組みをすり抜けます。</p>
-<p>同じ資料では、2025年度に警察庁が報告を受けた事例のうち約5割が「機器にあらかじめ仕込まれたマルウェア」、約3割が「プロキシ化するアプリを入れたこと」によるものでした。機器に仕込まれていたものでは、動画ストリーミングデバイス（テレビにつないで動画を見る機器）が約9割を占めています。入手した経路は、オンラインショップ、海外での購入、知人からの譲り受けなどでした。会社の休憩室や店舗のテレビに、出どころの分からない機器をつないでいないかも、ルーターと一緒に確かめます。</p>
+<p>警察庁の2026年9月7日の資料によると、2024年のインターネットバンキングの不正送金の被害4,369件のうち少なくとも1,918件（44%）、<a href="./higai.html" style="color:#111111;text-decoration:underline;">被害額</a>約86.9億円のうち少なくとも約28.9億円（33%）で、レジデンシャルプロキシが使われていました。犯人は一般の家庭や会社の回線を経由することで、接続元を普通の利用者に見せかけ、銀行のセキュリティの仕組みをすり抜けます。</p>
+<p>同じ資料では、2025年度に警察庁が報告を受けた事例のうち約5割が「機器にあらかじめ仕込まれた<a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェア</a>」、約3割が「プロキシ化するアプリを入れたこと」によるものでした。機器に仕込まれていたものでは、動画ストリーミングデバイス（テレビにつないで動画を見る機器）が約9割を占めています。入手した経路は、オンラインショップ、海外での購入、知人からの譲り受けなどでした。会社の休憩室や店舗のテレビに、出どころの分からない機器をつないでいないかも、ルーターと一緒に確かめます。</p>
 <h2 data-en="CHECK YOUR ROUTER" class="blue">ルーターのセキュリティ設定の確認方法：管理画面で見る順番</h2>
 <p>警察庁の注意喚起、IPAの8つの対策、総務省の「公衆Wi-Fi提供者向け セキュリティ対策の手引き」（令和7年2月版）の第4章から、会社のルーターで確かめる順番をまとめました。管理画面の入り方は機種で違うため、取扱説明書かメーカーのサイトで確かめます。</p>
 <ol>
@@ -419,7 +419,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>VPN機能、DDNS機能、インターネットから管理画面に入る機能、UPnP（つながった機器が自分でルーターの設定を開けられる機能）が、使っていないのにオンになっていないかを見る。</li>
 <li>VPNのアカウントの一覧に、見覚えのないものがないかを見る。</li>
 <li>ファイアウォールの設定で、外から入る通信を「すべて通す」ルールがないかを見る（上の7項目の1）。</li>
-<li>設定を記録しておく。IPAの8つの対策は、万一に備えてバックアップと設定内容の記録を取ることを挙げています。次に見たときに、前と比べて変わった所が分かります。</li>
+<li>設定を記録しておく。IPAの8つの対策は、万一に備えて<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>と設定内容の記録を取ることを挙げています。次に見たときに、前と比べて変わった所が分かります。</li>
 </ol>
 <p>IPAの8つの対策には、このほかに、1〜3か月ごとの再起動、パスワード以外のセキュリティ機能を使うこと、使わなくなった機器をネットワークから外すこと、捨てる前に初期化することが入っています。会社でまとめて回すなら、ファームウェアの確認と設定の見比べを月に1回、サポートの期限の確認を年に1回、と決めて担当者の名前を書いておきます。</p>
 <h2 data-en="YAMAHA ROUTERS" class="amber">ヤマハルーターのセキュリティ対策</h2>
@@ -496,7 +496,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。承諾を得てルーター・VPN機器の管理画面や開いているポートを外から調べ、穴を直します。パソコンの監視（EDR）とWAFは引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。承諾を得てルーター・VPN機器の管理画面や開いているポートを外から調べ、穴を直します。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
 
 
 <h2>よくある質問</h2>

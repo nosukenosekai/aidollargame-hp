@@ -379,7 +379,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>MDRとSOCの違い（見張って知らせるか、止めるところまでするか）と、国の基準でそろえた「サイバーセキュリティお助け隊サービス」との関係は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> の「SOCとMDRの違い」に書いています。このページでは繰り返しません。</p>
 
 <h2 data-en="WHAT IS NDR AND SIEM" class="amber">NDRとSIEMを短く：どちらも「読む人」がいて初めて動く</h2>
-<p>NDR（Network Detection and Response）は、社内ネットワークを流れる通信のふるまいを見て、侵入した犯人が社内で広がる動きを探す道具です。EDRを入れられない複合機やカメラの周りの通信も見られます。SIEM（Security Information and Event Management）は、ファイアウォール、サーバー、パソコン、クラウドのログを1か所に集め、組み合わせて異常を探す道具です。</p>
+<p>NDR（Network Detection and Response）は、社内ネットワークを流れる通信のふるまいを見て、侵入した犯人が社内で広がる動きを探す道具です。EDRを入れられない<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>やカメラの周りの通信も見られます。SIEM（Security Information and Event Management）は、ファイアウォール、サーバー、パソコン、クラウドのログを1か所に集め、組み合わせて異常を探す道具です。</p>
 <p>2つとも、見つけたことを知らせる道具で、知らせを読んで判断する人がいないと、記録がたまるだけになります。仕組み、NDRとIDS/IPSの違い、SIEMの料金の決まり方は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> にまとめています。</p>
 
 <h2 data-en="WHAT IS SOAR" class="blue">SOARとは：見つけた後の対応の手順を、決めたとおりに自動で進める道具</h2>
@@ -401,8 +401,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>EDRもXDRも、警告を出すところまでが製品の仕事です。社内に読む人がいなければ、MDRの形（外の会社が見て、切り離しまでする）を選びます。IPAが公表している「お助け隊サービス」の価格一覧では、端末監視型21件が1台月500円〜2,000円、ネットワーク監視型33件が月1,300円〜10,000円です（税抜き、2026年10〜11月時点）。社内に読む人がいる会社は、EDRの製品だけを買い、警告の通知先と、切り離しを判断する人を決めます。</p>
 <h3>問い3：会社のデータと仕事の場所はどこか</h3>
 <ul>
-<li>メールとファイルが Microsoft 365 や Google Workspace にあり、社員がノートパソコンを持ち出す: 守る中心はパソコンとアカウント。EDRと、アカウントの多要素認証が先（<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceの設定</a>）。Microsoft Defender for Business は1ユーザー月449円相当（税別・年払い）でEDRを含みます。</li>
-<li>事務所にファイルサーバー、NAS、複合機があり、社員は主に事務所で働く: 出入口の監視（お助け隊のネットワーク監視型、UTM）と、パソコンのEDRの組み合わせ。</li>
+<li>メールとファイルが Microsoft 365 や Google Workspace にあり、社員がノートパソコンを持ち出す: 守る中心はパソコンとアカウント。EDRと、アカウントの<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>が先（<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceの設定</a>）。Microsoft Defender for Business は1ユーザー月449円相当（税別・年払い）でEDRを含みます。</li>
+<li>事務所にファイルサーバー、<a href="./nas.html" style="color:#111111;text-decoration:underline;">NAS</a>、複合機があり、社員は主に事務所で働く: 出入口の監視（お助け隊のネットワーク監視型、UTM）と、パソコンのEDRの組み合わせ。</li>
 <li>AWSなどにサイトや業務のシステムがある: パソコンの監視とは別に、クラウドの設定と記録を見る（<a href="./aws.html" style="color:#111111;text-decoration:underline;">AWSのセキュリティ対策</a>）。</li>
 </ul>
 <h3>問い4：監視では塞がらない穴を誰が見ているか</h3>

@@ -332,8 +332,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="PATTERNS" class="blue">19件から見えること</h2>
 <ul>
   <li>侵入経路が書かれているもののうち、VPN機器・外部接続機器が5件（日本医科大学武蔵小杉病院、アサヒ、フェース、ワシントンホテル、両毛システムズ）。</li>
-  <li>Webアプリ・SaaSの脆弱性が4件（Eストアーを除く、ApplyNow、大興印刷、クー、ユミルリンク）。</li>
-  <li>盗まれた認証情報やフィッシングが3件（スカラ、ジャパン・アーツ、NECの委託先）。</li>
+  <li>Webアプリ・<a href="./saas.html" style="color:#111111;text-decoration:underline;">SaaS</a>の脆弱性が4件（Eストアーを除く、ApplyNow、大興印刷、クー、ユミルリンク）。</li>
+  <li>盗まれた認証情報や<a href="./phishing.html" style="color:#111111;text-decoration:underline;">フィッシング</a>が3件（スカラ、ジャパン・アーツ、NECの委託先）。</li>
   <li>委託先やSaaS事業者が起点のものが9件。自社が固くても、預けた先から漏れています。</li>
 </ul>
 
@@ -343,13 +343,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <thead><tr><th>公表日</th><th>組織</th><th>業種</th><th>攻撃</th><th>侵入経路（当事者の記載）</th><th>影響</th><th>出典</th></tr></thead>
 <tbody>
 <tr><td class="n">2026/2/16</td><td>日本医科大学武蔵小杉病院</td><td>医療</td><td>ランサムウェア</td><td>医療機器保守用VPN装置</td><td>約1万人の個人情報の漏えいを確認（第3報）</td><td><a href="https://www.nms.ac.jp/kosugi-h/news/_28834.html" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
-<tr><td class="n">2026/2/18</td><td>アサヒグループホールディングス（2025年9月の事案の調査結果）</td><td>酒類・飲料</td><td>ランサムウェア</td><td>拠点のネットワーク機器を経由。パスワードの弱さを突かれ管理者権限を奪われた</td><td>受注・出荷が停止。漏えいのおそれ約191万件</td><td><a href="https://www.asahigroup-holdings.com/newsroom/detail/20260218-0101.html" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
+<tr><td class="n">2026/2/18</td><td>アサヒグループホールディングス（2025年9月の事案の調査結果）</td><td>酒類・飲料</td><td>ランサムウェア</td><td>拠点のネットワーク機器を経由。<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>の弱さを突かれ管理者権限を奪われた</td><td>受注・出荷が停止。漏えいのおそれ約191万件</td><td><a href="https://www.asahigroup-holdings.com/newsroom/detail/20260218-0101.html" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
 <tr><td class="n">2026/4/14</td><td>YCC情報システム</td><td>情報システム受託（委託先）</td><td>ランサムウェア</td><td>記載なし</td><td>取引先から預かった情報の一部に漏えいのおそれ</td><td><a href="https://www.yamagata-ycc.co.jp/news/20260414-1/" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
 <tr><td class="n">2026/8/1</td><td>Eストアー（ショップサーブ）</td><td>EC基盤（委託先）</td><td>不正アクセス</td><td>サーバーへの外部からの不正アクセス</td><td>最大で延べ8,853,839件</td><td><a href="https://estore.jp/press/20260801/" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
-<tr><td class="n">2026/8/3</td><td>大仙</td><td>製造</td><td>マルウェア感染</td><td>記載なし</td><td>全システムを遮断し、受注・出荷に影響</td><td><a href="https://www.daisen.co.jp/news/000229.html" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
+<tr><td class="n">2026/8/3</td><td>大仙</td><td>製造</td><td><a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェア</a>感染</td><td>記載なし</td><td>全システムを遮断し、受注・出荷に影響</td><td><a href="https://www.daisen.co.jp/news/000229.html" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
 <tr><td class="n">2026/8/21</td><td>フェース</td><td>美容・EC</td><td>ランサムウェア</td><td>外部との通信に使うVPN機器を経由</td><td>データが暗号化・消去。全体の復旧は10月末頃の見込み</td><td><a href="https://www.faith-gr.co.jp/news/2026/system-failure_20260821.html" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
 <tr><td class="n">2026/8/27</td><td>クー</td><td>アパレル</td><td>委託先経由</td><td>外部のメール配信システムの脆弱性</td><td>メールアドレス2,255件</td><td><a href="https://coo-co.com/news20260827/" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
-<tr><td class="n">2026/9/7</td><td>ワシントンホテル</td><td>ホテル</td><td>ランサムウェア</td><td>外部接続機器を経由した不正アクセス</td><td>一部サーバーが暗号化、バックアップから復旧</td><td><a href="https://www.washingtonhotel.co.jp/corporation/news/229/" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
+<tr><td class="n">2026/9/7</td><td>ワシントンホテル</td><td>ホテル</td><td>ランサムウェア</td><td>外部接続機器を経由した不正アクセス</td><td>一部サーバーが暗号化、<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>から復旧</td><td><a href="https://www.washingtonhotel.co.jp/corporation/news/229/" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
 <tr><td class="n">2026/9/9</td><td>ApplyNow</td><td>採用管理SaaS（委託先）</td><td>不正アクセス</td><td>データ分析ツールの脆弱性</td><td>約39万人</td><td><a href="https://applynow.co.jp/news/20260909" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
 <tr><td class="n">2026/9月</td><td>両毛システムズ</td><td>自治体・企業向けIT（委託先）</td><td>ランサムウェア</td><td>ネットワーク接続機器（VPN）のアカウントを悪用</td><td>委託元の伊勢崎市で児童生徒のアカウント3,789件</td><td><a href="https://www.ryomo.co.jp/news/202609_02.html" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
 <tr><td class="n">2026/9/16</td><td>大興印刷（PhotoGoods）</td><td>印刷・EC</td><td>ECサイトの改ざん</td><td>システムの脆弱性とファイルアップロード機能の悪用</td><td>カード情報の漏えいの可能性、サービス停止</td><td><a href="https://www.daiko-printing.co.jp/information/2037/" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">発表</a></td></tr>
@@ -369,7 +369,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="LESSONS" class="amber">中小企業が自社に置き換えて確かめること</h2>
 <ol>
   <li>VPN機器・外部接続機器のファームウェアは最新か。保守業者のために開けている入口はないか（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>）。</li>
-  <li>管理画面やSaaSのアカウントに多要素認証が入っているか。</li>
+  <li>管理画面やSaaSのアカウントに<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>が入っているか。</li>
   <li>個人情報を預けているSaaS・委託先はどこか。事故のときの連絡と責任を決めているか（<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">委託先の確認</a>）。</li>
   <li>ECサイト・予約サイトのCMSやプラグインは最新か（<a href="./kaizan.html" style="color:#111111;text-decoration:underline;">改ざん対策</a>）。</li>
   <li>サポート詐欺やフィッシングに、社員が電話やパスワード入力をしない決まりがあるか。</li>

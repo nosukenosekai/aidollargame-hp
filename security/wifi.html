@@ -332,7 +332,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>WPA2とWPA3の仕組みの違い（SAE、管理フレームの保護、移行モードの注意）は、<a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODと会社のWi-Fiの対策</a>に総務省の手引きとWi-Fi Allianceの発表をもとにまとめています。</p>
 <h3>Wi-Fiの暗号化が守るのは、ルーターまでの区間だけ</h3>
-<p>総務省のマニュアルは、Wi-Fiの暗号化で守られるのは端末からWi-Fiルーターまでの無線の区間だけで、ルーターから先は守られないと書いています。端末から相手のサーバーまでを暗号化するのは、ブラウザのアドレスが「https://」で始まるHTTPSの通信です。Wi-FiをWPA3にしても、HTTPSでないサイトにパスワードを入れれば、ルーターの先で読まれるおそれは残ります。逆に、暗号化されていないWi-Fiでも、HTTPSの通信は中身を読まれません。会社のサイトがHTTPSになっているかは<a href="./ssl.html" style="color:#111111;text-decoration:underline;">SSL証明書の有効期限の短縮</a>のページで扱っています。</p>
+<p>総務省のマニュアルは、Wi-Fiの暗号化で守られるのは端末からWi-Fiルーターまでの無線の区間だけで、ルーターから先は守られないと書いています。端末から相手のサーバーまでを暗号化するのは、ブラウザのアドレスが「https://」で始まるHTTPSの通信です。Wi-FiをWPA3にしても、HTTPSでないサイトに<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を入れれば、ルーターの先で読まれるおそれは残ります。逆に、暗号化されていないWi-Fiでも、HTTPSの通信は中身を読まれません。会社のサイトがHTTPSになっているかは<a href="./ssl.html" style="color:#111111;text-decoration:underline;">SSL証明書の有効期限の短縮</a>のページで扱っています。</p>
 
 <h3>「Wi-Fi 6」「Wi-Fi 7」はセキュリティの種類ではない</h3>
 <p>ルーターの箱に書かれた「Wi-Fi 6」「Wi-Fi 7」は、使う電波（周波数帯）と最大の速さを表す伝送規格の呼び名で、WPA2やWPA3とは別の物です。総務省のマニュアルの参考資料は、次のように整理しています。</p>
@@ -396,7 +396,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>分かれているかを実際に確かめる</h3>
 <ol>
 <li>スマートフォンを来客用のWi-Fiにつなぐ。</li>
-<li>社内のプリンター、複合機、NAS、共有フォルダ、防犯カメラ、レジが一覧に出てこないかを見る。スマートフォンのプリンターの追加画面やファイルのアプリで、近くの機器が見えるかを試す。</li>
+<li>社内のプリンター、<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>、<a href="./nas.html" style="color:#111111;text-decoration:underline;">NAS</a>、共有フォルダ、防犯カメラ、レジが一覧に出てこないかを見る。スマートフォンのプリンターの追加画面やファイルのアプリで、近くの機器が見えるかを試す。</li>
 <li>来客用につないだノートパソコンを2台用意し、片方の共有フォルダがもう片方のネットワークの一覧に出てこないかを試す。できるなら、ルーターの端末同士の通信を止める機能（プライバシーセパレータなどの名前）がオフになっている。</li>
 <li>来客用のWi-Fiから、ルーターの管理画面のアドレスを開けないかを試す。</li>
 </ol>
@@ -452,7 +452,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。Wi-Fiについては、承諾を得て、ルーター・VPN機器の管理画面やファームウェアが外から見えていないかを調べます。Wi-Fiルーターの販売、事務所での配線や無線の工事、来客用Wi-Fiの設置は引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を見つけて直すセキュリティ担当の代行です。Wi-Fiについては、承諾を得て、ルーター・VPN機器の管理画面やファームウェアが外から見えていないかを調べます。Wi-Fiルーターの販売、事務所での配線や無線の工事、来客用Wi-Fiの設置は引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
 
 
 <h2>よくある質問</h2>

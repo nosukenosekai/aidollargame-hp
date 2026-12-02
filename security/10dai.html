@@ -290,16 +290,16 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <table class="cmp">
 <thead><tr><th>順位</th><th>脅威（IPAの表記）</th><th>2025年の順位</th><th>解説書に書かれた対策の要点</th></tr></thead>
 <tbody>
-<tr><td class="n">1</td><td>ランサム攻撃による被害</td><td>1</td><td>多要素認証、使わないポートを閉じる、バックアップを書き換えられにくくして復旧訓練もする。原則として身代金は払わずに復旧する（<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策の相談先</a>）</td></tr>
-<tr><td class="n">2</td><td>サプライチェーンや委託先を狙った攻撃</td><td>2</td><td>契約で責任範囲と賠償を決め、委託先の対策状況を定期的に確認できるようにする。ISMS・Pマークなどの外部レビュー（<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">チェックシートとSCS評価制度</a>）</td></tr>
+<tr><td class="n">1</td><td>ランサム攻撃による被害</td><td>1</td><td><a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>、使わないポートを閉じる、<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>を書き換えられにくくして復旧訓練もする。原則として身代金は払わずに復旧する（<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策の相談先</a>）</td></tr>
+<tr><td class="n">2</td><td>サプライチェーンや委託先を狙った攻撃</td><td>2</td><td>契約で責任範囲と賠償を決め、委託先の対策状況を定期的に確認できるようにする。<a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMS</a>・Pマークなどの外部レビュー（<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">チェックシートとSCS評価制度</a>）</td></tr>
 <tr><td class="n">3</td><td>AIの利用をめぐるサイバーリスク</td><td>初選出</td><td>許可していないAIの利用を禁止し、利用規程を作る。入力したデータを学習に使わせない設定を徹底する</td></tr>
 <tr><td class="n">4</td><td>システムの脆弱性を悪用した攻撃</td><td>3</td><td>使っている資産を把握し、脆弱性と悪用の情報を集めて、優先度を付けてパッチを当てる（<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の料金</a>）</td></tr>
-<tr><td class="n">5</td><td>機密情報を狙った標的型攻撃</td><td>5</td><td>保存する情報の暗号化、インシデント対応の定期訓練、添付ファイルやURLを安易に開かない</td></tr>
+<tr><td class="n">5</td><td>機密情報を狙った標的型攻撃</td><td>5</td><td>保存する情報の暗号化、<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応</a>の定期訓練、添付ファイルやURLを安易に開かない</td></tr>
 <tr><td class="n">6</td><td>地政学的リスクに起因するサイバー攻撃（情報戦を含む）</td><td>7</td><td>DDoS対策、多要素認証、Webサイトが止まったときの手順書と代わりの告知手段</td></tr>
-<tr><td class="n">7</td><td>内部不正による情報漏えい等</td><td>4</td><td>アクセス権を最小にし、異動・退職した人のIDをすぐ消す。操作の履歴を残す</td></tr>
+<tr><td class="n">7</td><td><a href="./naibu.html" style="color:#111111;text-decoration:underline;">内部不正</a>による情報漏えい等</td><td>4</td><td>アクセス権を最小にし、異動・退職した人のIDをすぐ消す。操作の履歴を残す</td></tr>
 <tr><td class="n">8</td><td>リモートワーク等の環境や仕組みを狙った攻撃</td><td>6</td><td>サポートが切れた機器を使わない、多要素認証。2025年のランサムウェアの感染経路はVPN機器66.3%、リモートデスクトップ20.7%（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>）</td></tr>
-<tr><td class="n">9</td><td>DDoS攻撃（分散型サービス妨害攻撃）</td><td>8</td><td>CDN・WAFの利用、冗長化。把握していないIT資産をASMで洗い出す</td></tr>
-<tr><td class="n">10</td><td>ビジネスメール詐欺</td><td>9</td><td>振込や口座変更は別の経路で確認する。送信ドメイン認証（DMARC・SPF・DKIM）を入れる（<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">なりすましメール対策の設定代行</a>）</td></tr>
+<tr><td class="n">9</td><td>DDoS攻撃（分散型サービス妨害攻撃）</td><td>8</td><td>CDN・<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>の利用、冗長化。把握していないIT資産をASMで洗い出す</td></tr>
+<tr><td class="n">10</td><td><a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺</a></td><td>9</td><td>振込や口座変更は別の経路で確認する。送信ドメイン認証（DMARC・SPF・DKIM）を入れる（<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">なりすましメール対策の設定代行</a>）</td></tr>
 </tbody>
 </table>
 </div>
@@ -310,7 +310,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <ul>
   <li>シャドーAI: 従業員が個人で使っているAIを業務に使い、持ち出してはいけないデータを入力して漏えいする。</li>
   <li>ハルシネーション: AIが架空の情報を事実のように出し、使う人がそれに頼りすぎる。</li>
-  <li>AIで攻撃が強まる: 翻訳の精度が上がり、フィッシングの文面を自然な日本語で書けるようになった。</li>
+  <li>AIで攻撃が強まる: 翻訳の精度が上がり、<a href="./phishing.html" style="color:#111111;text-decoration:underline;">フィッシング</a>の文面を自然な日本語で書けるようになった。</li>
 </ul>
 <p>当社は、AIの導入支援と、AIを使う社員の数え方（送信前に通る入口を1本置く）も扱っています。AIの利用規程の雛形などは<a href="../ai-consulting.html" style="color:#111111;text-decoration:underline;">AI導入支援</a>からご相談ください。</p>
 

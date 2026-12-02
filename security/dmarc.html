@@ -6,14 +6,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DMARC設定代行の料金比較【2026年11月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス | AIdollargame</title>
+<title>DMARC設定代行の料金比較【2026年12月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス | AIdollargame</title>
 <meta name="description" content="自社の名前で送られる偽メールを止め、Gmailに届くようにするSPF・DKIM・DMARCの設定を頼める先を、公式サイトの事実だけで比較。三蔵堂ITエンジニアリング・A.T.WORKS・オートビズ・NTTドコモビジネス・フィードテイラー・ライトアップ・GMO・TwoFive・dmarcian・Proofpoint・当社。DNSへの書き込みまで代行するか、Googleの要件、急いでrejectにしたときに止まるもの。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/security/dmarc.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
-<meta property="og:title" content="DMARC設定代行の料金比較【2026年11月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス">
+<meta property="og:title" content="DMARC設定代行の料金比較【2026年12月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス">
 <meta property="og:description" content="SPF・DKIM・DMARCの設定を頼める11サービスを、料金とDNSへの書き込みまで代行するかで比較。Googleの要件も。">
 <meta property="og:url" content="https://aidollargame.com/security/dmarc.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
@@ -54,10 +54,10 @@
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "DMARC設定代行の料金比較【2026年11月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス",
+ "headline": "DMARC設定代行の料金比較【2026年12月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス",
  "description": "自社の名前で送られる偽メールを止め、Gmailに届くようにするSPF・DKIM・DMARCの設定を頼める先を、公式サイトの事実だけで比較。三蔵堂ITエンジニアリング・A.T.WORKS・オートビズ・NTTドコモビジネス・フィードテイラー・ライトアップ・GMO・TwoFive・dmarcian・Proofpoint・当社。DNSへの書き込みまで代行するか、Googleの要件、急いでrejectにしたときに止まるもの。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-11-30",
+ "dateModified": "2026-12-02",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部"
@@ -270,6 +270,54 @@
     "@type": "Answer",
     "text": "ドコモのspモードの「なりすましメール拒否」は、送信ドメイン認証などで差出人のアドレスを偽ったメールを拒否する、受け取る人の設定です。推奨の「すべて拒否する」を選ぶと、送信ドメイン認証の検証に失敗したメールを受け取りません。会社が顧客の携帯電話のアドレスにメールを送る場合、自社のドメインのSPFが正しく入っていないと、この設定をした顧客には届かない可能性があります。ドコモは、転送メールやメーリングリストも拒否される可能性があると書いています。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "社員10人ほどの小さな会社でも、DMARCは必要ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "送る件数が少なくても、DMARCは自社の名前を使った偽のメールを、受け取ったサーバーが見分けるための記録です。Googleはすべての送信者にSPFかDKIMを求め、1日5,000件以上を送る送信者にはDMARCも求めています。警察庁のサイバー警察局便り（2026年9月）は、企業にDMARCがnoneのままか確かめるよう呼びかけています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Microsoft 365でDKIMを設定するには、何をすればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MicrosoftDefenderポータルの「メール認証の設定」のDKIMの欄で自社のドメインを有効にし、表示された2つのCNAME（selector1._domainkeyとselector2._domainkey）をDNSに登録します。Microsoftの手引きでは、TXTではなくCNAMEで登録し、TTLは3,600秒以上にするよう書かれています。2つのうち片方が無いと、後で鍵を交換できません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SPFのレコードが2つあると、どうなりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftの手引きでは、1つのドメインにSPFの記録が2つあると、受け取ったサーバーがどちらを使うか決められず、SPFはpermerror（恒久的な失敗）になります。配信サービスを足すときは、今ある1行にincludeを書き足します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SPFの「DNSルックアップが多すぎる」エラーはどう直しますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "SPFはinclude・a・mx・exists・redirectを1回の参照に数え、合計10回を超えると失敗します（RFC7208）。Microsoftは、配信サービスをサブドメインに移す、使っていないサービスを外す、IPアドレスが変わらないサービスだけip4に置き換える、の3つの方法を挙げています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "メールに使っていないドメインにも、設定は要りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftの手引きでは、メールを送らないドメインにはSPFに「v=spf1-all」を置き、DKIMの記録は置かないよう勧めています。DMARCの設定は、そのドメインのサブドメインにも引き継がれます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Outlook.comに送るメールにもDMARCは必要ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftは2025年5月5日から、Outlook.com・Hotmail.com・Live.comへ1日5,000通を超えて送るドメインに、SPF・DKIMの合格とDMARC（少なくともp=none）を求めています。満たさないメールは迷惑メールフォルダに入り、将来は拒否するとしています。"
+   }
   }
  ]
 }
@@ -404,8 +452,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </nav>
 <div class="hero">
   <div class="en">EMAIL SPOOFING GUIDE</div>
-  <h1>DMARC設定代行の料金比較【2026年11月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス</h1>
-  <div class="meta"><span>2026 / 11 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約7分</span></div>
+  <h1>DMARC設定代行の料金比較【2026年12月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス</h1>
+  <div class="meta"><span>2026 / 12 / 02 更新</span><span>AIdollargame 編集部</span><span>読了 約7分</span></div>
 </div>
 <article class="body">
 
@@ -474,6 +522,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <!-- round13 -->
 <h2 data-en="SPF DKIM DMARC">SPF・DKIM・DMARCとは（3つの役割と、DMARCのポリシー）</h2><p>メールの差出人の欄は、メールソフトの設定で誰でも好きな名前とアドレスに書き換えられます。そこで、受け取ったメールサーバーが「このメールは本当にそのドメインの会社が送ったのか」を確かめられるよう、送る会社がDNSに3つの記録を置きます。それがSPF・DKIM・DMARCです。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>設定</th><th>受け取ったサーバーが確かめること</th><th>DNSに置く記録</th></tr></thead><tbody><tr><td>SPF</td><td>送ってきたサーバーが、そのドメインの名前で送ってよいサーバーか</td><td>ドメインに「v=spf1」で始まるTXTの記録を1行</td></tr><tr><td>DKIM</td><td>メールに付いた電子署名が、そのドメインの公開鍵で確かめられるか（途中で書き換えられていないか）</td><td>「セレクタ名._domainkey.ドメイン」に公開鍵</td></tr><tr><td>DMARC</td><td>SPFかDKIMが、差出人のドメインと一致した形で合格したか。不合格ならどう扱うか</td><td>「_dmarc.ドメイン」に「v=DMARC1」で始まるTXTの記録</td></tr></tbody></table></div><p>SPFとDKIMは「確かめる材料」を出すだけで、不合格のメールをどうするかは受け取った会社任せです。DMARCは、その扱いを送る会社が指定し、結果の報告（集計レポート）を受け取れるようにする設定です。Googleの説明では、DMARCのポリシー（pタグ）は次の3つです。</p><ul><li>none：不合格のメールもそのまま届け、日ごとのレポートに記録する。</li><li>quarantine：不合格のメールを受信者の迷惑メールフォルダに入れる。</li><li>reject：不合格のメールを受け取らない。</li></ul><p>記録の例は v=DMARC1; p=none; rua=mailto:dmarc-report@example.co.jp のような1行です。ruaはレポートの送り先で、Googleは省略できるが常に入れるよう勧め、個人のアドレスではなく専用の受信箱やグループにするよう書いています。</p><p>Googleが勧める進め方は、最初はp=noneで始め、レポートで自社の名前で送っているメールの認証の状況を確かめてから、quarantine、rejectと上げることです。pctタグで、ポリシーを当てる不合格メールの割合を一部から始め、100に近づけていく方法も案内しています。会計ソフトの請求書メールやメール配信サービスなど、自社の名前で送っている仕組みが漏れていると、rejectにした時点でそのメールも届かなくなるため、上げる前にレポートで全部の送信元が合格しているかを見ます。</p><p>総務省・警察庁・経済産業省は2023年2月、クレジットカード会社等に、なりすましメールを受信拒否するポリシーでのDMARCの運用を要請しました。「DMARC対策」とは、多くの場合、このp=noneからp=rejectまでの移行を指します。中小企業の設定の状況は<a href="./dmarc-chosa.html" style="color:#111111;text-decoration:underline;">1,571ドメインの調査</a>にまとめました。</p>
 
+<!-- round15 -->
+<h2 data-en="OUR SERVICE">当社にDMARCの設定を頼む場合（すること・料金・受け取る物）</h2><p>株式会社AIdollargameのホワイトハックでは、DMARCの設定を次の4つの段で引き受けます。料金は税別です。メールの設定だけを売る形ではなく、サイトとVPN機器の診断も同じ契約に入ります。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>段</th><th>当社がすること</th><th>料金（税別）</th><th>貴社が受け取る物</th></tr></thead><tbody><tr><td>無料の外部チェック</td><td>whitehack.jp に貴社のドメインを入れると、公開されているDNSの記録から、SPF・DKIM・DMARCがあるか、DMARCがnoneのままかを表示します。貴社のサーバーには接続しません。</td><td>0円</td><td>画面に出る結果（重大度ごとの件数と直し方）</td></tr><tr><td>スポット診断</td><td>メールの設定に加えて、サイトとVPN機器の穴を1回調べます。</td><td>5万円〜</td><td>診断の結果と直し方</td></tr><tr><td>ライト</td><td>毎日の診断で、SPF・DKIM・DMARCの記録が消えたり書き換わったりしていないかを見続けます。直す作業は含みません。</td><td>月3万円</td><td>毎日の診断の結果</td></tr><tr><td>スタンダード</td><td>送信元の洗い出し、DNSへの書き込み、noneからquarantine、rejectへの段階的な引き上げまで当社が行います。ポリシーを上げる前に、止まる送信を一覧にして、貴社の同意をいただいてから進めます。</td><td>月15万円</td><td>書き込んだ記録と、上げる前に確かめた送信元の一覧</td></tr></tbody></table></div><p>DMARCの設定を1回だけ済ませたい場合は、このページの比較表にある設定代行のサービスの方が安く済みます。当社が引き受けるのは、メールを含めて会社のネットの入口を誰も見ていない状態をなくしたい場合です。</p><h2 data-en="BY MAIL SERVICE">使っているメールの仕組みごとの設定（Microsoft 365・Google Workspace・配信サービス）</h2><p>SPF・DKIM・DMARCの記録を書き込む場所は、どの会社のメールを使っていても、ドメインのDNSを管理している会社（ドメインの登録会社やレンタルサーバーの会社）の管理画面です。違うのは、SPFに入れる値と、DKIMの鍵を作る場所です。各社の公式の手引き（2026年12月2日確認）から、主な2つをまとめました。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>メールの仕組み</th><th>SPFの記録の例（公式）</th><th>DKIMの作り方（公式）</th><th>公式が挙げている注意</th></tr></thead><tbody><tr><td>Microsoft 365</td><td>v=spf1 include:spf.protection.outlook.com -all（Microsoftは -all を勧めている）</td><td>Microsoft Defender ポータルの「メール認証の設定」のDKIMの欄で有効にし、表示された2つのCNAME（selector1._domainkey と selector2._domainkey）をDNSに登録する</td><td>TXTではなくCNAMEで登録する。selector2が無いと、後で鍵を交換できない。TTLは3,600秒以上</td></tr><tr><td>Google Workspace</td><td>v=spf1 include:_spf.google.com ~all</td><td>管理コンソールの「アプリ」「Google Workspace」「Gmail」「メールの認証」で鍵を作り、「google._domainkey」にTXTで登録する。鍵の長さは2048ビットを推奨</td><td>Gmailを有効にしてから24〜72時間待って鍵を作る。SPFもDKIMも、DNSに登録してから確認に使われるまで最長48時間ほどかかることがある</td></tr><tr><td>メール配信サービス・会計ソフト・予約システム</td><td>各サービスの案内にある include の値を、今あるSPFの1行に足す</td><td>各サービスが出す公開鍵（またはCNAME）を登録する</td><td>Microsoftは、自社で直接管理していない配信サービスには、本体のドメインではなくサブドメイン（例: news.example.co.jp）を使うよう勧めている</td></tr></tbody></table></div><h3>Microsoft 365で迷いやすい点</h3><ul><li>「〜.onmicrosoft.com」のアドレスだけで送っている場合は、Microsoftが自動で署名するので、設定は要りません。自社のドメイン（example.co.jp など）で送っている場合は、DKIMを自分で有効にするまで、そのドメインでは署名されません。</li><li>2025年5月以降に追加した新しいドメインは、CNAMEの値の形が「〜.dkim.mail.microsoft」に変わりました。値は手で組み立てず、Defender ポータルかPowerShellに表示された値をそのまま写します。</li><li>DKIMの鍵を交換（ローテーション）すると、新しい鍵で署名が始まるまで4日（96時間）かかります。</li><li>CloudflareでDNSを管理している場合は、DKIMのCNAMEのプロキシ（オレンジ色の雲）を切り、「DNSのみ」にします。</li></ul><h3>Google Workspaceで迷いやすい点</h3><ul><li>確かめるときは、自分宛てではなく、Gmailなど別のユーザーにテストメールを送り、受け取ったメールのヘッダーの「Authentication-Results」でDKIMが合格かを見ます。</li><li>送信ゲートウェイでフッターを足すなど、送ったメールを途中で書き換える設定があると、DKIMの署名が壊れます。</li><li>1日5,000件以上を送る場合は、DKIMに加えてSPFとDMARCも必要です。</li></ul><h2 data-en="SENDER INVENTORY">送信元の洗い出しの手順と、SPFの「参照10回」の上限</h2><p>DMARCをrejectまで上げたときに自社のメールが止まる原因の多くは、会社の名前で送っている仕組みの書き漏れです。Microsoftは、送信元を全部つかむのが難しい会社ほど、先にDKIMとDMARC（none）を入れ、レポートで送信元を見つけるよう勧めています。進め方は次の4段です。</p><ol><li>会社のドメインを差出人にして送っている仕組みを書き出します。社員のメールのほか、問い合わせフォームの自動返信、会計ソフトの請求書、予約システムの通知、メール配信サービス、複合機のスキャン送信などが当たります。</li><li>DMARCを p=none と rua（レポートの送り先）で入れ、届いたレポートに、書き出しに無い送信元が混ざっていないかを確かめます。</li><li>書き漏れていた仕組みごとに、その仕組みの案内に沿ってSPFの include とDKIMの鍵を足します。</li><li>レポートで全部の送信元が合格しているのを確かめてから、quarantine、rejectと上げます。</li></ol><h3>SPFの記録は1つだけ、DNSの参照は10回まで</h3><p>SPFの記録は、1つのドメイン（サブドメイン）に1行だけ置きます。Microsoftの手引きでは、2行あると受け取ったサーバーがどちらを使うか決められず、SPFは「permerror」（恒久的な失敗）になります。配信サービスを足すたびに2行目を作ってしまう間違いが起きやすいので、足すときは今ある1行の中に include を書き足します。</p><p>もう1つの上限が、DNSの参照の回数です。include・a・mx・exists・redirect はそれぞれ1回の参照に数え、include の先にさらに include があれば、その分も足されます。ip4・ip6・all は数えません。合計が10回を超えるとSPFは失敗します。Microsoftが挙げている減らし方は、自社で管理していない配信サービスをサブドメインに移す（サブドメインごとに10回の枠がある）、使っていないサービスを外す、IPアドレスが公開されて変わらないサービスだけ include を ip4 に置き換える、の3つです。Microsoft 365 の include はIPアドレスが頻繁に変わるため、置き換えないよう書いています。</p><h3>メールに使っていないドメイン</h3><p>持っているがメールを送らないドメインには、SPFに「v=spf1 -all」（このドメインから送る正規のサーバーは無い）を置きます。DKIMの記録は置きません。公開鍵が無ければ、そのドメインを名乗った偽のメールはDKIMの確認に通りません。</p><h3>Outlook.com宛ての大量送信の要件</h3><p>Microsoftは2025年5月5日から、Outlook.com・Hotmail.com・Live.com のアドレスへ1日5,000通を超えて送るドメインに、SPFとDKIMの合格と、DMARC（少なくとも p=none、SPFかDKIMのどちらかが差出人のドメインと一致）を求めています。満たさないメールは迷惑メールフォルダに入り、将来は受け取りを拒否する（エラー番号 550 5.7.515）としています。拒否を始める日は公表されていません。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>ホワイトハックは、メールの設定だけを頼むサービスではありません。サイト・メール・VPN機器をまとめて毎日診断し、見つけた穴を当社が直すセキュリティ担当の代行です。DMARC の設定だけを1回で済ませたい場合は、表の設定代行のサービスの方が安く済みます。メール以外も含めて、誰も見ていない状態をなくしたい会社に向いています。</p>
 <p>自分で設定する場合の、レンタルサーバー別の設定場所は<a href="./server.html" style="color:#111111;text-decoration:underline;">こちら</a>にまとめました。</p>
@@ -505,6 +556,19 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>なりすましメール拒否設定とは？会社のメールが届かなくなることはありますか？</h3>
 <p>ドコモのspモードの「なりすましメール拒否」は、送信ドメイン認証などで差出人のアドレスを偽ったメールを拒否する、受け取る人の設定です。推奨の「すべて拒否する」を選ぶと、送信ドメイン認証の検証に失敗したメールを受け取りません。会社が顧客の携帯電話のアドレスにメールを送る場合、自社のドメインのSPFが正しく入っていないと、この設定をした顧客には届かない可能性があります。ドコモは、転送メールやメーリングリストも拒否される可能性があると書いています。</p>
 
+<h3>社員10人ほどの小さな会社でも、DMARCは必要ですか？</h3>
+<p>送る件数が少なくても、DMARCは自社の名前を使った偽のメールを、受け取ったサーバーが見分けるための記録です。Googleはすべての送信者にSPFかDKIMを求め、1日5,000件以上を送る送信者にはDMARCも求めています。警察庁のサイバー警察局便り（2026年9月）は、企業にDMARCがnoneのままか確かめるよう呼びかけています。</p>
+<h3>Microsoft 365でDKIMを設定するには、何をすればいいですか？</h3>
+<p>Microsoft Defender ポータルの「メール認証の設定」のDKIMの欄で自社のドメインを有効にし、表示された2つのCNAME（selector1._domainkey と selector2._domainkey）をDNSに登録します。Microsoftの手引きでは、TXTではなくCNAMEで登録し、TTLは3,600秒以上にするよう書かれています。2つのうち片方が無いと、後で鍵を交換できません。</p>
+<h3>SPFのレコードが2つあると、どうなりますか？</h3>
+<p>Microsoftの手引きでは、1つのドメインにSPFの記録が2つあると、受け取ったサーバーがどちらを使うか決められず、SPFは permerror（恒久的な失敗）になります。配信サービスを足すときは、今ある1行に include を書き足します。</p>
+<h3>SPFの「DNSルックアップが多すぎる」エラーはどう直しますか？</h3>
+<p>SPFは include・a・mx・exists・redirect を1回の参照に数え、合計10回を超えると失敗します（RFC 7208）。Microsoftは、配信サービスをサブドメインに移す、使っていないサービスを外す、IPアドレスが変わらないサービスだけ ip4 に置き換える、の3つの方法を挙げています。</p>
+<h3>メールに使っていないドメインにも、設定は要りますか？</h3>
+<p>Microsoftの手引きでは、メールを送らないドメインにはSPFに「v=spf1 -all」を置き、DKIMの記録は置かないよう勧めています。DMARCの設定は、そのドメインのサブドメインにも引き継がれます。</p>
+<h3>Outlook.comに送るメールにもDMARCは必要ですか？</h3>
+<p>Microsoftは2025年5月5日から、Outlook.com・Hotmail.com・Live.com へ1日5,000通を超えて送るドメインに、SPF・DKIMの合格とDMARC（少なくとも p=none）を求めています。満たさないメールは迷惑メールフォルダに入り、将来は拒否するとしています。</p>
+
 <div class="sources">
   <h3>出典（各社の公式サイト・公的機関の発表。2026年11月24日確認）</h3>
   <ul>
@@ -528,6 +592,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Google Workspace DKIM を設定する <a href="https://knowledge.workspace.google.com/admin/security/set-up-dkim?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/security/set-up-dkim?hl=ja</a></li>
     <li>IETF DKIM Replay Problem Statement（draft-ietf-dkim-replay-problem-00、2023年7月） <a href="https://www.ietf.org/archive/id/draft-ietf-dkim-replay-problem-00.html" target="_blank" rel="noopener">www.ietf.org/archive/id/draft-ietf-dkim-replay-problem-00.html</a></li>
     <li>NTTドコモ なりすましメール拒否 <a href="https://www.docomo.ne.jp/info/spam_mail/spmode/spoofedemail/" target="_blank" rel="noopener">www.docomo.ne.jp/info/spam_mail/spmode/spoofedemail/</a></li>
+      <li>Microsoft Learn「Microsoft 365 ドメインの有効なメール ソースを識別するように SPF を設定する」 <a href="https://learn.microsoft.com/ja-jp/defender-office-365/email-authentication-spf-configure" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-office-365/email-authentication-spf-configure</a></li>
+    <li>Microsoft Learn「カスタム ドメインで DKIM をメールに使用する方法」 <a href="https://learn.microsoft.com/ja-jp/defender-office-365/email-authentication-dkim-configure" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-office-365/email-authentication-dkim-configure</a></li>
+    <li>Microsoft Defender for Office 365 Blog「Strengthening Email Ecosystem: Outlook’s New Requirements for High-Volume Senders」（2025年4月2日、4月30日更新） <a href="https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730" target="_blank" rel="noopener">techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730</a></li>
+    <li>IETF RFC 7208（SPF）4.6.4 DNS Lookup Limits <a href="https://datatracker.ietf.org/doc/html/rfc7208#section-4.6.4" target="_blank" rel="noopener">datatracker.ietf.org/doc/html/rfc7208#section-4.6.4</a></li>
   </ul>
 </div>
 

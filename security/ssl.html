@@ -57,7 +57,7 @@
  "headline": "SSL証明書の有効期限が短くなる｜2026年3月から200日、2029年には47日。期限切れで起きることと、今やること",
  "description": "CA/Browser ForumのBallot SC-081で、SSL/TLSサーバー証明書の最大有効期間は2026年3月15日から200日、2027年に100日、2029年に47日へ短くなる。国内の認証局（GMOグローバルサイン・DigiCert・JPRS）の対応、期限切れで実際に起きた事例、自動更新・期限監視のサービスと料金、中小企業が今やることを公式の事実だけでまとめた。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-11-24",
+ "dateModified": "2026-12-02",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部"
@@ -132,6 +132,46 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "株式会社AIdollargameの whitehack.jp にドメインを入れると、証明書の透明性ログから発行されている証明書とサブドメインを無料で洗い出します。相手のサーバーには接続しません。SSL/TLSの設定を詳しく見るにはQualys SSL Labsの無料のテストもあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SSL証明書とは、初心者向けに言うと何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "サイトのアドレスを「https://」にして、閲覧する人とサイトの間の通信を暗号化し、そのドメインのための正しい証明書であることをブラウザに示す、サイトの身分証です。証明書には、ドメイン、発行した認証局、有効期限が書かれています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SSL証明書のDV・OV・EVの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "認証局が発行のときに何を確かめるかの違いです。DVはドメインを使う権利だけ、OVはそれに加えて運営する組織の法的な実在、EVはOVより厳しい手順で組織を確かめます（JPRSの説明とGMOグローバルサインの資料）。暗号化の強さは同じです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SSL証明書の費用はどのくらいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "GMOグローバルサインの公式資料（2025年10月現在、1年・税抜）では、DVのクイック認証SSLが37,200円、OVの企業認証SSLが63,900円、EVSSLが136,900円です。Let'sEncryptは無料でDVだけを発行しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "「保護されていない通信」と出るのはなぜですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "そのページがHTTPSで暗号化されていないか、HTTPSのページの中にhttp://で読む画像やスクリプトが混じっているためです。Googleのヘルプは、送受信する情報を第三者に見られたり変えられたりするおそれがあるという意味だとしています。証明書を入れてHTTPSにし、ページの中のアドレスもhttps://に直すと消えます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "無料のSSL証明書で問題ありませんか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "暗号化の強さは無料のDVでも有料のEVでも同じなので、会社案内や問い合わせフォームのサイトなら無料のDVで足ります。Let'sEncryptの証明書は今は90日で、2028年2月16日に45日に短くなると発表されているので、自動更新にしておくことが前提です。"
    }
   }
  ]
@@ -267,7 +307,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">CERTIFICATE GUIDE</div>
   <h1>SSL証明書の有効期限が短くなる｜2026年3月から200日、2029年には47日。期限切れで起きることと、今やること</h1>
-  <div class="meta"><span>2026 / 11 / 24</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+  <div class="meta"><span>2026 / 12 / 02 更新</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
 </div>
 <article class="body">
 
@@ -338,6 +378,37 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 
+<!-- round15 -->
+<h2 data-en="WHAT IS SSL" class="blue">SSL証明書とは：初心者向けに、2つの役目と3つの種類</h2>
+<p>SSL証明書（正しくはSSL/TLSのサーバー証明書）は、サイトのアドレスが「https://」で始まる通信を成り立たせるための、サイトの身分証です。今使われている暗号化の仕組みの名前はTLSですが、昔の名前のSSLが広く使われ続けています。証明書には、どのドメイン（例: www.example.co.jp）のための物か、どの認証局が発行したか、いつまで有効かが書かれています。</p>
+<p>証明書の役目は2つです。</p>
+<ul>
+<li>通信を暗号化する：閲覧する人のブラウザとサイトの間でやり取りする入力内容やパスワードを、途中で読まれたり書き換えられたりしないようにする。</li>
+<li>相手が本物かを示す：そのドメインを使う権利がある者に、第三者の認証局が発行した証明書であることを、ブラウザが確かめる。</li>
+</ul>
+<h3>DV・OV・EVの違い</h3>
+<p>証明書は、発行するときに認証局が何を確かめるかで3種類に分かれます。暗号化の強さは種類で変わりません。違うのは、証明書を持つ者についてどこまで確かめたかです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>種類</th><th>認証局が確かめること</th><th>発行までの時間の例</th><th>価格の例（1年・税抜）</th></tr></thead><tbody>
+<tr><td class="n">ドメイン認証（DV）</td><td>申請した者が、そのドメインを使う権利を持っていること（JPRSの説明）</td><td>最短2分（GMOグローバルサインのクイック認証SSL）</td><td>37,200円（クイック認証SSL）。Let's Encryptは無料</td></tr>
+<tr><td class="n">組織認証（OV）</td><td>DVに加えて、サイトを運営する会社・団体が法的に実在すること（JPRSの説明）</td><td>最短即日（GMOグローバルサインの企業認証SSL）</td><td>63,900円（企業認証SSL）</td></tr>
+<tr><td class="n">EV</td><td>OVよりも厳しい手順で、組織の実在を確かめる。GMOグローバルサインのEV SSLには、登記事項証明書の取得代行が付く</td><td>最短3営業日（GMOグローバルサインのEV SSL）</td><td>136,900円（EV SSL）</td></tr>
+</tbody></table></div>
+<p>価格はGMOグローバルサインの公式の比較資料（2025年10月現在）の数字です。JPRSは、DVとOVの2種類とそれぞれのワイルドカード証明書（1枚で複数のサブドメインに使える物）を、指定事業者を通じて提供しており、価格は指定事業者ごとに決まります。Let's Encryptは、証明書の発行に費用を取らない非営利の認証局で、自動化できないOVとEVは提供していないと、公式のよくある質問に書いています。</p>
+<h3>SSL証明書の費用の考え方</h3>
+<p>会社案内や問い合わせフォームのサイトでは、暗号化の強さはDVでもEVでも同じなので、無料のDVで足ります。OVやEVを選ぶのは、取引先やカード会社から組織の実在を確かめた証明書を求められる場合です。有料の証明書を選んでも、有効期間の短縮で更新の回数は増えます（このページの「証明書の有効期間の短縮スケジュール」）。費用を比べるときは、証明書の値段に加えて、更新を自動にできるか（ACME対応）と、更新を誰がするかを確かめます。JPRSはDVにACME対応版を用意しています。</p>
+
+<h2 data-en="NOT SECURE" class="amber">「保護されていない通信」と出る理由と直し方</h2>
+<p>Googleのヘルプによると、Chromeのアドレス欄の「保護されていない通信」は、そのサイトがプライベート接続（HTTPS）を使っておらず、送受信する情報を第三者に見られたり変えられたりするおそれがある、という意味です。原因は主に3つです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>原因</th><th>見分け方</th><th>直し方</th></tr></thead><tbody>
+<tr><td class="n">サイトがHTTPSになっていない</td><td>アドレスが「http://」で始まる</td><td>証明書を入れてHTTPSにし、http://のアドレスに来た人をhttps://に転送（301リダイレクト）する</td></tr>
+<tr><td class="n">HTTPSのページの中に、http://で読む画像やスクリプトが混じっている（混合コンテンツ）</td><td>アドレスはhttps://なのに警告が出る。ChromeのデベロッパーツールのIssuesタブに出る</td><td>ページの中の画像・スクリプト・フォームの送り先のアドレスを、https://に直す。WordPressなら設定のサイトのアドレスも確かめる</td></tr>
+<tr><td class="n">証明書の期限切れ・ドメイン違い</td><td>ページを開く前に、全画面の警告が出る</td><td>証明書を更新する。サブドメインの分の証明書があるかを確かめる</td></tr>
+</tbody></table></div>
+<p>web.devの説明では、Chromeは、http://で書かれた画像などに同じHTTPSの版があれば自動でHTTPSに切り替え、無ければ読み込みません。スクリプトなどは止められることが多く、ページの一部が表示されなくなったり、ボタンが動かなくなったりします。全部のリソースをHTTPSで読み込むように直すことが勧められています。</p>
+<h3>2026年10月から、HTTPのサイトは開く前に確認が出る</h3>
+<p>Googleは2025年10月28日、2026年10月のChrome 154で「常に安全な接続を使用する」を標準の設定にすると発表しました。2026年10月21日の発表では、この保護をすべての利用者に標準で広げ、HTTPSに対応していない公開のサイトを初めて開くときに、Chromeが利用者に許可を求めるとしています。社内だけで使う「intranet/」のような名前や「192.168.0.1」のようなローカルのアドレスは対象外です。</p>
+<p>会社のサイトや、昔のキャンペーンサイト、採用サイトにhttp://のままのページが残っていると、お客様は中身を見る前に警告の画面を見ることになります。自社のドメインとサブドメインを一覧にし、どれもhttps://で開けるか、http://で開くとhttps://に転送されるかを確かめます。サイトの他の穴は<a href="./webapp.html" style="color:#111111;text-decoration:underline;">Webアプリケーション診断</a>、Wi-Fiの暗号化とHTTPSの違いは<a href="./wifi.html" style="color:#111111;text-decoration:underline;">Wi-Fiのセキュリティの種類</a>にまとめています。</p>
+
 <h2>よくある質問</h2>
 <h3>SSL証明書の有効期限は、いつから短くなりますか？</h3>
 <p>CA/Browser ForumのBallot SC-081により、2026年3月15日以降に発行する証明書は最大200日、2027年3月15日以降は100日、2029年3月15日以降は47日になります。</p>
@@ -347,6 +418,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>自社のサイトとサブドメインの証明書を一覧にして期限と担当を決め、使っている認証局やレンタルサーバーの対応を確かめ、手で更新しているものは自動更新への切り替えを相談し、期限の監視を入れます。</p>
 <h3>自社の証明書を無料で確かめる方法はありますか？</h3>
 <p>株式会社AIdollargameの whitehack.jp にドメインを入れると、証明書の透明性ログから発行されている証明書とサブドメインを無料で洗い出します。相手のサーバーには接続しません。SSL/TLSの設定を詳しく見るにはQualys SSL Labsの無料のテストもあります。</p>
+
+<h3>SSL証明書とは、初心者向けに言うと何ですか？</h3>
+<p>サイトのアドレスを「https://」にして、閲覧する人とサイトの間の通信を暗号化し、そのドメインのための正しい証明書であることをブラウザに示す、サイトの身分証です。証明書には、ドメイン、発行した認証局、有効期限が書かれています。</p>
+<h3>SSL証明書のDV・OV・EVの違いは何ですか？</h3>
+<p>認証局が発行のときに何を確かめるかの違いです。DVはドメインを使う権利だけ、OVはそれに加えて運営する組織の法的な実在、EVはOVより厳しい手順で組織を確かめます（JPRSの説明とGMOグローバルサインの資料）。暗号化の強さは同じです。</p>
+<h3>SSL証明書の費用はどのくらいですか？</h3>
+<p>GMOグローバルサインの公式資料（2025年10月現在、1年・税抜）では、DVのクイック認証SSLが37,200円、OVの企業認証SSLが63,900円、EV SSLが136,900円です。Let's Encryptは無料でDVだけを発行しています。</p>
+<h3>「保護されていない通信」と出るのはなぜですか？</h3>
+<p>そのページがHTTPSで暗号化されていないか、HTTPSのページの中にhttp://で読む画像やスクリプトが混じっているためです。Googleのヘルプは、送受信する情報を第三者に見られたり変えられたりするおそれがあるという意味だとしています。証明書を入れてHTTPSにし、ページの中のアドレスもhttps://に直すと消えます。</p>
+<h3>無料のSSL証明書で問題ありませんか？</h3>
+<p>暗号化の強さは無料のDVでも有料のEVでも同じなので、会社案内や問い合わせフォームのサイトなら無料のDVで足ります。Let's Encryptの証明書は今は90日で、2028年2月16日に45日に短くなると発表されているので、自動更新にしておくことが前提です。</p>
 
 <div class="sources">
   <h3>出典（CA/Browser Forum・各認証局・各社の公式ページ。2026年11月24日確認）</h3>
@@ -364,6 +446,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>AWS Certificate Manager 料金 <a href="https://aws.amazon.com/jp/certificate-manager/pricing/" target="_blank" rel="noopener">aws.amazon.com/jp/certificate-manager/pricing/</a></li>
     <li>Mackerel 料金 <a href="https://ja.mackerel.io/pricing" target="_blank" rel="noopener">ja.mackerel.io/pricing</a></li>
     <li>UptimeRobot 料金 <a href="https://uptimerobot.com/pricing/" target="_blank" rel="noopener">uptimerobot.com/pricing/</a></li>
+      <li>JPRS サーバー証明書発行サービス サービス概要 <a href="https://jprs.jp/pubcert/service/" target="_blank" rel="noopener">jprs.jp/pubcert/service/</a></li>
+    <li>GMOグローバルサイン SSLサーバ証明書 サービス比較（2025年10月現在、PDF） <a href="https://jp.globalsign.com/contact/common/pdf/server_security_compare.pdf" target="_blank" rel="noopener">jp.globalsign.com/contact/common/pdf/server_security_compare.pdf</a></li>
+    <li>Let's Encrypt よくある質問 <a href="https://letsencrypt.org/ja/docs/faq/" target="_blank" rel="noopener">letsencrypt.org/ja/docs/faq/</a></li>
+    <li>Google Chrome ヘルプ サイトの接続が安全かどうかを確認する <a href="https://support.google.com/chrome/answer/95617?hl=ja" target="_blank" rel="noopener">support.google.com/chrome/answer/95617?hl=ja</a></li>
+    <li>web.dev 混合コンテンツとは <a href="https://web.dev/articles/what-is-mixed-content?hl=ja" target="_blank" rel="noopener">web.dev/articles/what-is-mixed-content?hl=ja</a></li>
+    <li>Google HTTPS by default（2025年10月28日） <a href="https://blog.google/security/https-by-defau/" target="_blank" rel="noopener">blog.google/security/https-by-defau/</a></li>
+    <li>Google Chrome Now Warns Before Insecure HTTP Connections（2026年10月21日） <a href="https://blog.google/security/chrome-now-warns-before-insecure-http-connections/" target="_blank" rel="noopener">blog.google/security/chrome-now-warns-before-insecure-http-connections/</a></li>
   </ul>
 </div>
 

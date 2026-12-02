@@ -342,7 +342,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="FIREWALL TYPES" class="blue">ファイアウォール機器の種類：中小企業向けの4つの形</h2>
 <p>中小企業が使うファイアウォールは、置き場所と中身で次の4つに分かれます。会社によっては、光回線の業者から借りたルーター1台が、ルーター・ファイアウォール・Wi-Fi・VPNを兼ねていることがあります。まず、事務所の出入口に今何が置いてあるかを確かめます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>形</th><th>中身</th><th>向いている会社</th><th>気を付けること</th></tr></thead><tbody>
-<tr><td class="n">ルーターに入っているファイアウォール</td><td>法人向けルーター（ヤマハのRTXシリーズなど）のIPフィルター、動的フィルター、不正アクセス検知</td><td>拠点が1〜数か所で、拠点間やテレワークをVPNでつないでいる会社</td><td>ルールを書く人が要る。書いた業者が分からなくなると、誰も中身を説明できなくなる</td></tr>
+<tr><td class="n">ルーターに入っているファイアウォール</td><td>法人向けルーター（ヤマハのRTXシリーズなど）のIPフィルター、動的フィルター、<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>検知</td><td>拠点が1〜数か所で、拠点間やテレワークをVPNでつないでいる会社</td><td>ルールを書く人が要る。書いた業者が分からなくなると、誰も中身を説明できなくなる</td></tr>
 <tr><td class="n">UTM</td><td>ファイアウォールに、侵入防御、ウイルス対策、Webフィルタリングなどを足して1台にしたもの</td><td>担当者がいない会社で、出入口の守りをまとめて業者に任せたい会社</td><td>機能を足すほど処理できる通信の量が下がる。費用と選び方は<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a></td></tr>
 <tr><td class="n">クラウド型（SASE・FWaaS）</td><td>ファイアウォールの機能をインターネット上のサービスとして使う</td><td>社員が事務所の外で働くことが多く、出入口が1か所に決まらない会社</td><td>移る順番と費用は<a href="./zerotrust.html" style="color:#111111;text-decoration:underline;">ゼロトラストとは</a></td></tr>
 <tr><td class="n">パソコンのファイアウォール</td><td>WindowsやmacOSに入っている、1台を守るファイアウォール</td><td>すべての会社（止めずに使う）</td><td>出入口のファイアウォールの代わりにはならない</td></tr>
@@ -384,7 +384,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="ROUTER HIJACK" class="amber">ルーターのセキュリティ対策（会社）：乗っ取りと踏み台の注意喚起</h2>
 <p>ルーターが乗っ取られると、その会社が被害を受けるだけでなく、乗っ取った犯人が他の会社を狙う中継地点（踏み台）として使われます。警察庁、警視庁、IPAがこの数年に出した注意喚起を並べます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>時期</th><th>出したところ</th><th>中身</th></tr></thead><tbody>
-<tr><td class="n">2023年3月28日</td><td>警察庁・警視庁（複数のメーカーと協力）</td><td>サイバー攻撃の捜査で、家庭用ルーターが外から操作され、VPNなどの機能をオンにされて悪用されていたことが分かった。初期パスワードの変更、ファームウェアの更新、サポートが切れた機種の買い替えに加え、見覚えのない設定がないかを定期的に確かめるよう求めた</td></tr>
+<tr><td class="n">2023年3月28日</td><td>警察庁・警視庁（複数のメーカーと協力）</td><td><a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>の捜査で、家庭用ルーターが外から操作され、VPNなどの機能をオンにされて悪用されていたことが分かった。初期パスワードの変更、ファームウェアの更新、サポートが切れた機種の買い替えに加え、見覚えのない設定がないかを定期的に確かめるよう求めた</td></tr>
 <tr><td class="n">2025年1月</td><td>IPA（IPA NEWS 2025年1月号）</td><td>ルーターを守る8つの対策と、選ぶときの7つのポイントを示した</td></tr>
 <tr><td class="n">2025年10月31日</td><td>IPA</td><td>家庭用ルーターやIoTルーターが乗っ取られ、ORB（Operational Relay Box、攻撃の中継拠点）として他者への攻撃に使われるおそれがあると注意喚起した</td></tr>
 <tr><td class="n">2026年9月7日</td><td>警察庁（レジデンシャルプロキシ対策アライアンス 第1回の資料）</td><td>家庭用のIoT機器が、犯人の通信を中継する「レジデンシャルプロキシ」にされている事案が多数あると報告した</td></tr>
@@ -441,7 +441,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>ヤマハの無線LANアクセスポイントでは、新しいファームウェアから管理パスワードの設定が必須になっています。例えばWLX232の技術資料では、Rev.27.00.01以降は8文字以上の管理パスワードを設定しないと、設定や操作ができません。3回続けて間違えると1分間ログインできなくなり、管理パスワードが未設定のうちは、同じネットワークの端末からしか管理画面に入れません。</p>
 <h2 data-en="BUFFALO ROUTERS" class="blue">バッファローのルーターのセキュリティ対策</h2>
-<p>バッファローは2026年3月23日、一部のネットワーク製品に6種類の脆弱性があると公表しました（JVN#83788689）。情報漏えい、OSコマンドインジェクション、コードインジェクション、認証回避、デバッグ機能、サービス運用妨害（機器を再起動させられる）の6つです。</p>
+<p>バッファローは2026年3月23日、一部のネットワーク製品に6種類の脆弱性があると公表しました（JVN#83788689）。<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>、OSコマンドインジェクション、コードインジェクション、認証回避、デバッグ機能、サービス運用妨害（機器を再起動させられる）の6つです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>区分</th><th>製品の数</th><th>内訳・対処</th></tr></thead><tbody>
 <tr><td class="n">対策のファームウェアがある製品</td><td>39</td><td>Wi-Fiルーター22、Wi-Fi中継機2、VPNルーター2、アクセスポイント11、FREESPOT 2。ファームウェアを更新する。自動更新がオンの製品は自動で更新される</td></tr>
 <tr><td class="n">サポートが終わった製品</td><td>7</td><td>WZR-600DHP系、WZR-900DHP系。対策のファームウェアは出ず、使うのをやめて新しい製品に移るよう案内している</td></tr>

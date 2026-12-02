@@ -392,7 +392,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">Amazon Inspector（<a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a>）</td><td>EC2、ECRのコンテナイメージ、Lambda関数の脆弱性と、意図しないネットワークの露出を自動で調べ続ける</td><td>AWSの中のリソースだけが対象</td></tr>
 </tbody></table></div>
 <p>ツールで分かるのは、公表済みの脆弱性と、決まった型の設定の不備です。前の項で書いたとおり、穴が重なったときの危険や、その会社にとっての本当の危険度は、ツールだけでは決まりません。ユービーセキュアは自動診断だけのサービスについて、過検知（実際には穴ではないもの）の精査はしないと公式に書いています（料金とあわせて<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>に載せています）。</p>
-<p>自社の機器でも、借りているサーバーやクラウド、保守会社が置いたVPN機器をツールで調べるときは、持ち主や契約の条件を先に確かめます。許可のない検査が不正アクセス禁止法の問題になり得ることは<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>の最初の項に書いています。</p><h2 data-en="AWS" class="amber">プラットフォーム診断をAWSで行うとき</h2>
+<p>自社の機器でも、借りているサーバーやクラウド、保守会社が置いたVPN機器をツールで調べるときは、持ち主や契約の条件を先に確かめます。許可のない検査が<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>禁止法の問題になり得ることは<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>の最初の項に書いています。</p><h2 data-en="AWS" class="amber">プラットフォーム診断をAWSで行うとき</h2>
 <p>AWSで動かしているサーバーは、AWSの「侵入テスト」のポリシーの範囲なら、事前の承認なしで診断できます。AWSの公式ページ（日本語）が、事前の承認なしにセキュリティ評価や侵入テストをしてよいとしているのは、次のサービスです。</p>
 <ul>
 <li>Amazon EC2 インスタンス、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>、NAT ゲートウェイ、Elastic Load Balancer</li>

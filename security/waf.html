@@ -342,7 +342,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="tblwrap"><table class="cmp"><thead><tr><th>種類</th><th>WAFが見つける通信</th></tr></thead><tbody>
 <tr><td class="n">XSS（クロスサイトスクリプティング）</td><td>スクリプトのタグが埋め込まれたアクセス</td></tr>
 <tr><td class="n">SQL（SQLインジェクション）</td><td>データベースへの命令文（SQL）に当たる文字列が入ったアクセス</td></tr>
-<tr><td class="n">ファイル（ファイル不正アクセス）</td><td>.htpasswd・.htaccessなどサーバーの設定ファイルの名前を含むアクセス</td></tr>
+<tr><td class="n">ファイル（ファイル<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>）</td><td>.htpasswd・.htaccessなどサーバーの設定ファイルの名前を含むアクセス</td></tr>
 <tr><td class="n">メール（メールの不正送信）</td><td>to・cc・bccなどメールのヘッダーに関係する文字列を含むアクセス</td></tr>
 <tr><td class="n">コマンド（コマンドアクセス・実行）</td><td>kill・ping・lsなど、サーバーの命令に関係する文字列を含むアクセス</td></tr>
 <tr><td class="n">PHP（PHP関数の脆弱性）</td><td>sessionやファイル操作の関数などを含むアクセス</td></tr>

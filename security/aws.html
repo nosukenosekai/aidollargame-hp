@@ -364,7 +364,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>EC2.19がリスクの高いポートとして挙げているのは、20・21（FTP）、22（SSH）、23（Telnet）、25（SMTP）、110（POP3）、135（RPC）、143（IMAP）、445（CIFS）、1433・1434（MSSQL）、3000、3306（MySQL）、3389（RDP）、4333、5000、5432（PostgreSQL）、5500、5601（OpenSearch Dashboards）、8080、8088、8888、9200・9300（OpenSearch）です。データベースや管理用のポートが外から見えているかどうかは、AWSの外からの調べ方でも分かります。外からの調べ方は <a href="./platform.html" style="color:#111111;text-decoration:underline;">プラットフォーム診断のページ</a> にまとめています。</p>
 
 <h2 data-en="MISCONFIG" class="blue">AWSのセキュリティの設定ミス：よくある6つと事例</h2>
-<p>AWSで起きる情報漏えいの多くは、AWSの設備が破られたのではなく、利用する会社の設定から起きます。下の表は、AWSの公式の説明と総務省の設定ガイドラインに書かれている範囲で、起きやすい設定ミスを並べたものです。</p>
+<p>AWSで起きる<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>の多くは、AWSの設備が破られたのではなく、利用する会社の設定から起きます。下の表は、AWSの公式の説明と総務省の設定ガイドラインに書かれている範囲で、起きやすい設定ミスを並べたものです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>設定ミス</th><th>何が起きるか</th><th>確かめる場所</th></tr></thead><tbody>
 <tr><td class="n">1. S3のファイル置き場を公開</td><td>保存したファイルを誰でも見られる</td><td>S3のブロックパブリックアクセス、IAM Access Analyzer</td></tr>
 <tr><td class="n">2. セキュリティグループで22・3389・データベースのポートを全開</td><td><a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>の総当たりや、古い版のままのソフトの穴を突かれる</td><td>上のEC2.13・EC2.14・EC2.19</td></tr>

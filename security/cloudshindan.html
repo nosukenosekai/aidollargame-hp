@@ -343,7 +343,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">1. IDとアクセス管理（IAM）</td><td>誰が、どのデータや機能に、何をしてよいか</td><td>管理者と一般の利用者を分けないと管理者権限が甘くなり外から乗っ取られる。退職者のIDを止めないと不正に使われる。ゲストユーザーに想定外の情報が見える。APIのアクセスキーの管理が甘いとシステム全体が乗っ取られる</td></tr>
 <tr><td class="n">2. ロギングとモニタリング</td><td>操作の記録を取るか、異常を知らせるか</td><td>記録が最初は止まっている設定のまま使い続け、異常が起きても気づかない</td></tr>
 <tr><td class="n">3. オブジェクトストレージ</td><td>Amazon S3 のようなファイル置き場の公開範囲と保存期間</td><td>アクセス権の設定を誤って情報が外に漏れる。保存期間の設定を誤ってデータを失う</td></tr>
-<tr><td class="n">4. インフラ管理</td><td>仮想マシンの更新、ネットワークの許可範囲</td><td>更新を怠って不正アクセスや<a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェア</a>感染を受ける。基本のネットワーク設定を入れずに使う</td></tr>
+<tr><td class="n">4. インフラ管理</td><td>仮想マシンの更新、ネットワークの許可範囲</td><td>更新を怠って<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>や<a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェア</a>感染を受ける。基本のネットワーク設定を入れずに使う</td></tr>
 <tr><td class="n">5. セキュリティ等の集中管理</td><td>クラウドに付いている監査・集中管理の機能</td><td>集中管理の機能は最初は動いていないことが多く、動かさないままだと広い範囲の事故につながる</td></tr>
 <tr><td class="n">6. その他のサービス</td><td>鍵の管理、データベース、コンテナ、PaaSのアプリの公開範囲</td><td>秘密鍵をファイル置き場にそのまま置き、侵入した犯人に鍵を取られる。データベースの初期値を確かめずに使う</td></tr>
 <tr><td class="n">7. その他の設定</td><td>資産管理、スマートフォンの管理、<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>など</td><td>提供する会社が示す推奨の設定を入れないと、広い範囲の事故につながる</td></tr>

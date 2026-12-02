@@ -472,16 +472,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <div class="kadai"><p class="q">こんな困りごとはありませんか？</p><div class="qe">なりすましメール対策で、中小企業が止まるところ</div><div class="g"><div class="c"><div class="t">自社のメールが届かない</div><div class="e">DELIVERY</div><ul><li>Gmail に送ったメールが迷惑メールに入る</li><li>取引先から「メールが来ていない」と言われる</li></ul></div><div class="c"><div class="t">偽メールが出ていても分からない</div><div class="e">SPOOFING</div><ul><li>自社の名前を名乗るメールを誰が送っているか見えない</li><li>DMARC が none のまま止まっている</li></ul></div><div class="c"><div class="t">DNSを誰が触れるか分からない</div><div class="e">DNS</div><ul><li>ドメインの管理画面に入れる人がいない</li><li>設定を変えると何が止まるか分からない</li></ul></div></div></div>
 
-<h2 data-en="WHY NOW" class="blue">今、設定が求められている理由</h2>
-<ul>
-  <li>Google のメール送信者のガイドライン（2024年2月1日から適用）: すべての送信者に SPF か DKIM のどちらかを求め、1日5,000件以上を送る送信者には SPF と DKIM の両方と DMARC（ポリシーは none でもよい）を求めています。</li>
-  <li>米 Yahoo も2024年2月から段階的に、大量送信者に DMARC（少なくとも p=none）を求めています。</li>
-  <li>総務省・警察庁・経済産業省は2023年2月1日、クレジットカード会社等に、利用者向けに公開している全ドメインへの DMARC の導入と、なりすましメールを受信拒否するポリシーでの運用を要請しました。</li>
-  <li>警察庁の「サイバー警察局便り」2026 Vol.11（2026年9月）は、企業向けに「DMARC が None のままか確認する」「レポートで自社ドメインを名乗るメールを把握する」「Quarantine か Reject への移行を検討する」の3つを挙げています。</li>
-</ul>
-<p>中小企業はまだです。当社が2026年11月に中小企業・地域の法人の1,571ドメインを調べたところ、DMARCを入れていたのは45.7%、受信拒否・隔離まで進んでいたのは6.8%でした（<a href="./dmarc-chosa.html" style="color:#111111;text-decoration:underline;">調査の詳細</a>）。</p>
-<p>大企業の導入は進んでいます。TwoFive の調査（2026年5月時点）では、日経225企業のうち213社（94.7%）が DMARC を導入し、受信拒否などの強いポリシーを設定した企業は157社（69.8%）でした。</p>
-
 <h2 data-en="COMPARISON">設定を頼める先の比較表（公式サイトで確認できる事実のみ）</h2>
 <p class="note" style="margin-top:0;">2026年11月24日時点で確認して作成。料金は各社の表記のままです（税込・税別が混ざっています）。「記載なし」は公式ページに見当たらなかったという意味です。</p>
 <div class="tblwrap">
@@ -503,6 +493,16 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </table>
 </div>
 <p class="note">当社の行だけ背景色を変えています。開いた国内のページで「中小企業向け」と書いてあるものはありませんでした。</p>
+
+<h2 data-en="WHY NOW" class="blue">今、設定が求められている理由</h2>
+<ul>
+  <li>Google のメール送信者のガイドライン（2024年2月1日から適用）: すべての送信者に SPF か DKIM のどちらかを求め、1日5,000件以上を送る送信者には SPF と DKIM の両方と DMARC（ポリシーは none でもよい）を求めています。</li>
+  <li>米 Yahoo も2024年2月から段階的に、大量送信者に DMARC（少なくとも p=none）を求めています。</li>
+  <li>総務省・警察庁・経済産業省は2023年2月1日、クレジットカード会社等に、利用者向けに公開している全ドメインへの DMARC の導入と、なりすましメールを受信拒否するポリシーでの運用を要請しました。</li>
+  <li>警察庁の「サイバー警察局便り」2026 Vol.11（2026年9月）は、企業向けに「DMARC が None のままか確認する」「レポートで自社ドメインを名乗るメールを把握する」「Quarantine か Reject への移行を検討する」の3つを挙げています。</li>
+</ul>
+<p>中小企業はまだです。当社が2026年11月に中小企業・地域の法人の1,571ドメインを調べたところ、DMARCを入れていたのは45.7%、受信拒否・隔離まで進んでいたのは6.8%でした（<a href="./dmarc-chosa.html" style="color:#111111;text-decoration:underline;">調査の詳細</a>）。</p>
+<p>大企業の導入は進んでいます。TwoFive の調査（2026年5月時点）では、日経225企業のうち213社（94.7%）が DMARC を導入し、受信拒否などの強いポリシーを設定した企業は157社（69.8%）でした。</p>
 
 <h2 data-en="CAUTION" class="amber">急いで reject にすると、自社のメールも止まる</h2>
 <p>DMARC を受信拒否（reject）まで上げると、SPF や DKIM が通っていない正規のメールも届かなくなります。会計ソフトの請求書メール、予約システムの通知、メール配信サービスなど、会社の名前で送っている仕組みを先に全部洗い出してから、none → quarantine → reject と段階的に上げるのが一般的な進め方です。設定代行を頼むときは、この洗い出しを誰がやるのかを確認してください。</p>

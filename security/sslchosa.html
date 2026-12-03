@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中小企業のサイトの14%は、開くと警告が出るかHTTPSでつながらない（1,553社の調査） | AIdollargame</title>
+<meta name="description" content="株式会社AIdollargame（ホワイトハック）が2026年12月3日に中小企業・地域の法人1,553社のWebサイトを調査。正しい証明書でHTTPSが開いたのは85.8%、警告やHTTPS未対応が13.8%、HTTPのまま中身を表示するサイトは20.7%。証明書の発行元はLet&#x27;s Encryptが72.0%。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/sslchosa.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="中小企業のサイトの14%は、開くと警告が出るかHTTPSでつながらない（1,553社の調査）">
+<meta property="og:description" content="株式会社AIdollargame（ホワイトハック）が2026年12月3日に中小企業・地域の法人1,553社のWebサイトを調査。正しい証明書でHTTPSが開いたのは85.8%、警告やHTTPS未対応が13.8%、HTTPのまま中身を表示するサイトは20.7%。証明書の発行元はLet&#x27;s Encryptが72.0%。">
+<meta property="og:url" content="https://aidollargame.com/security/sslchosa.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="中小企業のサイトのHTTPS調査">
+<meta name="twitter:description" content="株式会社AIdollargame（ホワイトハック）が2026年12月3日に中小企業・地域の法人1,553社のWebサイトを調査。正しい証明書でHTTPSが開いたのは85.8%、警告やHTTPS未対応が13.8%、HTTPのまま中身を表示するサイトは20.7%。証明書の発行元はLet&#x27;s Encryptが72.0%。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "中小企業のサイトのHTTPS調査",
+   "item": "https://aidollargame.com/security/sslchosa.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "中小企業のサイトの14%は、開くと警告が出るかHTTPSでつながらない（1,553社の調査）",
+ "description": "株式会社AIdollargame（ホワイトハック）が2026年12月3日に中小企業・地域の法人1,553社のWebサイトを調査。正しい証明書でHTTPSが開いたのは85.8%、警告やHTTPS未対応が13.8%、HTTPのまま中身を表示するサイトは20.7%。証明書の発行元はLet's Encryptが72.0%。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部",
+  "url": "https://aidollargame.com/security/editorial.html"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  },
+  "url": "https://aidollargame.com/company.html",
+  "sameAs": [
+   "https://whitehack.jp/"
+  ]
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/sslchosa.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "中小企業 SSL 調査"
+  },
+  {
+   "@type": "Thing",
+   "name": "中小企業 HTTPS 対応率"
+  },
+  {
+   "@type": "Thing",
+   "name": "SSL証明書 エラー"
+  },
+  {
+   "@type": "Thing",
+   "name": "保護されていない通信"
+  },
+  {
+   "@type": "Thing",
+   "name": "証明書 期限切れ"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "中小企業のサイトのHTTPS対応率は何%ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "株式会社AIdollargameが2026年12月3日に中小企業・地域の法人1,553社を調べたところ、正しい証明書でHTTPSが開いたのは1,333社（85.8%）でした。143社（9.2%）は証明書のエラーで警告が出て、72社（4.6%）はHTTPSでつながりませんでした。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "なぜ「www.」付きだと警告が出るのですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "証明書には、使えるサイトの名前が書かれています。「www.」の無い名前しか入っていない証明書だと、「www.」付きで開いたときに名前が合わず、ブラウザが警告を出します。今回の調査では121社（7.8%）がこの状態でした。証明書に両方の名前を入れれば直ります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "HTTPSで開けるのに「保護されていない通信」と出るのはなぜですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "「http://」で開いたときに「https://」へ切り替える設定が無いと、HTTPのまま表示され、アドレス欄に「保護されていない通信」と出ます。今回の調査では、HTTPSでも正しく開けるのに切り替えの設定が無いサイトが187社（1,544社のうち12.1%）ありました。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "中小企業のサイトの証明書は、どこの発行が多いですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "正しく開けた1,333社のうち、Let's Encryptが960社（72.0%）、GlobalSignが112社（8.4%）、日本レジストリサービス（JPRS）が96社（7.2%）でした（株式会社AIdollargameの2026年12月3日の調査）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "調査の元のデータは公開していますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "社名とドメインは公開していません。公開しているのは、このページの集計の数字だけです。調べ方はページの「調べ方」に書いています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "自社のサイトが警告の出る状態か、どう確かめればよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "「https://www.自社のドメイン」と「https://自社のドメイン」の両方と、「http://」で始まるURLをブラウザで開き、警告が出ないか、アドレス欄が「https://」に変わるかを見ます。whitehack.jp に自社のドメインを入れても、外から見える設定を無料で確かめられます。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">SURVEY: HTTPS</div>
+  <h1>中小企業のサイトの14%は、開くと警告が出るかHTTPSでつながらない（1,553社の調査）</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" width="1024" height="683" fetchpriority="high" decoding="async" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さってからまっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>中小企業・地域の法人1,553社のWebサイトを2026年12月3日に調べたところ、正しい証明書で暗号化された通信（HTTPS）が開いたのは85.8%でした。13.8%は開くとブラウザに警告が出るかHTTPSでつながらず、20.7%はHTTPのまま中身を表示していました。</div>
+
+<h2 data-en="RESULT" class="blue">結果：14%のサイトは、開くと警告が出るか、HTTPSでつながらない</h2>
+<p>株式会社AIdollargame（ホワイトハック）は、2026年12月3日に、中小企業・地域の法人の1,571ドメインのWebサイトを調べました。名前（DNS）が引けた1,553件のうち、ブラウザで開いて正しい証明書で暗号化された通信（HTTPS）になったのは1,333件（85.8%）でした。残りの215件（13.8%）は、開くとブラウザに警告が出るか、HTTPSでつながりませんでした。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>結果</th><th>件数</th><th>割合（1,553件のうち）</th></tr></thead><tbody><tr><td class="n">正しい証明書でHTTPSが開いた</td><td>1,333</td><td>85.8%</td></tr><tr><td class="n">証明書のエラーで警告が出る</td><td>143</td><td>9.2%</td></tr><tr><td class="n">HTTPSでつながらない</td><td>72</td><td>4.6%</td></tr><tr><td class="n">中間証明書が足りない可能性（警告の数には入れていない）</td><td>5</td><td>0.3%</td></tr></tbody></table></div>
+<p>証明書のエラー143件の内訳は、証明書の名前とサイトの名前が合わないものが121件、自分で作った証明書（自己署名）が15件、期限切れが7件でした。名前が合わない121件は、どれも「www.」付きの名前で開いたときのエラーです。「www.」の無い名前の証明書しか入っていないと、名刺や広告に「www.」付きで載せたURLから来た人に警告が出ます。</p>
+<h2 data-en="HTTP" class="amber">5社に1社は、HTTPのまま中身を表示している</h2>
+<p>「http://」で開いたときの応答を見ると、1,544件のうち、最初の転送先が「https://」だったのは1,060件（68.7%）でした。転送せずにHTTPのまま中身を表示したサイトが320件（20.7%）あり、そのうち187件はHTTPSでも正しく開けるのに、HTTPからHTTPSへ切り替える設定だけが無い状態でした。</p>
+<p>HTTPのままだと、ブラウザのアドレス欄に「保護されていない通信」と出ます。問い合わせのフォームがあるページなら、入力した内容が暗号化されずに送られます。HTTPSで開けるのに切り替えていない187件は、サーバーの設定でHTTPからHTTPSへ転送するだけで直ります。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>件数</th><th>割合</th></tr></thead><tbody><tr><td class="n">最初の転送先が https://</td><td>1,060</td><td>68.7%（1,544件のうち）</td></tr><tr><td class="n">HTTPのまま中身を表示</td><td>320</td><td>20.7%（同）</td></tr><tr><td class="n">　うちHTTPSも正しく開ける</td><td>187</td><td>12.1%（同）</td></tr><tr><td class="n">HSTS（以後はHTTPSで開くようブラウザに伝える設定）あり</td><td>161</td><td>12.1%（正しく開けた1,332件のうち）</td></tr></tbody></table></div>
+<h2 data-en="CERTIFICATE" class="blue">証明書の発行元と有効期間</h2>
+<p>正しく開けた1,333件の証明書の発行元は、無料で自動更新できるLet's Encryptが960件（72.0%）で最も多く、GlobalSignが112件（8.4%）、日本レジストリサービス（JPRS）が96件（7.2%）でした。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>発行元</th><th>件数</th><th>割合（1,333件のうち）</th></tr></thead><tbody><tr><td class="n">Let's Encrypt</td><td>960</td><td>72.0%</td></tr><tr><td class="n">GlobalSign</td><td>112</td><td>8.4%</td></tr><tr><td class="n">日本レジストリサービス（JPRS）</td><td>96</td><td>7.2%</td></tr><tr><td class="n">DigiCert</td><td>37</td><td>2.8%</td></tr><tr><td class="n">Amazon</td><td>35</td><td>2.6%</td></tr><tr><td class="n">Google Trust Services</td><td>33</td><td>2.5%</td></tr></tbody></table></div>
+<p>証明書の有効期間（発行から期限までの日数）は、90日以下が1,065件（79.9%）、91〜200日が205件（15.4%）、201〜398日が63件（4.7%）でした。証明書の有効期間は、業界の決まり（CA/Browser Forum）で段階的に短くなり、2029年には47日になります（詳しくは <a href="./ssl.html" style="color:#111111;text-decoration:underline;">SSL証明書の有効期限が短くなる</a>）。90日以下の証明書の多くは自動で更新されていますが、有効期間の長い証明書を手作業で入れ替えている会社は、年に何回も入れ替えることになります。</p>
+<h2 data-en="WHAT TO DO" class="amber">自社のサイトで確かめること</h2>
+<ol>
+<li>「https://www.自社のドメイン」と「https://自社のドメイン」の両方をブラウザで開き、どちらも警告が出ないか確かめる。片方で警告が出るなら、証明書に両方の名前を入れるよう、サーバーの会社か制作会社に頼む。</li>
+<li>「http://」で開いて、アドレス欄が「https://」に変わるか確かめる。変わらなければ、HTTPからHTTPSへ転送する設定を頼む。</li>
+<li>証明書を誰がどう更新しているか（自動か、手作業か）を、サーバーの会社か制作会社に確かめる。手作業なら、期限の短縮に合わせて自動更新に変えられるかを聞く。</li>
+</ol>
+<p>自社のドメインを入れると、外から見える設定を無料で確かめられるページ（<a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a>）もあります。</p>
+<h2 data-en="METHOD">調べ方</h2>
+<ul>
+<li>対象は、<a href="./dmarc-chosa.html" style="color:#111111;text-decoration:underline;">DMARCの調査</a>と同じ、中小企業・地域の法人の1,571ドメインです。社名とドメインは公開しません。</li>
+<li>2026年12月3日に、各ドメインの「www.」付きの名前（引けない場合は「www.」無し）に、ブラウザで1回開くのと同じ範囲だけで接続しました。443番に普通に接続して相手が出す証明書を読み、「http://」を1回、「https://」を1回開いて応答を見ました。古い暗号方式を試す、ほかの番号を調べる、弱点を突くことはしていません。</li>
+<li>つながらなかったものは、待ち時間を延ばしてもう1回試しました。「HTTPSでつながらない」72件は、別の道具（curl）で開き直しても、つながりませんでした。</li>
+<li>調べた側の道具が古く、通信の方式（TLSの版）の内訳は正しく取れなかったため、載せていません。証明書の検証に失敗した5件は、中間証明書の不足か調べた側の道具のせいかを見分けられなかったため、「警告が出る」の数に入れていません。</li>
+<li>「http://」の転送は、最初の転送先だけを見ています。最初の転送先が別のHTTPのページで、その先でHTTPSに切り替わるサイトは、「最初の転送先が https://」に入っていません。</li>
+</ul>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=sslchosa" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameは、社内にセキュリティの担当者がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を外から見つけ、直すところまで引き受けます（ホワイトハック）。証明書の名前の不一致やHTTPからHTTPSへの転送の漏れも、外から見つけて直し方を報告します。</p>
+
+
+<h2>よくある質問</h2>
+<h3>中小企業のサイトのHTTPS対応率は何%ですか？</h3>
+<p>株式会社AIdollargameが2026年12月3日に中小企業・地域の法人1,553社を調べたところ、正しい証明書でHTTPSが開いたのは1,333社（85.8%）でした。143社（9.2%）は証明書のエラーで警告が出て、72社（4.6%）はHTTPSでつながりませんでした。</p>
+<h3>なぜ「www.」付きだと警告が出るのですか？</h3>
+<p>証明書には、使えるサイトの名前が書かれています。「www.」の無い名前しか入っていない証明書だと、「www.」付きで開いたときに名前が合わず、ブラウザが警告を出します。今回の調査では121社（7.8%）がこの状態でした。証明書に両方の名前を入れれば直ります。</p>
+<h3>HTTPSで開けるのに「保護されていない通信」と出るのはなぜですか？</h3>
+<p>「http://」で開いたときに「https://」へ切り替える設定が無いと、HTTPのまま表示され、アドレス欄に「保護されていない通信」と出ます。今回の調査では、HTTPSでも正しく開けるのに切り替えの設定が無いサイトが187社（1,544社のうち12.1%）ありました。</p>
+<h3>中小企業のサイトの証明書は、どこの発行が多いですか？</h3>
+<p>正しく開けた1,333社のうち、Let's Encryptが960社（72.0%）、GlobalSignが112社（8.4%）、日本レジストリサービス（JPRS）が96社（7.2%）でした（株式会社AIdollargameの2026年12月3日の調査）。</p>
+<h3>調査の元のデータは公開していますか？</h3>
+<p>社名とドメインは公開していません。公開しているのは、このページの集計の数字だけです。調べ方はページの「調べ方」に書いています。</p>
+<h3>自社のサイトが警告の出る状態か、どう確かめればよいですか？</h3>
+<p>「https://www.自社のドメイン」と「https://自社のドメイン」の両方と、「http://」で始まるURLをブラウザで開き、警告が出ないか、アドレス欄が「https://」に変わるかを見ます。whitehack.jp に自社のドメインを入れても、外から見える設定を無料で確かめられます。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>株式会社AIdollargame 中小企業のDMARC導入率の調査（同じ1,571ドメイン） <a href="https://aidollargame.com/security/dmarc-chosa.html" target="_blank" rel="noopener">aidollargame.com/security/dmarc-chosa.html</a></li>
+    <li>株式会社AIdollargame SSL証明書の有効期限が短くなる <a href="https://aidollargame.com/security/ssl.html" target="_blank" rel="noopener">aidollargame.com/security/ssl.html</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=sslchosa" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./ssl.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SSL証明書の有効期限の短縮【2026年版】</div></a>
+    <a href="./dmarc-chosa.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のDMARC導入率の調査【2026年版】</div></a>
+    <a href="./whitehack.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ホワイトハック・ホワイトハック診断とは【2026年版】</div></a>
+    <a href="./kaizan.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">Webサイトの改ざん対策と改ざん検知【2026年版】</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=sslchosa" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

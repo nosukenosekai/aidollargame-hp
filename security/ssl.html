@@ -57,7 +57,7 @@
  "headline": "SSL証明書の有効期限が短くなる｜2026年3月から200日、2029年には47日。期限切れで起きることと、今やること",
  "description": "CA/Browser ForumのBallot SC-081で、SSL/TLSサーバー証明書の最大有効期間は2026年3月15日から200日、2027年に100日、2029年に47日へ短くなる。国内の認証局（GMOグローバルサイン・DigiCert・JPRS）の対応、期限切れで実際に起きた事例、自動更新・期限監視のサービスと料金、中小企業が今やることを公式の事実だけでまとめた。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-12-02",
+ "dateModified": "2026-12-03",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -177,6 +177,22 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "暗号化の強さは無料のDVでも有料のEVでも同じなので、会社案内や問い合わせフォームのサイトなら無料のDVで足ります。Let'sEncryptの証明書は今は90日で、2028年2月16日に45日に短くなると発表されているので、自動更新にしておくことが前提です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "証明書の有効期限をコマンドで確認するには？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "OpenSSLが入ったパソコンなら、echo|openssls_client-connectexample.co.jp:443-servernameexample.co.jp2>/dev/null|opensslx509-noout-enddateと打つと、notAfter=の後ろに期限の日時が出ます。example.co.jpを自社のドメインに置き換えます。手元にある証明書のファイルなら、opensslx509-in証明書のファイル名-noout-enddateで同じ表示になります。サブドメインごとに証明書が違うことがあるので、使っているドメインを1つずつ確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "証明書の有効期限が3か月（90日）なのはなぜですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "3か月の証明書は、無料で証明書を出しているLet'sEncryptの今の有効期間が90日だからです。Let'sEncryptは、2027年2月10日に64日、2028年2月16日に45日へ短くすると発表しています。有料の証明書も業界ルール（CA/BrowserForumのSC-081）で、2026年3月15日から最長200日、2027年3月15日から100日、2029年3月15日から47日に短くなります。どの証明書でも、手での更新をやめて自動更新に切り替えることが前提になります。"
    }
   }
  ]
@@ -312,7 +328,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">CERTIFICATE GUIDE</div>
   <h1>SSL証明書の有効期限が短くなる｜2026年3月から200日、2029年には47日。期限切れで起きることと、今やること</h1>
-  <div class="meta"><span>2026 / 12 / 02 更新</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+  <div class="meta"><span>2026 / 12 / 03 更新</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
 </div>
 <article class="body">
 
@@ -436,6 +452,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>暗号化の強さは無料のDVでも有料のEVでも同じなので、会社案内や問い合わせフォームのサイトなら無料のDVで足ります。Let's Encryptの証明書は今は90日で、2028年2月16日に45日に短くなると発表されているので、自動更新にしておくことが前提です。</p>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
+<!-- round17b -->
+<h3>証明書の有効期限をコマンドで確認するには？</h3>
+<p>OpenSSLが入ったパソコンなら、echo | openssl s_client -connect example.co.jp:443 -servername example.co.jp 2>/dev/null | openssl x509 -noout -enddate と打つと、notAfter= の後ろに期限の日時が出ます。example.co.jp を自社のドメインに置き換えます。手元にある証明書のファイルなら、openssl x509 -in 証明書のファイル名 -noout -enddate で同じ表示になります。サブドメインごとに証明書が違うことがあるので、使っているドメインを1つずつ確かめます。</p>
+<h3>証明書の有効期限が3か月（90日）なのはなぜですか？</h3>
+<p>3か月の証明書は、無料で証明書を出しているLet's Encryptの今の有効期間が90日だからです。Let's Encryptは、2027年2月10日に64日、2028年2月16日に45日へ短くすると発表しています。有料の証明書も業界ルール（CA/Browser ForumのSC-081）で、2026年3月15日から最長200日、2027年3月15日から100日、2029年3月15日から47日に短くなります。どの証明書でも、手での更新をやめて自動更新に切り替えることが前提になります。</p>
+
 <div class="sources">
   <h3>出典（CA/Browser Forum・各認証局・各社の公式ページ。2026年11月24日確認）</h3>
   <ul>
@@ -459,6 +481,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>web.dev 混合コンテンツとは <a href="https://web.dev/articles/what-is-mixed-content?hl=ja" target="_blank" rel="noopener">web.dev/articles/what-is-mixed-content?hl=ja</a></li>
     <li>Google HTTPS by default（2025年10月28日） <a href="https://blog.google/security/https-by-defau/" target="_blank" rel="noopener">blog.google/security/https-by-defau/</a></li>
     <li>Google Chrome Now Warns Before Insecure HTTP Connections（2026年10月21日） <a href="https://blog.google/security/chrome-now-warns-before-insecure-http-connections/" target="_blank" rel="noopener">blog.google/security/chrome-now-warns-before-insecure-http-connections/</a></li>
+      <li>OpenSSL x509 command <a href="https://docs.openssl.org/master/man1/openssl-x509/" target="_blank" rel="noopener">docs.openssl.org/master/man1/openssl-x509/</a></li>
   </ul>
 </div>
 

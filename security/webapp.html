@@ -6,14 +6,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Webアプリケーション診断とは？調べる13項目・費用・ツールとペネトレーションテストとの違い【2026年11月最新】 | AIdollargame</title>
+<title>Webアプリケーション診断とは？調べる13項目・費用・ツールとペネトレーションテストとの違い【2026年12月最新】 | AIdollargame</title>
 <meta name="description" content="Webアプリケーション診断（Web診断）とは何かを、IPAのウェブ健康診断仕様の13項目、OWASP Top 10:2025、ASVS 5.0で整理。Webサイトの届出13,666件のうちクロスサイト・スクリプティングが56%。費用は1機能15万円〜（税別）、無料ツール、ペネトレーションテストとの違いまで。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/security/webapp.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
-<meta property="og:title" content="Webアプリケーション診断とは？調べる13項目・費用・ツールとペネトレーションテストとの違い【2026年11月最新】">
+<meta property="og:title" content="Webアプリケーション診断とは？調べる13項目・費用・ツールとペネトレーションテストとの違い【2026年12月最新】">
 <meta property="og:description" content="Webアプリケーション診断（Web診断）とは何かを、IPAのウェブ健康診断仕様の13項目、OWASP Top 10:2025、ASVS 5.0で整理。Webサイトの届出13,666件のうちクロスサイト・スクリプティングが56%。費用は1機能15万円〜（税別）、無料ツール、ペネトレーションテストとの違いまで。">
 <meta property="og:url" content="https://aidollargame.com/security/webapp.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
@@ -54,10 +54,10 @@
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "Webアプリケーション診断とは？調べる13項目・費用・ツールとペネトレーションテストとの違い【2026年11月最新】",
+ "headline": "Webアプリケーション診断とは？調べる13項目・費用・ツールとペネトレーションテストとの違い【2026年12月最新】",
  "description": "Webアプリケーション診断（Web診断）とは何かを、IPAのウェブ健康診断仕様の13項目、OWASP Top 10:2025、ASVS 5.0で整理。Webサイトの届出13,666件のうちクロスサイト・スクリプティングが56%。費用は1機能15万円〜（税別）、無料ツール、ペネトレーションテストとの違いまで。",
  "datePublished": "2026-11-30",
- "dateModified": "2026-11-30",
+ "dateModified": "2026-12-03",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -173,6 +173,14 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "IPAは、Webサイトの運営者が脆弱性の通知を受けてから対処する目安を3か月以内としています。IPAの2026年第3四半期の届出状況では、直ったWebサイトのうち、運営者に知らせてから30日以内に直ったのが52%、90日以内が70%でした。危険度の高い穴から先に直し、直した後に再診断で確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ブラウザの開発者ツールで画面や金額を書き換えられます。改ざん対策は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "開発者ツールで書き換えられるのは自分のブラウザに表示された内容だけで、サーバーに送る前の値は利用者がいくらでも変えられる、という前提で作るのが対策です。IPAの「安全なウェブサイトの作り方」も、hiddenの値やCookieなど、利用者の手元から届く値は書き換えられ得るとして、サーバーで確かめるよう求めています。金額・数量・権限などは、画面から届いた値を使わず、サーバーで計算し直すか、データベースの値と照らします。入力チェックをJavaScriptだけで行っている場合は、サーバーでも同じチェックを入れます。"
    }
   }
  ]
@@ -308,8 +316,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </nav>
 <div class="hero">
   <div class="en">WEB APP ASSESSMENT</div>
-  <h1>Webアプリケーション診断とは？調べる13項目・費用・ツールとペネトレーションテストとの違い【2026年11月最新】</h1>
-  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
+  <h1>Webアプリケーション診断とは？調べる13項目・費用・ツールとペネトレーションテストとの違い【2026年12月最新】</h1>
+  <div class="meta"><span>2026 / 12 / 03 更新</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
 </div>
 <article class="body">
 
@@ -502,6 +510,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>IPAは、Webサイトの運営者が脆弱性の通知を受けてから対処する目安を3か月以内としています。IPAの2026年第3四半期の届出状況では、直ったWebサイトのうち、運営者に知らせてから30日以内に直ったのが52%、90日以内が70%でした。危険度の高い穴から先に直し、直した後に再診断で確かめます。</p>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
+<!-- round17b -->
+<h3>ブラウザの開発者ツールで画面や金額を書き換えられます。改ざん対策は？</h3>
+<p>開発者ツールで書き換えられるのは自分のブラウザに表示された内容だけで、サーバーに送る前の値は利用者がいくらでも変えられる、という前提で作るのが対策です。IPAの「安全なウェブサイトの作り方」も、hiddenの値やCookieなど、利用者の手元から届く値は書き換えられ得るとして、サーバーで確かめるよう求めています。金額・数量・権限などは、画面から届いた値を使わず、サーバーで計算し直すか、データベースの値と照らします。入力チェックをJavaScriptだけで行っている場合は、サーバーでも同じチェックを入れます。</p>
+
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
   <ul>
@@ -524,7 +536,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>お名前.com ネットde診断 <a href="https://www.onamae.com/option/shindan/" target="_blank" rel="noopener">www.onamae.com/option/shindan/</a></li>
     <li>ZAP（Zed Attack Proxy）公式サイト <a href="https://www.zaproxy.org/" target="_blank" rel="noopener">www.zaproxy.org/</a></li>
     <li>PortSwigger Burp Suite Community Edition <a href="https://portswigger.net/burp/communitydownload" target="_blank" rel="noopener">portswigger.net/burp/communitydownload</a></li>
-  </ul>
+    </ul>
 </div>
 
 <div class="cta">
@@ -537,7 +549,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="related">
   <h3>RELATED ARTICLES</h3>
   <div class="rgrid">
-    <a href="./hitsuyo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業に脆弱性診断は必要？【2026年11月最新】脆弱性診断とは・やり方・無料</div></a>
+    <a href="./hitsuyo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業に脆弱性診断は必要？【2026年12月最新】脆弱性診断とは・やり方・無料</div></a>
     <a href="./ryokin.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">脆弱性診断の料金の比較【2026年版】</div></a>
     <a href="./pentest.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ペネトレーションテストを頼める会社の比較【2026年版】</div></a>
     <a href="./muryo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">無料のセキュリティ診断の比較【2026年版】</div></a>

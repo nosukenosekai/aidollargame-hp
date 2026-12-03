@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WAFの費用と料金の決まり方、クラウド型を比較するときの物差し | AIdollargame</title>
+<meta name="description" content="WAFの費用を公式の掲載額で比較。AWS WAFはウェブACL月5ドル＋ルール月1ドル、国内のクラウド型は攻撃遮断くん月10,000円から、Scutum月32,780円。エックスサーバーは全プラン無料。料金の決まり方、サイト1つの年額、比較の6つの物差しも。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/wafhiyo.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="WAFの費用と料金の決まり方、クラウド型を比較するときの物差し">
+<meta property="og:description" content="WAFの費用を公式の掲載額で比較。AWS WAFはウェブACL月5ドル＋ルール月1ドル、国内のクラウド型は攻撃遮断くん月10,000円から、Scutum月32,780円。エックスサーバーは全プラン無料。料金の決まり方、サイト1つの年額、比較の6つの物差しも。">
+<meta property="og:url" content="https://aidollargame.com/security/wafhiyo.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WAFの費用と料金の比較">
+<meta name="twitter:description" content="WAFの費用を公式の掲載額で比較。AWS WAFはウェブACL月5ドル＋ルール月1ドル、国内のクラウド型は攻撃遮断くん月10,000円から、Scutum月32,780円。エックスサーバーは全プラン無料。料金の決まり方、サイト1つの年額、比較の6つの物差しも。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "WAFの費用と料金の比較",
+   "item": "https://aidollargame.com/security/wafhiyo.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "WAFの費用と料金の決まり方、クラウド型を比較するときの物差し",
+ "description": "WAFの費用を公式の掲載額で比較。AWS WAFはウェブACL月5ドル＋ルール月1ドル、国内のクラウド型は攻撃遮断くん月10,000円から、Scutum月32,780円。エックスサーバーは全プラン無料。料金の決まり方、サイト1つの年額、比較の6つの物差しも。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部",
+  "url": "https://aidollargame.com/security/editorial.html"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  },
+  "url": "https://aidollargame.com/company.html",
+  "sameAs": [
+   "https://whitehack.jp/"
+  ]
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/wafhiyo.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "WAF 費用"
+  },
+  {
+   "@type": "Thing",
+   "name": "WAF 料金"
+  },
+  {
+   "@type": "Thing",
+   "name": "WAF サービス 比較"
+  },
+  {
+   "@type": "Thing",
+   "name": "WAF 導入 費用"
+  },
+  {
+   "@type": "Thing",
+   "name": "クラウド型WAF 料金"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "WAFの費用はどのくらいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "形で大きく違います。レンタルサーバーに付いているWAFは、エックスサーバーのように全プラン無料のものがあります。AWS WAFはウェブACL 1つ月5.00ドル、ルール1つ月1.00ドル、リクエスト100万件あたり0.60ドルで、公式の計算例は月30.00ドルです。国内のクラウド型は、攻撃遮断くんが1サイト月10,000円から、Scutumが月32,780円（500kbpsまで）など、いずれも税抜です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "クラウド型WAFの料金はどう決まりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "AWS WAF、Google Cloud Armor、Azure WAFは、ルールの入れ物、ルールの数、調べたリクエストの数を足す従量課金です。国内のクラウド型は、サイトの数と通信量で区切った月額のプランが中心で、初期費用がかかるものが多くあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFの導入費用（初期費用）はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "公式の金額では、Scutumが初期費用110,000円（税抜）、Cloudbric WAF+が98,000円から、攻撃遮断くんは公式ページに初期費用の金額の記載がありません。AWS WAFやCloudflareは初期費用がなく、設定の作業を自社か委託先で行います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFのサービスを比較するとき、何を見ればよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "今のサイトがどこで動いているか、誤検知を誰が何時間以内に直すか、止めた通信の記録を見られるか、守れるサイトの数と通信量の上限、DDoSやボットへの対策が含まれるか、最低の契約期間の6つです。料金表の金額より先に、この6つで候補を絞ります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "AWS WAFの料金はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ウェブACL 1つ月5.00ドル、ルール1つ月1.00ドル、マネージドルールグループ1つ月1.00ドル、リクエスト100万件あたり0.60ドルです。AWSの公式の計算例では、ルール19件・月1,000万リクエストで月30.00ドルです。ボット対策などは別料金です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "無料で使えるWAFはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "エックスサーバーは、エックスサーバーとエックスサーバービジネスの全プランでWAF設定を無料の標準機能にしています。さくらインターネットは、VPS、クラウド、専用サーバでSiteGuard Server Editionを無料で提供しています。CloudflareはFreeプランでも Free Managed Ruleset を使えます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "中小企業にWAFは必要ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの読本は、根本の対策を検討した上で、費用に見合うかで決めるよう書いています。会社案内だけのサイトなら、まずレンタルサーバーのWAFが有効かを確かめます。更新が間に合わないWordPressや、制作会社に改修を頼めないシステムでは、穴を塞ぐまでの間の守りとして使います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFを入れれば脆弱性診断は要りませんか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "要ります。クレジットカードを扱うECサイトに求められているのは、脆弱性診断かペネトレーションテストを定期的に行い、見つかった穴を直すことで、WAFはその代わりになりません。エックスサーバーも、WAFは穴への防御を保証するものではないと注意しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Google Cloud ArmorやAzure WAFの料金は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Google Cloud Armor（Standard）は、ポリシー1つ1時間0.006849315ドル（月730時間で約5ドル）、ルール1つ1時間0.001369863ドル（約1ドル）、リクエスト100万件あたり0.75ドルです。Azure WAFは、Azure Front Door classic でポリシー1つ月5ドル、カスタムルール1つ月1ドルで、Azure Front Door Premium は料金にWAFを含みます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WAFの料金が安いサービスを選ぶと、何が起きますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "従量課金のWAFは月の金額が小さく済みますが、ルールを選び、誤検知が出たら直す人の手間は料金に入っていません。制作会社に頼めば作業費が別にかかります。国内のクラウド型の月額には、見分け方の更新と調整の一部が含まれているため、人の手間まで足して比べます。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">WAF COST</div>
+  <h1>WAFの費用と料金の決まり方、クラウド型を比較するときの物差し</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" width="1024" height="683" fetchpriority="high" decoding="async" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さってからまっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>WAFの費用は、レンタルサーバーに付いているものなら無料（エックスサーバーは全プラン）、AWS WAFなどクラウドの基盤のWAFはルールとリクエストの数による従量課金（公式の計算例で月30ドル）、国内のクラウド型は月1万円〜3万円台に初期費用が10万円前後です（各社の公式の掲載額、税抜）。差の多くは、誤検知を直す人の手間を料金に含めるかどうかの違いです。</div>
+
+<h2 data-en="HOW PRICE IS SET" class="blue">WAFの料金の決まり方：形によって、何に払うかが違う</h2>
+<p>WAF（ホームページやフォームあての通信の中身を調べ、サイトの穴を狙う通信を止める仕組み）の料金は、どの形で入れるかで、払う物と数え方が変わります。WAFとは何か、何を防げて何を防げないか、誤検知の直し方は<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAFのページ</a>に書いています。ここでは、費用と、サービスの比べ方だけを扱います。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>形</th><th>料金の数え方</th><th>初めにかかるもの</th><th>続けてかかるもの</th></tr></thead><tbody>
+<tr><td class="n">レンタルサーバーに付いているWAF</td><td>サーバーの月額に含まれる</td><td>なし（管理画面で有効にする）</td><td>なし</td></tr>
+<tr><td class="n">クラウドの基盤のWAF（<a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a> WAF、Google Cloud Armor、Azure WAF）</td><td>ルールの数とリクエストの数による従量課金</td><td>なし。設定の作業は自社か委託先</td><td>毎月の利用料。ルールを選び、誤検知を直す人の手間</td></tr>
+<tr><td class="n">国内のクラウド型（<a href="./saas.html" style="color:#111111;text-decoration:underline;">SaaS</a>型）WAF</td><td>サイトの数、通信量（帯域や転送量）で決まる月額</td><td>初期費用（公式に載っている例では10万円前後）</td><td>月額。見分け方の更新と調整の一部は提供会社</td></tr>
+<tr><td class="n">CDNと一体のWAF（Cloudflareなど）</td><td>プランごとの月額</td><td>ドメインの向き先を変える作業</td><td>プランの月額。上位のルールは上位のプラン</td></tr>
+<tr><td class="n">ソフトウェア型（ホスト型）</td><td>サーバーの台数ごとのライセンス</td><td>ソフトの購入、入れる作業</td><td>ライセンスの更新、サーバーの負荷の見直し</td></tr>
+<tr><td class="n">アプライアンス型</td><td>機器の購入と保守の契約</td><td>機器の代金と、ネットワークの構成を変える作業</td><td>保守、故障の対応、ログの確認</td></tr>
+</tbody></table></div>
+<p>IPAの「Web Application Firewall 読本」と補足資料は、クラウド型は初期費用と導入までの期間が小さく、アプライアンス型は大きいと整理しています。補足資料は、クラウド型の月額は契約の内容で変わり、一般に通信量が多いほど上がる傾向があるとしています。中小企業が自社でアプライアンス型を持つ例は少なく、多くはレンタルサーバーのWAF、クラウドの基盤のWAF、国内のクラウド型の3つから選びます。</p>
+
+<h2 data-en="OFFICIAL PRICES" class="amber">WAFの料金：公式サイトに載っている金額の一覧</h2>
+<p>当社が公式サイトで確かめた金額です。AWS WAFと国内のクラウド型3社とCloudflareは<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAFのページ</a>と同じ数字で、2026年12月2日に確かめたものです。ドル建ての料金は、為替で円の金額が変わるためドルのまま載せます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>サービス名</th><th>会社</th><th>公式の料金</th><th>対象</th><th>出典の日付</th></tr></thead><tbody>
+<tr><td class="n">AWS WAF</td><td>Amazon Web Services</td><td>ウェブACL 1つ月5.00ドル、ルール1つ月1.00ドル、マネージドルールグループ1つ月1.00ドル、リクエスト100万件あたり0.60ドル。ボット対策などは別料金</td><td>AWSのCloudFront、ロードバランサーなどの上で動くサイト</td><td>2026年12月2日</td></tr>
+<tr><td class="n">Google Cloud Armor（Standard）</td><td>Google Cloud</td><td>セキュリティポリシー1つ1時間0.006849315ドル（月730時間で約5ドル）、ルール1つ1時間0.001369863ドル（同約1ドル）、リクエスト100万件あたり0.75ドル（グローバルのポリシー）。マネージドルールで調べたリクエストは100万件あたり0.75ドルを足す</td><td>Google Cloudのロードバランサーの上で動くサイト</td><td>2026年12月3日</td></tr>
+<tr><td class="n">Azure WAF（Azure Front Door classic）</td><td>Microsoft</td><td>ポリシー1つ月5ドル、カスタムルール1つ月1ドル、リクエスト100万件あたり0.6ドル。既定のマネージドルールセットは月20ドルとリクエスト100万件あたり1ドル。Azure Front Door Premium は料金にWAFを含む</td><td>Azureの上で動くサイト</td><td>2026年12月3日</td></tr>
+<tr><td class="n">Cloudflare</td><td>Cloudflare</td><td>Freeプラン（0ドル）でも Free Managed Ruleset を使える。Cloudflare Managed Ruleset と OWASP Core Ruleset はPro以上。Proは月20ドル（年払い）</td><td>ドメインの向き先をCloudflareに変えたサイト</td><td>2026年12月2日</td></tr>
+<tr><td class="n">攻撃遮断くん</td><td><a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>クラウド</td><td>WebセキュリティタイプNeoは1サイト月10,000円から、DDoSタイプNeoは1サイト月15,000円から（税抜）。初期費用の金額は公式ページに記載なし</td><td>国内のクラウド型</td><td>2026年12月2日</td></tr>
+<tr><td class="n">Scutum</td><td>セキュアスカイ・テクノロジー</td><td>通信量500kbpsまでのプランは初期費用110,000円・月額32,780円（税抜）</td><td>国内のクラウド型</td><td>2026年12月2日</td></tr>
+<tr><td class="n">Cloudbric WAF+</td><td>Penta Security</td><td>月額28,000円から（税別、20FQDN・データ転送量60GBまで）、初期導入費用98,000円から（税の表記なし）</td><td>国内向けのクラウド型</td><td>2026年12月2日</td></tr>
+<tr><td class="n">WAF設定</td><td>エックスサーバー</td><td>全プランで無料（標準機能）</td><td>エックスサーバー、エックスサーバービジネスのレンタルサーバー</td><td>2018年7月の同社のお知らせ</td></tr>
+<tr><td class="n">SiteGuard Server Edition</td><td>さくらインターネット</td><td>無料（さくらのVPS、さくらのクラウド、さくらの専用サーバ PHY、さくらの専用サーバ）。プロキシとして使う場合は別のライセンス</td><td>さくらインターネットのサーバーに入れるソフトウェア型</td><td>2020年8月4日の同社のお知らせ</td></tr>
+<tr><td class="n">アプライアンス型（各社）</td><td>各メーカー</td><td>見積もり</td><td>社内やデータセンターに機器を置く会社</td><td>2026年12月3日</td></tr>
+</tbody></table></div>
+<p>SiteGuard Cloud Edition など、比較サイトに金額が載っていても当社が公式サイトで確かめられなかったサービスは、表に入れていません（未確認）。さくらインターネットは、WAFは通常、数万〜数十万円程度の費用がかかるものだと、2020年のお知らせに書いています。</p>
+
+<h2 data-en="CLOUD WAF PRICING" class="blue">クラウド型WAFの料金：従量課金と、月額の定額の2つの型</h2>
+<h3>従量課金（AWS WAF、Google Cloud Armor、Azure WAF）</h3>
+<p>クラウドの基盤のWAFは、「ルールの入れ物（ウェブACLやポリシー）」「ルールの数」「調べたリクエストの数」の3つを足して料金が決まります。AWSの公式の計算例では、ウェブACL 1つにルール19件、月1,000万リクエストで月30.00ドルです。Google Cloud Armor で同じように、ポリシー1つ、ルール10件、月1,000万リクエストとすると、約5ドル＋約10ドル＋7.5ドルで約22.5ドルになります（マネージドルールの追加料金は入れていません）。</p>
+<h3>Azure WAFは、どこに付けるかで料金の形が変わる</h3>
+<p>Microsoftの料金ページでは、Azure WAFの料金は付ける場所で分かれています。Azure Front Door classic に付けると、ポリシー1つ月5ドル、カスタムルール1つ月1ドル、リクエスト100万件あたり0.6ドルで、既定のマネージドルールセットを使うと月20ドルとリクエスト100万件あたり1ドルを足します。Azure Front Door Premium は、WAFの料金がFront Doorの料金に含まれています。Application Gateway に付けるWAFは、ゲートウェイの時間と容量の単位で数え、WAFのポリシーとルールは追加の料金なしで使えると書かれています。Azureの上でサイトを動かしている会社は、今使っている入口がどれかを先に確かめると、見積もりの形が決まります。</p>
+<p>この型は、アクセスの少ない中小企業のサイトでは月の金額が小さくなります。一方で、次の2つの手間は料金に入っていません。</p>
+<ul>
+<li>どのルールを入れるかを決め、誤検知が出たら直す人の手間。</li>
+<li>大量のアクセスが来た月に、リクエストの料金が増えること。ボット対策などの追加の機能は、別の料金になります。</li>
+</ul>
+<h3>月額の定額（国内のクラウド型WAF）</h3>
+<p>国内のクラウド型は、サイトの数と通信量で区切った月額のプランが中心です。公式の金額では、攻撃遮断くんのWebセキュリティタイプNeoが1サイト月10,000円から、Scutumが500kbpsまでで月32,780円、Cloudbric WAF+が20FQDN・60GBまでで月28,000円からです（いずれも税抜または税別）。見分け方の更新と、誤検知の調整の一部を提供会社が受け持つ前提の料金で、IPAの補足資料も、クラウド型では誤検知と検知漏れの確認の大部分を提供会社が行うとしています。</p>
+<p>通信量で区切ったプランは、キャンペーンやテレビでの紹介でアクセスが増えた月に、上のプランへの切り替えや追加の料金が要ることがあります。見積もりでは、上限を超えた月の扱いを確かめます。</p>
+
+<h2 data-en="BY SITE TYPE" class="amber">サイトの形ごとに、どのWAFにいくら払うか</h2>
+<p>同じ会社でも、守るサイトの形で選ぶWAFが変わります。公式の金額を当てはめると、次のようになります。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>サイトの形</th><th>選ぶことの多いWAF</th><th>公式の金額の例</th><th>WAFより先にすること</th></tr></thead><tbody>
+<tr><td class="n">会社案内だけのサイト（レンタルサーバー）</td><td>レンタルサーバーに付いているWAF</td><td>エックスサーバーは全プラン無料</td><td>サーバーとCMSの更新、管理画面の入口の制限</td></tr>
+<tr><td class="n">WordPressのサイト（レンタルサーバー）</td><td>レンタルサーバーのWAF。足りなければCDNと一体のWAF</td><td>無料〜Cloudflare Pro 月20ドル（年払い）</td><td>本体・テーマ・プラグインの更新と、使っていないプラグインの削除</td></tr>
+<tr><td class="n">AWSやGoogle Cloudの上の会員サイト</td><td>その基盤のWAF</td><td>AWS WAFの公式の計算例で月30.00ドル</td><td>ルールを選び、誤検知を直す人を決める</td></tr>
+<tr><td class="n">ECサイト・予約サイト（自社で作ったもの）</td><td>国内のクラウド型</td><td>月10,000円〜32,780円に初期費用（税抜）</td><td>脆弱性診断と、見つけた穴の修正</td></tr>
+<tr><td class="n">サイトが10以上ある会社</td><td>サイトやFQDNの数でまとめて契約できるクラウド型</td><td>Cloudbric WAF+は20FQDNまで月28,000円から（税別）</td><td>守るサイトとドメインの一覧を作る</td></tr>
+</tbody></table></div>
+<p>1サイトごとに月額がかかるサービスでは、サイトの数を掛け算すると年の金額が大きくなります。キャンペーン用の小さなサイトや、使っていない古いサイトが残っている会社は、WAFを契約する前に、閉じてよいサイトがないかを確かめます。</p>
+
+<h2 data-en="YEARLY COST" class="blue">サイト1つを守ると、年にいくらかかるか</h2>
+<p>公式の金額をそのまま掛け算した、1年目の合計です。人の手間と、設定の作業の料金は入っていません。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>サービス名</th><th>計算</th><th>1年目の合計</th></tr></thead><tbody>
+<tr><td class="n">エックスサーバー WAF設定</td><td>サーバーの料金に含まれる</td><td>0円（サーバー代は別）</td></tr>
+<tr><td class="n">Cloudflare Pro</td><td>月20ドル×12（年払い）</td><td>240ドル</td></tr>
+<tr><td class="n">AWS WAF（公式の計算例）</td><td>月30.00ドル×12</td><td>360ドル</td></tr>
+<tr><td class="n">攻撃遮断くん WebセキュリティタイプNeo</td><td>月10,000円×12（初期費用は記載なし）</td><td>120,000円〜（税抜）</td></tr>
+<tr><td class="n">Cloudbric WAF+</td><td>初期98,000円＋月28,000円×12</td><td>434,000円〜</td></tr>
+<tr><td class="n">Scutum（500kbpsまで）</td><td>初期110,000円＋月32,780円×12</td><td>503,360円（税抜）</td></tr>
+</tbody></table></div>
+<p>同じ「サイト1つを守る」でも、0円から50万円台まで差があります。差の多くは、誤検知が出たときに誰が直すか、見分け方の更新を誰がするか、という人の手間を料金に含めているかどうかの違いです。AWS WAFやCloudflareを選んで料金が小さく済んでも、設定と調整を制作会社に頼めば、その作業費が別にかかります。</p>
+
+<h2 data-en="DDOS AND BOT" class="amber">DDoS対策とボット対策は、WAFの料金と別に数える</h2>
+<p>WAFの見積もりで金額がふくらむのは、DDoS（大量のアクセスでサイトを止める攻撃）とボット（プログラムによる大量のアクセス）への対策を足したときです。公式の料金ページの書き方は次のとおりです。</p>
+<ul>
+<li>AWS WAFは、ボット対策（Bot Control）などを別料金にしています。AWSの公式の説明では、全てのAWSの利用者が AWS Shield Standard の自動の保護を追加の料金なしで使えます。</li>
+<li>攻撃遮断くんは、WebセキュリティタイプNeoが1サイト月10,000円から、DDoSタイプNeoが1サイト月15,000円から（税抜）と、DDoSへの対策を含むプランを別に載せています。</li>
+<li>Google Cloud Armorは、マネージドルールで調べたリクエストに100万件あたり0.75ドルを足す料金にしています。</li>
+</ul>
+<p>中小企業のサイトで、DDoS対策が先に要る場面は多くありません。レートリミット（同じ送り元からの回数の制限）で足りるかを先に確かめると、上位のプランを選ばずに済むことがあります。レートリミットとボット対策の設定は<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAFのページ</a>に書いています。</p>
+
+<h2 data-en="SOFTWARE AND APPLIANCE" class="blue">ソフトウェア型・アプライアンス型の費用：機器とライセンスと、見る人</h2>
+<p>ソフトウェア型は、サイトのサーバーにWAFのソフトを入れる形です。IPAの読本の整理では、初期費用と導入までの期間は中程度で、自社か委託先が見分け方の更新と設定の見直しを行い、サーバーの処理の重さに影響することがあります。さくらインターネットのように、サーバーの料金の中でソフトウェア型のWAFを使えるようにしている会社もあります。</p>
+<p>アプライアンス型は、専用の機器を社内やデータセンターに置く形で、IPAの読本は初期費用と導入までの期間を高い・長いとしています。機器の故障の対応と、ログの確認も自社で行います。公式サイトに価格を載せている製品は確かめられず、販売店の見積もりになります。サイトをレンタルサーバーやクラウドに置いている中小企業が、アプライアンス型を選ぶ場面は多くありません。</p>
+
+<h2 data-en="SERVICE COMPARISON" class="amber">WAFのサービスを比較するときの6つの物差し</h2>
+<p>WAFの比較記事には製品の名前が並びますが、中小企業が比べるときに見るのは次の6つです。料金表の金額より先に、この6つで候補を絞ります。</p>
+<ol>
+<li>今のサイトがどこで動いているか。レンタルサーバーならそのWAF、AWSならAWS WAF、Google CloudならCloud Armorが、構成を変えずに入れられます。国内のクラウド型とCloudflareは、ドメインの向き先（DNS）を変えて使います。</li>
+<li>誤検知が出たとき、誰が何時間以内に直すか。お問い合わせや注文が止まる時間が、売上の損になります。</li>
+<li>止めた通信の記録を、自社で見られるか。月に1回の報告書が来るか。</li>
+<li>守れるサイトの数と、通信量の上限。上限を超えた月の扱い。</li>
+<li>大量のアクセス（DDoS）やボットへの対策が料金に入っているか、別の料金か。</li>
+<li>最低の契約期間と、解約の条件。</li>
+</ol>
+<p>IPAの補足資料「Web Application Firewallの導入に向けた検討項目」には、急ぎかどうか、社内で設定を検討できるか、ネットワークの構成を変えられるかといった項目から形を選ぶ表があります。WAFを入れるときの手順は<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAFのページ</a>の「WAFを入れるときの手順」にまとめています。</p>
+
+<h2 data-en="DO YOU NEED TO PAY" class="blue">WAFにお金を払う前に確かめる3つ</h2>
+<h3>1. レンタルサーバーのWAFが、既に有効になっているか</h3>
+<p>エックスサーバーのように、レンタルサーバーの全プランにWAFが無料で付いていることがあります。管理画面で有効になっていなければ、払わずに使える守りを使っていない状態です。エックスサーバーは、WAFは穴への防御を保証するものではなく、多重のセキュリティ対策の1つとして使うものだと注意しています。</p>
+<h3>2. サイトの穴そのものを塞げないか</h3>
+<p>IPAの読本は、WAFを入れるかどうかは、安全なプログラムの書き方などの根本の対策を検討した上で、費用に見合うかで決めるよう書いています。WordPressのプラグインの更新や、使っていないプラグインの削除で穴が塞がるなら、WAFの月額を払い続けるより先にそちらをします（<a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPressのページ</a>）。</p>
+<h3>3. ECサイトなら、WAFは脆弱性診断の代わりにならない</h3>
+<p>クレジットカードを扱うECサイトに求められているのは、脆弱性診断か<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテスト</a>を定期的に行い、見つかった穴を直すことです。WAFはその代わりになりません（<a href="./ec.html" style="color:#111111;text-decoration:underline;">ECサイトの脆弱性診断のページ</a>）。診断の費用は<a href="./hikaku.html" style="color:#111111;text-decoration:underline;">セキュリティ会社の比較のページ</a>に並べています。</p>
+
+<h2 data-en="QUOTE CHECK" class="amber">WAFの見積もりで確かめる7つ</h2>
+<ol>
+<li>金額は税込か税別か。初期費用に、DNSの切り替えと初めの設定の作業が入っているか。</li>
+<li>何サイト（何ドメイン）まで、どの通信量まで入っているか。</li>
+<li>通信量の上限を超えた月に、いくら足すか。</li>
+<li>誤検知を直す依頼の窓口と、直すまでの時間。何回まで料金に入っているか。</li>
+<li>入れた直後に、止めずに記録だけにする期間を取れるか。</li>
+<li>止めた通信の記録を、何日分、どこで見られるか。</li>
+<li>SSL（HTTPS）の証明書を、WAFの提供会社に預ける形か。更新を誰がするか（<a href="./ssl.html" style="color:#111111;text-decoration:underline;">SSLのページ</a>）。</li>
+</ol>
+
+<h2 data-en="SUBSIDY AND COST" class="blue">WAFの費用と補助金、セキュリティ全体の費用</h2>
+<p>2026年11月24日時点で当社が確かめた範囲の補助金と助成金、その対象になる費用は<a href="./hiyo.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の費用と補助金のページ</a>に表にしています。WAFを補助金で入れたい会社は、その制度が対象に挙げる機器・サービスにWAFが入っているかを、公募要領で確かめてから申し込みます。</p>
+<p>WAFが守るのは、ホームページあての通信です。パソコンの中の動きは<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>（<a href="./edrhiyo.html" style="color:#111111;text-decoration:underline;">EDRの価格相場のページ</a>）、事務所の出入口の通信は<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTM</a>（<a href="./utmhiyo.html" style="color:#111111;text-decoration:underline;">UTMの費用のページ</a>）、VPN機器の穴は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPNのページ</a>で扱っています。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=wafhiyo" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。WAFの販売・設定・運用は引き受けていません。WAFに頼らずに済むよう、サイトの穴を診断し、プラグインやソフトの更新、設定の修正で穴そのものを塞ぎます。WAFが必要な場合は、上の表のような提供会社と組み合わせてください。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
+
+
+<h2>よくある質問</h2>
+<h3>WAFの費用はどのくらいですか？</h3>
+<p>形で大きく違います。レンタルサーバーに付いているWAFは、エックスサーバーのように全プラン無料のものがあります。AWS WAFはウェブACL 1つ月5.00ドル、ルール1つ月1.00ドル、リクエスト100万件あたり0.60ドルで、公式の計算例は月30.00ドルです。国内のクラウド型は、攻撃遮断くんが1サイト月10,000円から、Scutumが月32,780円（500kbpsまで）など、いずれも税抜です。</p>
+<h3>クラウド型WAFの料金はどう決まりますか？</h3>
+<p>AWS WAF、Google Cloud Armor、Azure WAFは、ルールの入れ物、ルールの数、調べたリクエストの数を足す従量課金です。国内のクラウド型は、サイトの数と通信量で区切った月額のプランが中心で、初期費用がかかるものが多くあります。</p>
+<h3>WAFの導入費用（初期費用）はいくらですか？</h3>
+<p>公式の金額では、Scutumが初期費用110,000円（税抜）、Cloudbric WAF+が98,000円から、攻撃遮断くんは公式ページに初期費用の金額の記載がありません。AWS WAFやCloudflareは初期費用がなく、設定の作業を自社か委託先で行います。</p>
+<h3>WAFのサービスを比較するとき、何を見ればよいですか？</h3>
+<p>今のサイトがどこで動いているか、誤検知を誰が何時間以内に直すか、止めた通信の記録を見られるか、守れるサイトの数と通信量の上限、DDoSやボットへの対策が含まれるか、最低の契約期間の6つです。料金表の金額より先に、この6つで候補を絞ります。</p>
+<h3>AWS WAFの料金はいくらですか？</h3>
+<p>ウェブACL 1つ月5.00ドル、ルール1つ月1.00ドル、マネージドルールグループ1つ月1.00ドル、リクエスト100万件あたり0.60ドルです。AWSの公式の計算例では、ルール19件・月1,000万リクエストで月30.00ドルです。ボット対策などは別料金です。</p>
+<h3>無料で使えるWAFはありますか？</h3>
+<p>エックスサーバーは、エックスサーバーとエックスサーバービジネスの全プランでWAF設定を無料の標準機能にしています。さくらインターネットは、VPS、クラウド、専用サーバでSiteGuard Server Editionを無料で提供しています。CloudflareはFreeプランでも Free Managed Ruleset を使えます。</p>
+<h3>中小企業にWAFは必要ですか？</h3>
+<p>IPAの読本は、根本の対策を検討した上で、費用に見合うかで決めるよう書いています。会社案内だけのサイトなら、まずレンタルサーバーのWAFが有効かを確かめます。更新が間に合わないWordPressや、制作会社に改修を頼めないシステムでは、穴を塞ぐまでの間の守りとして使います。</p>
+<h3>WAFを入れれば脆弱性診断は要りませんか？</h3>
+<p>要ります。クレジットカードを扱うECサイトに求められているのは、脆弱性診断かペネトレーションテストを定期的に行い、見つかった穴を直すことで、WAFはその代わりになりません。エックスサーバーも、WAFは穴への防御を保証するものではないと注意しています。</p>
+<h3>Google Cloud ArmorやAzure WAFの料金は？</h3>
+<p>Google Cloud Armor（Standard）は、ポリシー1つ1時間0.006849315ドル（月730時間で約5ドル）、ルール1つ1時間0.001369863ドル（約1ドル）、リクエスト100万件あたり0.75ドルです。Azure WAFは、Azure Front Door classic でポリシー1つ月5ドル、カスタムルール1つ月1ドルで、Azure Front Door Premium は料金にWAFを含みます。</p>
+<h3>WAFの料金が安いサービスを選ぶと、何が起きますか？</h3>
+<p>従量課金のWAFは月の金額が小さく済みますが、ルールを選び、誤検知が出たら直す人の手間は料金に入っていません。制作会社に頼めば作業費が別にかかります。国内のクラウド型の月額には、見分け方の更新と調整の一部が含まれているため、人の手間まで足して比べます。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>AWS WAF の料金 <a href="https://aws.amazon.com/jp/waf/pricing/" target="_blank" rel="noopener">aws.amazon.com/jp/waf/pricing/</a></li>
+    <li>Google Cloud Armor の料金 <a href="https://cloud.google.com/armor/pricing?hl=ja" target="_blank" rel="noopener">cloud.google.com/armor/pricing?hl=ja</a></li>
+    <li>Azure Web Application Firewall の料金 <a href="https://azure.microsoft.com/ja-jp/pricing/details/web-application-firewall/" target="_blank" rel="noopener">azure.microsoft.com/ja-jp/pricing/details/web-application-firewall/</a></li>
+    <li>Cloudflare マネージドルール（開発者向けの説明） <a href="https://developers.cloudflare.com/waf/managed-rules/" target="_blank" rel="noopener">developers.cloudflare.com/waf/managed-rules/</a></li>
+    <li>攻撃遮断くん 料金プラン <a href="https://www.shadan-kun.com/plan/" target="_blank" rel="noopener">www.shadan-kun.com/plan/</a></li>
+    <li>Scutum 料金 <a href="https://www.scutum.jp/business/fees.html" target="_blank" rel="noopener">www.scutum.jp/business/fees.html</a></li>
+    <li>Cloudbric WAF+ <a href="https://www.cloudbric.jp/cloudbric-waf/" target="_blank" rel="noopener">www.cloudbric.jp/cloudbric-waf/</a></li>
+    <li>エックスサーバー Webサイトのセキュリティを強化する「WAF設定」機能提供開始のお知らせ <a href="https://www.xserver.ne.jp/news_detail.php?view_id=4601" target="_blank" rel="noopener">www.xserver.ne.jp/news_detail.php?view_id=4601</a></li>
+    <li>さくらインターネット SiteGuard Server Edition 無料提供のお知らせ（2020年8月4日） <a href="https://www.sakura.ad.jp/information/announcements/2020/08/04/1968204508" target="_blank" rel="noopener">www.sakura.ad.jp/information/announcements/2020/08/04/1968204508</a></li>
+    <li>AWS Shield Standard の概要 <a href="https://docs.aws.amazon.com/ja_jp/waf/latest/developerguide/ddos-standard-summary.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/waf/latest/developerguide/ddos-standard-summary.html</a></li>
+    <li>IPA Web Application Firewall 読本（改訂第2版）と補足資料 <a href="https://www.ipa.go.jp/archive/security/vuln/waf.html" target="_blank" rel="noopener">www.ipa.go.jp/archive/security/vuln/waf.html</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=wafhiyo" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./waf.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">WAFとは・費用と誤検知</div></a>
+    <a href="./webapp.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">Webアプリケーション診断とは</div></a>
+    <a href="./wordpress.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">WordPressの脆弱性診断・保守の比較【2026年版】</div></a>
+    <a href="./hikaku.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業におすすめのサイバーセキュリティ会社・サービス25選の比較【2026年1</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=wafhiyo" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

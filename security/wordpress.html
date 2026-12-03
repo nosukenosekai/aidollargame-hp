@@ -57,7 +57,7 @@
  "headline": "WordPressの脆弱性診断・保守を頼める会社はどこか｜穴の91%はプラグイン。9サービスの料金と更新の代行【2026年版】",
  "description": "WordPressは全サイトの38.4%で使われ、2025年に見つかった新しい脆弱性11,334件の91%はプラグイン。WordPressの診断・保守を頼める先を、WP Doctor・ビークリエイト・ルーツ・KUSANAGI・SiteGuard・カゴヤ・Securify・当社で、更新・修正まで代行するかと料金を公式サイトの事実だけで比較。2026年のIPAの注意喚起も。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-11-24",
+ "dateModified": "2026-12-03",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -190,6 +190,22 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "IPAは2026年7月の注意喚起で、自動更新が無効だったり失敗していたりする可能性があるため、管理画面で版を確認し、上がっていなければ手動で更新するよう求めています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WordPressのセキュリティアップデートは自動で入りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "WordPress本体のマイナー更新（保守と修正のための更新）は、初期設定のままなら自動で入ります（WordPress.orgの説明）。メジャー更新が自動で入るのは、WordPress5.6以降で新しく入れたサイトの初期設定の場合です。更新の自動化を止める設定が入っていないか、管理画面の「更新」で今の版を確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WordPressのプラグインのセキュリティアップデートも自動で入りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "プラグインとテーマは、初期設定では自動で更新されません（WordPress.orgの説明）。WordPress.orgのセキュリティチームが重大な穴を塞ぐために特別に配る場合を除き、管理画面でプラグインごとに「自動更新を有効化」を選ぶか、手で更新します。更新で画面が崩れることがあるので、自動にしない場合は、週に1回など担当と日を決めて更新し、更新の前にバックアップを取ります。"
    }
   }
  ]
@@ -326,7 +342,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">WORDPRESS SECURITY GUIDE</div>
   <h1>WordPressの脆弱性診断・保守を頼める会社はどこか｜穴の91%はプラグイン。9サービスの料金と更新の代行【2026年版】</h1>
-  <div class="meta"><span>2026 / 11 / 24</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+  <div class="meta"><span>2026 / 12 / 03 更新</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
 </div>
 <article class="body">
 
@@ -400,6 +416,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>IPAは2026年7月の注意喚起で、自動更新が無効だったり失敗していたりする可能性があるため、管理画面で版を確認し、上がっていなければ手動で更新するよう求めています。</p>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
+<!-- round17 -->
+<h3>WordPressのセキュリティアップデートは自動で入りますか？</h3>
+<p>WordPress本体のマイナー更新（保守と修正のための更新）は、初期設定のままなら自動で入ります（WordPress.orgの説明）。メジャー更新が自動で入るのは、WordPress 5.6以降で新しく入れたサイトの初期設定の場合です。更新の自動化を止める設定が入っていないか、管理画面の「更新」で今の版を確かめます。</p>
+<h3>WordPressのプラグインのセキュリティアップデートも自動で入りますか？</h3>
+<p>プラグインとテーマは、初期設定では自動で更新されません（WordPress.orgの説明）。WordPress.orgのセキュリティチームが重大な穴を塞ぐために特別に配る場合を除き、管理画面でプラグインごとに「自動更新を有効化」を選ぶか、手で更新します。更新で画面が崩れることがあるので、自動にしない場合は、週に1回など担当と日を決めて更新し、更新の前にバックアップを取ります。</p>
+
 <div class="sources">
   <h3>出典（各社の公式サイト・公的機関の発表。2026年11月24日確認）</h3>
   <ul>
@@ -416,6 +438,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>SiteGuard Scanner for WordPress <a href="https://siteguard.jp/scanner/wordpress/" target="_blank" rel="noopener">siteguard.jp/scanner/wordpress/</a></li>
     <li>カゴヤ・ジャパン WordPress脆弱性診断 <a href="https://www.kagoya.jp/solution/wordpress_vas/" target="_blank" rel="noopener">www.kagoya.jp/solution/wordpress_vas/</a></li>
     <li>Securify 料金 <a href="https://www.securify.jp/pricing/vulnerability/" target="_blank" rel="noopener">www.securify.jp/pricing/vulnerability/</a></li>
+      <li>WordPress Developer Resources: Upgrading WordPress（Automatic Background Updates） <a href="https://developer.wordpress.org/advanced-administration/upgrade/upgrading/" target="_blank" rel="noopener">developer.wordpress.org/advanced-administration/upgrade/upgrading/</a></li>
   </ul>
 </div>
 

@@ -142,6 +142,22 @@
     "@type": "Answer",
     "text": "同じものです。英語のforensics（法廷で使える証拠を扱う科学）をカタカナにしたときの書き方の違いで、デジタル・フォレンジックス、デジタル・フォレンジックとも書きます。日本のデジタル・フォレンジック研究会は「フォレンジック」の表記を使っています。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "Windowsのセキュリティログ「4624」とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "イベントID4624は、Windowsに「アカウントのログオンに成功した」ときに、ログオンされた側のパソコンに残る記録です（Microsoftの説明）。ログオンの種類（LogonType）が2なら目の前での操作、3ならネットワーク越し、10ならリモートデスクトップからのログオンを表します。被害の調べでは、夜間や休日に10番のログオンが無いか、知らないIPアドレスからのログオンが無いかを見ます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "イベントID 4625とは何ですか？4624とどう違いますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "4625は「アカウントのログオンに失敗した」ときの記録で、4624は成功したときの記録です（Microsoftの説明）。短い時間に4625が続き、そのあと同じアカウントの4624が出ていれば、パスワードを何度も試されて入られた可能性があります。どちらも、監査の設定が有効でないと残らず、ログの容量を超えると古い順に消えるので、事故の前に保存する容量と期間を決めておきます。"
+   }
   }
  ]
 }
@@ -349,6 +365,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>フォレンジックスとフォレンジックは違うものですか？</h3>
 <p>同じものです。英語のforensics（法廷で使える証拠を扱う科学）をカタカナにしたときの書き方の違いで、デジタル・フォレンジックス、デジタル・フォレンジックとも書きます。日本のデジタル・フォレンジック研究会は「フォレンジック」の表記を使っています。</p>
 
+<!-- round17 -->
+<h3>Windowsのセキュリティログ「4624」とは何ですか？</h3>
+<p>イベントID 4624は、Windowsに「アカウントのログオンに成功した」ときに、ログオンされた側のパソコンに残る記録です（Microsoftの説明）。ログオンの種類（Logon Type）が2なら目の前での操作、3ならネットワーク越し、10ならリモートデスクトップからのログオンを表します。被害の調べでは、夜間や休日に10番のログオンが無いか、知らないIPアドレスからのログオンが無いかを見ます。</p>
+<h3>イベントID 4625とは何ですか？4624とどう違いますか？</h3>
+<p>4625は「アカウントのログオンに失敗した」ときの記録で、4624は成功したときの記録です（Microsoftの説明）。短い時間に4625が続き、そのあと同じアカウントの4624が出ていれば、<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を何度も試されて入られた可能性があります。どちらも、監査の設定が有効でないと残らず、ログの容量を超えると古い順に消えるので、事故の前に保存する容量と期間を決めておきます。</p>
+
 <div class="sources">
   <h3>出典（各社の公式料金ページ・IPA・東京海上日動。2026年11月25日確認）</h3>
   <ul>
@@ -361,6 +383,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
       <li>NIST SP 800-86 Guide to Integrating Forensic Techniques into Incident Response <a href="https://csrc.nist.gov/pubs/sp/800/86/final" target="_blank" rel="noopener">csrc.nist.gov/pubs/sp/800/86/final</a></li>
     <li>Exterro FTK Imager <a href="https://www.exterro.com/digital-forensics-software/ftk-imager" target="_blank" rel="noopener">www.exterro.com/digital-forensics-software/ftk-imager</a></li>
     <li>Autopsy <a href="https://www.autopsy.com/" target="_blank" rel="noopener">www.autopsy.com/</a></li>
+      <li>Microsoft Learn 4624(S) An account was successfully logged on <a href="https://learn.microsoft.com/ja-jp/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4624</a></li>
+    <li>Microsoft Learn 4625(F) An account failed to log on <a href="https://learn.microsoft.com/ja-jp/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4625" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/previous-versions/windows/it-pro/windows-10/security/threat-protection/auditing/event-4625</a></li>
   </ul>
 </div>
 

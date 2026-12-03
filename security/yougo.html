@@ -482,6 +482,62 @@
     "@type": "Answer",
     "text": "セキュリティの抜け穴は、ソフトや設定の欠陥で、本来は入れない人が入れたり、見られない情報が見られたりする状態のことで、専門用語では脆弱性（ぜいじゃくせい）と呼びます。IPAは、脆弱性を放置するとウイルス感染や不正アクセス、情報漏えいにつながると説明しています。ソフトの欠陥のほか、初期パスワードのまま使っている、管理画面が誰でも開ける、といった設定の誤りも抜け穴になります。見つけ方と直し方は脆弱性のページにまとめています。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "「セキュリティ」と「セキュリティー」、どっちが正しいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "どちらも誤りではありませんが、法律と公的機関は語末に長音を付けない「セキュリティ」で書いています。法律名は「サイバーセキュリティ基本法」、IPAや国家サイバー統括室の資料も「セキュリティ」です。社内の規程や取引先に出す書類は、どちらかに決めて全体をそろえると、検索や置き換えで漏れが出ません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "IoC（セキュリティのIoC）とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IoCはIndicatorofCompromiseの略で、侵入された痕跡を示す技術的な手がかりのことです。NISTの用語集は「攻撃が起きようとしている、起きている、または既に侵害が起きたことを示す技術的な痕跡や観測値」と定義しています。具体的には、不審な通信先のIPアドレスやドメイン、マルウェアのファイルのハッシュ値などで、JPCERT/CCなどの注意喚起に載ったIoCを自社のログと照らして、同じ痕跡が無いかを確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "セキュリティでいうPPAPとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "PPAPは、パスワード付きのZIPファイルをメールで送り、そのパスワードを同じメールの経路で後から送るやり方の通称です。同じ経路で送るので、メールを盗み見た人はパスワードも手に入れられ、ZIPの中身はメールのウイルス検査で中を調べられません。内閣府の記者会見要旨（2020年11月24日）では、内閣府と内閣官房で11月26日からこの方式をやめると説明されました。代わりにクラウドの共有リンク（期限と相手を絞ったもの）を使う会社が増えています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "セキュリティの3線モデル（1線・2線・3線）とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "3線モデルは、リスクの管理を「1線＝現場の部門」「2線＝リスク管理やセキュリティの担当部門」「3線＝内部監査」の3つの役割に分けて考える枠組みです。内部監査人協会（IIA）が2020年7月に、以前の「3つのディフェンスライン」を改めて「3ラインモデル」として公表し、日本語版も出ています。セキュリティでは、1線が日々の設定や運用、2線が規程とチェック、3線が独立した立場からの監査という分担になります。社員が少ない会社では2線と3線を外部に頼むこともあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "IEC 62443（セキュリティの62443）とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IEC62443は、工場やプラントの制御システム（産業用オートメーション及び制御システム）のセキュリティについての国際規格のシリーズです。設備を持つ事業者向けの要求事項、システムの要件、制御機器の部品の要件などに分かれています。IPAは2008年から制御システムのセキュリティの調査を始め、IEC62443を基にした評価認証の立ち上げを進めてきました。事務所のパソコンやメールだけを使う会社には直接は関係しません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "セキュリティクリアランスとは何ですか？分かりやすく教えてください。",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "セキュリティクリアランスは、国が指定した重要な情報を扱う人を、事前に調べて「漏らすおそれがない」と確かめる仕組みで、日本では「適性評価」と呼ばれます。2024年5月に成立した重要経済安保情報保護活用法では、重要経済安保情報を扱う業務は、適性評価で漏らすおそれがないと認められた人に限られます（内閣府の法律の概要）。民間の会社は、施設設備などの基準を満たす「適合事業者」として国と契約した場合に、その従業者が本人の同意を得て評価を受けます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "セキュリティクリアランスの罰則はどのくらいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "重要経済安保情報を扱う業務に就く人が、業務で知った情報を漏らした場合は、5年以下の拘禁刑か500万円以下の罰金、またはその両方です（内閣府の法律の概要、第23条）。業務から離れた後に漏らした場合も同じで、未遂や過失も罰せられます。不正アクセスなどで情報を取った場合も5年以下の拘禁刑か500万円以下の罰金で、会社の従業者が業務に関して漏らしたときは会社にも罰金が科される両罰規定があります。"
+   }
   }
  ]
 }
@@ -857,6 +913,22 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>セキュリティの抜け穴（抜け道）とは何ですか？</h3>
 <p>セキュリティの抜け穴は、ソフトや設定の欠陥で、本来は入れない人が入れたり、見られない情報が見られたりする状態のことで、専門用語では脆弱性（ぜいじゃくせい）と呼びます。IPAは、脆弱性を放置するとウイルス感染や不正アクセス、<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>につながると説明しています。ソフトの欠陥のほか、初期パスワードのまま使っている、管理画面が誰でも開ける、といった設定の誤りも抜け穴になります。見つけ方と直し方は<a href="./zeijakusei.html" style="color:#111111;text-decoration:underline;">脆弱性のページ</a>にまとめています。</p>
 
+<!-- round17 -->
+<h3>「セキュリティ」と「セキュリティー」、どっちが正しいですか？</h3>
+<p>どちらも誤りではありませんが、法律と公的機関は語末に長音を付けない「セキュリティ」で書いています。法律名は「サイバーセキュリティ基本法」、IPAや国家サイバー統括室の資料も「セキュリティ」です。社内の規程や取引先に出す書類は、どちらかに決めて全体をそろえると、検索や置き換えで漏れが出ません。</p>
+<h3>IoC（セキュリティのIoC）とは何ですか？</h3>
+<p>IoCは Indicator of Compromise の略で、侵入された痕跡を示す技術的な手がかりのことです。NISTの用語集は「攻撃が起きようとしている、起きている、または既に侵害が起きたことを示す技術的な痕跡や観測値」と定義しています。具体的には、不審な通信先のIPアドレスやドメイン、マルウェアのファイルのハッシュ値などで、JPCERT/CCなどの注意喚起に載ったIoCを自社のログと照らして、同じ痕跡が無いかを確かめます。</p>
+<h3>セキュリティでいうPPAPとは何ですか？</h3>
+<p>PPAPは、パスワード付きのZIPファイルをメールで送り、そのパスワードを同じメールの経路で後から送るやり方の通称です。同じ経路で送るので、メールを盗み見た人はパスワードも手に入れられ、ZIPの中身はメールのウイルス検査で中を調べられません。内閣府の記者会見要旨（2020年11月24日）では、内閣府と内閣官房で11月26日からこの方式をやめると説明されました。代わりにクラウドの共有リンク（期限と相手を絞ったもの）を使う会社が増えています。</p>
+<h3>セキュリティの3線モデル（1線・2線・3線）とは何ですか？</h3>
+<p>3線モデルは、リスクの管理を「1線＝現場の部門」「2線＝リスク管理やセキュリティの担当部門」「3線＝内部監査」の3つの役割に分けて考える枠組みです。内部監査人協会（IIA）が2020年7月に、以前の「3つのディフェンスライン」を改めて「3ラインモデル」として公表し、日本語版も出ています。セキュリティでは、1線が日々の設定や運用、2線が規程とチェック、3線が独立した立場からの監査という分担になります。社員が少ない会社では2線と3線を外部に頼むこともあります。</p>
+<h3>IEC 62443（セキュリティの62443）とは何ですか？</h3>
+<p>IEC 62443は、工場やプラントの制御システム（産業用オートメーション及び制御システム）のセキュリティについての国際規格のシリーズです。設備を持つ事業者向けの要求事項、システムの要件、制御機器の部品の要件などに分かれています。IPAは2008年から制御システムのセキュリティの調査を始め、IEC 62443を基にした評価認証の立ち上げを進めてきました。事務所のパソコンやメールだけを使う会社には直接は関係しません。</p>
+<h3>セキュリティクリアランスとは何ですか？分かりやすく教えてください。</h3>
+<p>セキュリティクリアランスは、国が指定した重要な情報を扱う人を、事前に調べて「漏らすおそれがない」と確かめる仕組みで、日本では「適性評価」と呼ばれます。2024年5月に成立した重要経済安保情報保護活用法では、重要経済安保情報を扱う業務は、適性評価で漏らすおそれがないと認められた人に限られます（内閣府の法律の概要）。民間の会社は、施設設備などの基準を満たす「適合事業者」として国と契約した場合に、その従業者が本人の同意を得て評価を受けます。</p>
+<h3>セキュリティクリアランスの罰則はどのくらいですか？</h3>
+<p>重要経済安保情報を扱う業務に就く人が、業務で知った情報を漏らした場合は、5年以下の拘禁刑か500万円以下の罰金、またはその両方です（内閣府の法律の概要、第23条）。業務から離れた後に漏らした場合も同じで、未遂や過失も罰せられます。不正アクセスなどで情報を取った場合も5年以下の拘禁刑か500万円以下の罰金で、会社の従業者が業務に関して漏らしたときは会社にも罰金が科される両罰規定があります。</p>
+
 <div class="sources">
   <h3>出典（IPA・NISC・警察庁の公開資料。2026年11月25日確認）</h3>
   <ul>
@@ -868,6 +940,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
       <li>NIST CSRC Glossary: hardening <a href="https://csrc.nist.gov/glossary/term/hardening" target="_blank" rel="noopener">csrc.nist.gov/glossary/term/hardening</a></li>
     <li>NIST Cybersecurity Framework 2.0 <a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener">www.nist.gov/cyberframework</a></li>
     <li>IPA 脆弱性対策 <a href="https://www.ipa.go.jp/security/vuln/index.html" target="_blank" rel="noopener">www.ipa.go.jp/security/vuln/index.html</a></li>
+      <li>サイバーセキュリティ基本法（e-Gov法令検索） <a href="https://laws.e-gov.go.jp/law/426AC1000000104" target="_blank" rel="noopener">laws.e-gov.go.jp/law/426AC1000000104</a></li>
+    <li>NIST CSRC Glossary: indicator of compromise <a href="https://csrc.nist.gov/glossary/term/indicator_of_compromise" target="_blank" rel="noopener">csrc.nist.gov/glossary/term/indicator_of_compromise</a></li>
+    <li>内閣府 平井内閣府特命担当大臣記者会見要旨（令和2年11月24日） <a href="https://www.cao.go.jp/minister/2009_t_hirai/kaiken/20201124kaiken.html" target="_blank" rel="noopener">www.cao.go.jp/minister/2009_t_hirai/kaiken/20201124kaiken.html</a></li>
+    <li>The IIA 3ラインモデル（日本語版） <a href="https://www.theiia.org/globalassets/documents/resources/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense-july-2020/three-lines-model-updated-japanese.pdf" target="_blank" rel="noopener">www.theiia.org/globalassets/documents/resources/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense-july-2020/three-lines-model-updated-japanese.pdf</a></li>
+    <li>IPA 制御システムのセキュリティ <a href="https://www.ipa.go.jp/security/controlsystem/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/controlsystem/about.html</a></li>
+    <li>内閣府 重要経済安保情報保護活用法 <a href="https://www.cao.go.jp/keizai_anzen_hosho/hogokatsuyou/hogokatsuyou.html" target="_blank" rel="noopener">www.cao.go.jp/keizai_anzen_hosho/hogokatsuyou/hogokatsuyou.html</a></li>
+    <li>内閣府 重要経済安保情報保護活用法の概要（詳細） <a href="https://www.cao.go.jp/keizai_anzen_hosho/hogokatsuyou/doc/gaiyo_syousai.pdf" target="_blank" rel="noopener">www.cao.go.jp/keizai_anzen_hosho/hogokatsuyou/doc/gaiyo_syousai.pdf</a></li>
   </ul>
 </div>
 

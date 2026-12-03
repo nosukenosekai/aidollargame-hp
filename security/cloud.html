@@ -57,7 +57,7 @@
  "headline": "クラウドの設定ミスによる情報漏えい｜セゾンテクノロジー・マイナビ・デンソーほかの事例と、総務省のガイドライン",
  "description": "クラウドの公開・共有の設定の誤りで、情報が外部や想定外の人から見られる状態だった事例が続いている。セゾンテクノロジー（1,214件・約5年）、マイナビ（14,762件）、リクリエ（Amazon S3・約106万人分）、デンソー（SharePoint Online）の発表と、総務省のガイドライン・ガイドブック、中小企業が最初に確かめる5つ。",
  "datePublished": "2026-11-25",
- "dateModified": "2026-11-25",
+ "dateModified": "2026-12-03",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -125,6 +125,38 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "公表された例では、マイナビが約2年10か月、セゾンテクノロジーが約5年、見られる状態のままでした。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "クラウドセキュリティとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "クラウドセキュリティは、会社が使うクラウドのサービス（メール、ファイル共有、AWSなどのサーバー）の中のデータと設定を守ることです。経済産業省の「クラウドセキュリティガイドライン活用ガイドブック」は、クラウドの事業者が守る部分と、使う会社が自分で守る部分を分けて考えるよう説明しています。使う会社が守るのは、誰が見られるかの共有の設定、管理者のアカウントの多要素認証、記録（ログ）の保存などで、このページの事例の多くは共有の設定の誤りでした。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "クラウドセキュリティのサービスや製品には、どんな種類がありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "主なものは、クラウドの設定の誤りを自動で点検する仕組み（CSPM）、社員がどのクラウドを使っているかを見て制限する仕組み（CASB）、クラウドのログインをまとめて管理する仕組み（IDaaS・シングルサインオン）の3つです。AWSのSecurityHubやMicrosoft365の管理画面のように、クラウドの事業者が最初から用意している点検機能もあります。新しく製品を入れる前に、使っているクラウドに付いている点検機能を有効にしているかを確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "クラウドセキュリティアライアンス（CSA）とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "CSA（CloudSecurityAlliance）は、クラウドのセキュリティの手引きや管理策を作っている米国の非営利団体です。クラウド向けの管理策の一覧「CloudControlsMatrix（CCM）」、クラウド事業者の評価を公開する「STAR」、資格の「CCSK」を出しています（CSAの公式サイト）。日本には一般社団法人日本クラウドセキュリティアライアンス（CSAジャパン）があります。クラウドのサービスを選ぶとき、事業者がSTARに登録しているかを確かめる材料になります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "クラウドセキュリティガイドライン活用ガイドブックとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "経済産業省が出した「クラウドセキュリティガイドライン活用ガイドブック2013年度版」のことで、「クラウドサービス利用のための情報セキュリティマネジメントガイドライン」を、クラウドを使う会社が実際に使えるよう解説した資料です。2013年度版のため、今のクラウドの設定の誤りへの対策は、総務省の「クラウドサービス利用・提供における適切な設定のためのガイドライン」（2022年10月）と「クラウドの設定ミス対策ガイドブック」（2024年4月）をあわせて見ます。"
    }
   }
  ]
@@ -260,7 +292,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">CLOUD MISCONFIGURATION</div>
   <h1>クラウドの設定ミスによる情報漏えい｜セゾンテクノロジー・マイナビ・デンソーほかの事例と、総務省のガイドライン</h1>
-  <div class="meta"><span>2026 / 11 / 25</span><span>AIdollargame 編集部</span><span>読了 約4分</span></div>
+  <div class="meta"><span>2026 / 12 / 03 更新</span><span>AIdollargame 編集部</span><span>読了 約4分</span></div>
 </div>
 <article class="body">
 
@@ -325,6 +357,16 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>公表された例では、マイナビが約2年10か月、セゾンテクノロジーが約5年、見られる状態のままでした。</p>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
+<!-- round17 -->
+<h3>クラウドセキュリティとは何ですか？</h3>
+<p>クラウドセキュリティは、会社が使うクラウドのサービス（メール、ファイル共有、<a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a>などのサーバー）の中のデータと設定を守ることです。経済産業省の「クラウドセキュリティガイドライン活用ガイドブック」は、クラウドの事業者が守る部分と、使う会社が自分で守る部分を分けて考えるよう説明しています。使う会社が守るのは、誰が見られるかの共有の設定、管理者のアカウントの<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>、記録（ログ）の保存などで、このページの事例の多くは共有の設定の誤りでした。</p>
+<h3>クラウドセキュリティのサービスや製品には、どんな種類がありますか？</h3>
+<p>主なものは、クラウドの設定の誤りを自動で点検する仕組み（CSPM）、社員がどのクラウドを使っているかを見て制限する仕組み（CASB）、クラウドのログインをまとめて管理する仕組み（IDaaS・シングルサインオン）の3つです。AWSのSecurity HubやMicrosoft 365の管理画面のように、クラウドの事業者が最初から用意している点検機能もあります。新しく製品を入れる前に、使っているクラウドに付いている点検機能を有効にしているかを確かめます。</p>
+<h3>クラウドセキュリティアライアンス（CSA）とは何ですか？</h3>
+<p>CSA（Cloud Security Alliance）は、クラウドのセキュリティの手引きや管理策を作っている米国の非営利団体です。クラウド向けの管理策の一覧「Cloud Controls Matrix（CCM）」、クラウド事業者の評価を公開する「STAR」、資格の「CCSK」を出しています（CSAの公式サイト）。日本には一般社団法人日本クラウドセキュリティアライアンス（CSAジャパン）があります。クラウドのサービスを選ぶとき、事業者がSTARに登録しているかを確かめる材料になります。</p>
+<h3>クラウドセキュリティガイドライン活用ガイドブックとは何ですか？</h3>
+<p>経済産業省が出した「クラウドセキュリティガイドライン活用ガイドブック 2013年度版」のことで、「クラウドサービス利用のための<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>マネジメントガイドライン」を、クラウドを使う会社が実際に使えるよう解説した資料です。2013年度版のため、今のクラウドの設定の誤りへの対策は、総務省の「クラウドサービス利用・提供における適切な設定のためのガイドライン」（2022年10月）と「クラウドの設定ミス対策ガイドブック」（2024年4月）をあわせて見ます。</p>
+
 <div class="sources">
   <h3>出典（各社の発表、総務省、警察庁ほかの公表資料。2026年11月25日確認）</h3>
   <ul>
@@ -335,6 +377,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>総務省 クラウドサービス利用・提供における適切な設定のためのガイドライン <a href="https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00149.html" target="_blank" rel="noopener">www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00149.html</a></li>
     <li>総務省 クラウドの設定ミス対策ガイドブック <a href="https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00209.html" target="_blank" rel="noopener">www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00209.html</a></li>
     <li>警察庁・総務省・経済産業省 不正アクセス行為の発生状況（令和8年3月12日・PDF） <a href="https://www.soumu.go.jp/main_content/001059979.pdf" target="_blank" rel="noopener">www.soumu.go.jp/main_content/001059979.pdf</a></li>
+      <li>経済産業省 クラウドセキュリティガイドライン活用ガイドブック 2013年度版 <a href="https://www.meti.go.jp/policy/netsecurity/downloadfiles/cloudseckatsuyou2013fy.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/downloadfiles/cloudseckatsuyou2013fy.pdf</a></li>
+    <li>経済産業省 クラウドサービス利用のための情報セキュリティマネジメントガイドライン 2013年度版 <a href="https://www.meti.go.jp/policy/netsecurity/downloadfiles/cloudsec2013fy.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/downloadfiles/cloudsec2013fy.pdf</a></li>
+    <li>Cloud Security Alliance About <a href="https://cloudsecurityalliance.org/about/" target="_blank" rel="noopener">cloudsecurityalliance.org/about/</a></li>
   </ul>
 </div>
 

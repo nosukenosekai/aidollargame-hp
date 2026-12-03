@@ -182,6 +182,22 @@
     "@type": "Answer",
     "text": "開発者ツールで書き換えられるのは自分のブラウザに表示された内容だけで、サーバーに送る前の値は利用者がいくらでも変えられる、という前提で作るのが対策です。IPAの「安全なウェブサイトの作り方」も、hiddenの値やCookieなど、利用者の手元から届く値は書き換えられ得るとして、サーバーで確かめるよう求めています。金額・数量・権限などは、画面から届いた値を使わず、サーバーで計算し直すか、データベースの値と照らします。入力チェックをJavaScriptだけで行っている場合は、サーバーでも同じチェックを入れます。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "Hostヘッダの改ざんへの対策は何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Hostヘッダは、ブラウザがどのドメインのサイトを見に来たかを伝える値で、送る人が自由に書き換えられます。この値をそのまま使ってパスワード再設定のメールのURLを組み立てると、犯人のドメインに向いたリンクが本物のメールで届くことがあります。対策は、URLの組み立てに受け取ったHostヘッダを使わず設定ファイルに書いたドメインを使うこと、Webサーバーで決めたドメイン以外の値を拒むことの2つです。OWASPのテストの手引き（WSTG）にも確認項目として載っています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "POSTパラメータの改ざんへの対策は何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "画面から送られてくる値は、hiddenの項目も含めて、利用者が自由に書き換えられる前提で作ります。例えば、注文の画面から送られた価格や会員番号をそのまま使わず、商品の番号から価格をサーバーで計算し直し、ログイン中の利用者がその会員番号を扱ってよいかをサーバーで毎回確かめます。IPAの「安全なウェブサイトの作り方」は、重要な処理のリクエストに秘密の値を付けてサーバーで照合する方法（CSRF対策）も示しています。こうした穴が無いかは、手で値を書き換えて送る手動の診断で確かめます。"
+   }
   }
  ]
 }
@@ -514,6 +530,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>ブラウザの開発者ツールで画面や金額を書き換えられます。改ざん対策は？</h3>
 <p>開発者ツールで書き換えられるのは自分のブラウザに表示された内容だけで、サーバーに送る前の値は利用者がいくらでも変えられる、という前提で作るのが対策です。IPAの「安全なウェブサイトの作り方」も、hiddenの値やCookieなど、利用者の手元から届く値は書き換えられ得るとして、サーバーで確かめるよう求めています。金額・数量・権限などは、画面から届いた値を使わず、サーバーで計算し直すか、データベースの値と照らします。入力チェックをJavaScriptだけで行っている場合は、サーバーでも同じチェックを入れます。</p>
 
+<!-- round17 -->
+<h3>Hostヘッダの改ざんへの対策は何ですか？</h3>
+<p>Hostヘッダは、ブラウザがどのドメインのサイトを見に来たかを伝える値で、送る人が自由に書き換えられます。この値をそのまま使ってパスワード再設定のメールのURLを組み立てると、犯人のドメインに向いたリンクが本物のメールで届くことがあります。対策は、URLの組み立てに受け取ったHostヘッダを使わず設定ファイルに書いたドメインを使うこと、Webサーバーで決めたドメイン以外の値を拒むことの2つです。OWASPのテストの手引き（WSTG）にも確認項目として載っています。</p>
+<h3>POSTパラメータの改ざんへの対策は何ですか？</h3>
+<p>画面から送られてくる値は、hiddenの項目も含めて、利用者が自由に書き換えられる前提で作ります。例えば、注文の画面から送られた価格や会員番号をそのまま使わず、商品の番号から価格をサーバーで計算し直し、ログイン中の利用者がその会員番号を扱ってよいかをサーバーで毎回確かめます。IPAの「安全なウェブサイトの作り方」は、重要な処理のリクエストに秘密の値を付けてサーバーで照合する方法（CSRF対策）も示しています。こうした穴が無いかは、手で値を書き換えて送る手動の診断で確かめます。</p>
+
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
   <ul>
@@ -536,7 +558,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>お名前.com ネットde診断 <a href="https://www.onamae.com/option/shindan/" target="_blank" rel="noopener">www.onamae.com/option/shindan/</a></li>
     <li>ZAP（Zed Attack Proxy）公式サイト <a href="https://www.zaproxy.org/" target="_blank" rel="noopener">www.zaproxy.org/</a></li>
     <li>PortSwigger Burp Suite Community Edition <a href="https://portswigger.net/burp/communitydownload" target="_blank" rel="noopener">portswigger.net/burp/communitydownload</a></li>
-    </ul>
+        <li>OWASP Web Security Testing Guide <a href="https://owasp.org/www-project-web-security-testing-guide/" target="_blank" rel="noopener">owasp.org/www-project-web-security-testing-guide/</a></li>
+    <li>IPA 安全なウェブサイトの作り方 1.6 CSRF <a href="https://www.ipa.go.jp/security/vuln/websecurity/csrf.html" target="_blank" rel="noopener">www.ipa.go.jp/security/vuln/websecurity/csrf.html</a></li>
+  </ul>
 </div>
 
 <div class="cta">

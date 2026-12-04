@@ -6,15 +6,15 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AWS構築・移行とシステム開発の受託 - 株式会社AIdollargame</title>
-<meta name="description" content="今のサーバーからAWSへの移行、AWSでの新しい構築、古いPHP・Laravelの更新、業務システムとAIの機能の開発を引き受けます。構成はコード（Terraform）で残してお渡しし、動き始めた後の見張りとセキュリティの点検まで同じ会社で受けます。">
+<title>サーバー構築・移行とシステム開発の受託（AWS対応） - 株式会社AIdollargame</title>
+<meta name="description" content="サーバーの構築と移行、古いPHP・Laravelの更新、業務システムとAIの機能の開発を引き受けます。主にAWSで組み、レンタルサーバーやVPSからの移行も受けます。サーバーを建てて、外から入れないかを確かめるところまで同じ会社で行います。">
 <meta name="author" content="株式会社AIdollargame">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://aidollargame.com/kaihatsu.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="株式会社AIdollargame">
-<meta property="og:title" content="AWS構築・移行とシステム開発の受託">
-<meta property="og:description" content="今のサーバーからAWSへの移行、AWSでの構築、PHP・Laravelの更新、業務システムの開発。構成はコードで残してお渡しします。">
+<meta property="og:title" content="サーバー構築・移行とシステム開発の受託">
+<meta property="og:description" content="サーバーの構築と移行（主にAWS）、PHP・Laravelの更新、業務システムの開発。サーバーを建てて、外から入れないかを確かめるところまで。">
 <meta property="og:url" content="https://aidollargame.com/kaihatsu.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
 <meta property="og:locale" content="ja_JP">
@@ -25,12 +25,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "AWS構築・移行とシステム開発の受託",
-  "serviceType": ["AWS構築", "クラウド移行", "システム開発", "受託開発"],
+  "name": "サーバー構築・移行とシステム開発の受託",
+  "serviceType": ["サーバー構築", "サーバー移行", "AWS構築", "システム開発", "受託開発", "セキュリティ対策"],
   "provider": {"@type":"Organization","@id":"https://aidollargame.com/#organization","name":"株式会社AIdollargame","url":"https://aidollargame.com/"},
   "areaServed": "JP",
   "url": "https://aidollargame.com/kaihatsu.html",
-  "description": "今のサーバーからAWSへの移行、AWSでの構築、PHP・Laravelの更新、業務システムとAIの機能の開発。構成はTerraformのコードで残して渡し、動き始めた後の見張りとセキュリティの点検まで受ける。"
+  "description": "サーバーの構築と移行（主にAWS）、PHP・Laravelの更新、業務システムとAIの機能の開発。構成はTerraformのコードで残して渡し、建てたサーバーに外から入れないかを確かめるところまで受ける。"
 }
 </script>
 <script type="application/ld+json">
@@ -39,7 +39,7 @@
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type":"ListItem","position":1,"name":"ホーム","item":"https://aidollargame.com/"},
-    {"@type":"ListItem","position":2,"name":"AWS構築・移行とシステム開発","item":"https://aidollargame.com/kaihatsu.html"}
+    {"@type":"ListItem","position":2,"name":"サーバー構築・移行とシステム開発","item":"https://aidollargame.com/kaihatsu.html"}
   ]
 }
 </script>
@@ -93,6 +93,13 @@ h2{font-size:clamp(1.25rem,3.4vw,1.6rem);font-weight:800;line-height:1.5;margin:
 .steps li::before{content:"STEP " counter(s);display:block;font-size:0.72rem;letter-spacing:0.2em;font-weight:700;color:var(--muted);margin-bottom:0.3rem;}
 .steps b{display:block;font-size:1rem;font-weight:800;margin-bottom:0.3rem;}
 .steps span{font-size:0.92rem;}
+.hl{font-weight:700;border-bottom:2px solid var(--red);}
+.secband{margin-top:4.2rem;background:#111;color:#fff;border-radius:12px;padding:2.2rem 1.9rem;border-left:6px solid var(--red);}
+.secband .k{font-size:0.72rem;letter-spacing:0.3em;color:var(--red);font-weight:800;margin-bottom:0.4rem;}
+.secband h2{margin:0 0 0.8rem;color:#fff;}
+.secband p{font-size:1rem;}
+.secband ul{margin:1rem 0 0 1.2rem;font-size:0.95rem;}
+.secband a.more{display:inline-block;margin-top:1.2rem;background:var(--red);color:#fff;font-weight:700;text-decoration:none;padding:0.8rem 1.4rem;border-radius:6px;}
 .now{background:#111;color:#fff;border-radius:12px;padding:2rem 1.9rem;}
 .now .k{font-size:0.72rem;letter-spacing:0.2em;color:#bbb;font-weight:700;margin-bottom:0.5rem;}
 .now p{font-size:1rem;line-height:1.9;}
@@ -117,9 +124,9 @@ footer{border-top:1px solid var(--line);padding:2rem;text-align:center;font-size
 <body>
 <nav><a class="logo" href="/">A<span class="heart-i">ı</span>dollargame</a><a class="back-link" href="/">← トップへ戻る</a></nav>
 <main class="wrap">
-  <div class="tag">AWS / SYSTEM DEVELOPMENT</div>
-  <h1>AWSへの移行と構築、<br>システムの開発を引き受けます。</h1>
-  <p class="lead">古いサーバーで動いているサイトをAWSへ移す、AWSで新しく組む、止まっているPHPやLaravelを上げる、業務で使うシステムやAIの機能を作る。組んだ後の見張りと、外から入れる穴がないかの点検まで、同じ会社で受けます。</p>
+  <div class="tag">SERVER / SYSTEM DEVELOPMENT</div>
+  <h1>サーバーの構築と移行、<br>システムの開発を引き受けます。</h1>
+  <p class="lead">古いサーバーで動いているサイトを移す、新しく組む、止まっているPHPやLaravelを上げる、業務で使うシステムやAIの機能を作る。主にAWSで組み、レンタルサーバーやVPSからの移行も受けます。<span class="hl">サーバーを建てて、外から入れないかを確かめるところまで、同じ会社で行います。</span></p>
   <div class="btn-row">
     <a class="btn" href="/#contact">相談する</a>
     <a class="btn-outline" href="jirei.html">開発に携わった事例を見る</a>
@@ -128,8 +135,8 @@ footer{border-top:1px solid var(--line);padding:2rem;text-align:center;font-size
   <h2>引き受けること</h2>
   <p class="h2-sub">一部分だけでもお受けします。</p>
   <div class="grid">
-    <div class="card"><div class="k">01</div><h3>今のサーバーからAWSへ移す</h3><p>レンタルサーバーや古いクラウドで動いているサイトを、AWSへ移します。データベース、画像、メールの設定、ドメインの向き先まで移し、夜中に切り替えます。</p></div>
-    <div class="card"><div class="k">02</div><h3>AWSで新しく組む</h3><p>サイトはコンテナ（Fargate）で2台、データベース（RDS）も2台で動かし、1台が止まっても表示が続く形に組みます。配信（CloudFront）と、よくある攻撃の型を止める壁（WAF）も入れます。</p></div>
+    <div class="card"><div class="k">01</div><h3>今のサーバーから移す</h3><p>レンタルサーバーやVPS、古いクラウドで動いているサイトを、AWSなどへ移します。データベース、画像、メールの設定、ドメインの向き先まで移し、夜中に切り替えます。</p></div>
+    <div class="card"><div class="k">02</div><h3>サーバーを新しく組む</h3><p>サイトはコンテナ（Fargate）で2台、データベース（RDS）も2台で動かし、1台が止まっても表示が続く形に組みます。配信（CloudFront）と、よくある攻撃の型を止める壁（WAF）も入れます。</p></div>
     <div class="card"><div class="k">03</div><h3>古いPHP・Laravelを上げる</h3><p>サポートが切れたPHPやLaravelを、今のサポート中の版へ上げます。上げると動かなくなる画面を先に洗い出し、直してから切り替えます。</p></div>
     <div class="card"><div class="k">04</div><h3>業務システムとAIの機能を作る</h3><p>検索システム、チャットAI、記録の自動化、社内の業務ツールなど、現場で使うものを作ります。介護・福祉、不動産、飲食、警備などの現場で開発に携わってきました。</p></div>
     <div class="card"><div class="k">05</div><h3>動き始めた後の見張りと運用</h3><p>エラーの増加、応答なし、表示の遅さ、データベースの負荷などを見張り、異常があればメールで知らせます。データベースの控えは毎日自動で取ります。</p></div>
@@ -145,6 +152,20 @@ footer{border-top:1px solid var(--line);padding:2rem;text-align:center;font-size
     <li><b>パスワードや鍵をファイルに書かない</b><span>地図やメール送信などの鍵は、AWSの鍵の保管庫（Secrets Manager）に入れ、プログラムやファイルには書きません。</span></li>
     <li><b>毎月のAWSの費用を先に出す</b><span>AWSが公開している価格表から、台数と量を掛けて、月の見込みを見積もりの段階でお出しします。予算を超えそうなときにメールが届く設定も入れます。</span></li>
   </ul>
+
+  <section class="secband">
+    <div class="k">SECURITY</div>
+    <h2>建てるときに、塞ぐ。</h2>
+    <p>サーバーを移すときは、セキュリティの穴を塞ぐ機会でもあります。いま進めている移行の案件でも、移す前に調べた時点で、公開された弱点の修正がもう出ない古いPHPで動いていました。移行と同時に、サポート中の版へ上げています。</p>
+    <ul>
+      <li>サポートが切れたPHP・Laravelを、修正が出る版へ上げる</li>
+      <li>よくある攻撃の型を、サイトに届く前に止める壁（WAF）を入れる</li>
+      <li>管理画面は、会社の回線からだけ開けるように絞る</li>
+      <li>データベースは、インターネットから直接つながらない区画に置く</li>
+      <li>建てた後に、外から実際に入れるかを試し、見つけた穴を塞ぐ（ホワイトハック）</li>
+    </ul>
+    <a class="more" href="security/">ホワイトハックを見る →</a>
+  </section>
 
   <h2>進め方</h2>
   <p class="h2-sub">サーバーの移行の場合です。</p>
@@ -162,7 +183,7 @@ footer{border-top:1px solid var(--line);padding:2rem;text-align:center;font-size
     <div class="k">2026年11月から</div>
     <p>レンタルサーバーで動いているLaravelのサイトを、AWSへ移す作業を進めています。取引先名は伏せています。</p>
     <ul>
-      <li>PHPとLaravelを、サポート中の版へ上げる</li>
+      <li>修正が出なくなった古いPHPとLaravelを、サポート中の版へ上げる</li>
       <li>サイトはコンテナ2台、データベースは2台で動かす</li>
       <li>配信（CloudFront）と攻撃の型を止める壁（WAF）を入れ、管理画面は会社の回線からだけ開ける</li>
       <li>構成はすべてTerraformのコードで書き、本番とテスト環境を作り分ける</li>

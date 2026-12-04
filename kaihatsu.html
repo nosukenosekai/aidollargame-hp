@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWS構築・移行とシステム開発の受託 - 株式会社AIdollargame</title>
+<meta name="description" content="今のサーバーからAWSへの移行、AWSでの新しい構築、古いPHP・Laravelの更新、業務システムとAIの機能の開発を引き受けます。構成はコード（Terraform）で残してお渡しし、動き始めた後の見張りとセキュリティの点検まで同じ会社で受けます。">
+<meta name="author" content="株式会社AIdollargame">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://aidollargame.com/kaihatsu.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="AWS構築・移行とシステム開発の受託">
+<meta property="og:description" content="今のサーバーからAWSへの移行、AWSでの構築、PHP・Laravelの更新、業務システムの開発。構成はコードで残してお渡しします。">
+<meta property="og:url" content="https://aidollargame.com/kaihatsu.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8Q45D6XVQZ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8Q45D6XVQZ');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "AWS構築・移行とシステム開発の受託",
+  "serviceType": ["AWS構築", "クラウド移行", "システム開発", "受託開発"],
+  "provider": {"@type":"Organization","@id":"https://aidollargame.com/#organization","name":"株式会社AIdollargame","url":"https://aidollargame.com/"},
+  "areaServed": "JP",
+  "url": "https://aidollargame.com/kaihatsu.html",
+  "description": "今のサーバーからAWSへの移行、AWSでの構築、PHP・Laravelの更新、業務システムとAIの機能の開発。構成はTerraformのコードで残して渡し、動き始めた後の見張りとセキュリティの点検まで受ける。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"ホーム","item":"https://aidollargame.com/"},
+    {"@type":"ListItem","position":2,"name":"AWS構築・移行とシステム開発","item":"https://aidollargame.com/kaihatsu.html"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"SIerに頼むのと何が違いますか？","acceptedAnswer":{"@type":"Answer","text":"話を聞く人と、手を動かす人が同じ会社です。構成はTerraformのコードで書いて、そのままお渡しします。組んだ後に、外から入れる穴がないかを調べるセキュリティの点検（ホワイトハック）も当社で受けられます。"}},
+    {"@type":"Question","name":"AWSのアカウントは誰の名義になりますか？","acceptedAnswer":{"@type":"Answer","text":"貴社の名義のアカウントに組むことも、当社のアカウントの下に貴社専用のアカウントを作ってまとめて管理することもできます。どちらにするかは、最初の打合せで決めます。"}},
+    {"@type":"Question","name":"費用はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"今のサーバーとコードを見てから、作業の量で見積もります。見積もりは無料です。AWSに毎月かかる費用は作業代とは別で、AWSが公開している価格表から、見積もりの段階で月の見込みを出します。"}},
+    {"@type":"Question","name":"サーバーを移すだけ、PHPを上げるだけでも頼めますか？","acceptedAnswer":{"@type":"Answer","text":"頼めます。移行だけ、更新だけ、見張りだけ、のように一部分だけでもお受けします。"}}
+  ]
+}
+</script>
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,summary{word-break:auto-phrase;text-wrap:pretty}
+:root{--paper:#ffffff;--soft:#f4f4f4;--ink:#111111;--muted:#5b5f69;--line:rgba(17,17,17,0.14);--red:#E5332A;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--paper);color:var(--ink);line-height:1.9;-webkit-font-smoothing:antialiased;}
+a{color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 2rem;border-bottom:1px solid var(--line);background:#fff;}
+.logo{font-size:1.2rem;font-weight:800;color:var(--ink);text-decoration:none;}
+.back-link{font-size:0.8rem;color:var(--muted);text-decoration:none;letter-spacing:0.08em;}
+.heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;}
+.heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+.wrap{max-width:960px;margin:0 auto;padding:4.5rem 1.5rem 6rem;}
+.tag{font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);font-weight:700;margin-bottom:1rem;}
+h1{font-size:clamp(1.7rem,5vw,2.6rem);font-weight:800;line-height:1.45;margin-bottom:1.2rem;}
+.lead{color:var(--ink);font-size:1.05rem;max-width:760px;margin-bottom:2.2rem;}
+.btn-row{display:flex;gap:0.9rem;flex-wrap:wrap;}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:0.95rem;text-decoration:none;padding:0.95rem 1.9rem;border-radius:6px;}
+.btn-outline{display:inline-block;background:#fff;color:var(--ink);border:1px solid var(--ink);font-weight:700;font-size:0.95rem;text-decoration:none;padding:0.95rem 1.9rem;border-radius:6px;}
+h2{font-size:clamp(1.25rem,3.4vw,1.6rem);font-weight:800;line-height:1.5;margin:4.2rem 0 0.5rem;}
+.h2-sub{color:var(--muted);font-size:0.95rem;margin-bottom:1.6rem;}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.card{border:1px solid var(--line);border-radius:10px;padding:1.5rem 1.4rem;background:#fff;}
+.card .k{font-size:0.72rem;letter-spacing:0.2em;color:var(--muted);font-weight:700;margin-bottom:0.4rem;}
+.card h3{font-size:1.08rem;font-weight:800;line-height:1.5;margin-bottom:0.45rem;}
+.card p{font-size:0.95rem;color:var(--ink);line-height:1.85;}
+.card.red{border-color:var(--red);}
+.card.red .k{color:var(--red);}
+.card a.more{display:inline-block;margin-top:0.7rem;font-weight:700;font-size:0.9rem;color:var(--red);text-decoration:none;}
+.rules{list-style:none;border-top:1px solid var(--line);}
+.rules li{display:grid;grid-template-columns:15rem 1fr;gap:1.2rem;padding:1.1rem 0;border-bottom:1px solid var(--line);}
+.rules b{font-weight:800;font-size:1rem;}
+.rules span{font-size:0.95rem;}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
+.steps li{counter-increment:s;background:var(--soft);border-radius:10px;padding:1.3rem 1.2rem;}
+.steps li::before{content:"STEP " counter(s);display:block;font-size:0.72rem;letter-spacing:0.2em;font-weight:700;color:var(--muted);margin-bottom:0.3rem;}
+.steps b{display:block;font-size:1rem;font-weight:800;margin-bottom:0.3rem;}
+.steps span{font-size:0.92rem;}
+.now{background:#111;color:#fff;border-radius:12px;padding:2rem 1.9rem;}
+.now .k{font-size:0.72rem;letter-spacing:0.2em;color:#bbb;font-weight:700;margin-bottom:0.5rem;}
+.now p{font-size:1rem;line-height:1.9;}
+.now ul{margin:1rem 0 0 1.2rem;font-size:0.95rem;}
+.faq details{border-bottom:1px solid var(--line);padding:1.1rem 0;}
+.faq details:first-child{border-top:1px solid var(--line);}
+.faq summary{font-weight:800;cursor:pointer;font-size:1rem;}
+.faq p{margin-top:0.6rem;font-size:0.95rem;}
+.cta{border:1px solid var(--ink);border-radius:12px;padding:2.2rem 1.9rem;margin-top:4rem;}
+.cta h2{margin:0 0 0.5rem;}
+.cta p{margin-bottom:1.3rem;font-size:0.98rem;}
+footer{border-top:1px solid var(--line);padding:2rem;text-align:center;font-size:0.78rem;color:var(--muted);line-height:1.9;}
+@media(max-width:760px){
+  nav{padding:1rem 16px;}
+  .wrap{padding:3rem 16px 4.5rem;}
+  .grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .rules li{grid-template-columns:1fr;gap:0.2rem;}
+}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="/">A<span class="heart-i">ı</span>dollargame</a><a class="back-link" href="/">← トップへ戻る</a></nav>
+<main class="wrap">
+  <div class="tag">AWS / SYSTEM DEVELOPMENT</div>
+  <h1>AWSへの移行と構築、<br>システムの開発を引き受けます。</h1>
+  <p class="lead">古いサーバーで動いているサイトをAWSへ移す、AWSで新しく組む、止まっているPHPやLaravelを上げる、業務で使うシステムやAIの機能を作る。組んだ後の見張りと、外から入れる穴がないかの点検まで、同じ会社で受けます。</p>
+  <div class="btn-row">
+    <a class="btn" href="/#contact">相談する</a>
+    <a class="btn-outline" href="jirei.html">開発に携わった事例を見る</a>
+  </div>
+
+  <h2>引き受けること</h2>
+  <p class="h2-sub">一部分だけでもお受けします。</p>
+  <div class="grid">
+    <div class="card"><div class="k">01</div><h3>今のサーバーからAWSへ移す</h3><p>レンタルサーバーや古いクラウドで動いているサイトを、AWSへ移します。データベース、画像、メールの設定、ドメインの向き先まで移し、夜中に切り替えます。</p></div>
+    <div class="card"><div class="k">02</div><h3>AWSで新しく組む</h3><p>サイトはコンテナ（Fargate）で2台、データベース（RDS）も2台で動かし、1台が止まっても表示が続く形に組みます。配信（CloudFront）と、よくある攻撃の型を止める壁（WAF）も入れます。</p></div>
+    <div class="card"><div class="k">03</div><h3>古いPHP・Laravelを上げる</h3><p>サポートが切れたPHPやLaravelを、今のサポート中の版へ上げます。上げると動かなくなる画面を先に洗い出し、直してから切り替えます。</p></div>
+    <div class="card"><div class="k">04</div><h3>業務システムとAIの機能を作る</h3><p>検索システム、チャットAI、記録の自動化、社内の業務ツールなど、現場で使うものを作ります。介護・福祉、不動産、飲食、警備などの現場で開発に携わってきました。</p></div>
+    <div class="card"><div class="k">05</div><h3>動き始めた後の見張りと運用</h3><p>エラーの増加、応答なし、表示の遅さ、データベースの負荷などを見張り、異常があればメールで知らせます。データベースの控えは毎日自動で取ります。</p></div>
+    <div class="card red"><div class="k">06 ・ ホワイトハック</div><h3>組んだものに、外から入れる穴がないかを調べる</h3><p>書面で承諾をいただいた範囲で、外から実際に入れるかを試し、見つけた穴を当社が塞ぎます。</p><a class="more" href="security/">ホワイトハックを見る →</a></div>
+  </div>
+
+  <h2>組むときに、必ず守ること</h2>
+  <p class="h2-sub">AWSで組むときは、毎回この5つを守ります。</p>
+  <ul class="rules">
+    <li><b>構成をコードで書いて渡す</b><span>サーバーやデータベースの設定を、Terraformというコードで書きます。誰が組み直しても同じ形になり、コードはそのまま貴社にお渡しします。</span></li>
+    <li><b>本番とテスト環境を分ける</b><span>同じコードから、本番とテスト環境を作り分けます。直したものは、先にテスト環境で貴社に確かめていただきます。</span></li>
+    <li><b>データベースを外から触れない場所に置く</b><span>データベースは、インターネットから直接つながらない区画に置きます。管理画面は、貴社の会社の回線からだけ開けるように絞れます。</span></li>
+    <li><b>パスワードや鍵をファイルに書かない</b><span>地図やメール送信などの鍵は、AWSの鍵の保管庫（Secrets Manager）に入れ、プログラムやファイルには書きません。</span></li>
+    <li><b>毎月のAWSの費用を先に出す</b><span>AWSが公開している価格表から、台数と量を掛けて、月の見込みを見積もりの段階でお出しします。予算を超えそうなときにメールが届く設定も入れます。</span></li>
+  </ul>
+
+  <h2>進め方</h2>
+  <p class="h2-sub">サーバーの移行の場合です。</p>
+  <ol class="steps">
+    <li><b>今の状態を調べる</b><span>サーバー、PHPとLaravelの版、データの量、メールとドメインの設定を確かめます。</span></li>
+    <li><b>見積もりと月の費用</b><span>作業の量で見積もり、AWSに毎月かかる費用の見込みも一緒にお出しします。</span></li>
+    <li><b>AWSの土台を作る</b><span>ネットワーク、データベース、画像の置き場、見張りの仕組みをコードで作ります。</span></li>
+    <li><b>テスト環境で確かめていただく</b><span>本番と同じ形のテスト環境で、画面とお問い合わせ、管理画面を確かめていただきます。</span></li>
+    <li><b>夜中に切り替える</b><span>利用者の少ない時間に、最後のデータを移してドメインの向き先を切り替えます。</span></li>
+    <li><b>引き継ぎの資料を渡す</b><span>全体の構成、毎日自動で動くもの、見張りの中身、よくある作業の手順をまとめてお渡しします。</span></li>
+  </ol>
+
+  <h2>いま進めている案件</h2>
+  <div class="now">
+    <div class="k">2026年11月から</div>
+    <p>レンタルサーバーで動いているLaravelのサイトを、AWSへ移す作業を進めています。取引先名は伏せています。</p>
+    <ul>
+      <li>PHPとLaravelを、サポート中の版へ上げる</li>
+      <li>サイトはコンテナ2台、データベースは2台で動かす</li>
+      <li>配信（CloudFront）と攻撃の型を止める壁（WAF）を入れ、管理画面は会社の回線からだけ開ける</li>
+      <li>構成はすべてTerraformのコードで書き、本番とテスト環境を作り分ける</li>
+    </ul>
+  </div>
+
+  <h2>よくある質問</h2>
+  <div class="faq">
+    <details><summary>SIerに頼むのと何が違いますか？</summary><p>話を聞く人と、手を動かす人が同じ会社です。構成はTerraformのコードで書いて、そのままお渡しします。組んだ後に、外から入れる穴がないかを調べるセキュリティの点検（ホワイトハック）も当社で受けられます。</p></details>
+    <details><summary>AWSのアカウントは誰の名義になりますか？</summary><p>貴社の名義のアカウントに組むことも、当社のアカウントの下に貴社専用のアカウントを作ってまとめて管理することもできます。どちらにするかは、最初の打合せで決めます。</p></details>
+    <details><summary>費用はいくらですか？</summary><p>今のサーバーとコードを見てから、作業の量で見積もります。見積もりは無料です。AWSに毎月かかる費用は作業代とは別で、AWSが公開している価格表から、見積もりの段階で月の見込みを出します。</p></details>
+    <details><summary>サーバーを移すだけ、PHPを上げるだけでも頼めますか？</summary><p>頼めます。移行だけ、更新だけ、見張りだけ、のように一部分だけでもお受けします。</p></details>
+  </div>
+
+  <div class="cta">
+    <h2>今のサーバーのこと、まず聞かせてください。</h2>
+    <p>サーバーの種類やPHPの版が分からなくても大丈夫です。サイトのアドレスだけで、こちらで調べます。</p>
+    <div class="btn-row">
+      <a class="btn" href="/#contact">相談する</a>
+      <a class="btn-outline" href="mailto:info@aidollargame.com">info@aidollargame.com</a>
+    </div>
+  </div>
+</main>
+<footer>株式会社AIdollargame<br>〒169-0074 東京都新宿区北新宿1-7-20 アルテビル北新宿<br>© 株式会社AIdollargame</footer>
+</body>
+</html>

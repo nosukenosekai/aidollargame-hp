@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>介護施設・介護事業所のセキュリティ診断：厚労省の手引きのうち外から確かめられる項目を診断する（ホワイトハック） | AIdollargame</title>
+<meta name="description" content="ホワイトハックは、介護施設・介護事業所のサイト・メール・VPN機器を外から診断します。2026年4月の厚労省の手引きと補助の条件の16項目を、一部4・対象外12に分けて示します。スポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/kaigoservice.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="介護施設・介護事業所のセキュリティ診断：厚労省の手引きのうち外から確かめられる項目を診断する（ホワイトハック）">
+<meta property="og:description" content="ホワイトハックは、介護施設・介護事業所のサイト・メール・VPN機器を外から診断します。2026年4月の厚労省の手引きと補助の条件の16項目を、一部4・対象外12に分けて示します。スポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）。">
+<meta property="og:url" content="https://aidollargame.com/security/kaigoservice.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="介護施設・介護事業所の診断">
+<meta name="twitter:description" content="ホワイトハックは、介護施設・介護事業所のサイト・メール・VPN機器を外から診断します。2026年4月の厚労省の手引きと補助の条件の16項目を、一部4・対象外12に分けて示します。スポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "介護施設・介護事業所の診断",
+   "item": "https://aidollargame.com/security/kaigoservice.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "介護施設・介護事業所のセキュリティ診断：厚労省の手引きのうち外から確かめられる項目を診断する（ホワイトハック）",
+ "description": "ホワイトハックは、介護施設・介護事業所のサイト・メール・VPN機器を外から診断します。2026年4月の厚労省の手引きと補助の条件の16項目を、一部4・対象外12に分けて示します。スポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部",
+  "url": "https://aidollargame.com/security/editorial.html"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  },
+  "url": "https://aidollargame.com/company.html",
+  "sameAs": [
+   "https://whitehack.jp/"
+  ]
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/kaigoservice.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "介護施設 セキュリティ診断"
+  },
+  {
+   "@type": "Thing",
+   "name": "介護事業所 セキュリティ診断"
+  },
+  {
+   "@type": "Thing",
+   "name": "介護 脆弱性診断"
+  },
+  {
+   "@type": "Thing",
+   "name": "介護事業所 セキュリティ 外注"
+  },
+  {
+   "@type": "Thing",
+   "name": "介護 情報安全管理の手引き 対応"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "介護施設のセキュリティ診断はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ホワイトハックでは、公開されている記録だけを見る外部チェックが whitehack.jp で無料、承諾の範囲で外から試すスポット診断が5万円〜、毎日の診断と毎月の報告のライトが月3万円、見つけた穴を当社が直すスタンダードが月15万円です（いずれも税別）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "厚労省の介護事業所向けの手引きの項目を、ホワイトハックで満たせますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "満たせるのは一部です。2026年4月の「介護事業所における情報安全管理の手引き」は職員の端末の使い方が中心で、当社の対応表16行のうち「一部」は4行、残りの12行は対象外です。手伝えるのは、事業所が外に公開しているサイト・メール・VPN機器の部分です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SECURITY ACTIONの宣言は、ホワイトハックで代わりにできますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "できません。介護テクノロジー導入支援事業の申請に要るSECURITY ACTIONの一つ星・二つ星は、事業所が自分で宣言するものです。当社の診断は、宣言とは別に、外から見える入口の穴を確かめるものです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "介護ソフトのサーバーも診断してもらえますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "介護ソフト会社が管理しているサーバーは、その会社と事業所の両方の承諾が揃ったときだけ診断します。承諾が無いサーバーは試しません。事業所のドメインに対する無料の外部チェックでは、公開されている記録だけを見ます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "介護事業所のセキュリティを外注すると、職員のスマホやパソコンも見てもらえますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ホワイトハックは職員の端末の監視（EDR）を引き受けていません。職員の端末の管理、24時間の監視、事故時の駆けつけ、フォレンジック調査は、ご相談に応じて個別にお見積りします。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "介護事業所で利用者の情報が漏れたら、どこに報告しますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "個人情報保護委員会は、要配慮個人情報が含まれる個人データの漏えい（そのおそれを含む）を報告の義務がある場合として挙げています。不正な目的で行われたおそれがある場合は、発覚した日から60日以内です。報告は事業者が行い、当社は代行していません。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Service",
+ "name": "ホワイトハック：介護事業所のセキュリティ診断",
+ "serviceType": "介護事業所のセキュリティ診断",
+ "provider": {
+  "@type": "Organization",
+  "name": "株式会社AIdollargame",
+  "url": "https://aidollargame.com/company.html"
+ },
+ "areaServed": "JP",
+ "url": "https://aidollargame.com/security/kaigoservice.html",
+ "offers": [
+  {
+   "@type": "Offer",
+   "name": "スポット診断",
+   "price": "50000",
+   "priceCurrency": "JPY",
+   "description": "5万円〜（税別）"
+  },
+  {
+   "@type": "Offer",
+   "name": "ライト",
+   "price": "30000",
+   "priceCurrency": "JPY",
+   "description": "月額（税別）"
+  },
+  {
+   "@type": "Offer",
+   "name": "スタンダード",
+   "price": "150000",
+   "priceCurrency": "JPY",
+   "description": "月額（税別）。見つけた穴の修正まで"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">CARE SERVICES ASSESSMENT</div>
+  <h1>介護施設・介護事業所のセキュリティ診断：厚労省の手引きのうち外から確かめられる項目を診断する（ホワイトハック）</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" width="1024" height="683" fetchpriority="high" decoding="async" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さってからまっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>ホワイトハックは、介護施設・介護事業所のサイト、メールの設定、VPN機器をインターネットの外から診断し、見つけた穴をスタンダードでは当社が直します。厚生労働省の手引き（2026年4月）は職員の端末の使い方が中心で、ホワイトハックで手伝えるのは、事業所が外に公開している部分に限られます。スポット診断は5万円〜、スタンダードは月15万円です（いずれも税別）。</div>
+
+<h2 data-en="SERVICE" class="blue">介護施設・介護事業所向けのホワイトハック</h2><p>株式会社AIdollargameの「ホワイトハック」は、事業所にセキュリティの担当者がいない介護施設・介護事業所に代わって、インターネットに面した入口を外から診断するサービスです。当社が確かめるのは、事業所のサイト（問い合わせフォーム、ログイン画面、古い版のまま公開しているソフト、管理画面）、事業所のドメインのメールの設定（SPF・DKIM・DMARC）、VPN機器（修正の出ている穴、パスワードだけで入れる状態）、事業所が把握していないサブドメインや残ったサーバーです。スタンダードでは、見つけた穴を当社が直し、直ったかを確かめ直します。</p><p>介護事業所向けの国の手引きは、職員の端末の使い方が中心です。このページでは、手引きと補助の条件の項目を1つずつ取り上げ、ホワイトハックで確かめられるものと対象外のものを分けて書きます。手引きの中身と補助の制度の全体は <a href="./kaigo.html" style="color:#111111;text-decoration:underline;">介護事業所のセキュリティ対策：厚労省の手引きで求められること</a> にまとめています。</p><h2 data-en="REQUIREMENTS" class="amber">国が介護事業所に求めていること</h2><h3>介護事業所における情報安全管理の手引き（2026年4月）</h3><p>厚生労働省の老人保健事業推進費等補助金による調査事業で作られた「介護事業所における情報安全管理の手引き」は、2026年4月に出ました。手引きは、介護事業所で扱う情報の多くが要配慮個人情報で、特に慎重な安全管理が要ると書いています。対象は、介護現場の職員、管理者、システム担当者、経営者など、事業所で働くすべての人です。</p><p>チェックリストは5つに分かれています。1〜4は職員が毎日守ること（安全な使用環境、ログイン・ログオフ、閲覧・入力・送信、その他の注意事項）で、5は主に管理者・システム担当者が行う安全管理措置（組織的・物理的・技術的・人的な措置、外的環境の把握、委託先の監督）です。手引きは、すべての対策ができていない事業所も多いと書いたうえで、できていない項目から対策を進め、定期的に確かめるよう求めています。</p><h3>補助を申請するときの条件</h3><p>介護テクノロジー導入支援事業（地域医療介護総合確保基金）で介護ソフトやタブレット、Wi-Fi環境などの補助を申請するには、IPAの「SECURITY ACTION」の一つ星か二つ星を宣言することが条件です。あわせて、十分なセキュリティ対策を講じること、最新の「医療情報システムの安全管理に関するガイドライン」を参考にすることが求められています。</p><h3>漏えいしたときの報告</h3><p>個人情報保護委員会は、要配慮個人情報が含まれる個人データの漏えい（そのおそれを含む）を、報告が義務になる場合として挙げています。病歴、障害があること、健康診断の結果などが要配慮個人情報です。不正な目的で行われたおそれがある場合は、発覚した日から60日以内に報告します。</p><h3>介護情報基盤</h3><p>介護情報基盤の介護WEBサービスを使うには、端末ごとにクライアント証明書が要ります。カードリーダーの購入費などの助成は、介護情報基盤ポータルで受け付けています。</p><h2 data-en="MAPPING" class="blue">要件ごとの対応表：外から確かめられる項目と、対象外の項目</h2><p>次の表は、手引きのチェックリストの項目と、補助・法律の条件を並べ、ホワイトハックが外から確かめられるかを書いたものです。職員が守る1〜4の項目は、内容ごとにまとめて1行にしています。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>求められていること（出典）</th><th>ホワイトハックで</th><th>中身</th></tr></thead><tbody><tr><td class="n">手引き 1. 安全な使用環境（職員個人の端末で個人情報を扱わない、紛失・盗難の防止、許可なく持ち出さない、公衆無線LANを使わない、無人のときは施錠）</td><td>対象外</td><td>職員の端末の使い方と事業所の戸締まりなので、インターネットの外からは確かめられません。</td></tr><tr><td class="n">手引き 2. ログイン・ログオフ（自分専用のIDとパスワードか生体認証、パスワードのメモを置かない、覗き見防止、離席時の画面ロック）</td><td>対象外</td><td>事業所の中の端末の使い方なので対象外です。</td></tr><tr><td class="n">手引き 3. 閲覧・入力・送信（正確な入力、メール・FAXの宛先の確認、アドレス帳、パスワード保護した添付、USBメモリを許可なくつながない）</td><td>対象外</td><td>職員の操作なので対象外です。</td></tr><tr><td class="n">手引き 4. 業務用端末で業務外のインターネットを使わない</td><td>対象外</td><td>職員の使い方なので対象外です。</td></tr><tr><td class="n">手引き 4. 不審なメールの添付ファイルやURLを開かない</td><td>一部</td><td>職員が開かないようにするのは研修の仕事で、当社は引き受けていません。事業所のドメインをかたった偽メールを受け取った人に止めてもらう設定（SPF・DKIM・DMARC）が入っているかは、外から確かめられます。</td></tr><tr><td class="n">手引き 5. 組織的安全管理措置（個人情報保護指針・取扱規程、情報セキュリティ責任者）</td><td>対象外</td><td>規程づくりと役割の決め方なので対象外です。</td></tr><tr><td class="n">手引き 5. 物理的安全管理措置（入退室の管理、持ち出し記録簿）</td><td>対象外</td><td>事業所の建物の中のことなので対象外です。</td></tr><tr><td class="n">手引き 5. 技術的安全管理措置：インターネットにつながるすべての端末にセキュリティソフトを入れる</td><td>対象外</td><td>当社は職員のパソコンの監視（EDR）を引き受けていません。</td></tr><tr><td class="n">手引き 5. 技術的安全管理措置：OSやセキュリティソフトを定期的に更新し、最新の状態にする</td><td>一部</td><td>事業所がインターネットに公開しているサイトやVPN機器に、メーカーが修正を出している穴が残っていないかは確かめられます。職員の端末の更新は対象外です。</td></tr><tr><td class="n">手引き 5. 外的環境の把握（最新の脅威の情報を集め、介護ソフトベンダー等の対策を確かめる）</td><td>対象外</td><td>介護ソフト会社のサーバーは、その会社の承諾が無ければ当社は試しません。ベンダーへの確認は事業所が行う手続きです。</td></tr><tr><td class="n">手引き 5. 委託先の監督（委託先の対策を確かめて選び、契約し、定期的に確かめる）</td><td>一部</td><td>事業所のサイトやメールを外部の業者に任せている場合、委託先と事業所の承諾をいただいてから外から診断し、その結果を委託先に確かめる材料として渡せます。契約の中身は事業所と委託先が決めます。</td></tr><tr><td class="n">手引き 5. 人的安全管理措置（入職時・定期の研修、事故時の対応訓練）</td><td>対象外</td><td>職員の教育と訓練は引き受けていません。</td></tr><tr><td class="n">補助の条件：IPAの SECURITY ACTION 一つ星か二つ星の宣言</td><td>対象外</td><td>宣言は事業所が自分で行うものです。</td></tr><tr><td class="n">補助の条件：十分なセキュリティ対策を講じる</td><td>一部</td><td>外に公開しているサイト・メール・VPN機器の穴を見つけて直す部分は、ホワイトハックで引き受けられます。端末・規程・教育は対象外です。</td></tr><tr><td class="n">個人情報保護法：要配慮個人情報を含む個人データが漏えいしたときの報告</td><td>対象外</td><td>報告するのは事業者です。当社は報告の代行をしていません。</td></tr><tr><td class="n">介護情報基盤：介護WEBサービスを使う端末ごとのクライアント証明書</td><td>対象外</td><td>証明書を入れるのは各端末なので対象外です。</td></tr></tbody></table></div><p>表の16行のうち、「一部」は4行、「対象外」は12行で、手引きの項目の中に、ホワイトハックで全部を確かめられる項目は確認できませんでした。手引きは、インターネットに面した機器の項目を個別には立てていません。ホワイトハックが手伝えるのは、手引きの「技術的安全管理措置」「委託先の監督」「不審なメール」のうち、事業所が外に公開している部分です。</p><h2 data-en="ENTRANCES" class="amber">介護事業所で外から見える入口の例</h2><ul><li>事業所のドメインのメール：手引きは、知らない送信元や不審な点があるメールの添付ファイルやURLを開かないことを職員に求めています。事業所の名前をかたった偽メールが利用者の家族や取引先に届くのを止めるのは、送る事業所のドメインに入れるSPF・DKIM・DMARCの設定です。</li><li>職員用のNAS：障害福祉の事業を行うNPO法人で、2025年7月に職員用のNASが不正アクセスを受け、全データが暗号化されたと報じられています。NASがインターネットから使える設定になっていると、外から見える入口になります。</li><li>VPN機器：介護事業所の手引きには項目がありません。厚生労働省は医療機関向けの2026年3月19日の事務連絡で、VPN装置などのネットワーク機器の穴を突いた不正アクセスがランサムウェア感染の主な原因になっていると書いています。事業所の外から職員が介護ソフトや共有のファイルを使うためにVPN機器を置いている場合は、その機器が外から見える入口です。</li></ul><p>2026年3月には、白梅豊岡病院と白梅豊岡ケアホームが、電子カルテを含む院内システムのランサムウェア感染を公表し、対象に介護施設も含まれると発表しました。</p><h2 data-en="VENDOR" class="blue">介護ソフト会社や委託先が管理している物を診断するとき</h2><p>介護ソフトのサーバー、事業所のサイトの置き場所、メールのサービスは、外部の会社が管理していることがあります。ホワイトハックは、事業所のドメインに対する無料の外部チェックでは公開されている記録だけを見て、どの会社のサーバーにも接続しません。外から実際に試す診断は、診断する機器やサーバーを管理する会社と事業所の両方の承諾が揃ってから行います。承諾が揃わない介護ソフト会社のサーバーは試しません。</p><h2 data-en="FLOW" class="amber">診断の流れ</h2><ol><li><a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> に事業所のドメインを入れると、公開されている記録だけを見る無料の外部チェックが動きます。この段階で当社が事業所のサーバーや機器に接続することはありません。</li><li>当社が事業所のドメインの所有を確かめ、診断する範囲と日時を書面に書いて承諾をいただきます。</li><li>当社が、承諾をいただいた範囲だけ、インターネットの外から実際に入れるかを試します。データの書き換えや削除はしません。</li><li>当社が、見つけた穴ごとに危険の大きさ・直し方・直すと止まるものを書いた診断書をお渡しします。</li><li>スタンダードでは、当社が穴を直し、直ったかを外から確かめ直して、誰が・いつ・何を直したかを稼働証明書に記録します。</li></ol><h2 data-en="PRICE" class="blue">料金</h2><div class="tblwrap"><table class="cmp"><thead><tr><th>プラン</th><th>中身</th><th>料金（税別）</th></tr></thead><tbody><tr><td class="n">無料の外部チェック</td><td>whitehack.jp で、公開されている記録だけを見て外から見える穴を数える。証明書とドメインの期限も見る。事業所のサーバーには接続しない</td><td>0円</td></tr><tr><td class="n">スポット診断</td><td>承諾の範囲で、外から実際に入れるかを1回試し、診断書を渡す</td><td>5万円〜</td></tr><tr><td class="n">ライト</td><td>毎日の診断、変化があった日のお知らせ、毎月の報告</td><td>月3万円</td></tr><tr><td class="n">スタンダード</td><td>ライトの中身に加え、見つけた穴を当社が直し、直ったかを確かめ、毎月の稼働証明書を発行</td><td>月15万円</td></tr></tbody></table></div><p>スポット診断は、補助の申請や監査の前に1回だけ外から見える入口を確かめたい場合の形です。ライトは毎日診断し、サイトの更新や機器の入れ替えで外から見える状態が変わった日をお知らせします。スタンダードは、見つけた穴の修正まで当社が引き受けます。</p><h2 data-en="NOT INCLUDED">引き受けていないこと</h2><p>当社は、職員のパソコンやタブレットの監視（EDR）とWAFを引き受けていません。手引きの研修や事故対応の訓練、個人情報保護指針や取扱規程の作成、SECURITY ACTIONの宣言、補助金の申請、個人情報保護委員会への報告の代行も行っていません。24時間の監視、事故が起きたときの駆けつけ、フォレンジック調査は、ご相談に応じて個別にお見積りします。何をどこまで引き受けるかは、契約の前に書面でお伝えします。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=kaigoservice" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargame（東京都新宿区）が提供するホワイトハックの、介護施設・介護事業所向けのページです。当社が引き受けるのは、インターネットに面したサイト・メール・VPN機器の診断と、スタンダードでの修正です。職員の端末の監視（EDR）、WAF、研修、規程の作成、SECURITY ACTIONの宣言、補助金の申請代行は引き受けていません。料金と範囲は契約の前に書面でお伝えします。</p>
+
+
+<h2>よくある質問</h2>
+<h3>介護施設のセキュリティ診断はいくらですか？</h3>
+<p>ホワイトハックでは、公開されている記録だけを見る外部チェックが whitehack.jp で無料、承諾の範囲で外から試すスポット診断が5万円〜、毎日の診断と毎月の報告のライトが月3万円、見つけた穴を当社が直すスタンダードが月15万円です（いずれも税別）。</p>
+<h3>厚労省の介護事業所向けの手引きの項目を、ホワイトハックで満たせますか？</h3>
+<p>満たせるのは一部です。2026年4月の「介護事業所における情報安全管理の手引き」は職員の端末の使い方が中心で、当社の対応表16行のうち「一部」は4行、残りの12行は対象外です。手伝えるのは、事業所が外に公開しているサイト・メール・VPN機器の部分です。</p>
+<h3>SECURITY ACTIONの宣言は、ホワイトハックで代わりにできますか？</h3>
+<p>できません。介護テクノロジー導入支援事業の申請に要るSECURITY ACTIONの一つ星・二つ星は、事業所が自分で宣言するものです。当社の診断は、宣言とは別に、外から見える入口の穴を確かめるものです。</p>
+<h3>介護ソフトのサーバーも診断してもらえますか？</h3>
+<p>介護ソフト会社が管理しているサーバーは、その会社と事業所の両方の承諾が揃ったときだけ診断します。承諾が無いサーバーは試しません。事業所のドメインに対する無料の外部チェックでは、公開されている記録だけを見ます。</p>
+<h3>介護事業所のセキュリティを外注すると、職員のスマホやパソコンも見てもらえますか？</h3>
+<p>ホワイトハックは職員の端末の監視（EDR）を引き受けていません。職員の端末の管理、24時間の監視、事故時の駆けつけ、フォレンジック調査は、ご相談に応じて個別にお見積りします。</p>
+<h3>介護事業所で利用者の情報が漏れたら、どこに報告しますか？</h3>
+<p>個人情報保護委員会は、要配慮個人情報が含まれる個人データの漏えい（そのおそれを含む）を報告の義務がある場合として挙げています。不正な目的で行われたおそれがある場合は、発覚した日から60日以内です。報告は事業者が行い、当社は代行していません。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>厚生労働省 介護事業所における情報安全管理の手引き（2026年4月、PDF） <a href="https://www.mhlw.go.jp/content/12306000/001719620.pdf" target="_blank" rel="noopener">www.mhlw.go.jp/content/12306000/001719620.pdf</a></li>
+    <li>厚生労働省 介護テクノロジー導入支援事業 概要（PDF） <a href="https://www.mhlw.go.jp/content/12300000/001476528.pdf" target="_blank" rel="noopener">www.mhlw.go.jp/content/12300000/001476528.pdf</a></li>
+    <li>IPA 介護テクノロジー導入支援事業 SECURITY ACTION <a href="https://www.ipa.go.jp/security/security-action/kaigo-tech.html" target="_blank" rel="noopener">www.ipa.go.jp/security/security-action/kaigo-tech.html</a></li>
+    <li>個人情報保護委員会 漏えい等報告について <a href="https://www.ppc.go.jp/personalinfo/legal/leakAction/" target="_blank" rel="noopener">www.ppc.go.jp/personalinfo/legal/leakAction/</a></li>
+    <li>厚生労働省 介護情報基盤について <a href="https://www.mhlw.go.jp/stf/newpage_59231.html" target="_blank" rel="noopener">www.mhlw.go.jp/stf/newpage_59231.html</a></li>
+    <li>厚生労働省 VPN装置等のネットワーク機器におけるサイバーセキュリティ対策の徹底について（2026年3月19日、PDF） <a href="https://www.mhlw.go.jp/content/10808000/001679871.pdf" target="_blank" rel="noopener">www.mhlw.go.jp/content/10808000/001679871.pdf</a></li>
+    <li>白梅豊岡病院 第3報 <a href="https://www.shiraume.or.jp/news/%E7%99%BD%E6%A2%85%E8%B1%8A%E5%B2%A1%E7%97%85%E9%99%A2%E3%81%B8%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E6%94%BB%E6%92%83%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F-3/" target="_blank" rel="noopener">www.shiraume.or.jp/news/%E7%99%BD%E6%A2%85%E8%B1%8A%E5%B2%A1%E7%97%85%E9%99%A2%E3%81%B8%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E6%94%BB%E6%92%83%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F-3/</a></li>
+    <li>ScanNetSecurity NPO法人のNAS被害（2025年8月5日） <a href="https://scan.netsecurity.ne.jp/article/2025/08/05/53369.html" target="_blank" rel="noopener">scan.netsecurity.ne.jp/article/2025/08/05/53369.html</a></li>
+    <li>ホワイトハック（株式会社AIdollargame） <a href="https://aidollargame.com/security/whitehack.html" target="_blank" rel="noopener">aidollargame.com/security/whitehack.html</a></li>
+    <li>whitehack.jp（無料の外部チェック） <a href="https://whitehack.jp/" target="_blank" rel="noopener">whitehack.jp/</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=kaigoservice" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./kaigo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">介護事業所のセキュリティ対策【2026年版】</div></a>
+    <a href="./iryoservice.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">クリニック・医療機関の診断</div></a>
+    <a href="./shindanservice.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">脆弱性診断サービス</div></a>
+    <a href="./dmarcservice.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">DMARC設定代行サービス</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=kaigoservice" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

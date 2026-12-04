@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>クリニック・医療機関のセキュリティ診断：厚労省のチェックリストのうち外から確かめられる項目を診断する（ホワイトハック） | AIdollargame</title>
+<meta name="description" content="ホワイトハックは、クリニック・医療機関の保守用VPN装置・サイト・メールを外から診断します。令和8年度の厚労省チェックリストと2026年3月19日の事務連絡の23項目を、確かめられる2・一部7・対象外14に分けて示します。スポット診断5万円〜、スタンダード月15万円（税別）。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/iryoservice.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="クリニック・医療機関のセキュリティ診断：厚労省のチェックリストのうち外から確かめられる項目を診断する（ホワイトハック）">
+<meta property="og:description" content="ホワイトハックは、クリニック・医療機関の保守用VPN装置・サイト・メールを外から診断します。令和8年度の厚労省チェックリストと2026年3月19日の事務連絡の23項目を、確かめられる2・一部7・対象外14に分けて示します。スポット診断5万円〜、スタンダード月15万円（税別）。">
+<meta property="og:url" content="https://aidollargame.com/security/iryoservice.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="クリニック・医療機関の診断">
+<meta name="twitter:description" content="ホワイトハックは、クリニック・医療機関の保守用VPN装置・サイト・メールを外から診断します。令和8年度の厚労省チェックリストと2026年3月19日の事務連絡の23項目を、確かめられる2・一部7・対象外14に分けて示します。スポット診断5万円〜、スタンダード月15万円（税別）。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "クリニック・医療機関の診断",
+   "item": "https://aidollargame.com/security/iryoservice.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "クリニック・医療機関のセキュリティ診断：厚労省のチェックリストのうち外から確かめられる項目を診断する（ホワイトハック）",
+ "description": "ホワイトハックは、クリニック・医療機関の保守用VPN装置・サイト・メールを外から診断します。令和8年度の厚労省チェックリストと2026年3月19日の事務連絡の23項目を、確かめられる2・一部7・対象外14に分けて示します。スポット診断5万円〜、スタンダード月15万円（税別）。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部",
+  "url": "https://aidollargame.com/security/editorial.html"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  },
+  "url": "https://aidollargame.com/company.html",
+  "sameAs": [
+   "https://whitehack.jp/"
+  ]
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/iryoservice.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "クリニック セキュリティ診断"
+  },
+  {
+   "@type": "Thing",
+   "name": "医療機関 セキュリティ診断"
+  },
+  {
+   "@type": "Thing",
+   "name": "医療機関 脆弱性診断"
+  },
+  {
+   "@type": "Thing",
+   "name": "クリニック セキュリティ 外注"
+  },
+  {
+   "@type": "Thing",
+   "name": "医療機関 VPN 診断"
+  },
+  {
+   "@type": "Thing",
+   "name": "医療機関 サイバーセキュリティ チェックリスト 対応"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "クリニックのセキュリティ診断はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ホワイトハックでは、公開されている記録だけを見る外部チェックが whitehack.jp で無料、承諾の範囲で外から試すスポット診断が5万円〜、毎日の診断と毎月の報告のライトが月3万円、見つけた穴を当社が直すスタンダードが月15万円です（いずれも税別）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "厚労省のチェックリストを、ホワイトハックで全部「はい」にできますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "できません。ホワイトハックはインターネットの外から試すサービスで、令和8年度のチェックリストと2026年3月19日の事務連絡の23項目のうち、外から確かめられるのは「確かめられる」2項目と「一部」7項目です。安全管理責任者の設置、連絡体制図、BCP、規程類などは院が整える項目です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "電子カルテの保守事業者が管理しているVPN装置も診断できますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "保守事業者と医療機関の両方の承諾をいただいてから診断します。承諾が揃うまでは、公開されている記録だけを見る無料の外部チェックにとどめ、院や事業者の機器には接続しません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "診療所は国の外部接続点の確認を受けられますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "厚生労働省の医療機関におけるサイバーセキュリティ確保事業は、2026年度は電子カルテを導入した病院314施設が対象で、診療所は対象外です。2024〜2025年度に病院向けに行われていたポートスキャンと脆弱性スキャンと同じ確認を診療所がするには、自分で頼む必要があります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "医療機関のセキュリティ診断で、電子カルテのデータを見たり書き換えたりしますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "しません。無料の外部チェックは公開されている記録だけを見ます。スポット診断以降も、ドメインの所有確認と書面の承諾が揃ってから、承諾の範囲だけ外から試し、データの書き換えや削除はしません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "立入検査の前に1回だけ診断を頼めますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "頼めます。1回だけ受ける場合はスポット診断（5万円〜・税別）で、見つけた穴ごとに危険の大きさと直し方を書いた診断書をお渡しします。立入検査で確かめられるのはチェックリストや規程類などの現物で、診断書はそのうち外に面した入口の確認の記録です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "医療機関のセキュリティを外注すると、院内のパソコンも見てもらえますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ホワイトハックは院内のパソコンの監視（EDR）を引き受けていません。院内の端末の管理、24時間の監視、事故時の駆けつけ、フォレンジック調査は、ご相談に応じて個別にお見積りします。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Service",
+ "name": "ホワイトハック：医療機関のセキュリティ診断",
+ "serviceType": "医療機関のセキュリティ診断",
+ "provider": {
+  "@type": "Organization",
+  "name": "株式会社AIdollargame",
+  "url": "https://aidollargame.com/company.html"
+ },
+ "areaServed": "JP",
+ "url": "https://aidollargame.com/security/iryoservice.html",
+ "offers": [
+  {
+   "@type": "Offer",
+   "name": "スポット診断",
+   "price": "50000",
+   "priceCurrency": "JPY",
+   "description": "5万円〜（税別）"
+  },
+  {
+   "@type": "Offer",
+   "name": "ライト",
+   "price": "30000",
+   "priceCurrency": "JPY",
+   "description": "月額（税別）"
+  },
+  {
+   "@type": "Offer",
+   "name": "スタンダード",
+   "price": "150000",
+   "priceCurrency": "JPY",
+   "description": "月額（税別）。見つけた穴の修正まで"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">HEALTHCARE ASSESSMENT</div>
+  <h1>クリニック・医療機関のセキュリティ診断：厚労省のチェックリストのうち外から確かめられる項目を診断する（ホワイトハック）</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約7分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" width="1024" height="683" fetchpriority="high" decoding="async" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さってからまっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>ホワイトハックは、クリニック・医療機関の保守用VPN装置、サイト、メールの設定をインターネットの外から診断し、厚生労働省のチェックリストのうち外から確かめられる項目の結果を診断書に残します。規程類・連絡体制図・BCP・院内の端末の設定は外から確かめられないため対象外です。スポット診断は5万円〜、見つけた穴を当社が直すスタンダードは月15万円です（いずれも税別）。</div>
+
+<h2 data-en="SERVICE" class="blue">クリニック・医療機関向けのホワイトハック</h2><p>株式会社AIdollargameの「ホワイトハック」は、院内にセキュリティの担当者がいないクリニック・医療機関に代わって、インターネットに面した入口を外から診断するサービスです。当社が確かめるのは、保守用のVPN装置、院のサイト（予約や問い合わせのフォーム、ログイン画面、古い版のまま公開しているソフト、管理画面）、院のドメインのメールの設定（SPF・DKIM・DMARC）、院が把握していないサブドメインや残ったサーバーです。スタンダードでは、見つけた穴を当社が直し、直ったかを確かめ直します。</p><p>このページは、厚生労働省のチェックリストと事務連絡の項目を1つずつ取り上げ、ホワイトハックで確かめられるものと確かめられないものを分けて書いています。医療機関のサイバー対策が義務になった経緯、被害の例、補助の制度は <a href="./iryo.html" style="color:#111111;text-decoration:underline;">医療機関・クリニックのサイバーセキュリティ対策で求められること</a> にまとめています。</p><h2 data-en="REQUIREMENTS" class="amber">国がクリニック・医療機関に求めていること</h2><h3>医療法施行規則の義務と立入検査</h3><p>2023年4月施行の医療法施行規則の改正で、病院・診療所・助産所の管理者は、サイバーセキュリティを確保するために必要な措置を講じることが義務になりました（規則第14条第2項）。無床のクリニックも対象です。取り組みは医療法第25条の立入検査で確かめられます。</p><h3>令和8年度のチェックリスト</h3><p>厚生労働省が2026年6月29日に通知した令和8年度版の「医療機関・薬局におけるサイバーセキュリティ対策チェックリスト」は、医療機関用と薬局用を1枚にまとめたものです。項目は「体制構築」「医療情報システムの管理・運用」「インシデント発生に備えた対応」「規程類の整備」の4つに分かれ、管理・運用だけで14の確認があります。チェックリストには、立入検査のときにこの紙を確かめること、令和8年度中にすべての項目で「はい」に丸が付くよう取り組むことが書かれています。「いいえ」の項目には、令和8年度中の対応目標日を書く欄があります。</p><p>保守を頼んでいる事業者には「事業者確認用」のチェックリストがあり、事業者が「対象外」に丸を付けた項目は、保守契約の範囲の外として、その責任を医療機関が負います。</p><h3>VPN装置についての事務連絡（2026年3月19日）</h3><p>厚生労働省は2026年3月19日の事務連絡「VPN装置等のネットワーク機器におけるサイバーセキュリティ対策の徹底について」で、VPN装置などのネットワーク機器の穴を突いた不正アクセスがランサムウェア感染の主な原因になっていると書き、医療機関の管理者に次の点検を求めました。</p><ul><li>保守事業者との責任分界を契約で明確にしているか（アップデートを含む保守契約か）。</li><li>VPN装置がサポートの切れた製品になっていないか。新しく入れるときにサポート終了が迫っていないか。</li><li>不要なポートや、管理画面・SSHなどの管理機能がインターネットに出ていないか。</li><li>VPN接続が常時接続のまま放置されていないか。</li><li>ID・パスワードだけに頼らず、多要素認証やクライアント証明書などで接続を制御しているか。</li></ul><p>2026年6月の「医療情報システムの安全管理に関するガイドライン 第7.0版」の保守委託機関編は、VPN装置を含むネットワーク機器のアップデートを、原則として事業者の保守範囲として契約書に入れることが望ましいとしています。</p><h2 data-en="MAPPING" class="blue">要件ごとの対応表：外から確かめられる項目と、対象外の項目</h2><p>次の表は、令和8年度のチェックリスト（医療機関確認用）の項目と、2026年3月19日の事務連絡の確認項目を並べ、ホワイトハックが外から確かめられるかを書いたものです。番号はチェックリストの番号です。ホワイトハックはインターネットの外から試すサービスなので、院の中の体制・端末・書類にかかわる項目の多くは「対象外」です。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>求められていること（出典）</th><th>ホワイトハックで</th><th>中身</th></tr></thead><tbody><tr><td class="n">1-① 医療情報システム安全管理責任者を置く</td><td>対象外</td><td>院の中の役割の決め方なので、外からは確かめられません。</td></tr><tr><td class="n">2-① サーバ・端末・ネットワーク機器の一覧</td><td>一部</td><td>インターネットに出ている入口（院が把握していないサブドメイン、使い終わったのに残っているサーバー）があるかは外から確かめられます。院内の端末やサーバーの一覧づくりは対象外です。</td></tr><tr><td class="n">2-② リモートメンテナンス（保守）を使っている機器の有無を事業者に確かめる</td><td>一部</td><td>外から見えるVPN装置があるかは確かめられます。事業者に問い合わせて答えをもらうのは、院が行う手続きです。</td></tr><tr><td class="n">2-③ 事業者からMDS/SDSを出してもらう</td><td>対象外</td><td>事業者が出す書類のやり取りなので、当社は関わりません。</td></tr><tr><td class="n">2-④ 職種・担当業務ごとのアクセス権限</td><td>対象外</td><td>院内のシステムの設定なので、外からは見えません。</td></tr><tr><td class="n">2-⑤ 退職者や使っていないアカウントの削除</td><td>対象外</td><td>院内のアカウントの一覧は外から見えません。</td></tr><tr><td class="n">2-⑥ セキュリティパッチ（最新ファームウェア・更新プログラム）の適用</td><td>一部</td><td>インターネットに面したVPN装置とサイトに、メーカーが修正を出している穴が残っていないかは確かめられます。院内の端末とサーバーの更新は対象外です。</td></tr><tr><td class="n">2-⑦ パスワードは英数字混在の8桁以上（二要素認証までは13桁以上）</td><td>一部</td><td>VPN装置がパスワードだけで入れる状態かは確かめられます。職員が付けているパスワードの桁数は外からは分かりません。</td></tr><tr><td class="n">2-⑧ パスワードの使い回しの禁止</td><td>対象外</td><td>職員の運用なので、外からは確かめられません。</td></tr><tr><td class="n">2-⑨ USBストレージ等の接続の制限</td><td>対象外</td><td>院内の端末の設定なので対象外です。</td></tr><tr><td class="n">2-⑩ 不要なソフトウェア・サービスの停止</td><td>一部</td><td>インターネットから管理画面が開けるかは確かめられます。院内のサーバーで動いているサービスは対象外です。</td></tr><tr><td class="n">2-⑪⑫ 端末・サーバのログイン時の二要素認証</td><td>対象外</td><td>院内のアプリやOSのログインは、外からは試せません。</td></tr><tr><td class="n">2-⑬ アクセスログの管理</td><td>対象外</td><td>院内の記録の保存なので対象外です。</td></tr><tr><td class="n">2-⑭ ネットワーク機器の接続元制限</td><td>一部</td><td>当社が外から試したときに、VPN装置の入口まで届くかは診断書に書けます。許可する接続元の一覧が正しいかは、院と保守事業者が決めることです。</td></tr><tr><td class="n">3-① 連絡体制図</td><td>対象外</td><td>院が作る書類なので対象外です。</td></tr><tr><td class="n">3-② バックアップと復旧手順の確認</td><td>対象外</td><td>院内のデータの扱いなので対象外です。</td></tr><tr><td class="n">3-③ サイバー攻撃を想定したBCP</td><td>対象外</td><td>院が作る計画なので対象外です。</td></tr><tr><td class="n">4-① 1〜3の実施方法を運用管理規程などに定める</td><td>対象外</td><td>規程の文書づくりは引き受けていません。</td></tr><tr><td class="n">事務連絡：委託先との責任分界を契約で明確にする</td><td>対象外</td><td>院と保守事業者の契約の中身なので、当社は確かめられません。</td></tr><tr><td class="n">事務連絡：VPN装置がサポートの切れた製品になっていないか</td><td>一部</td><td>外から見える情報で機器の種類と版が分かる場合は、修正の出ている版かを確かめます。版が外から分からない機器もあります。</td></tr><tr><td class="n">事務連絡：管理画面やSSHがインターネットに出ていないか</td><td>確かめられる</td><td>外に出ている入口として、管理画面がインターネットから開ける状態かを確かめます。</td></tr><tr><td class="n">事務連絡：VPN接続が常時接続のまま放置されていないか</td><td>対象外</td><td>業務で必要なときだけつないでいるかは、院の運用なので外からは判断できません。</td></tr><tr><td class="n">事務連絡：多要素認証やアクセスコントロール</td><td>確かめられる</td><td>VPN装置がID・パスワードだけで入れる状態かを、承諾の範囲で外から試します。</td></tr></tbody></table></div><p>表の23行のうち、「確かめられる」は2行、「一部」は7行、「対象外」は14行です。チェックリストの全項目を「はい」にするには、院の中の作業（規程・連絡体制図・BCP・アカウントの整理）が別に要ります。当社の診断書は、そのうちインターネットに面した入口の項目について、確かめた日と結果を残すためのものです。</p><h2 data-en="ENTRANCES" class="amber">クリニック・医療機関で外から見える入口の例</h2><p>次の入口は、厚生労働省・東京都・被害を受けた医療機関が公開している資料に出てくるものです。</p><ul><li>保守用のVPN装置：厚生労働省は、半田病院・岡山県精神科医療センター・日本医科大学武蔵小杉病院の被害を、外部ネットワークとの接続点（保守用VPN装置）の穴の放置等として並べています。岡山県精神科医療センターの報告書は、保守用VPN装置の穴の放置、推測できるID・パスワード、接続元IPの制限が無かったことを挙げています。日本医科大学武蔵小杉病院は2026年1月の第5報で、医療機器の保守用VPN装置の穴を悪用した不正アクセスと発表しました。</li><li>ネットワーク機器の管理画面とSSH：2026年3月19日の事務連絡は、管理画面やSSHのポートが外から使える状態を「極めて危険」としています。</li><li>リモートゲートウェイ装置：東京都の医療機関診療情報サイバーセキュリティ対策支援事業（令和8年度）は、リモートゲートウェイ装置の購入・設置を補助の対象にしています。院の外とつなぐための装置で、インターネットに面します。</li></ul><p>このほか、ホワイトハックでは院のサイトとメールの設定も見ます。サイトの予約フォームやメールのなりすまし対策は、厚生労働省のチェックリストの項目には入っていません。チェックリストを埋めるための作業とは別に、外から見える入口をまとめて確かめるためのものです。</p><h2 data-en="VENDOR" class="blue">保守事業者が管理しているVPN装置を診断するとき</h2><p>クリニックでは、電子カルテや医療機器の保守事業者がVPN装置を置き、設定も事業者が持っていることがあります。ホワイトハックは、保守事業者が管理している機器を、保守事業者と医療機関の両方の承諾をいただいてから診断します。承諾が揃わないうちは、公開されている記録だけを見る無料の外部チェックにとどめます。</p><p>診断書には、見つけた穴ごとに危険の大きさと直し方、直すと止まるものを書きます。事務連絡が求める「責任分界の確認」を院が保守事業者と話すとき、どの穴が残っていたかを示す材料として使えます。保守契約の範囲を決めるのは院と保守事業者で、当社が契約の中身を判断することはしません。</p><h2 data-en="FREE CHECK" class="amber">国の外部接続点の確認と、診療所が自分で頼む確認</h2><p>厚生労働省の医療機関におけるサイバーセキュリティ確保事業では、2024〜2025年度に、病院の外部接続点に対するポートスキャンと脆弱性スキャンを遠隔で無償で行っていました。2026年度のこの事業は、電子カルテを導入した病院314施設が対象で、診療所は対象外です。診療所が同じように外から確かめるには、自分で頼む必要があります。</p><h2 data-en="FLOW" class="blue">診断の流れ</h2><ol><li><a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> に院のドメインを入れると、公開されている記録だけを見る無料の外部チェックが動きます。この段階で当社が院のサーバーや機器に接続することはありません。</li><li>当社が院のドメインの所有を確かめ、診断する範囲と日時を書面に書いて承諾をいただきます。</li><li>当社が、承諾をいただいた範囲だけ、インターネットの外から実際に入れるかを試します。データの書き換えや削除はしません。</li><li>当社が、見つけた穴ごとに危険の大きさ・直し方・直すと止まるものを書いた診断書をお渡しします。</li><li>スタンダードでは、当社が穴を直し、直ったかを外から確かめ直して、誰が・いつ・何を直したかを稼働証明書に記録します。</li></ol><h2 data-en="PRICE" class="amber">料金</h2><div class="tblwrap"><table class="cmp"><thead><tr><th>プラン</th><th>中身</th><th>料金（税別）</th></tr></thead><tbody><tr><td class="n">無料の外部チェック</td><td>whitehack.jp で、公開されている記録だけを見て外から見える穴を数える。証明書とドメインの期限も見る。院のサーバーには接続しない</td><td>0円</td></tr><tr><td class="n">スポット診断</td><td>承諾の範囲で、外から実際に入れるかを1回試し、診断書を渡す</td><td>5万円〜</td></tr><tr><td class="n">ライト</td><td>毎日の診断、変化があった日のお知らせ、毎月の報告</td><td>月3万円</td></tr><tr><td class="n">スタンダード</td><td>ライトの中身に加え、見つけた穴を当社が直し、直ったかを確かめ、毎月の稼働証明書を発行</td><td>月15万円</td></tr></tbody></table></div><p>スポット診断は、立入検査の前に1回だけ確かめたい場合の形です。ライトは、保守事業者が機器を入れ替えたあとや設定を変えたあとに、外から見える状態が変わった日をお知らせします。スタンダードは、見つけた穴の修正まで当社が引き受けます。保守事業者が管理している機器の修正は、保守事業者と相談して進めます。</p><h2 data-en="NOT INCLUDED">引き受けていないこと</h2><p>当社は、院内の端末やサーバーの監視（EDR）とWAFを引き受けていません。チェックリストの規程類・連絡体制図・BCPの作成、職員の教育、補助金の申請の代行も行っていません。24時間の監視、事故が起きたときの駆けつけ、フォレンジック調査は、ご相談に応じて個別にお見積りします。何をどこまで引き受けるかは、契約の前に書面でお伝えします。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=iryoservice" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargame（東京都新宿区）が提供するホワイトハックの、クリニック・医療機関向けのページです。当社が引き受けるのは、インターネットに面したVPN装置・サイト・メールの診断と、スタンダードでの修正です。院内の端末の監視（EDR）、WAF、規程類やBCPの作成、補助金の申請代行は引き受けていません。料金と範囲は契約の前に書面でお伝えします。</p>
+
+
+<h2>よくある質問</h2>
+<h3>クリニックのセキュリティ診断はいくらですか？</h3>
+<p>ホワイトハックでは、公開されている記録だけを見る外部チェックが whitehack.jp で無料、承諾の範囲で外から試すスポット診断が5万円〜、毎日の診断と毎月の報告のライトが月3万円、見つけた穴を当社が直すスタンダードが月15万円です（いずれも税別）。</p>
+<h3>厚労省のチェックリストを、ホワイトハックで全部「はい」にできますか？</h3>
+<p>できません。ホワイトハックはインターネットの外から試すサービスで、令和8年度のチェックリストと2026年3月19日の事務連絡の23項目のうち、外から確かめられるのは「確かめられる」2項目と「一部」7項目です。安全管理責任者の設置、連絡体制図、BCP、規程類などは院が整える項目です。</p>
+<h3>電子カルテの保守事業者が管理しているVPN装置も診断できますか？</h3>
+<p>保守事業者と医療機関の両方の承諾をいただいてから診断します。承諾が揃うまでは、公開されている記録だけを見る無料の外部チェックにとどめ、院や事業者の機器には接続しません。</p>
+<h3>診療所は国の外部接続点の確認を受けられますか？</h3>
+<p>厚生労働省の医療機関におけるサイバーセキュリティ確保事業は、2026年度は電子カルテを導入した病院314施設が対象で、診療所は対象外です。2024〜2025年度に病院向けに行われていたポートスキャンと脆弱性スキャンと同じ確認を診療所がするには、自分で頼む必要があります。</p>
+<h3>医療機関のセキュリティ診断で、電子カルテのデータを見たり書き換えたりしますか？</h3>
+<p>しません。無料の外部チェックは公開されている記録だけを見ます。スポット診断以降も、ドメインの所有確認と書面の承諾が揃ってから、承諾の範囲だけ外から試し、データの書き換えや削除はしません。</p>
+<h3>立入検査の前に1回だけ診断を頼めますか？</h3>
+<p>頼めます。1回だけ受ける場合はスポット診断（5万円〜・税別）で、見つけた穴ごとに危険の大きさと直し方を書いた診断書をお渡しします。立入検査で確かめられるのはチェックリストや規程類などの現物で、診断書はそのうち外に面した入口の確認の記録です。</p>
+<h3>医療機関のセキュリティを外注すると、院内のパソコンも見てもらえますか？</h3>
+<p>ホワイトハックは院内のパソコンの監視（EDR）を引き受けていません。院内の端末の管理、24時間の監視、事故時の駆けつけ、フォレンジック調査は、ご相談に応じて個別にお見積りします。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>厚生労働省 医療法施行規則の一部を改正する省令の施行について（2023年3月10日、PDF） <a href="https://www.mhlw.go.jp/content/10808000/001075881.pdf" target="_blank" rel="noopener">www.mhlw.go.jp/content/10808000/001075881.pdf</a></li>
+    <li>厚生労働省 令和8年度 医療機関・薬局におけるサイバーセキュリティ対策チェックリスト（PDF） <a href="https://www.mhlw.go.jp/content/10808000/001716185.pdf" target="_blank" rel="noopener">www.mhlw.go.jp/content/10808000/001716185.pdf</a></li>
+    <li>厚生労働省 令和8年度 チェックリストマニュアル（PDF） <a href="https://www.mhlw.go.jp/content/10808000/001716186.pdf" target="_blank" rel="noopener">www.mhlw.go.jp/content/10808000/001716186.pdf</a></li>
+    <li>厚生労働省 VPN装置等のネットワーク機器におけるサイバーセキュリティ対策の徹底について（2026年3月19日、PDF） <a href="https://www.mhlw.go.jp/content/10808000/001679871.pdf" target="_blank" rel="noopener">www.mhlw.go.jp/content/10808000/001679871.pdf</a></li>
+    <li>厚生労働省 医療情報システムの安全管理に関するガイドライン第7.0版 保守委託機関編（PDF） <a href="https://www.mhlw.go.jp/content/10808000/001716297.pdf" target="_blank" rel="noopener">www.mhlw.go.jp/content/10808000/001716297.pdf</a></li>
+    <li>厚生労働省 医療機関におけるサイバーセキュリティ確保事業 <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/cyber-security_00002.html" target="_blank" rel="noopener">www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/cyber-security_00002.html</a></li>
+    <li>東京都 医療機関診療情報サイバーセキュリティ対策支援事業 <a href="https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/cybersecurity" target="_blank" rel="noopener">www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/cybersecurity</a></li>
+    <li>岡山県精神科医療センター 報告書（PDF） <a href="https://www.okayama-pmc.jp/wp-content/uploads/2025/02/24bb9b94f7eb10eff58b605c01c384ad.pdf" target="_blank" rel="noopener">www.okayama-pmc.jp/wp-content/uploads/2025/02/24bb9b94f7eb10eff58b605c01c384ad.pdf</a></li>
+    <li>日本医科大学武蔵小杉病院 第5報 <a href="https://www.nms.ac.jp/kosugi-h/news/_28850.html" target="_blank" rel="noopener">www.nms.ac.jp/kosugi-h/news/_28850.html</a></li>
+    <li>ホワイトハック（株式会社AIdollargame） <a href="https://aidollargame.com/security/whitehack.html" target="_blank" rel="noopener">aidollargame.com/security/whitehack.html</a></li>
+    <li>whitehack.jp（無料の外部チェック） <a href="https://whitehack.jp/" target="_blank" rel="noopener">whitehack.jp/</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=iryoservice" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./iryo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">医療機関のサイバーセキュリティ対策【2026年版】</div></a>
+    <a href="./vpnservice.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">VPN機器の診断サービス</div></a>
+    <a href="./shindanservice.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">脆弱性診断サービス</div></a>
+    <a href="./vpn.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">VPN機器の脆弱性診断はどこに頼むか</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=iryoservice" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

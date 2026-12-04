@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>建設業のセキュリティ診断：日建連のガイドラインのうち、外から確かめられる項目を診断する（ホワイトハック） | AIdollargame</title>
+<meta name="description" content="日建連の協力会社向け資料（2026年9月修正）は、インターネットの出入口の確認と専門会社のペネトレーションテストを挙げています。ホワイトハックは、VPN・リモートデスクトップ・サイト・メールを外から診断し、穴を直します。スポット診断5万円〜、スタンダード月15万円（税別）。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/kensetsuservice.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="建設業のセキュリティ診断：日建連のガイドラインのうち、外から確かめられる項目を診断する（ホワイトハック）">
+<meta property="og:description" content="日建連の協力会社向け資料（2026年9月修正）は、インターネットの出入口の確認と専門会社のペネトレーションテストを挙げています。ホワイトハックは、VPN・リモートデスクトップ・サイト・メールを外から診断し、穴を直します。スポット診断5万円〜、スタンダード月15万円（税別）。">
+<meta property="og:url" content="https://aidollargame.com/security/kensetsuservice.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="建設業のセキュリティ診断">
+<meta name="twitter:description" content="日建連の協力会社向け資料（2026年9月修正）は、インターネットの出入口の確認と専門会社のペネトレーションテストを挙げています。ホワイトハックは、VPN・リモートデスクトップ・サイト・メールを外から診断し、穴を直します。スポット診断5万円〜、スタンダード月15万円（税別）。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "建設業のセキュリティ診断",
+   "item": "https://aidollargame.com/security/kensetsuservice.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "建設業のセキュリティ診断：日建連のガイドラインのうち、外から確かめられる項目を診断する（ホワイトハック）",
+ "description": "日建連の協力会社向け資料（2026年9月修正）は、インターネットの出入口の確認と専門会社のペネトレーションテストを挙げています。ホワイトハックは、VPN・リモートデスクトップ・サイト・メールを外から診断し、穴を直します。スポット診断5万円〜、スタンダード月15万円（税別）。",
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部",
+  "url": "https://aidollargame.com/security/editorial.html"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  },
+  "url": "https://aidollargame.com/company.html",
+  "sameAs": [
+   "https://whitehack.jp/"
+  ]
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/kensetsuservice.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "建設業 セキュリティ診断"
+  },
+  {
+   "@type": "Thing",
+   "name": "建設業 脆弱性診断"
+  },
+  {
+   "@type": "Thing",
+   "name": "建設業 セキュリティ 外注"
+  },
+  {
+   "@type": "Thing",
+   "name": "協力会社 情報セキュリティ 対策"
+  },
+  {
+   "@type": "Thing",
+   "name": "日建連 情報セキュリティ ガイドライン 対応"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "建設業のセキュリティ診断はいくらで頼めますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ホワイトハックでは、1回だけのスポット診断が5万円〜、毎日の診断と毎月の報告のライトが月3万円、見つけた穴を当社が直すスタンダードが月15万円です（いずれも税別）。公開されている記録だけを見る外部チェックは whitehack.jp で無料です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "元請から情報セキュリティのチェックシートが届きました。回答を書いてもらえますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ホワイトハックは回答の文章を代わりに書くサービスではありません。外から見える入口を診断して直し、スタンダードではその記録を毎月の稼働証明書で渡すので、「外部からの診断をしているか」「見つかった穴にどう対応したか」という質問に日付つきで答えられます。回答の作り方は <a href=\"./checksheet.html\" style=\"color:#111111;text-decoration:underline;\">チェックシートが届いたら</a> にまとめています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "日建連のガイドラインは、協力会社にペネトレーションテストを求めていますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "協力会社向けの資料は、ランサムウェアの侵入予防の3段階目として「セキュリティ専門会社によるペネトレーション（侵入）テスト」とアセスメント・助言を挙げています。その前の段階として、自社のインターネットの出入口の確認と、不要なポートを閉じて脆弱性を無くすことを書いています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "現場事務所のインターネットVPNも診断できますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "書面で承諾をいただいた範囲で、VPN機器に修正の出ている穴が残っていないか、パスワードだけで入れる状態になっていないかを外から確かめます。機器を通信会社や販売店が管理している場合は、範囲に入れるかを事前に一緒に決めてください。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "小さな協力会社でも頼めますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "頼めます。ホワイトハックは社内にセキュリティの担当者がいない中小企業向けのサービスです。まず whitehack.jp で、会社のドメインから外に見えている物を無料で確かめられます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "建設業もSCS評価制度の星を取る必要がありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAは取得は任意で、業種を問わないとしています。元請から求められた場合に星を取るかどうかは当事者同士で決めます。ホワイトハックの記録は星の代わりにはなりません。当社はSCS評価制度の評価機関ではなく、SCSセキュリティ専門家の登録もしていません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "元請が協力会社に対策を求めるときに、気を付けることは？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "日建連の資料は、要請の方法や中身が独占禁止法の優越的地位の濫用にならないよう、経済産業省と公正取引委員会の「取引先とのパートナーシップの構築に向けて」（2022年10月28日）を守り、特に「第3 取引先との関係構築」に留意するよう書いています。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Service",
+ "name": "ホワイトハック：建設業のセキュリティ診断",
+ "serviceType": "建設業のセキュリティ診断",
+ "provider": {
+  "@type": "Organization",
+  "name": "株式会社AIdollargame",
+  "url": "https://aidollargame.com/company.html"
+ },
+ "areaServed": "JP",
+ "url": "https://aidollargame.com/security/kensetsuservice.html",
+ "offers": [
+  {
+   "@type": "Offer",
+   "name": "スポット診断",
+   "price": "50000",
+   "priceCurrency": "JPY",
+   "description": "5万円〜（税別）"
+  },
+  {
+   "@type": "Offer",
+   "name": "ライト",
+   "price": "30000",
+   "priceCurrency": "JPY",
+   "description": "月額（税別）"
+  },
+  {
+   "@type": "Offer",
+   "name": "スタンダード",
+   "price": "150000",
+   "priceCurrency": "JPY",
+   "description": "月額（税別）。見つけた穴の修正まで"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">CONSTRUCTION ASSESSMENT</div>
+  <h1>建設業のセキュリティ診断：日建連のガイドラインのうち、外から確かめられる項目を診断する（ホワイトハック）</h1>
+  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" width="1024" height="683" fetchpriority="high" decoding="async" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さってからまっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>ホワイトハックは、日本建設業連合会の「協力会社における情報セキュリティ対策について」（2026年9月修正）が挙げる、インターネットの出入口（インターネットVPN・リモートデスクトップ・不要なポート）の確認と、専門会社によるペネトレーションテストを引き受け、見つけた穴を直します。EDR、バックアップ、教育は対象外です。料金はスポット診断5万円〜、スタンダード月15万円です（いずれも税別）。</div>
+
+<h2 data-en="SERVICE" class="blue">建設会社で、ホワイトハックが見るところ</h2><p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の穴をインターネットの外から調べ、見つけた穴を直すところまで引き受けるサービスです。建設会社では、外から社内のネットワークに入るインターネットVPN、外から本社のパソコンを操作するリモートデスクトップ、会社のサイトとメールが、外から見える入口になります。</p><p>元請の建設会社から、協力会社に情報セキュリティのチェックシートが届く場面が増えています。ホワイトハックは、チェックシートの文章を代わりに書くサービスではなく、外から見える入口を診断して直し、その記録を残すサービスです。建設業のガイドラインの一覧は <a href="./gyoshu.html" style="color:#111111;text-decoration:underline;">建設業・工場・学校のセキュリティ対策</a> にあります。</p><h2 data-en="GUIDELINE" class="amber">日建連のガイドラインが協力会社に求めていること</h2><h3>日建連の5本のガイドライン</h3><p>日本建設業連合会（日建連）は、建設現場の情報セキュリティについて、次の5本を公開しています。</p><ul><li>建設現場における情報セキュリティガイドライン（2024年2月修正）</li><li>元請会社における情報セキュリティガイドライン（2026年9月修正）</li><li>協力会社における情報セキュリティ対策について（2026年9月修正）</li><li>建設現場ネットワークガイドライン（2024年12月改訂）：オンラインストレージなどクラウドサービスの使い方を中心に追加</li><li>建設現場におけるスマートデバイス利用に関するセキュリティガイドライン（2024年2月修正）</li></ul><p>建設現場ネットワークガイドラインは、書いてある対策は今の情報セキュリティのリスクに対応できる最低限の指針で、内容に準拠していればリスク対策は万全というものではない、と断っています。個別の工事の条件や新しいリスクへの対策は、関係者と協議して決めるよう書いています。</p><h3>元請会社に求めていること</h3><p>元請会社向けのガイドラインは、安全や品質と同じく、情報セキュリティでも協力会社に対する管理責任は元請会社にあると書いています。使う人は現場所長と現場の担当者です。現場の稼働中には「情報セキュリティパトロール」を定期的に行い、添付資料4の「情報セキュリティチェックシート（現場代表者・機器取扱者用）」を協力会社の責任者に配って回答してもらい、必要なら対策を指導する、としています。チェックシートは最低年に1回が望ましいとされています。</p><h3>協力会社に求めていること</h3><p>協力会社向けの資料（2010年6月初版、2026年9月修正）は、元請会社が協力会社に対策の強化を促すときの参考資料です。建設業ではこれまで、図面やパソコンの紛失、工事写真のSNSへの投稿といった内部の過失による事故が多かったが、2016年以降はサイバー攻撃が増え、2019年ごろからは情報を盗んだうえでファイルを暗号化して身代金を求める二重脅迫型のランサムウェアの被害が増え続けている、と書いています。</p><p>会社としての取り組みは、管理体制の構築、具体的な施策とルール化、教育、事故のときの対応の4つです。管理体制では、責任者と担当者を決め、情報セキュリティのチェックを定期的に（例：年1回以上）行い、チェックシートで見つかった不備は、必要に応じてセキュリティの専門会社にも相談して直す、としています。</p><p>技術面では、パスワードの管理、パソコン・サーバー・ネットワーク機器のOSの修正、メーカーのサポートがある版の利用、データの暗号化、アクセスの記録、迷惑メールを取り除く機能のあるメールの利用を挙げています。ランサムウェアへの備えでは、侵入の予防として次の3段階を書いています。</p><ol><li>自社のインターネットの出入口を確かめる：SHODANなどの道具で、不要なポートが開いていないか、リモートデスクトップ（RDP）やインターネットVPNの状態を確かめる。</li><li>出入口を固める：不要なポートを閉じる・制限する、脆弱性を無くす。</li><li>本格的に調べて対策する：セキュリティの専門会社によるペネトレーション（侵入）テストと、アセスメント・助言。</li></ol><p>そのほか、お助け隊サービスの利用、EDRの導入、Active Directoryの管理者権限の管理、バックアップと復旧の訓練、監査の記録、サイバー保険の検討、被害が出たときの警察やIPAへの相談を挙げています。</p><p>二次以降の協力会社を置くときは、情報セキュリティの面からも元請会社の承認を得る必要があるとしています。また、対策を求めるときは、独占禁止法の優越的地位の濫用にならないよう、経済産業省と公正取引委員会の「サプライチェーン全体のサイバーセキュリティ向上のための取引先とのパートナーシップの構築に向けて」（2022年10月28日）を守るよう書いています。</p><h2 data-en="MAPPING" class="blue">協力会社向けの項目ごとの対応表</h2><p>協力会社向けの資料に書かれた技術面の項目と体制の項目を、ホワイトハックの範囲と並べました。対象外の項目は、貴社で進めるか、それぞれのサービスに頼むものです。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>ガイドラインの項目</th><th>ホワイトハックでの扱い</th><th>中身</th></tr></thead><tbody><tr><td class="n">自社のインターネットの出入口を確かめる（不要なポート・RDP・インターネットVPN）</td><td>確かめられる</td><td>外に出ている入口、会社が把握していないサブドメイン、使い終わったのに残っているサーバー、VPN機器の状態を外から確かめる</td></tr><tr><td class="n">出入口を固める（不要なポートを閉じる・脆弱性を無くす）</td><td>スタンダードで当社が直す</td><td>直すと現場事務所からつながらなくなる、といった影響を先に洗い出してから直し、直ったかを確かめ直す</td></tr><tr><td class="n">専門会社によるペネトレーションテスト</td><td>確かめられる</td><td>書面の承諾の範囲で、外から実際に入れるかを試す（スポット診断）</td></tr><tr><td class="n">ネットワーク機器・サーバーのOSの修正、サポートのある版の利用</td><td>一部</td><td>外に出ている機器とサイトで、修正の出ている穴や古い版のまま公開されているソフトを探す。社内のパソコンは対象外</td></tr><tr><td class="n">パスワードの管理</td><td>一部</td><td>VPN機器がパスワードだけで入れる状態かを確かめる。社員のパスワードのルールは対象外</td></tr><tr><td class="n">メールの扱い</td><td>一部</td><td>会社のドメインをかたった偽メールを止める設定（SPF・DKIM・DMARC）を確かめる。迷惑メールを取り除くサービスの選定は対象外</td></tr><tr><td class="n">EDR（ふるまい検知型のウイルス対策）</td><td>対象外</td><td>パソコンの監視は引き受けていない</td></tr><tr><td class="n">Active Directoryの管理者権限の管理</td><td>対象外</td><td>社内の権限の設定は扱わない</td></tr><tr><td class="n">バックアップと復旧の訓練</td><td>対象外</td><td>バックアップの仕組みは扱わない</td></tr><tr><td class="n">監査の記録（ログ）の取得</td><td>対象外</td><td>機器のログは扱わない</td></tr><tr><td class="n">サイバー保険の加入</td><td>対象外</td><td>保険の案内はしていない</td></tr><tr><td class="n">情報セキュリティ教育</td><td>対象外</td><td>教育は行わない</td></tr><tr><td class="n">管理体制と年1回以上のチェック</td><td>対象外</td><td>チェックシートの記入は貴社が行う。スタンダードの稼働証明書は、外からの診断と修正をした日付を示す記録として添えられる</td></tr><tr><td class="n">建設現場ネットワークの構築と運用</td><td>対象外</td><td>現場のネットワークの構築・設定は行わない</td></tr></tbody></table></div><h2 data-en="ENTRANCES" class="amber">建設会社で、外から見えている入口の例</h2><p>日建連の資料が名前を挙げている入口と、会社に共通する入口です。</p><ul><li>インターネットVPN：外から社内のネットワークに入るための入口です。協力会社向けの資料は、出入口として確かめる物に名前を挙げています。修正の出ている穴の放置については <a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性</a> にまとめています。</li><li>リモートデスクトップ（RDP）：外から社内のパソコンを操作するための入口です。同じく資料が確かめる物に挙げています。</li><li>不要に開いているポート：資料は、SHODANなどの道具で外から見えるかを確かめるよう書いています。SHODANのような検索の道具では、誰でも外からその状態を見られます。</li><li>会社のサイトとメール：施主や協力会社との連絡の窓口です。会社のドメインをかたった偽メールで、振込先の変更を頼まれる被害につながります（<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺</a>）。</li></ul><h2 data-en="SCS" class="blue">SCS評価制度と建設業</h2><p>経済産業省とIPAの「サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）」は、IPAのよくある質問で業種や規模を問わないとされていて、建設業の会社も星を取れます。星3と星4の申請受付は2027年3月の予定です。星の取得を公共事業の入札の条件にするかは、調達する機関の判断です。2026年11月30日時点で、国土交通省が星を入札の条件にするとした発表は確認できず（未確認）です。詳しくは <a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度とは</a> にあります。</p><h2 data-en="FLOW" class="amber">診断の流れ</h2><ol><li>会社のドメインを <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> に入れます。公開されている記録だけを見て、外から見えるサブドメインやメールの設定、証明書を確かめます。本社や現場事務所の機器には接続しません。</li><li>ドメインを貴社が持っていることを確かめ、診断する範囲と日時を書面で承諾いただきます。VPN機器を通信会社や機器の販売店が管理しているなら、範囲に入れるかをここで決めます。</li><li>承諾の範囲で、外から実際に入れるかを試します。図面や工事のデータを書き換えたり削除したりはしません。</li><li>見つけた穴ごとに、危険の大きさ、直し方、直すと止まるものを書いた診断書をお渡しします。</li><li>スタンダードでは当社が穴を直し、直ったかを外から確かめ直して、誰が・いつ・何を直したかを毎月の稼働証明書（診断と修正の記録を当社がまとめた毎月の書面）に残します。</li></ol><h2 data-en="PRICE" class="blue">料金</h2><div class="tblwrap"><table class="cmp"><thead><tr><th>プラン</th><th>建設会社で受け取れるもの</th><th>料金（税別）</th></tr></thead><tbody><tr><td class="n">無料の外部チェック</td><td>公開されている記録だけを見た結果を画面で表示。機器には接続しない</td><td>0円</td></tr><tr><td class="n">スポット診断</td><td>承諾の範囲でVPN機器・サイト・メールを外から試し、診断書を渡す</td><td>5万円〜</td></tr><tr><td class="n">ライト</td><td>毎日の診断、変化があった日のお知らせ、毎月の報告</td><td>月3万円</td></tr><tr><td class="n">スタンダード</td><td>ライトの中身に加え、見つけた穴を当社が直して確かめ直し、毎月の稼働証明書を発行</td><td>月15万円</td></tr></tbody></table></div><h2 data-en="NOT INCLUDED" class="amber">引き受けていないこと</h2><p>パソコンの監視（EDR）とWAFは引き受けていません。チェックシートの回答の作成、現場のネットワークの構築、教育も行っていません。24時間の監視、事故が起きたときの駆けつけ、<a href="./forensic.html" style="color:#111111;text-decoration:underline;">フォレンジック</a>調査は、ご相談に応じて個別にお見積りします。何をどこまで引き受けるかは、契約の前に書面でお伝えします。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=kensetsuservice" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargame（東京都新宿区）が提供するホワイトハックのページです。建設会社では、インターネットVPN・リモートデスクトップ・サイト・メールなど外から見える入口を診断し、スタンダードでは見つけた穴を当社が直します。チェックシートの回答の作成、現場のネットワークの構築、パソコンの監視（EDR）は引き受けていません。範囲と料金は契約の前に書面でお伝えします。</p>
+
+
+<h2>よくある質問</h2>
+<h3>建設業のセキュリティ診断はいくらで頼めますか？</h3>
+<p>ホワイトハックでは、1回だけのスポット診断が5万円〜、毎日の診断と毎月の報告のライトが月3万円、見つけた穴を当社が直すスタンダードが月15万円です（いずれも税別）。公開されている記録だけを見る外部チェックは whitehack.jp で無料です。</p>
+<h3>元請から情報セキュリティのチェックシートが届きました。回答を書いてもらえますか？</h3>
+<p>ホワイトハックは回答の文章を代わりに書くサービスではありません。外から見える入口を診断して直し、スタンダードではその記録を毎月の稼働証明書で渡すので、「外部からの診断をしているか」「見つかった穴にどう対応したか」という質問に日付つきで答えられます。回答の作り方は <a href="./checksheet.html" style="color:#111111;text-decoration:underline;">チェックシートが届いたら</a> にまとめています。</p>
+<h3>日建連のガイドラインは、協力会社にペネトレーションテストを求めていますか？</h3>
+<p>協力会社向けの資料は、ランサムウェアの侵入予防の3段階目として「セキュリティ専門会社によるペネトレーション（侵入）テスト」とアセスメント・助言を挙げています。その前の段階として、自社のインターネットの出入口の確認と、不要なポートを閉じて脆弱性を無くすことを書いています。</p>
+<h3>現場事務所のインターネットVPNも診断できますか？</h3>
+<p>書面で承諾をいただいた範囲で、VPN機器に修正の出ている穴が残っていないか、パスワードだけで入れる状態になっていないかを外から確かめます。機器を通信会社や販売店が管理している場合は、範囲に入れるかを事前に一緒に決めてください。</p>
+<h3>小さな協力会社でも頼めますか？</h3>
+<p>頼めます。ホワイトハックは社内にセキュリティの担当者がいない中小企業向けのサービスです。まず whitehack.jp で、会社のドメインから外に見えている物を無料で確かめられます。</p>
+<h3>建設業もSCS評価制度の星を取る必要がありますか？</h3>
+<p>IPAは取得は任意で、業種を問わないとしています。元請から求められた場合に星を取るかどうかは当事者同士で決めます。ホワイトハックの記録は星の代わりにはなりません。当社はSCS評価制度の評価機関ではなく、SCSセキュリティ専門家の登録もしていません。</p>
+<h3>元請が協力会社に対策を求めるときに、気を付けることは？</h3>
+<p>日建連の資料は、要請の方法や中身が独占禁止法の優越的地位の濫用にならないよう、経済産業省と公正取引委員会の「取引先とのパートナーシップの構築に向けて」（2022年10月28日）を守り、特に「第3 取引先との関係構築」に留意するよう書いています。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <ul>
+    <li>日本建設業連合会 情報セキュリティガイドライン <a href="https://www.nikkenren.com/kenchiku/ict/security/guideline.html" target="_blank" rel="noopener">www.nikkenren.com/kenchiku/ict/security/guideline.html</a></li>
+    <li>日本建設業連合会 協力会社における情報セキュリティ対策について（2026年9月修正） <a href="https://www.nikkenren.com/publication/detail.html?ci=371" target="_blank" rel="noopener">www.nikkenren.com/publication/detail.html?ci=371</a></li>
+    <li>日本建設業連合会 元請会社における情報セキュリティガイドライン（2026年9月修正） <a href="https://www.nikkenren.com/publication/detail.html?ci=338" target="_blank" rel="noopener">www.nikkenren.com/publication/detail.html?ci=338</a></li>
+    <li>日本建設業連合会 建設現場ネットワークガイドライン（2024年12月改訂） <a href="https://www.nikkenren.com/publication/detail.html?ci=340" target="_blank" rel="noopener">www.nikkenren.com/publication/detail.html?ci=340</a></li>
+    <li>公正取引委員会 サプライチェーン全体のサイバーセキュリティ向上のための取引先とのパートナーシップの構築に向けて <a href="https://www.jftc.go.jp/dk/guideline/unyoukijun/cyber_security.html" target="_blank" rel="noopener">www.jftc.go.jp/dk/guideline/unyoukijun/cyber_security.html</a></li>
+    <li>IPA SCS評価制度 よくある質問 <a href="https://www.ipa.go.jp/security/scs/faq.html" target="_blank" rel="noopener">www.ipa.go.jp/security/scs/faq.html</a></li>
+    <li>ホワイトハック（株式会社AIdollargame） <a href="https://aidollargame.com/security/whitehack.html" target="_blank" rel="noopener">aidollargame.com/security/whitehack.html</a></li>
+    <li>whitehack.jp（無料の外部チェック） <a href="https://whitehack.jp/" target="_blank" rel="noopener">whitehack.jp/</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=kensetsuservice" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./gyoshu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">建設業・工場・学校のセキュリティ対策【2026年版】</div></a>
+    <a href="./checksheet.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">セキュリティチェックシートの回答支援の比較【2026年版】</div></a>
+    <a href="./scs.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SCS評価制度（星3・星4）【2026年版】</div></a>
+    <a href="./vpnservice.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">VPN機器の診断サービス</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=kensetsuservice" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

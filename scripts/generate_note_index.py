@@ -32,6 +32,7 @@ JST = timezone(timedelta(hours=9))
 # note記事と、同じ内容を自社サイトにも置いてある記事の対応。
 # 両方向にリンクを張るためのもの。新しく対応をつけたらここに足す。
 HP_COUNTERPART = {
+    "n63a3dfda22be": ("articles/ai-angou-hakken-nsa-taryoshi-2026.html", "AIが「今の暗号の一部に関わる発見」をした。米国家安全保障局は新しい暗号への移行を急げと勧告し、ビットコインは5万ドル近くまで下落。米政府も大手各社も、何が見つかったのかを明かしていない"),
     "ne91443bdb260": ("articles/seisei-ai-hanzai-akuyou-73-2026.html", "生成AIへの不安の1位は「犯罪に悪用される」で73%。警察庁の報告書には、19歳がAIでランサムウェアを作り、15歳がAIで直した攻撃で4万6,800件を退会させた事件が並んでいた"),
     "nec9634648961": ("articles/jinkei-robot-chugoku-nihon-kachisuji-2026.html", "人型ロボットの87%は中国製になった。日本は工場のロボットの導入台数でも米国に抜かれて3位。"),
     "nb85066672dc5": ("articles/chusho-security-toushi-ransomware-2026.html", "日本の中小企業の62.6%は、3年間セキュリティにお金を使っていないが、もう他人事ではない現実"),

@@ -57,7 +57,7 @@
  "headline": "DMARC・SPFのチェック：自社のドメインを入れて、なりすましメール対策を確かめる（無料）",
  "description": "自社のドメインを入れるだけで、SPF・DMARC・MXの記録をその場で確かめられる無料の道具。入れたドメインは当社に送られず、ブラウザから公開DNSに問い合わせるだけ。足りない設定と直し方も表示します。",
  "datePublished": "2026-12-04",
- "dateModified": "2026-12-04",
+ "dateModified": "2026-12-06",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -137,6 +137,78 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "当社には送られず、保存もしません。お使いのブラウザから、Cloudflare社の公開DNS（1.1.1.1）に問い合わせるだけです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "「このメールはなりすましメールの可能性があります」はどのメールソフトの表示ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ドコモメールの警告です。ドコモは2025年1月から、送信ドメイン認証（DMARC）に成功していないメールに警告を出しており、認証に失敗したメールにこの文言を表示します（ドコモ公式ページ）。Yahoo!メール・auメール・Gmail・Outlookにも似た警告がありますが、文言と印は製品ごとに違います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "「このメールは送信ドメイン認証が行われておりません」と出るのはなぜですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ドコモメールの警告で、送信元のドメインがSPF・DKIM・DMARCなどの認証を入れていないため、送信元が正しいかを確認できないときに出ます。偽のメールと決まったわけではありませんが、送った会社が認証の設定を入れると消えます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "なりすましの警告が出たメールは開いても大丈夫ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "本文を見るだけなら、返信・URLを開く・添付をダウンロードする操作をしなければ、直ちに被害になるとは限りません。Yahoo!メールとY!mobileのヘルプは、警告が出たメールではこの3つの操作に十分注意するよう案内しています。本物かどうかは、メールに書かれていない連絡先で相手に確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "本物のメールに、なりすましの警告が出ることはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "あります。Gmailのヘルプは、認証されていないメールが必ず迷惑メールとは限らず、正規の組織でも認証が正しく動かないことがあると書いています。Yahoo!メールのヘルプも、企業が配信代行の会社を使うと、正規のメールでもドメインが一致しないことがあると説明しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Gmailでメールが認証されているかを確かめるには？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "パソコンでは、メールを開いて返信アイコンの横の「その他」から「メッセージのソースを表示」を選びます。Androidのアプリでは「詳細を表示」から「セキュリティの詳細を表示」を開き、「送信元」と「署名元」にドメインが出ていれば認証済みです（Gmailヘルプ）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Outlookで送信者の写真に「?」が出るのはなぜですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftのヘルプによると、認証の技術で送信者を確認できないときに出ます。普段は「?」が出ない相手から突然出た場合は、なりすましの可能性があります。対象はOutlook.com、Outlookontheweb、新しいOutlookforWindows、Outlook2021・2024などです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Yahoo!メールの「認証情報がありません」とは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "届いたメールに、送信元を確かめるための認証の情報が含まれていないときに出る警告です。Yahoo!メールは他に、SPF・DKIM・DMARCがすべて失敗したときの「なりすまし」の警告と、認証したドメインとFromのドメインが違うときの「ドメイン不一致」の警告を出します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "取引先から「貴社のメールになりすまし警告が出る」と言われたら、最初に何をしますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "警告が出た画面とメールのヘッダーを送ってもらい、ヘッダーのAuthentication-Resultsでspf・dkim・dmarcのどれが失敗しているかを見ます。同時に、自社のドメインのSPFとDMARCの記録を、このページの入力欄で確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DKIMの設定をドメインだけで確かめられないのはなぜですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DKIMの公開鍵は「セレクタ._domainkey.ドメイン」という名前でDNSに置かれ、セレクタは会社や送信サービスごとに違うためです（RFC6376）。届いたメールのヘッダーのDKIM-Signatureの行のs=にセレクタが書かれているので、それを使うと確かめられます。"
    }
   }
  ]
@@ -273,7 +345,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">MAIL CHECK</div>
   <h1>DMARC・SPFのチェック：自社のドメインを入れて、なりすましメール対策を確かめる（無料）</h1>
-  <div class="meta"><span>2026 / 12 / 04</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+  <div class="meta"><span>2026 / 12 / 06 更新</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
 </div>
 <article class="body">
 
@@ -355,6 +427,9 @@ $('mc-b').addEventListener('click',run);$('mc-d').addEventListener('keydown',fun
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=mailcheck" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
 </div>
 
+<!-- round24 -->
+<h2 data-en="WARNING TEXT">「このメールはなりすましメールの可能性があります」はどのメールソフトの表示か</h2><p>「なりすましの可能性があります」という警告は、受け取った人のメールサービスが、届いたメールの送信元を確かめる仕組み（SPF・DKIM・DMARC）で確認できなかったときに出します。文言と出る条件は製品ごとに違います。下の表は、各社の公式ヘルプで確かめた物だけを並べました（2026年12月6日確認）。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>製品</th><th>表示（公式ヘルプに載っている文言・印）</th><th>出る条件（公式の説明）</th></tr></thead><tbody><tr><td>ドコモメール（2025年1月提供開始）</td><td>「このメールはなりすましメールの可能性があります。」／「このメールは送信ドメイン認証が行われておりません。」（公式ページの画像に付いた説明文の文言）</td><td>送信ドメイン認証（DMARC）に成功していないとき。認証に失敗したメールは前者、送信元が認証を入れていないメールは後者</td></tr><tr><td>Y!mobile メールアプリ（v4.2.13以降に受信したメール）</td><td>なりすましメールの警告（一覧画面と本文画面）</td><td>送信元のドメインの認証が失敗したとき</td></tr><tr><td>Yahoo!メール</td><td>なりすましの警告、ドメイン不一致の警告、「認証情報がありません」の3種類</td><td>SPF・DKIM・DMARCがすべて失敗したとき／認証は通ったが、認証したドメインとFromのドメインが違うとき／メールに認証の情報が無いとき</td></tr><tr><td>auメール</td><td>認証失敗は赤枠、未認証は黄色の枠でメッセージ</td><td>SPF・DKIM・DMARCの認証に失敗したとき（赤）、送信元の設定で未認証になったとき（黄）</td></tr><tr><td>Gmail</td><td>送信者の名前の横に疑問符</td><td>SPFまたはDKIMで認証されていないとき。転送されたメールは、ARCで前の認証の失敗が示されると未認証になる</td></tr><tr><td>Outlook（Outlook.com、Outlook on the web、新しいOutlook for Windows、Outlook 2021・2024）</td><td>送信者の写真に「?」。差出人と実際の送信者が違うと、下線付きの「経由」で実際の送信者を表示</td><td>認証の技術で送信者を確認できないとき</td></tr></tbody></table></div><p>Gmailには、もう1つ「このメールは詐欺である可能性があります」という警告があります。これは認証の失敗ではなく、Gmailの連絡先に入っている相手から届いたメールに、不審なリンクや、お金・個人情報を求める内容があるときに出ます。相手のアカウントが乗っ取られて送られた可能性を知らせる表示で、上の表の警告とは理由が違います。</p><p>どの製品も、警告は「送信元を確認できなかった」ことを知らせる表示で、メールが詐欺だと決めたものではありません。Gmailのヘルプは、認証されていないメールが必ず迷惑メールとは限らないと書いています。反対に、Yahoo!メールのヘルプは、認証が通ったメールでも悪質な場合があると書いています。</p><h2 data-en="FOR RECIPIENTS">警告が出たメールを受け取った人がすること</h2><p>ここは、自分の受信箱に警告付きのメールが届いた人向けの手順です。Yahoo!メールとY!mobileの公式ヘルプが案内している順番に沿っています。</p><ol><li>返信しない。本文のURLを開かない。添付ファイルをダウンロードしない。</li><li>本当に相手が送ったかを、メールに書かれていない連絡先で確かめる。相手が取引先や知人なら普段使っている電話やチャットで、企業なら公式サイトやカスタマーサポートで確かめます。メールの中の電話番号やURLは、偽のサイトや偽の窓口の可能性があるので使いません。</li><li>差出人のアドレスを1文字ずつ見る。Yahoo!メールのヘルプは、公式のドメインに1文字足したり、文字列を加えたりした紛らわしいドメインに注意するよう書いています。</li><li>認証の結果を見る（下の表）。どの仕組みで失敗したかが分かると、相手の会社に伝えるときに話が早くなります。</li><li>怪しいと判断したら報告する。Outlook.comでは、メッセージを選んでフィッシングとして報告できます（報告しても送信者はブロックされないので、必要なら受信拒否リストに入れます）。Gmailの「このメールは詐欺である可能性があります」の警告には「これを不審なメッセージとして報告」のボタンがあります。会社のメールなら、社内の担当者にも転送して知らせます。</li></ol><div class="tblwrap"><table class="cmp"><thead><tr><th>メールソフト</th><th>認証の結果やヘッダーを見る場所（公式ヘルプの手順）</th></tr></thead><tbody><tr><td>Gmail（パソコン）</td><td>メールを開き、返信アイコンの横の「その他」から「メッセージのソースを表示」</td></tr><tr><td>Gmail（Androidのアプリ）</td><td>「詳細を表示」から「セキュリティの詳細を表示」。「送信元」にドメイン名、「署名元」に送信元のドメインが出ていれば認証済み</td></tr><tr><td>Outlook（パソコン）</td><td>メールを開き、「ファイル」から「プロパティ」。「インターネット ヘッダー」の欄</td></tr><tr><td>Yahoo!メール</td><td>メールを選び、「その他」から「詳細ヘッダーを表示」</td></tr><tr><td>auメール</td><td>右側のアイコンをタップし、「このメールの認証情報」</td></tr><tr><td>Apple Mail</td><td>「表示」から「メッセージ」、「すべてのヘッダ」</td></tr><tr><td>Thunderbird</td><td>「表示」から「メッセージ ソース」</td></tr></tbody></table></div><p>ヘッダーの中の Authentication-Results という行に、spf=pass や dkim=fail のように、仕組みごとの結果が書かれます（行の書き方はインターネットの標準の文書 RFC 8601 で決まっています）。開いたリンクに IDやパスワード、カードの番号を入れてしまった場合は、すぐにそのサービスのパスワードを変え、カード会社に連絡します。会社のパソコンで添付を開いた場合は <a href="./emergency.html" style="color:#111111;text-decoration:underline;">被害に遭ったときの初動</a> の順番で動きます。</p><h2 data-en="FOR SENDERS">自社のメールに警告が出たと言われたとき：送った会社が原因を確かめる手順</h2><p>取引先から「貴社のメールに、なりすましの可能性と出る」と言われたときは、送った会社の設定が原因のことがほとんどです。各社がどんな条件で警告を出すかは <a href="./keikoku.html" style="color:#111111;text-decoration:underline;">自社のメールに「なりすましの可能性」と出たときに直すこと</a> にまとめました。ここでは、どこが失敗しているかを確かめる順番を書きます。</p><ol><li>取引先に、警告が出た画面と、そのメールのヘッダー（上の表の手順でコピーした物）を送ってもらう。どの製品で出たか、いつ送ったメールかも聞きます。</li><li>このページの入力欄に自社のドメインを入れ、SPFとDMARCの記録があるか、SPFが2つになっていないか、最後が「+all」になっていないかを見る。</li><li>ヘッダーの Authentication-Results で、spf・dkim・dmarc のどれが fail かを見る。Google Workspace の管理者ヘルプは、ヘッダーを Google 管理者ツールボックスの Messageheader に貼り付け、SPF・DKIM・DMARCの3つすべてに合格しているかを確かめる方法を案内しています。</li><li>失敗した仕組みごとに、下の表の原因を調べる。</li><li>直した後に、自社から取引先と同じメールサービス（Gmailや携帯会社のメール）の自分のアドレスに送り、警告が消えたかを確かめる。</li></ol><div class="tblwrap"><table class="cmp"><thead><tr><th>ヘッダーの結果</th><th>よくある原因（Google Workspace と各社のヘルプの説明）</th><th>確かめること</th></tr></thead><tbody><tr><td>spf=fail / softfail</td><td>送ったサーバーのIPアドレスが、自社のSPFの記録に入っていない</td><td>メール配信サービス、予約システム、複合機など、自社の名前でメールを送っている仕組みが全部SPFに入っているか</td></tr><tr><td>dkim=fail</td><td>転送や途中での書き換えで署名が合わなくなった。DKIMのTXTの記録や公開鍵に誤りがある</td><td>使っているメールサービスの管理画面でDKIMの署名が有効か。DNSに公開鍵が正しく入っているか</td></tr><tr><td>dkim=none</td><td>メールにDKIMの署名が付いていない</td><td>送っているサービスでDKIMを有効にしたか</td></tr><tr><td>dmarc=fail（spfかdkimはpass）</td><td>合格した仕組みのドメインと、Fromのドメインが一致していない</td><td>配信サービスが自社のドメインで署名しているか。Yahoo!メールではこの状態で「ドメイン不一致」の警告が出る</td></tr><tr><td>認証の行が無い</td><td>メールに認証の情報が無い</td><td>DMARCの記録があるか。Yahoo!メールでは「認証情報がありません」、ドコモメールでは「送信ドメイン認証が行われておりません」と出る</td></tr></tbody></table></div><p>DKIMの記録は、ドメインだけでは場所が決まりません。届いたメールのヘッダーにある DKIM-Signature の行の s= の値（セレクタ）と d= の値（ドメイン）を見ると、「セレクタ._domainkey.ドメイン」の名前でDNSに公開鍵があるはずだと分かります（DKIMの標準の文書 RFC 6376）。コマンドなら nslookup -type=TXT セレクタ._domainkey.example.co.jp で確かめられます。</p><p>Gmailのヘルプは、自社のドメインから送ったメールを相手が受け取った場合、アドレスの横に疑問符が出ると書いています。自社のメールで疑問符が出るなら、SPFかDKIMのどちらかが通っていません。設定を変えると請求書のメールなどが止まるおそれがあるので、DMARCを強める前に、レポート（rua）で自社の名前で送っている仕組みを洗い出します。手順は <a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARCの設定</a> にあります。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティの担当者がいない中小企業に代わって、メール・サイト・VPN機器の穴を外から調べ、見つけた穴を直すところまで月額で引き受けます（ライト月3万円、スタンダード月15万円・税別）。</p>
 
@@ -369,10 +444,40 @@ $('mc-b').addEventListener('click',run);$('mc-d').addEventListener('keydown',fun
 <h3>入れたドメインは保存されますか？</h3>
 <p>当社には送られず、保存もしません。お使いのブラウザから、Cloudflare社の公開DNS（1.1.1.1）に問い合わせるだけです。</p>
 
+<h3>「このメールはなりすましメールの可能性があります」はどのメールソフトの表示ですか？</h3>
+<p>ドコモメールの警告です。ドコモは2025年1月から、送信ドメイン認証（DMARC）に成功していないメールに警告を出しており、認証に失敗したメールにこの文言を表示します（ドコモ公式ページ）。Yahoo!メール・auメール・Gmail・Outlookにも似た警告がありますが、文言と印は製品ごとに違います。</p>
+<h3>「このメールは送信ドメイン認証が行われておりません」と出るのはなぜですか？</h3>
+<p>ドコモメールの警告で、送信元のドメインがSPF・DKIM・DMARCなどの認証を入れていないため、送信元が正しいかを確認できないときに出ます。偽のメールと決まったわけではありませんが、送った会社が認証の設定を入れると消えます。</p>
+<h3>なりすましの警告が出たメールは開いても大丈夫ですか？</h3>
+<p>本文を見るだけなら、返信・URLを開く・添付をダウンロードする操作をしなければ、直ちに被害になるとは限りません。Yahoo!メールとY!mobileのヘルプは、警告が出たメールではこの3つの操作に十分注意するよう案内しています。本物かどうかは、メールに書かれていない連絡先で相手に確かめます。</p>
+<h3>本物のメールに、なりすましの警告が出ることはありますか？</h3>
+<p>あります。Gmailのヘルプは、認証されていないメールが必ず迷惑メールとは限らず、正規の組織でも認証が正しく動かないことがあると書いています。Yahoo!メールのヘルプも、企業が配信代行の会社を使うと、正規のメールでもドメインが一致しないことがあると説明しています。</p>
+<h3>Gmailでメールが認証されているかを確かめるには？</h3>
+<p>パソコンでは、メールを開いて返信アイコンの横の「その他」から「メッセージのソースを表示」を選びます。Androidのアプリでは「詳細を表示」から「セキュリティの詳細を表示」を開き、「送信元」と「署名元」にドメインが出ていれば認証済みです（Gmailヘルプ）。</p>
+<h3>Outlookで送信者の写真に「?」が出るのはなぜですか？</h3>
+<p>Microsoftのヘルプによると、認証の技術で送信者を確認できないときに出ます。普段は「?」が出ない相手から突然出た場合は、なりすましの可能性があります。対象は Outlook.com、Outlook on the web、新しいOutlook for Windows、Outlook 2021・2024 などです。</p>
+<h3>Yahoo!メールの「認証情報がありません」とは何ですか？</h3>
+<p>届いたメールに、送信元を確かめるための認証の情報が含まれていないときに出る警告です。Yahoo!メールは他に、SPF・DKIM・DMARCがすべて失敗したときの「なりすまし」の警告と、認証したドメインとFromのドメインが違うときの「ドメイン不一致」の警告を出します。</p>
+<h3>取引先から「貴社のメールになりすまし警告が出る」と言われたら、最初に何をしますか？</h3>
+<p>警告が出た画面とメールのヘッダーを送ってもらい、ヘッダーの Authentication-Results で spf・dkim・dmarc のどれが失敗しているかを見ます。同時に、自社のドメインのSPFとDMARCの記録を、このページの入力欄で確かめます。</p>
+<h3>DKIMの設定をドメインだけで確かめられないのはなぜですか？</h3>
+<p>DKIMの公開鍵は「セレクタ._domainkey.ドメイン」という名前でDNSに置かれ、セレクタは会社や送信サービスごとに違うためです（RFC 6376）。届いたメールのヘッダーの DKIM-Signature の行の s= にセレクタが書かれているので、それを使うと確かめられます。</p>
+
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年12月4日確認）</h3>
   <ul>
     <li>Cloudflare 1.1.1.1 DNS over HTTPS（JSON形式） <a href="https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/dns-json/" target="_blank" rel="noopener">developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/dns-json/</a></li>
+      <li>ドコモ なりすましメール警告表示 <a href="https://www.docomo.ne.jp/info/spam_mail/spoofing_warning/" target="_blank" rel="noopener">www.docomo.ne.jp/info/spam_mail/spoofing_warning/</a></li>
+    <li>Y!mobile ［Y!mobile メールアプリ］なりすましメールの警告表示について <a href="https://www.ymobile.jp/support/faq/view/173238" target="_blank" rel="noopener">www.ymobile.jp/support/faq/view/173238</a></li>
+    <li>Yahoo!メール ヘルプ 認証情報に関する警告について <a href="https://support.yahoo-net.jp/PccMail/s/article/H000013633" target="_blank" rel="noopener">support.yahoo-net.jp/PccMail/s/article/H000013633</a></li>
+    <li>au メールの受信（なりすましメール警告） <a href="https://www.au.com/support/service/mobile/email/read/" target="_blank" rel="noopener">www.au.com/support/service/mobile/email/read/</a></li>
+    <li>Gmail ヘルプ Gmail のメールが認証されているかどうかを確認する <a href="https://support.google.com/mail/answer/180707?hl=ja" target="_blank" rel="noopener">support.google.com/mail/answer/180707?hl=ja</a></li>
+    <li>Gmail ヘルプ 警告「このメールは詐欺である可能性があります」 <a href="https://support.google.com/mail/answer/1074268?hl=ja" target="_blank" rel="noopener">support.google.com/mail/answer/1074268?hl=ja</a></li>
+    <li>Gmail ヘルプ メールヘッダーの確認（メッセージのソースを表示） <a href="https://support.google.com/mail/answer/29436?hl=ja" target="_blank" rel="noopener">support.google.com/mail/answer/29436?hl=ja</a></li>
+    <li>Microsoft サポート Outlook で送信者を確認する（?・経由の表示） <a href="https://support.microsoft.com/ja-jp/office/0d882ea5-eedc-4bed-aebc-079ffa1105a3" target="_blank" rel="noopener">support.microsoft.com/ja-jp/office/0d882ea5-eedc-4bed-aebc-079ffa1105a3</a></li>
+    <li>Google Workspace 管理者ヘルプ DMARCの問題のトラブルシューティング <a href="https://knowledge.workspace.google.com/admin/security/troubleshoot-dmarc-issues?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/security/troubleshoot-dmarc-issues?hl=ja</a></li>
+    <li>RFC 8601 Message Header Field for Indicating Message Authentication Status <a href="https://www.rfc-editor.org/rfc/rfc8601" target="_blank" rel="noopener">www.rfc-editor.org/rfc/rfc8601</a></li>
+    <li>RFC 6376 DomainKeys Identified Mail (DKIM) Signatures <a href="https://www.rfc-editor.org/rfc/rfc6376" target="_blank" rel="noopener">www.rfc-editor.org/rfc/rfc6376</a></li>
   </ul>
 </div>
 

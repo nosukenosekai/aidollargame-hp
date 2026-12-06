@@ -57,7 +57,7 @@
  "headline": "CSIRTの作り方：中小企業が小さく始める手順",
  "description": "CSIRT構築の手順を、日本シーサート協議会のスタータキットV3のSTEP0〜5とJPCERT/CCの8つの作業の工数（社内調整1〜2か月を含めて約3〜4か月）で整理。経営ガイドライン指示7の3項目、中小企業の1人CSIRT、記述書の7章、机上演習、支援サービスの料金まで。",
  "datePublished": "2026-12-01",
- "dateModified": "2026-12-01",
+ "dateModified": "2026-12-06",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -173,6 +173,78 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "加盟しなくてもCSIRTを置くことはできます。加盟するには、加盟から1年以上たった既存の加盟チームに推薦を頼むなど7つのステップがあります（加盟手続きについて Rev 3.1）。加盟前でも、協議会が定期的に開く無料のシーサートワークショップには参加できます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "PSIRTとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "PSIRT（ProductSecurityIncidentResponseTeam）は、自社が開発・販売する製品やサービスに脆弱性が見つかったとき、報告を受け付け、確かめ、修正版を作り、利用者に知らせるチームです。FIRSTのPSIRTServicesFrameworkは、製品の脆弱性のリスクを特定・評価・対処する組織内の機能と説明しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "PSIRTとCSIRTの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "CSIRTは自社の社内ネットワークや社員のパソコンで起きた事故に対応し、PSIRTは客先で動いている自社の製品の脆弱性に対応します。PSIRTに報告してくるのは、製品の利用者、脆弱性を見つけた研究者、調整機関のJPCERT/CCなどです。社員の少ない会社では、同じ担当者が両方を兼ねることもできます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "PSIRTの立ち上げは何から始めればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "FIRSTのPSIRTServicesFrameworkは、経営層の支援、PSIRT憲章、組織モデル、予算、要員、ポリシーと手順など10項目の土台を先に固めるよう書いています。国内では、脆弱性の報告を受ける窓口を作ってJPCERT/CCに連絡し、製品開発者リストに登録してもらうのが最初の手続きです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "PSIRT Services Frameworkに日本語版はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "FIRSTのサイトに、1.0版の日本語版（PDF）があります。SoftwareISAC（コンピュータソフトウェア協会）とJPCERT/CCが訳し、PanasonicPSIRTとSonyPSIRTが確認したと書かれています。最新の1.1版は英語です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "製品の脆弱性を報告されたら、いつ公表しますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "情報セキュリティ早期警戒パートナーシップガイドライン（2026年版）では、公表日は、JPCERT/CCが製品開発者に最初に連絡を試みた日から45日後が目安です。修正に時間がかかるときは、JPCERT/CCと相談して決めます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "JPCERT/CCの製品開発者リストには、どうすれば載りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "製品開発者が、JPCERT/CCとやりとりする窓口を設けて、あらかじめJPCERT/CCに連絡します。この窓口が製品開発者リストに登録され、会社名の公表を承諾するとJVNの「JPCERT/CC製品開発者リスト」に掲載されます（情報セキュリティ早期警戒パートナーシップガイドライン）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "EUのサイバーレジリエンス法（CRA）の報告の期限は？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "実際に悪用されている脆弱性は、知ってから24時間以内に早期警告、72時間以内に通知、修正・緩和の策が出てから14日以内に最終報告を出します。重大なインシデントは、24時間以内、72時間以内、通知から1か月以内です（規則(EU)2024/2847第14条）。この義務は2026年9月11日から適用されています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "CRAは日本の中小企業にも関係しますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ネットにつながる機器やソフトウェアをEUの市場に出していれば、作った会社が日本にあっても対象です。報告義務は2026年9月11日から、2027年12月11日より前に売り出した製品にも適用されます。規則の全体は2027年12月11日から適用されます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "CRAに違反すると、どうなりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "製造業者の義務（第13条・第14条）や附属書Iの要件を守らないと、1,500万ユーロか、前年度の世界の売上高の2.5%の高い方を上限に、制裁金が科され得ます（第64条2項）。金額は各国が決める罰則の上限です。"
    }
   }
  ]
@@ -309,7 +381,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">BUILDING A CSIRT</div>
   <h1>CSIRTの作り方：中小企業が小さく始める手順</h1>
-  <div class="meta"><span>2026 / 12 / 01</span><span>AIdollargame 編集部</span><span>読了 約12分</span></div>
+  <div class="meta"><span>2026 / 12 / 06 更新</span><span>AIdollargame 編集部</span><span>読了 約12分</span></div>
 </div>
 <article class="body">
 
@@ -478,6 +550,92 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=csirt" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
 </div>
 
+<!-- round24 -->
+<h2 data-en="WHAT IS PSIRT">PSIRTとは：自社製品の脆弱性を受け付けて直し、利用者に知らせるチーム</h2>
+<p>PSIRT（Product Security Incident Response Team）は、自社が作って売っている製品・ソフトウェア・サービスに脆弱性が見つかったとき、報告を受け付け、本当に脆弱性かを確かめ、修正版を作って、利用者に知らせるチームです。FIRST（世界のCSIRTの団体）の「PSIRT Services Framework」は、PSIRTを、組織が開発・販売する製品やサービスの脆弱性のリスクを特定・評価・対処するための組織内の機能と説明しています。最新は1.1版で、1.0版にはSoftware ISAC（コンピュータソフトウェア協会）とJPCERT/CCが訳した日本語版があります。</p>
+<p>CSIRTが守るのは自社の社内のネットワークと社員のパソコンで、PSIRTが守るのは客先で動いている自社の製品です。上の「サービス対象で分けた6つの種類」の表のうち、ベンダーチーム（PSIRT）にあたる役目を、手順まで分けて書きます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>CSIRT</th><th>PSIRT</th></tr></thead><tbody>
+<tr><td>守る物</td><td>自社の社内ネットワーク・サーバー・社員のパソコン</td><td>自社が出荷・提供した製品、ソフトウェア、クラウドのサービス</td></tr>
+<tr><td>報告してくる人</td><td>社員、取引先、警察、JPCERT/CC</td><td>製品の利用者、脆弱性を見つけた研究者、JPCERT/CC（調整機関）、部品の供給元</td></tr>
+<tr><td>主な仕事</td><td>事故の受付、被害の封じ込め、調査、復旧</td><td>脆弱性の受付、再現の確認、修正版の作成、脆弱性の情報の公表</td></tr>
+<tr><td>外に出す物</td><td>事故の公表、個人情報保護委員会への報告</td><td>修正版、利用者向けの脆弱性の知らせ（JVNなどでの公表）</td></tr>
+<tr><td>社内で一緒に動く部署</td><td>情報システム、総務、経営</td><td>開発、品質保証、サポート、法務、広報</td></tr>
+<tr><td>国内の決まり</td><td>個人情報保護法の漏えい等の報告</td><td>経済産業省告示「ソフトウエア製品等の脆弱性関連情報に関する取扱規程」と、情報セキュリティ早期警戒パートナーシップガイドライン</td></tr>
+<tr><td>EUで売る製品</td><td>対象外</td><td>サイバーレジリエンス法（CRA）の報告義務。2026年9月11日から</td></tr>
+</tbody></table></div>
+<p>1つの会社が両方を持つこともあります。FIRSTの文書は、PSIRTの組織の形（専任のチームか、開発の担当者が兼ねるか）を会社ごとに決めて文書にするよう書いており、決まった形は示していません。社員の少ない会社では、CSIRTの担当者がPSIRTの窓口を兼ねる形も取れます。</p>
+
+<h2 data-en="PSIRT SETUP">PSIRT立ち上げの手順：FIRSTの枠組みと、JPCERT/CCへの窓口の連絡</h2>
+<p>PSIRT Services Frameworkは、PSIRTの仕事を、立ち上げ前に固める土台（運用基盤）と、6つのサービスエリアに分けています。土台は戦略・戦術・運用の3つの区分で、合わせて10項目です。下の表の右の列は、社員が数十人の会社での決め方の例として当社が書いたものです。</p>
+<h3>立ち上げ前に決める10項目（運用基盤）</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>区分</th><th>項目（日本語版の表記）</th><th>決め方の例</th></tr></thead><tbody>
+<tr><td>戦略</td><td>経営層の支援</td><td>社長か役員がPSIRTの責任者を任命し、修正版を作る開発の時間を、新しい機能の開発より先に回すと決める</td></tr>
+<tr><td>戦略</td><td>ステークホルダ（利害関係者）</td><td>社内（開発・サポート・法務・広報）と社外（利用者・研究者・JPCERT/CC・部品の供給元）の連絡先を一覧にする</td></tr>
+<tr><td>戦略</td><td>PSIRT憲章</td><td>対象の製品、受け付ける報告の範囲、PSIRTが開発部門に修正を指示できる権限を1枚に書く</td></tr>
+<tr><td>戦略</td><td>組織モデル</td><td>専任の担当者を置くか、開発の担当者が兼ねるかを決める</td></tr>
+<tr><td>戦略</td><td>経営層とステークホルダからの支援</td><td>修正に必要な人と費用を経営会議で認め、営業・サポートにも役目を伝える</td></tr>
+<tr><td>戦術</td><td>予算</td><td>修正版の作成と検証、外部の診断にかける費用を年の予算に入れる</td></tr>
+<tr><td>戦術</td><td>要員</td><td>責任者1人と、休みのときに代わる1人を決める</td></tr>
+<tr><td>戦術</td><td>リソースとツール</td><td>受付用のメールアドレス、受付から公表までの管理表、製品の部品の一覧（SBOM）</td></tr>
+<tr><td>運用</td><td>ポリシーと手順</td><td>受付から公表までの手順書と、脆弱性公開ポリシー</td></tr>
+<tr><td>運用</td><td>評価と改善</td><td>受け付けた件数と、修正版を出すまでの日数を記録し、年に1回見直す</td></tr>
+</tbody></table></div>
+<h3>6つのサービスエリアと、中のサービス</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>サービスエリア</th><th>中のサービス（日本語版の表記を基に要約）</th></tr></thead><tbody>
+<tr><td>1. ステークホルダエコシステムマネジメント</td><td>社内の関係者の管理、発見者のコミュニティとの交流、製品を組み込んで売る取引先（下流のステークホルダ）の管理、社内での事故の連絡の調整、発見者への謝辞</td></tr>
+<tr><td>2. 脆弱性の発見</td><td>脆弱性の報告の受付、報告されない脆弱性の特定、製品の部品の脆弱性の監視、新しい脆弱性を自分で見つける</td></tr>
+<tr><td>3. 脆弱性情報のトリアージと分析</td><td>届いた報告が脆弱性かの判定、よく報告してくる発見者との関係づくり、脆弱性の再現</td></tr>
+<tr><td>4. 対策</td><td>修正版を出す計画、修正、事故の対応、修正版を出すまでの数字の記録</td></tr>
+<tr><td>5. 脆弱性の開示</td><td>関係者への通知、調整機関や他社との調整、情報の公表、数字の記録</td></tr>
+<tr><td>6. トレーニングと教育</td><td>PSIRT、開発チーム、診断チームの教育、関係者全員への継続的な教育、意見を返す仕組み</td></tr>
+</tbody></table></div>
+<h3>国内で製品の脆弱性を扱う流れ：情報セキュリティ早期警戒パートナーシップ</h3>
+<p>日本では、経済産業省の告示「ソフトウエア製品等の脆弱性関連情報に関する取扱規程」（平成29年告示第19号、最終改正は令和6年告示第93号）を基に、IPAが届出を受け付け、JPCERT/CCが製品開発者との調整をします。手順はIPAとJPCERT/CCの「情報セキュリティ早期警戒パートナーシップガイドライン」（2026年版、2026年10月1日公開）に書かれています。ガイドラインが製品開発者に求める流れは次のとおりです。</p>
+<ol>
+<li>窓口を作り、JPCERT/CCに連絡する。この窓口がJPCERT/CCの製品開発者リストに登録されます。会社名の公表を承諾すると、JVNの「JPCERT/CC 製品開発者リスト」に載ります。窓口が変わったら、すぐにJPCERT/CCに知らせます。</li>
+<li>JPCERT/CCから脆弱性の連絡を受けたら、本当に脆弱性かを確かめ（脆弱性検証）、結果をJPCERT/CCに報告する。</li>
+<li>公表日をJPCERT/CCと決める。公表日は、JPCERT/CCが製品開発者に最初に連絡を試みた日から45日後が目安です。修正に時間がかかるときは、JPCERT/CCと相談します。公表までに悪用を知ったら、JPCERT/CCに伝えます。</li>
+<li>対策の方法と対応の状況をJPCERT/CCに伝え、公表日に、修正版と対策を利用者に知らせる。</li>
+</ol>
+<p>ガイドラインの付録には、国際規格ISO/IEC 29147に沿った脆弱性公開ポリシーの例が載っています。自社のサイトに載せる受付のページは、この例を土台に書けます。</p>
+<h3>製品を作る中小企業の最小の形</h3>
+<p>社員の少ないメーカーやソフト会社が最初にそろえる物を、FIRSTの土台とガイドラインの手順から当社が拾うと、次の7つです。</p>
+<ul>
+<li>責任者1人と、代わりの1人（社長か開発の責任者が兼ねてよい）。</li>
+<li>脆弱性の報告を受けるメールアドレスと、自社のサイトの受付のページ（対象の製品、報告の方法、最初に返事をする目安）。</li>
+<li>製品ごとの部品の一覧（SBOM）。使っているオープンソースの名前と版が分かれば、部品の脆弱性の公表に気づけます。</li>
+<li>受付から公表までの管理表（受付日、判定、修正の予定日、公表日、連絡した相手）。</li>
+<li>JPCERT/CCへの窓口の連絡。</li>
+<li>修正版の配り方と、利用者への知らせ方（サイトの告知、メール、管理画面）。</li>
+<li>EUに製品を売っているなら、次の節のCRAの報告の手順と、報告を出す人。</li>
+</ul>
+
+<h2 data-en="EU CRA">EUのサイバーレジリエンス法（CRA）：製品の脆弱性の報告義務は2026年9月11日から</h2>
+<p>CRA（規則 (EU) 2024/2847）は、ネットにつながる機器やソフトウェアなど「デジタル要素を持つ製品」をEUの市場に出す製造業者に、セキュリティの要件と脆弱性の扱いを義務づける規則です。2024年10月23日に成立し、2024年11月20日にEUの官報に載り、2024年12月10日に発効しました。EUで売る製品であれば、日本の会社が作った物も対象になります。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>日付</th><th>始まること</th><th>条文</th></tr></thead><tbody>
+<tr><td>2024年12月10日</td><td>発効（官報に載った日の20日後）</td><td>第71条1項</td></tr>
+<tr><td>2026年6月11日</td><td>適合性評価機関（ノーティファイドボディ）の届出の規定（第4章）</td><td>第71条2項</td></tr>
+<tr><td>2026年9月11日</td><td>製造業者の報告義務（第14条）。2027年12月11日より前に売り出した製品も対象</td><td>第71条2項、第69条3項</td></tr>
+<tr><td>2027年12月11日</td><td>規則の全体（セキュリティの要件、脆弱性の扱いの要件、適合の手続きなど）</td><td>第71条2項</td></tr>
+</tbody></table></div>
+<h3>報告の期限（第14条）</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>報告する物</th><th>早期警告</th><th>通知</th><th>最終報告</th></tr></thead><tbody>
+<tr><td>製品の中の、実際に悪用されている脆弱性</td><td>知ってから24時間以内</td><td>知ってから72時間以内</td><td>修正・緩和の策が出てから14日以内</td></tr>
+<tr><td>製品のセキュリティに影響する重大なインシデント</td><td>知ってから24時間以内</td><td>知ってから72時間以内</td><td>通知を出してから1か月以内</td></tr>
+</tbody></table></div>
+<p>報告先は、各国が調整役に指定したCSIRTとENISA（EUのサイバーセキュリティ機関）で、ENISAが作る単一の報告の場（Single Reporting Platform）から同時に届けます。ENISAは2026年9月11日に、この報告の場の最初の段階を動かし始めたと発表しました。製造業者は、影響を受けた利用者にも、脆弱性や事故と、利用者が取れる対策を知らせます（第14条8項）。</p>
+<p>2027年12月11日から全体に適用される脆弱性の扱いの要件（附属書I 第II部）には、次の物が入っています。</p>
+<ul>
+<li>SBOM（ソフトウェアの部品表）を、機械で読める一般的な形で作る（少なくとも直接使っている部品まで）。</li>
+<li>脆弱性を遅れなく直し、修正版を出す。できる場合は、機能の追加と分けて出す。</li>
+<li>修正版を出した後に、直した脆弱性の内容・影響・深刻さ・対処の方法を公表する。</li>
+<li>協調された脆弱性の開示の方針を作って守る。</li>
+<li>脆弱性を報告するための連絡先を用意する。</li>
+</ul>
+<p>サポート期間は原則5年以上で、製品の使用期間が5年より短いときはその期間です（第13条8項）。出した修正版は、10年かサポート期間の残りの長い方まで入手できるようにします（第13条9項）。第13条・第14条の義務や附属書Iの要件を守らないと、1,500万ユーロか、前年度の世界の売上高の2.5%の高い方を上限に、制裁金が科され得ます（第64条2項）。</p>
+<p>日本では、IoT機器向けに、IPAが「セキュリティ要件適合評価及びラベリング制度（JC-STAR）」を2025年3月25日に始めています。レベル1（星1つ）は、製造業者が自分で適合を宣言し、IPAがラベルを交付する方式です。</p>
+<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」が調べて直すのは、貴社のサイト・メール・VPN機器です。製品そのものの脆弱性の受付やCRAの報告の代行は、サービスの内容に含まれていません。受付のページを出す自社のサイトや、受付のメールアドレスのドメインが外からどう見えているかは、whitehack.jp で無料で確かめられます。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の外から見える穴を見つけて直す代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。CSIRTの構築支援、記述書や規程の作成、机上演習の進行は引き受けていません。作った後の脆弱性の確認と修正は受け持ちます。</p>
 
@@ -501,6 +659,25 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>加盟しなくてもCSIRTを置くことはできます。加盟するには、加盟から1年以上たった既存の加盟チームに推薦を頼むなど7つのステップがあります（加盟手続きについて Rev 3.1）。加盟前でも、協議会が定期的に開く無料のシーサートワークショップには参加できます。</p>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
+<h3>PSIRTとは何ですか？</h3>
+<p>PSIRT（Product Security Incident Response Team）は、自社が開発・販売する製品やサービスに脆弱性が見つかったとき、報告を受け付け、確かめ、修正版を作り、利用者に知らせるチームです。FIRSTのPSIRT Services Frameworkは、製品の脆弱性のリスクを特定・評価・対処する組織内の機能と説明しています。</p>
+<h3>PSIRTとCSIRTの違いは何ですか？</h3>
+<p>CSIRTは自社の社内ネットワークや社員のパソコンで起きた事故に対応し、PSIRTは客先で動いている自社の製品の脆弱性に対応します。PSIRTに報告してくるのは、製品の利用者、脆弱性を見つけた研究者、調整機関のJPCERT/CCなどです。社員の少ない会社では、同じ担当者が両方を兼ねることもできます。</p>
+<h3>PSIRTの立ち上げは何から始めればいいですか？</h3>
+<p>FIRSTのPSIRT Services Frameworkは、経営層の支援、PSIRT憲章、組織モデル、予算、要員、ポリシーと手順など10項目の土台を先に固めるよう書いています。国内では、脆弱性の報告を受ける窓口を作ってJPCERT/CCに連絡し、製品開発者リストに登録してもらうのが最初の手続きです。</p>
+<h3>PSIRT Services Frameworkに日本語版はありますか？</h3>
+<p>FIRSTのサイトに、1.0版の日本語版（PDF）があります。Software ISAC（コンピュータソフトウェア協会）とJPCERT/CCが訳し、Panasonic PSIRTとSony PSIRTが確認したと書かれています。最新の1.1版は英語です。</p>
+<h3>製品の脆弱性を報告されたら、いつ公表しますか？</h3>
+<p>情報セキュリティ早期警戒パートナーシップガイドライン（2026年版）では、公表日は、JPCERT/CCが製品開発者に最初に連絡を試みた日から45日後が目安です。修正に時間がかかるときは、JPCERT/CCと相談して決めます。</p>
+<h3>JPCERT/CCの製品開発者リストには、どうすれば載りますか？</h3>
+<p>製品開発者が、JPCERT/CCとやりとりする窓口を設けて、あらかじめJPCERT/CCに連絡します。この窓口が製品開発者リストに登録され、会社名の公表を承諾するとJVNの「JPCERT/CC 製品開発者リスト」に掲載されます（情報セキュリティ早期警戒パートナーシップガイドライン）。</p>
+<h3>EUのサイバーレジリエンス法（CRA）の報告の期限は？</h3>
+<p>実際に悪用されている脆弱性は、知ってから24時間以内に早期警告、72時間以内に通知、修正・緩和の策が出てから14日以内に最終報告を出します。重大なインシデントは、24時間以内、72時間以内、通知から1か月以内です（規則 (EU) 2024/2847 第14条）。この義務は2026年9月11日から適用されています。</p>
+<h3>CRAは日本の中小企業にも関係しますか？</h3>
+<p>ネットにつながる機器やソフトウェアをEUの市場に出していれば、作った会社が日本にあっても対象です。報告義務は2026年9月11日から、2027年12月11日より前に売り出した製品にも適用されます。規則の全体は2027年12月11日から適用されます。</p>
+<h3>CRAに違反すると、どうなりますか？</h3>
+<p>製造業者の義務（第13条・第14条）や附属書Iの要件を守らないと、1,500万ユーロか、前年度の世界の売上高の2.5%の高い方を上限に、制裁金が科され得ます（第64条2項）。金額は各国が決める罰則の上限です。</p>
+
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年12月1日確認）</h3>
   <ul>
@@ -522,6 +699,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>IIJ CSIRT構築/運営アドバイザリソリューション（メニュー・料金） <a href="https://www.iij.ad.jp/biz/csirt/" target="_blank" rel="noopener">www.iij.ad.jp/biz/csirt/</a></li>
     <li>FIRST（Forum of Incident Response and Security Teams） <a href="https://www.first.org/" target="_blank" rel="noopener">www.first.org/</a></li>
     <li>ISOG-J・JNSA セキュリティ対応組織（SOC/CSIRT）の教科書 第3.2.2版 <a href="https://isog-j.org/output/2023/Textbook_soc-csirt_v3.html" target="_blank" rel="noopener">isog-j.org/output/2023/Textbook_soc-csirt_v3.html</a></li>
+      <li>FIRST PSIRT Services Framework 1.1 <a href="https://www.first.org/standards/frameworks/psirts/psirt_services_framework_v1.1" target="_blank" rel="noopener">www.first.org/standards/frameworks/psirts/psirt_services_framework_v1.1</a></li>
+    <li>FIRST PSIRT Services Framework Version 1.0 日本語版（PDF） <a href="https://www.first.org/standards/frameworks/psirts/FIRST_PSIRT_Services_Framework_v1.0_jp.pdf" target="_blank" rel="noopener">www.first.org/standards/frameworks/psirts/FIRST_PSIRT_Services_Framework_v1.0_jp.pdf</a></li>
+    <li>IPA 情報セキュリティ早期警戒パートナーシップガイドライン（2026年版、2026年10月1日公開） <a href="https://www.ipa.go.jp/security/guide/vuln/partnership_guide.html" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/vuln/partnership_guide.html</a></li>
+    <li>IPA・JPCERT/CC 情報セキュリティ早期警戒パートナーシップガイドライン 本文（PDF） <a href="https://www.ipa.go.jp/security/guide/vuln/ug65p90000019by0-att/partnership_guideline.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/vuln/ug65p90000019by0-att/partnership_guideline.pdf</a></li>
+    <li>EUR-Lex Regulation (EU) 2024/2847（Cyber Resilience Act）第13条・第14条・第64条・第69条・第71条・附属書I <a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng" target="_blank" rel="noopener">eur-lex.europa.eu/eli/reg/2024/2847/oj/eng</a></li>
+    <li>ENISA The CRA Single Reporting Platform is launched（2026年9月11日） <a href="https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched" target="_blank" rel="noopener">www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched</a></li>
+    <li>IPA IoT製品に対するセキュリティラベリング制度（JC-STAR）の運用を開始しました（2025年3月25日） <a href="https://www.ipa.go.jp/pressrelease/2024/press20250325.html" target="_blank" rel="noopener">www.ipa.go.jp/pressrelease/2024/press20250325.html</a></li>
+    <li>IPA セキュリティ要件適合評価及びラベリング制度（JC-STAR） <a href="https://www.ipa.go.jp/security/jc-star/index.html" target="_blank" rel="noopener">www.ipa.go.jp/security/jc-star/index.html</a></li>
   </ul>
 </div>
 

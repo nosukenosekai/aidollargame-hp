@@ -6,14 +6,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SaaSを安全に使うには、選ぶときと使うときの確認 | AIdollargame</title>
+<title>SaaSのセキュリティ：選ぶときと使うときの確認とリスク | AIdollargame</title>
 <meta name="description" content="SaaSのセキュリティリスク6つを、当事者の発表した事例（社員情報14,762件、延べ約900万件など）と並べて整理。総務省・経済産業省・IPAのガイドライン6つ、IPAの選び方チェックシート15項目、使い始めたら確かめる6つの設定、シャドーITの見つけ方まで。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/security/saas.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
-<meta property="og:title" content="SaaSを安全に使うには、選ぶときと使うときの確認">
+<meta property="og:title" content="SaaSのセキュリティ：選ぶときと使うときの確認とリスク">
 <meta property="og:description" content="SaaSのセキュリティリスク6つを、当事者の発表した事例（社員情報14,762件、延べ約900万件など）と並べて整理。総務省・経済産業省・IPAのガイドライン6つ、IPAの選び方チェックシート15項目、使い始めたら確かめる6つの設定、シャドーITの見つけ方まで。">
 <meta property="og:url" content="https://aidollargame.com/security/saas.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
@@ -54,10 +54,10 @@
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "SaaSを安全に使うには、選ぶときと使うときの確認",
+ "headline": "SaaSのセキュリティ：選ぶときと使うときの確認とリスク",
  "description": "SaaSのセキュリティリスク6つを、当事者の発表した事例（社員情報14,762件、延べ約900万件など）と並べて整理。総務省・経済産業省・IPAのガイドライン6つ、IPAの選び方チェックシート15項目、使い始めたら確かめる6つの設定、シャドーITの見つけ方まで。",
  "datePublished": "2026-12-02",
- "dateModified": "2026-12-02",
+ "dateModified": "2026-12-06",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -173,6 +173,70 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "認証は、決められた管理の仕組みがその時点であったことを示すもので、事故が起きないことの約束ではありません。また、認証は事業者の受け持ちの範囲についてのもので、利用する会社の多要素認証、共有、権限の設定は対象外です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ISMAPに登録されているクラウドサービスはいくつありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "2026年12月6日にIPAのISMAPポータルの一覧で数えると、ISMAPクラウドサービスリストは103件、リスクの小さい業務向けのISMAP-LIUクラウドサービスリストは4件でした。一覧の各行に「言明の対象範囲」のPDFがあり、自社が使う機能がその範囲に入っているかを確かめられます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ISO/IEC 27017と27018の違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ISO/IEC27017は、クラウドの提供者と利用者のためのセキュリティの管理策で、日本ではISMSの認証に加える「ISMSクラウドセキュリティ認証」として審査されます。ISO/IEC27018は、パブリッククラウドで他社から預かった個人情報を処理する事業者向けの実施基準で、データを置く国・地域の通知や、同意のない広告への利用の禁止などを求めます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SOC 2のType 1とType 2の違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "EY新日本有限責任監査法人の説明では、Type1はある時点の内部統制の評価、Type2は一定の期間を通じた評価です。SOC2はセキュリティ・可用性・処理のインテグリティ・機密保持・プライバシーの5つのうち1つ以上を対象にし、1つだけを対象にした報告書はほかの区分を開示しません。利用者を限らず公開する形はSOC3です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SaaSの事業者に、どんな資料を出してもらえばよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "認証を持っている場合は、認証書（ISMS）、言明の対象範囲（ISMAP）、SOC2の報告書のどれかを求め、使うサービスが対象範囲に入っているか、有効期限、評価の期間を見ます。SOC2の報告書は公開されていないことが多く、秘密保持の約束をしたうえで受け取ります。認証が無い場合は、IPAの手引きの15項目のチェックシートを使って質問します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SaaSの連携アプリ（OAuth）から情報が漏れることはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "あります。Googleの脅威インテリジェンスの報告（2025年8月）では、Salesforceと連携していたアプリ「SalesloftDrift」の認証の鍵が盗まれ、8月8日から少なくとも18日まで、多くの会社のSalesforceからデータが持ち出されました。連携アプリに与えた許可はパスワードを変えても残るので、一覧を見て使っていない物を外します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "社員が勝手に外部のアプリを会社のアカウントに連携させないようにできますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "できます。Microsoft365はMicrosoftEntra管理センターの「ユーザーの同意設定」で、Microsoftは確認済みの発行元のアプリにだけ社員の同意を認めるよう勧めています。GoogleWorkspaceは管理コンソールの「APIの制御」で、アプリごとに信頼できる・限定・ブロック中などを選べ、設定していないアプリへのログインを止めることもできます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "SaaSには多要素認証が必ず付いていますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "付いていないサービスもあります。@ITの報道（2026年10月16日）によると、アシュアードが5,302件のクラウドサービスの評価結果をまとめたところ、利用者向けの多要素認証を用意しているのは55%でした。選ぶ段階で、多要素認証の有無と、管理者のアカウントにも掛けられるかを確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Snowflakeの情報漏えいは何が原因でしたか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "調査したMandiantの報告（2024年6月）では、Snowflake自体が侵害された証拠は無く、情報を抜き取るマルウェアで以前に盗まれた利用者のIDとパスワードが使われました。入られたアカウントには多要素認証が掛かっておらず、接続元を限る設定もありませんでした。Mandiantは約165の組織に通知しています。"
    }
   }
  ]
@@ -309,7 +373,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">SAAS SECURITY</div>
   <h1>SaaSを安全に使うには、選ぶときと使うときの確認</h1>
-  <div class="meta"><span>2026 / 12 / 02</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
+  <div class="meta"><span>2026 / 12 / 06 更新</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
 </div>
 <article class="body">
 
@@ -452,6 +516,55 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=saas" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
 </div>
 
+<!-- round24 -->
+<h2 data-en="THIRD-PARTY CERTIFICATIONS">第三者認証で分かること・分からないこと。ISMAP・ISO/IEC 27017・27018・SOC 2の見方</h2>
+<p>SaaSの事業者の紹介ページには、ISMAP、ISO/IEC 27017、SOC 2といった認証や報告書の名前が並びます。どれも「第三者が決められた基準で確かめた」ことを示しますが、何を・どの範囲で・いつ確かめたかが違います。次の表は、制度の運営元と各社の公式の説明から、利用する会社が知っておくことだけを並べたものです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>名前</th><th>何を確かめたものか</th><th>利用する会社が見る所</th></tr></thead><tbody>
+<tr><td>ISMAP</td><td>政府が求めるセキュリティの基準を満たしたクラウドを評価して登録する制度。IPAのISMAPポータルに登録の一覧がある。2026年12月6日にポータルの一覧で数えると103件</td><td>一覧の各行にある「言明の対象範囲」のPDF。自社が使う機能やプランがその範囲に入っているか。登録の有効期限</td></tr>
+<tr><td>ISMAP-LIU</td><td>リスクの小さい業務に使うSaaS向けの登録。2026年12月6日にポータルの一覧で数えると4件</td><td>ISMAPと同じく対象範囲と有効期限</td></tr>
+<tr><td>ISMSクラウドセキュリティ認証（ISO/IEC 27017）</td><td>ISMS（JIS Q 27001）の認証に、クラウドに固有の管理策を加えて審査したもの。JIPDECの要求事項では、認証を取る組織がクラウドの提供者・利用者のどちらの立場かを明確にするよう求めている</td><td>認証書の適用範囲に、使うサービスの名前が入っているか。提供者として取った認証か</td></tr>
+<tr><td>ISO/IEC 27018</td><td>パブリッククラウドで、他社から預かった個人情報を処理する事業者向けの実施基準。Microsoftの説明では、データを保存する国・地域の通知、顧客の同意のない広告への利用の禁止、データの返却と破棄の方針などを求める</td><td>個人情報を預ける場合に、対象のサービスに入っているか</td></tr>
+<tr><td>SOC 2</td><td>監査法人が、セキュリティ・可用性・処理のインテグリティ・機密保持・プライバシーの5つのうち1つ以上について内部統制を評価した報告書。EY新日本有限責任監査法人の説明では、Type 1はある時点、Type 2は一定の期間を通じた評価</td><td>Type 1かType 2か、対象の期間、5つのうちどれを対象にしたか。1つだけを対象にした報告書は、ほかの区分の統制を開示しない</td></tr>
+<tr><td>SOC 3</td><td>SOC 2と同じ区分を扱い、利用者を限らずに公開できる形の報告書</td><td>中身の細かさはSOC 2より少ない。詳しく見たいときはSOC 2を求める</td></tr>
+</tbody></table></div>
+<h3>認証の書類で確かめる5点</h3>
+<ol>
+<li>対象範囲：会社全体ではなく、特定のサービスや拠点だけが対象のことがあります。使うサービスの名前が書かれているかを見ます。</li>
+<li>有効期限と評価の期間：ISMAPの一覧には登録の有効期限と監査の対象の期間が載っています。SOC 2のType 2は評価した期間を見ます。</li>
+<li>どの区分を対象にしたか：SOC 2は5つの区分を全部対象にするとは限りません。</li>
+<li>除いた管理策：ISMSの適用宣言書には、管理策を除いた理由を書くことになっています。除いた物が、自社が気にする所ではないかを見ます。</li>
+<li>利用する会社が受け持つ所：どの認証も、事業者の受け持ちの範囲についてのものです。多要素認証・共有・権限の設定は、上の章の6つの設定で自社が確かめます。</li>
+</ol>
+<p>SOC 2の報告書は公開されていないことが多く、事業者に頼んで秘密保持の約束をしたうえで受け取ります。取引先から自社が質問票を受け取る立場のときは、<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">セキュリティチェックシートが届いたら</a>に書き方をまとめています。</p>
+
+<h2 data-en="INCIDENT CASES">SaaSの設定・ログイン・連携アプリから漏れた3件。発表文で確かめた中身</h2>
+<p>SaaSで起きた事故のうち、利用する会社の設定やログインの守りが原因だった物を、当事者や調査を担った会社の発表で確かめて3件並べます。3件とも、SaaSそのものの脆弱性ではなく、利用する会社が受け持つ所が開いていた例です。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>事例（発表）</th><th>何が開いていたか</th><th>利用する会社が確かめる設定</th></tr></thead><tbody>
+<tr><td>楽天・楽天カード・楽天Edy（2020年12月25日）</td><td>社外のクラウド型営業管理システムの利用で、セキュリティ設定に不備があった。2016年1月15日から2020年11月まで、社外の第三者がアクセスできる状態で、3社の対象は最大で合わせて1,487,771件（2021年1月26日の更新後）。社外のセキュリティ専門家の指摘で11月24日に分かり、11月26日までに設定を変えた</td><td>外部の人（ログインしていない人）に見せる設定と、その範囲</td></tr>
+<tr><td>Snowflakeの利用企業（Mandiantの報告、2024年6月11日）</td><td>Snowflakeと調査したMandiantは、約165の組織に通知した。侵入に使われたのは、情報を抜き取るマルウェアで以前に盗まれた利用者のIDとパスワードで、古い物は2020年の感染だった。入られたアカウントには多要素認証が掛かっておらず、接続元を限る設定もなかった。Mandiantは、Snowflake自体が侵害された証拠は無いとしている</td><td>多要素認証を全員に掛けているか。接続元のIPアドレスを限っているか</td></tr>
+<tr><td>Salesloft Driftと連携していた会社（Googleの脅威インテリジェンスの報告、2025年8月27日・28日更新）</td><td>Salesforceに連携していたアプリ「Drift」の認証の鍵（OAuthのトークン）が盗まれ、2025年8月8日から少なくとも18日まで、多くの会社のSalesforceからデータが持ち出された。持ち出したデータの中から、パスワードやクラウドの鍵を探していた。Googleは、Driftと連携していた少数のGoogle Workspaceのアカウントのメールも読まれたと更新した</td><td>連携しているアプリの一覧、アプリに与えた権限の広さ、SaaSの中に書いたパスワードや鍵</td></tr>
+</tbody></table></div>
+<p>Snowflakeの例は、正しいIDとパスワードで入られるとSaaSから見て正規の利用になる、という上の章の説明のとおりの形です。Salesloft Driftの例は、社員が便利なアプリを連携させると、そのアプリの事業者が侵害されたときに自社のデータまで持ち出されることを示しています。連携アプリの許可の絞り方は次の章に書きます。</p>
+<p>SaaSの事業者の備えも一様ではありません。@ITの報道（2026年10月16日）によると、アシュアードが5,302件のクラウドサービスの評価結果をまとめたところ、利用者向けの多要素認証を用意しているサービスは55%でした。選ぶ段階で、多要素認証の有無を確かめる必要があります。</p>
+
+<h2 data-en="APP CONSENT">連携アプリ（OAuth）の許可を管理者が絞る。Microsoft 365とGoogle Workspaceの設定場所</h2>
+<p>「Googleでログイン」「Microsoftアカウントで続ける」のボタンから外部のアプリを使い始めると、社員はそのアプリにメールやファイルを見る許可を与えることがあります。この許可は、パスワードを変えても残ります。Microsoft 365とGoogle Workspaceには、社員が勝手に許可を与えられる範囲を、管理者が絞る設定があります。</p>
+<h3>Microsoft 365（Microsoft Entra ID）</h3>
+<ul>
+<li>場所：Microsoft Entra管理センターの「エンタープライズ アプリケーション」の「同意とアクセス許可」にある「ユーザーの同意設定」。</li>
+<li>Microsoftの説明では、既定では、管理者の同意が要らない範囲の許可なら、社員は自分でアプリに同意できます。例えば、アプリに自分のメールボックスを読ませる許可です。</li>
+<li>Microsoftは、だますためのアプリに許可を与えてしまう危険を減らすため、確認済みの発行元のアプリにだけ社員の同意を認めるよう勧めています。</li>
+<li>設定を変えても、既に与えた許可は残ります。既存の許可は、エンタープライズ アプリケーションの画面で、アプリごとに確かめて取り消します。社員が使いたいアプリを管理者に申請する「管理者の同意ワークフロー」もあります。</li>
+</ul>
+<h3>Google Workspace</h3>
+<ul>
+<li>場所：管理コンソールの「セキュリティ」から「アクセスとデータ管理」、「API の制御」。</li>
+<li>アプリごとに「信頼できる」「限定」「特定の Google データ」「ブロック中」のどれかを選べます。</li>
+<li>設定していないアプリについて、どのアプリへのログインも許す（初期値）、基本的なプロフィール情報だけを求めるアプリに限る、ログインを許さない、の3つから選べます。</li>
+<li>社員が使いたいアプリを申請できるようにすると、申請は「審査待ちのアプリ」に並び、管理者が承認か却下を選びます。変更が反映されるまで最長で約24時間かかることがあります。</li>
+</ul>
+<p>どちらも、いきなり全部を止めると、社員が業務で使っているアプリが動かなくなります。先に今の許可の一覧を出し、使っていないアプリと、メールやファイル全体を見る広い許可を持つアプリから外します。Microsoft 365・Google Workspaceのほかの初期設定は <a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceのセキュリティ設定</a> にまとめています。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を見つけて直すセキュリティ担当の代行です。SaaSについては、会社のドメインで使っているサービスの洗い出し、多要素認証と共有の設定の確認、なりすましメールを止める設定まで引き受けます。SSPM・CASBの製品の販売と運用、パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。</p>
 
@@ -475,6 +588,23 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>認証は、決められた管理の仕組みがその時点であったことを示すもので、事故が起きないことの約束ではありません。また、認証は事業者の受け持ちの範囲についてのもので、利用する会社の多要素認証、共有、権限の設定は対象外です。</p>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
+<h3>ISMAPに登録されているクラウドサービスはいくつありますか？</h3>
+<p>2026年12月6日にIPAのISMAPポータルの一覧で数えると、ISMAPクラウドサービスリストは103件、リスクの小さい業務向けのISMAP-LIUクラウドサービスリストは4件でした。一覧の各行に「言明の対象範囲」のPDFがあり、自社が使う機能がその範囲に入っているかを確かめられます。</p>
+<h3>ISO/IEC 27017と27018の違いは何ですか？</h3>
+<p>ISO/IEC 27017は、クラウドの提供者と利用者のためのセキュリティの管理策で、日本ではISMSの認証に加える「ISMSクラウドセキュリティ認証」として審査されます。ISO/IEC 27018は、パブリッククラウドで他社から預かった個人情報を処理する事業者向けの実施基準で、データを置く国・地域の通知や、同意のない広告への利用の禁止などを求めます。</p>
+<h3>SOC 2のType 1とType 2の違いは何ですか？</h3>
+<p>EY新日本有限責任監査法人の説明では、Type 1はある時点の内部統制の評価、Type 2は一定の期間を通じた評価です。SOC 2はセキュリティ・可用性・処理のインテグリティ・機密保持・プライバシーの5つのうち1つ以上を対象にし、1つだけを対象にした報告書はほかの区分を開示しません。利用者を限らず公開する形はSOC 3です。</p>
+<h3>SaaSの事業者に、どんな資料を出してもらえばよいですか？</h3>
+<p>認証を持っている場合は、認証書（ISMS）、言明の対象範囲（ISMAP）、SOC 2の報告書のどれかを求め、使うサービスが対象範囲に入っているか、有効期限、評価の期間を見ます。SOC 2の報告書は公開されていないことが多く、秘密保持の約束をしたうえで受け取ります。認証が無い場合は、IPAの手引きの15項目のチェックシートを使って質問します。</p>
+<h3>SaaSの連携アプリ（OAuth）から情報が漏れることはありますか？</h3>
+<p>あります。Googleの脅威インテリジェンスの報告（2025年8月）では、Salesforceと連携していたアプリ「Salesloft Drift」の認証の鍵が盗まれ、8月8日から少なくとも18日まで、多くの会社のSalesforceからデータが持ち出されました。連携アプリに与えた許可はパスワードを変えても残るので、一覧を見て使っていない物を外します。</p>
+<h3>社員が勝手に外部のアプリを会社のアカウントに連携させないようにできますか？</h3>
+<p>できます。Microsoft 365はMicrosoft Entra管理センターの「ユーザーの同意設定」で、Microsoftは確認済みの発行元のアプリにだけ社員の同意を認めるよう勧めています。Google Workspaceは管理コンソールの「API の制御」で、アプリごとに信頼できる・限定・ブロック中などを選べ、設定していないアプリへのログインを止めることもできます。</p>
+<h3>SaaSには多要素認証が必ず付いていますか？</h3>
+<p>付いていないサービスもあります。@ITの報道（2026年10月16日）によると、アシュアードが5,302件のクラウドサービスの評価結果をまとめたところ、利用者向けの多要素認証を用意しているのは55%でした。選ぶ段階で、多要素認証の有無と、管理者のアカウントにも掛けられるかを確かめます。</p>
+<h3>Snowflakeの情報漏えいは何が原因でしたか？</h3>
+<p>調査したMandiantの報告（2024年6月）では、Snowflake自体が侵害された証拠は無く、情報を抜き取るマルウェアで以前に盗まれた利用者のIDとパスワードが使われました。入られたアカウントには多要素認証が掛かっておらず、接続元を限る設定もありませんでした。Mandiantは約165の組織に通知しています。</p>
+
 <div class="sources">
   <h3>出典（公的機関・各社の公式サイト。2026年12月2日確認）</h3>
   <ul>
@@ -491,6 +621,18 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Microsoft Learn シャドウ IT の検出と管理（Microsoft Defender for Cloud Apps） <a href="https://learn.microsoft.com/ja-jp/defender-cloud-apps/tutorial-shadow-it" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-cloud-apps/tutorial-shadow-it</a></li>
     <li>マイナビ 発表（2025年10月3日） <a href="https://www.mynavi.jp/topics/post_50495.html" target="_blank" rel="noopener">www.mynavi.jp/topics/post_50495.html</a></li>
     <li>セゾンテクノロジー 発表（2026年2月9日） <a href="https://www.saison-technology.com/company/news/20260209_personal_information_leaked/" target="_blank" rel="noopener">www.saison-technology.com/company/news/20260209_personal_information_leaked/</a></li>
+      <li>IPA ISMAPポータル ISMAPクラウドサービスリスト（2026年12月6日に件数を確認） <a href="https://www.ismap.go.jp/csm?id=cloud_service_list" target="_blank" rel="noopener">www.ismap.go.jp/csm?id=cloud_service_list</a></li>
+    <li>IPA ISMAPポータル ISMAP-LIUクラウドサービスリスト（2026年12月6日に件数を確認） <a href="https://www.ismap.go.jp/csm?id=cloud_service_list_liu" target="_blank" rel="noopener">www.ismap.go.jp/csm?id=cloud_service_list_liu</a></li>
+    <li>デジタル庁 ISMAPクラウドサービスリスト等の更新（2026年3月2日） <a href="https://www.digital.go.jp/en/news/3b5cea99-fb3a-4337-9a94-a15d2828e882" target="_blank" rel="noopener">www.digital.go.jp/en/news/3b5cea99-fb3a-4337-9a94-a15d2828e882</a></li>
+    <li>JIPDEC ISO/IEC 27017:2015に基づくISMSクラウドセキュリティ認証に関する要求事項 JIP-ISMS517-1.0（2016年8月1日、PDF） <a href="https://isms.jp/doc/JIP-ISMS517-10.pdf" target="_blank" rel="noopener">isms.jp/doc/JIP-ISMS517-10.pdf</a></li>
+    <li>Microsoft Learn クラウドで個人データを保護するための ISO/IEC 27018 実施基準 <a href="https://learn.microsoft.com/ja-jp/compliance/regulatory/offering-iso-27018" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/compliance/regulatory/offering-iso-27018</a></li>
+    <li>EY新日本有限責任監査法人 クラウドサービスの利用にSOC報告書が必要とされる理由（2020年9月3日） <a href="https://www.ey.com/ja_jp/insights/technology-risk/cloud-services-and-soc-reports" target="_blank" rel="noopener">www.ey.com/ja_jp/insights/technology-risk/cloud-services-and-soc-reports</a></li>
+    <li>楽天グループ 社外のクラウド型営業管理システムへの不正アクセスについて（2020年12月25日） <a href="https://corp.rakuten.co.jp/news/update/2020/1225_01.html" target="_blank" rel="noopener">corp.rakuten.co.jp/news/update/2020/1225_01.html</a></li>
+    <li>Google Cloud（Mandiant） UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion（2024年6月11日） <a href="https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion" target="_blank" rel="noopener">cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion</a></li>
+    <li>Google Cloud（Google Threat Intelligence Group） Widespread Data Theft Targets Salesforce Instances via Salesloft Drift（2025年8月27日、28日更新） <a href="https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift" target="_blank" rel="noopener">cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift</a></li>
+    <li>@IT SaaSの約半数で「MFAが未提供」（2026年10月16日、アシュアードの調査） <a href="https://atmarkit.itmedia.co.jp/ait/articles/2610/16/news035.html" target="_blank" rel="noopener">atmarkit.itmedia.co.jp/ait/articles/2610/16/news035.html</a></li>
+    <li>Microsoft Learn ユーザーがアプリケーションに同意する方法を構成する <a href="https://learn.microsoft.com/ja-jp/entra/identity/enterprise-apps/configure-user-consent" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/entra/identity/enterprise-apps/configure-user-consent</a></li>
+    <li>Google Workspace 管理者ヘルプ Google Workspace のデータにアクセスできるサードパーティ製アプリと内部アプリを管理する <a href="https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data?hl=ja</a></li>
   </ul>
 </div>
 

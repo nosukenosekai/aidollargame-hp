@@ -18,7 +18,7 @@
 <meta property="og:url" content="https://aidollargame.com/security/asmservice.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
 <meta property="og:locale" content="ja_JP">
-<meta property="article:published_time" content="2026-11-30">
+<meta property="article:published_time" content="2026-12-04">
 <meta property="article:author" content="AIdollargame 編集部">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="外から見える資産の洗い出し">
@@ -56,8 +56,8 @@
  "@type": "Article",
  "headline": "外から見える資産の洗い出し（ASM）：把握していないサブドメインや残ったサーバーを見つける（ホワイトハック）",
  "description": "ホワイトハックは、公開されている記録（証明書の透明性ログ・公開DNS・WHOIS）から、会社が把握していないサブドメインや、使い終わったのに残っているサーバーを洗い出します。公開記録だけを見る確認は whitehack.jp で無料、毎日の見張りはライト月3万円（税別）です。",
- "datePublished": "2026-11-30",
- "dateModified": "2026-11-30",
+ "datePublished": "2026-12-04",
+ "dateModified": "2026-12-04",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -299,7 +299,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">ATTACK SURFACE</div>
   <h1>外から見える資産の洗い出し（ASM）：把握していないサブドメインや残ったサーバーを見つける（ホワイトハック）</h1>
-  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+  <div class="meta"><span>2026 / 12 / 04</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
 </div>
 <article class="body">
 
@@ -313,6 +313,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <div class="answer"><b>結論</b>ホワイトハックは、公開されている記録（証明書の透明性ログ・公開DNS・WHOIS）から、会社が把握していないサブドメインや、使い終わったのに残っているサーバーを洗い出します。公開記録だけを見る確認は whitehack.jp で無料、毎日の見張りはライト月3万円（税別）です。</div>
 
+<p class="sitecheck-link">頼む前に自社で確かめるには、<a href="./sitecheck.html" style="color:#111111;text-decoration:underline;">サイトの無料セキュリティチェック</a>で、証明書の公開記録に載った名前を一覧にできます。</p>
 <h2 data-en="SERVICE" class="blue">ホワイトハックの外から見える資産の洗い出し</h2><p>株式会社AIdollargameの「ホワイトハック」は、証明書の透明性ログ・公開DNS・WHOISといった、誰でも見られる記録だけを使って、会社のドメインの下にあるサブドメインや、外から見えているサーバーを洗い出します。この段階では貴社のサーバーに接続しません。把握していない入口や、使い終わったのに残っているサーバーが見つかれば、承諾をいただいた上で中を確かめ、スタンダードでは当社が片付けます。</p><p>ASMという考え方と各社のサービスは <a href="./asm.html" style="color:#111111;text-decoration:underline;">ASM診断とは</a> にあります。</p><h2 data-en="TARGETS" class="amber">確かめること</h2><ul><li>サブドメイン：証明書の透明性ログと公開DNSから、会社のドメインの下の名前を洗い出す。</li><li>残ったサーバー：使い終わったのに外から見えているサーバーが無いか。</li><li>ドメインと証明書の期限：切れそうなものが無いか。</li></ul><h2 data-en="FLOW" class="blue">流れ</h2><ol><li>無料の外部チェック（<a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a>）で、公開されている記録だけを見て、外から見える穴を数えます。この段階では貴社のサーバーに接続しません。</li><li>ドメインの所有を確かめ、診断する範囲と日時を書面で承諾いただきます。</li><li>承諾の範囲で、外から実際に入れるかを試します。データの書き換えや削除はしません。</li><li>見つけた穴ごとに、危険の大きさと直し方、直すと止まるものを書いた診断書をお渡しします。</li><li>スタンダードでは当社が穴を直し、直ったかを外から確かめ直して、誰が・いつ・何を直したかを稼働証明書に記録します。</li></ol><h2 data-en="PRICE" class="amber">料金</h2><div class="tblwrap"><table class="cmp"><thead><tr><th>プラン</th><th>中身</th><th>料金（税別）</th></tr></thead><tbody><tr><td class="n">無料の外部チェック</td><td>whitehack.jp で、公開されている記録だけを見て外から見える穴を数える。貴社のサーバーには接続しない</td><td>0円</td></tr><tr><td class="n">スポット診断</td><td>承諾の範囲で、外から実際に入れるかを試し、診断書を渡す</td><td>5万円〜</td></tr><tr><td class="n">ライト</td><td>毎日の診断、変化があった日のお知らせ、毎月の報告</td><td>月3万円</td></tr><tr><td class="n">スタンダード</td><td>ライトに加え、見つけた穴を当社が直し、直ったかを確かめ、毎月の稼働証明書を発行</td><td>月15万円</td></tr></tbody></table></div><h2 data-en="NOT INCLUDED">引き受けていないこと</h2><p>社員のパソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。24時間の監視、事故が起きたときの駆けつけ、<a href="./forensic.html" style="color:#111111;text-decoration:underline;">フォレンジック</a>調査は、ご相談に応じて個別にお見積りします。何をどこまで引き受けるかは、契約の前に書面でお伝えします。</p>
 
 <div class="wh-box">
@@ -340,7 +341,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>スタンダード（月15万円・税別）では当社が直し、直ったかを外から確かめ直して、稼働証明書に記録します。スポット診断とライトでは、直し方を書いた診断書・報告をお渡しします。</p>
 
 <div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <h3>出典（公的機関・各社の公式サイト。2026年12月4日確認）</h3>
   <ul>
     <li>ホワイトハック（株式会社AIdollargame） <a href="https://aidollargame.com/security/whitehack.html" target="_blank" rel="noopener">aidollargame.com/security/whitehack.html</a></li>
     <li>whitehack.jp（無料の外部チェック） <a href="https://whitehack.jp/" target="_blank" rel="noopener">whitehack.jp/</a></li>

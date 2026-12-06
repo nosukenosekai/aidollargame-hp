@@ -57,7 +57,7 @@
  "headline": "DMARC設定代行の料金比較【2026年12月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス",
  "description": "自社の名前で送られる偽メールを止め、Gmailに届くようにするSPF・DKIM・DMARCの設定を頼める先を、公式サイトの事実だけで比較。三蔵堂ITエンジニアリング・A.T.WORKS・オートビズ・NTTドコモビジネス・フィードテイラー・ライトアップ・GMO・TwoFive・dmarcian・Proofpoint・当社。DNSへの書き込みまで代行するか、Googleの要件、急いでrejectにしたときに止まるもの。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-12-02",
+ "dateModified": "2026-12-05",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -323,6 +323,70 @@
     "@type": "Answer",
     "text": "Microsoftは2025年5月5日から、Outlook.com・Hotmail.com・Live.comへ1日5,000通を超えて送るドメインに、SPF・DKIMの合格とDMARC（少なくともp=none）を求めています。満たさないメールは迷惑メールフォルダに入り、将来は拒否するとしています。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "DMARCの導入に費用はかかりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DNSにDMARCの記録（_dmarc.ドメインのTXTの記録）を置くこと自体に料金はかかりません。お金がかかるのは、設定を外に頼む場合（A.T.WORKSのDMARC設定は1ドメイン5,500円・税込など）、レポートの分析ツールを使う場合（dmarcianBasic月24USDなど）、運用を外に任せる場合（GMOなりすましメール対策支援サービスの運用代行は月額110,000円・税込）です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DMARCレポートの分析ツールは無料で使えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "無料の枠はあります。Postmarkは週1回のメールで上位10の送信元を無料で知らせ、ValimailMonitorは5ユーザーまで無料、DMARCReportのCoreは1ドメイン・月10,000通まで無料です（各社の公式の料金ページ、2026年12月5日確認）。dmarcianのPersonalは業務外の利用、PowerDMARCのFreeは個人用ドメインに限ると書かれているので、会社のドメインに使う前に条件を確かめます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "有料のDMARC分析ツールの月額はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "公式の料金ページでは、dmarcianBasicが月24USD（年払いなら月19.99USD、税抜）、PowerDMARCBasicが8USD〜、DMARCReportのGuardが月25USD、PostmarkのDMARCDigestsが1ドメイン月14USDです。国内のベアメールDMARC分析は、初期費用50,000円と月24,000円（SILVER、1ドメイン）からです（いずれも2026年12月5日確認）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DMARCの分析ツールは必ず要りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "必須ではありません。集計レポートはRFC7489で決まったXMLのファイルで、ruaに書いた受信箱に届くので、開けば読めます。送信元が多い会社では、どのIPアドレスがどのサービスかを照らし合わせる手間が増えるため、分析ツールでその照らし合わせを機械にやらせます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DMARCの分析ツールの料金は、何の数で決まりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "主にドメインの数と、1か月に届くDMARC対応メッセージの数で決まります。例えばdmarcianのBasicは2ドメイン・月100,000通まで、DMARCReportのGuardは5ドメイン・月250,000通までです。データを残す期間（3か月、1年など）もプランで変わります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DMARCの設定代行と分析ツールは、どちらに頼めばいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "DNSに入れる人がいない会社は、先に設定代行でSPF・DKIM・DMARC（p=none）を入れ、レポートを受け取れる状態を作ります。その後、レポートを読んでrejectまで上げる段で、分析ツールか運用代行を使います。送信元がMicrosoft365かGoogleWorkspaceだけなら、無料の枠で足りることもあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "メールに使っていないドメインの分も、分析ツールの料金がかかりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "dmarcianの料金表では、監視するドメイン（アクティブ）の数で上限が決まり、非アクティブのドメインは全プランで無制限です。使っていないドメインにはSPFにv=spf1-allを置き、DMARCをrejectにしておけば、届くレポートも少なくなります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "1年目の費用の合計は、どのくらいになりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "公式の料金だけで足すと、自社で書いて無料の監視を使えば0円、設定代行（IBAコーポレーション29,800円〜・税込）とdmarcianBasicの年払い（239.88USD、税抜）なら3万円前後と米ドルの分、国内のベアメールDMARC分析のSILVERなら初期費用と12か月分で338,000円（税の表記なし）です。運用まで任せると、GMOの運用代行は12か月で1,320,000円（税込）です。"
+   }
   }
  ]
 }
@@ -458,7 +522,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">EMAIL SPOOFING GUIDE</div>
   <h1>DMARC設定代行の料金比較【2026年12月最新】｜SPF・DKIMも含めてなりすましメール対策を頼める11サービス</h1>
-  <div class="meta"><span>2026 / 12 / 02 更新</span><span>AIdollargame 編集部</span><span>読了 約7分</span></div>
+  <div class="meta"><span>2026 / 12 / 05 更新</span><span>AIdollargame 編集部</span><span>読了 約7分</span></div>
 </div>
 <article class="body">
 
@@ -530,6 +594,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <!-- round15 -->
 <h2 data-en="OUR SERVICE">当社にDMARCの設定を頼む場合（すること・料金・受け取る物）</h2><p>株式会社AIdollargameのホワイトハックでは、DMARCの設定を次の4つの段で引き受けます。料金は税別です。メールの設定だけを売る形ではなく、サイトとVPN機器の診断も同じ契約に入ります。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>段</th><th>当社がすること</th><th>料金（税別）</th><th>貴社が受け取る物</th></tr></thead><tbody><tr><td>無料の外部チェック</td><td>whitehack.jp に貴社のドメインを入れると、公開されているDNSの記録から、SPF・DKIM・DMARCがあるか、DMARCがnoneのままかを表示します。貴社のサーバーには接続しません。</td><td>0円</td><td>画面に出る結果（重大度ごとの件数と直し方）</td></tr><tr><td>スポット診断</td><td>メールの設定に加えて、サイトとVPN機器の穴を1回調べます。</td><td>5万円〜</td><td>診断の結果と直し方</td></tr><tr><td>ライト</td><td>毎日の診断で、SPF・DKIM・DMARCの記録が消えたり書き換わったりしていないかを見続けます。直す作業は含みません。</td><td>月3万円</td><td>毎日の診断の結果</td></tr><tr><td>スタンダード</td><td>送信元の洗い出し、DNSへの書き込み、noneからquarantine、rejectへの段階的な引き上げまで当社が行います。ポリシーを上げる前に、止まる送信を一覧にして、貴社の同意をいただいてから進めます。</td><td>月15万円</td><td>書き込んだ記録と、上げる前に確かめた送信元の一覧</td></tr></tbody></table></div><p>DMARCの設定を1回だけ済ませたい場合は、このページの比較表にある設定代行のサービスの方が安く済みます。当社が引き受けるのは、メールを含めて会社のネットの入口を誰も見ていない状態をなくしたい場合です。</p><h2 data-en="BY MAIL SERVICE">使っているメールの仕組みごとの設定（Microsoft 365・Google Workspace・配信サービス）</h2><p>SPF・DKIM・DMARCの記録を書き込む場所は、どの会社のメールを使っていても、ドメインのDNSを管理している会社（ドメインの登録会社やレンタルサーバーの会社）の管理画面です。違うのは、SPFに入れる値と、DKIMの鍵を作る場所です。各社の公式の手引き（2026年12月2日確認）から、主な2つをまとめました。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>メールの仕組み</th><th>SPFの記録の例（公式）</th><th>DKIMの作り方（公式）</th><th>公式が挙げている注意</th></tr></thead><tbody><tr><td><a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365</a></td><td>v=spf1 include:spf.protection.outlook.com -all（Microsoftは -all を勧めている）</td><td>Microsoft Defender ポータルの「メール認証の設定」のDKIMの欄で有効にし、表示された2つのCNAME（selector1._domainkey と selector2._domainkey）をDNSに登録する</td><td>TXTではなくCNAMEで登録する。selector2が無いと、後で鍵を交換できない。TTLは3,600秒以上</td></tr><tr><td>Google Workspace</td><td>v=spf1 include:_spf.google.com ~all</td><td>管理コンソールの「アプリ」「Google Workspace」「Gmail」「メールの認証」で鍵を作り、「google._domainkey」にTXTで登録する。鍵の長さは2048ビットを推奨</td><td>Gmailを有効にしてから24〜72時間待って鍵を作る。SPFもDKIMも、DNSに登録してから確認に使われるまで最長48時間ほどかかることがある</td></tr><tr><td>メール配信サービス・会計ソフト・予約システム</td><td>各サービスの案内にある include の値を、今あるSPFの1行に足す</td><td>各サービスが出す公開鍵（またはCNAME）を登録する</td><td>Microsoftは、自社で直接管理していない配信サービスには、本体のドメインではなくサブドメイン（例: news.example.co.jp）を使うよう勧めている</td></tr></tbody></table></div><h3>Microsoft 365で迷いやすい点</h3><ul><li>「〜.onmicrosoft.com」のアドレスだけで送っている場合は、Microsoftが自動で署名するので、設定は要りません。自社のドメイン（example.co.jp など）で送っている場合は、DKIMを自分で有効にするまで、そのドメインでは署名されません。</li><li>2025年5月以降に追加した新しいドメインは、CNAMEの値の形が「〜.dkim.mail.microsoft」に変わりました。値は手で組み立てず、Defender ポータルかPowerShellに表示された値をそのまま写します。</li><li>DKIMの鍵を交換（ローテーション）すると、新しい鍵で署名が始まるまで4日（96時間）かかります。</li><li>CloudflareでDNSを管理している場合は、DKIMのCNAMEのプロキシ（オレンジ色の雲）を切り、「DNSのみ」にします。</li></ul><h3>Google Workspaceで迷いやすい点</h3><ul><li>確かめるときは、自分宛てではなく、Gmailなど別のユーザーにテストメールを送り、受け取ったメールのヘッダーの「Authentication-Results」でDKIMが合格かを見ます。</li><li>送信ゲートウェイでフッターを足すなど、送ったメールを途中で書き換える設定があると、DKIMの署名が壊れます。</li><li>1日5,000件以上を送る場合は、DKIMに加えてSPFとDMARCも必要です。</li></ul><h2 data-en="SENDER INVENTORY">送信元の洗い出しの手順と、SPFの「参照10回」の上限</h2><p>DMARCをrejectまで上げたときに自社のメールが止まる原因の多くは、会社の名前で送っている仕組みの書き漏れです。Microsoftは、送信元を全部つかむのが難しい会社ほど、先にDKIMとDMARC（none）を入れ、レポートで送信元を見つけるよう勧めています。進め方は次の4段です。</p><ol><li>会社のドメインを差出人にして送っている仕組みを書き出します。社員のメールのほか、問い合わせフォームの自動返信、会計ソフトの請求書、予約システムの通知、メール配信サービス、<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>のスキャン送信などが当たります。</li><li>DMARCを p=none と rua（レポートの送り先）で入れ、届いたレポートに、書き出しに無い送信元が混ざっていないかを確かめます。</li><li>書き漏れていた仕組みごとに、その仕組みの案内に沿ってSPFの include とDKIMの鍵を足します。</li><li>レポートで全部の送信元が合格しているのを確かめてから、quarantine、rejectと上げます。</li></ol><h3>SPFの記録は1つだけ、DNSの参照は10回まで</h3><p>SPFの記録は、1つのドメイン（サブドメイン）に1行だけ置きます。Microsoftの手引きでは、2行あると受け取ったサーバーがどちらを使うか決められず、SPFは「permerror」（恒久的な失敗）になります。配信サービスを足すたびに2行目を作ってしまう間違いが起きやすいので、足すときは今ある1行の中に include を書き足します。</p><p>もう1つの上限が、DNSの参照の回数です。include・a・mx・exists・redirect はそれぞれ1回の参照に数え、include の先にさらに include があれば、その分も足されます。ip4・ip6・all は数えません。合計が10回を超えるとSPFは失敗します。Microsoftが挙げている減らし方は、自社で管理していない配信サービスをサブドメインに移す（サブドメインごとに10回の枠がある）、使っていないサービスを外す、IPアドレスが公開されて変わらないサービスだけ include を ip4 に置き換える、の3つです。Microsoft 365 の include はIPアドレスが頻繁に変わるため、置き換えないよう書いています。</p><h3>メールに使っていないドメイン</h3><p>持っているがメールを送らないドメインには、SPFに「v=spf1 -all」（このドメインから送る正規のサーバーは無い）を置きます。DKIMの記録は置きません。公開鍵が無ければ、そのドメインを名乗った偽のメールはDKIMの確認に通りません。</p><h3>Outlook.com宛ての大量送信の要件</h3><p>Microsoftは2025年5月5日から、Outlook.com・Hotmail.com・Live.com のアドレスへ1日5,000通を超えて送るドメインに、SPFとDKIMの合格と、DMARC（少なくとも p=none、SPFかDKIMのどちらかが差出人のドメインと一致）を求めています。満たさないメールは迷惑メールフォルダに入り、将来は受け取りを拒否する（エラー番号 550 5.7.515）としています。拒否を始める日は公表されていません。</p>
 
+<!-- round22 -->
+<h2 data-en="COST BREAKDOWN">DMARCの費用は4つに分かれる（どこが0円で、どこにお金がかかるか）</h2><p>「DMARCの費用」と言うとき、払う先は4つあります。DNSに記録を書く作業、送信元を洗い出す設計、届いたレポートを送信元ごとの表にする分析ツール、none から reject へ上げていく運用です。このページの比較表は設定代行の料金を並べていますが、1年の費用を見積もるには、残りの3つも足す必要があります。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>払う先</th><th>何をするか</th><th>0円で済む場合</th><th>お金がかかる場合（公式の料金の例）</th></tr></thead><tbody><tr><td>1. DNSへの記録の書き込み</td><td>_dmarc.ドメイン にTXTの記録を1行置く。SPF・DKIMも同じ管理画面で書く</td><td>ドメインの管理画面に自社で入れる。記録を置くこと自体に料金はかからない</td><td>設定代行に頼む。A.T.WORKSのDMARC設定は1ドメイン5,500円（税込）、IBAコーポレーションのSPF・DKIM・DMARC設定は29,800円〜（税込）</td></tr><tr><td>2. 送信元の洗い出し（設計）</td><td>会社の名前で送っている仕組みを全部書き出し、SPFのincludeとDKIMの鍵を揃える</td><td>送信元がMicrosoft 365かGoogle Workspaceだけで、自社で書き出せる</td><td>伴走の導入支援に頼む。フィードテイラーのDMARC導入アドバイザリーは主ドメイン1つ198,000円（税込）</td></tr><tr><td>3. レポートの分析ツール</td><td>受け取ったサーバーから毎日届く集計レポート（XMLのファイル）を、送信元ごとの表にする</td><td>無料の枠に収まる（下の表。個人のドメインに限る枠もある）</td><td>有料の分析ツールを月額で使う（下の表）</td></tr><tr><td>4. 段階的な引き上げ（運用）</td><td>レポートを見て、quarantine、reject と上げる。新しい配信サービスを入れたら足す</td><td>自社でレポートを見る人がいる</td><td>運用代行に頼む。GMOなりすましメール対策支援サービスの運用代行は月額110,000円（税込）</td></tr></tbody></table></div><p>集計レポートは、RFC 7489でXMLの形式と決まっています。メールの受信箱に届いたファイルを1通ずつ開いても読めますが、送信元が多いと、どのIPアドレスがどのサービスかを照らし合わせる作業が増えます。分析ツールにお金を払うのは、この照らし合わせを機械にやらせるためです。</p><h2 data-en="REPORT TOOLS">DMARCレポートの分析ツールの料金（各社の公式の料金表）</h2><p>2026年12月5日に、各社の公式の料金ページで確かめた金額です。海外のツールは米ドル（USD）建てで、円の金額は為替で変わるので載せていません。「DMARC対応メッセージ」は、各社が料金の数え方に使っている通数で、自社が送ったメールのうちDMARCの判定に使われた数を指します。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>ツール（提供元）</th><th>無料の枠</th><th>有料の料金（公式）</th><th>上限の例</th></tr></thead><tbody><tr><td>dmarcian</td><td>Personal 0 USD。個人的な使い方（業務外）に限る。2ドメイン・月1,250通</td><td>Basic 月24 USD（年払いなら月19.99 USD、年239.88 USD）、Plus 月240 USD、Enterprise 月600 USD。税抜。30日の無料トライアルあり</td><td>Basic：2ドメイン・月100,000通・データ保存3か月</td></tr><tr><td>PowerDMARC</td><td>Free 0 USD。個人用ドメインのみ。1ドメイン・月10,000通・履歴10日</td><td>Basic 8 USD〜（月額）。Enterprise は見積もり。15日の無料トライアルあり</td><td>Basic：5ドメイン・月50,000通・履歴1年</td></tr><tr><td>DMARC Report</td><td>Core 無料。1ドメイン・月10,000通・履歴30日</td><td>Guard 月25 USD（年275 USD）、Shield 月75 USD（年750 USD）、Defender 月200 USD（年2,000 USD）。30日の無料トライアルあり</td><td>Guard：5ドメイン・月250,000通・履歴6か月</td></tr><tr><td>Postmark DMARC</td><td>無料の監視：週1回のメール。上位10の送信元（各5つのIPアドレス）、データ7日</td><td>DMARC Digests 1ドメイン月14 USD。14日の無料トライアルあり</td><td>有料：全部の送信元、データ60日、Webの画面あり</td></tr><tr><td>Valimail Monitor</td><td>無料。5ユーザーまで</td><td>Enforce・Amplify は個別の見積もり（料金の数字は載っていない）</td><td>ドメイン数の上限は記載なし</td></tr><tr><td>ベアメール DMARC分析（国内）</td><td>無料トライアルあり（期間の記載なし）</td><td>初期費用50,000円。月額 SILVER 24,000円（1ドメイン）、GOLD 34,000円（3ドメイン）、PLATINUM 59,000円（6ドメイン）、PARTNER 65,000円〜。税の表記なし</td><td>通数は無制限、データ保存1年。追加1ドメイン月15,000円</td></tr></tbody></table></div><p>無料の枠には、使ってよい相手の条件が付いているものがあります。dmarcianのPersonalは業務外の利用、PowerDMARCのFreeは個人用ドメインに限ると、各社の料金ページに書かれています。会社のドメインで無料のまま使えるかは、Postmark、Valimail Monitor、DMARC Report の Core のように、条件を確かめてから選びます。TwoFive の DMARC/25 Analyze は、公式のページに料金の数字が見当たりませんでした（確認できず）。</p><p>分析ツールを選ぶ前に、自社で次の3つを数えておくと、どのプランに収まるかが決まります。</p><ul><li>DMARCを入れるドメインの数。メールに使っていないドメインも、偽のメールに使われないよう記録を置くなら数に入れる。</li><li>1か月に会社の名前で送るメールの通数。社員のメールに、請求書・予約の通知・メールマガジンの分を足す。</li><li>レポートを何か月分残したいか。reject に上げる前に、月末や年度末にしか送らない仕組みが混ざっていないかを見るなら、数か月分が要る。</li></ul><h2 data-en="FIRST YEAR">1年目にいくらかかるか（公式の料金だけで足し算した例）</h2><p>下の4つは、このページに載せた公式の料金だけで、1年目の合計を足し算した例です。税込・税別・米ドルが混ざるので、その表記のまま書きます。実際の見積もりは、ドメインの数と送信元の数で変わります。</p><ol><li>自社で全部やる場合：DNSへの書き込みは自社、分析はPostmarkの無料の監視（週1回、上位10の送信元）。料金は0円。送信元が10を超える会社では、無料の監視に出てこない送信元が残ります。</li><li>設定は外に頼み、分析は自社で見る場合：IBAコーポレーションのSPF・DKIM・DMARC設定29,800円〜（税込）と、dmarcian Basic の年払い239.88 USD（税抜）。</li><li>国内の分析ツールを使う場合：ベアメール DMARC分析のSILVERで、初期費用50,000円＋月24,000円×12か月＝338,000円（税の表記なし）。</li><li>設計から運用まで外に頼む場合：フィードテイラーのDMARC導入アドバイザリー198,000円（税込、月額0円）で reject までの道筋を作るか、GMOなりすましメール対策支援サービスの運用代行（月額110,000円×12か月＝1,320,000円、税込）に任せる。</li></ol><p>株式会社AIdollargameのホワイトハックは、DMARCだけの料金表を持っていません。スタンダード（月15万円、税別）の中で、送信元の洗い出し、DNSへの書き込み、reject までの引き上げを、サイトとVPN機器の診断と一緒に引き受けます。メールの設定だけを1回で済ませたい場合は、上の2の形の方が安く済みます。自社のドメインにDMARCが入っているかは、<a href="./dmarcservice.html" style="color:#111111;text-decoration:underline;">ホワイトハックのDMARC設定代行</a>のページにある無料の外部チェックで先に確かめられます。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>ホワイトハックは、メールの設定だけを頼むサービスではありません。サイト・メール・VPN機器をまとめて毎日診断し、見つけた穴を当社が直すセキュリティ担当の代行です。DMARC の設定だけを1回で済ませたい場合は、表の設定代行のサービスの方が安く済みます。メール以外も含めて、誰も見ていない状態をなくしたい会社に向いています。</p>
 <p>自分で設定する場合の、レンタルサーバー別の設定場所は<a href="./server.html" style="color:#111111;text-decoration:underline;">こちら</a>にまとめました。</p>
@@ -577,6 +644,23 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>当社に頼む場合の範囲・流れ・料金は <a href="./dmarcservice.html" style="color:#111111;text-decoration:underline;">ホワイトハックのDMARC設定代行</a> にまとめています。</p>
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
 <p>自社のドメインのSPF・DMARCは、<a href="./mailcheck.html" style="color:#111111;text-decoration:underline;">DMARC・SPFの無料チェック</a>でその場で確かめられます。</p>
+<h3>DMARCの導入に費用はかかりますか？</h3>
+<p>DNSにDMARCの記録（_dmarc.ドメイン のTXTの記録）を置くこと自体に料金はかかりません。お金がかかるのは、設定を外に頼む場合（A.T.WORKSのDMARC設定は1ドメイン5,500円・税込など）、レポートの分析ツールを使う場合（dmarcian Basic 月24 USDなど）、運用を外に任せる場合（GMOなりすましメール対策支援サービスの運用代行は月額110,000円・税込）です。</p>
+<h3>DMARCレポートの分析ツールは無料で使えますか？</h3>
+<p>無料の枠はあります。Postmarkは週1回のメールで上位10の送信元を無料で知らせ、Valimail Monitorは5ユーザーまで無料、DMARC Report の Core は1ドメイン・月10,000通まで無料です（各社の公式の料金ページ、2026年12月5日確認）。dmarcianのPersonalは業務外の利用、PowerDMARCのFreeは個人用ドメインに限ると書かれているので、会社のドメインに使う前に条件を確かめます。</p>
+<h3>有料のDMARC分析ツールの月額はいくらですか？</h3>
+<p>公式の料金ページでは、dmarcian Basic が月24 USD（年払いなら月19.99 USD、税抜）、PowerDMARC Basic が8 USD〜、DMARC Report の Guard が月25 USD、Postmark の DMARC Digests が1ドメイン月14 USDです。国内のベアメール DMARC分析は、初期費用50,000円と月24,000円（SILVER、1ドメイン）からです（いずれも2026年12月5日確認）。</p>
+<h3>DMARCの分析ツールは必ず要りますか？</h3>
+<p>必須ではありません。集計レポートはRFC 7489で決まったXMLのファイルで、ruaに書いた受信箱に届くので、開けば読めます。送信元が多い会社では、どのIPアドレスがどのサービスかを照らし合わせる手間が増えるため、分析ツールでその照らし合わせを機械にやらせます。</p>
+<h3>DMARCの分析ツールの料金は、何の数で決まりますか？</h3>
+<p>主にドメインの数と、1か月に届くDMARC対応メッセージの数で決まります。例えば dmarcian の Basic は2ドメイン・月100,000通まで、DMARC Report の Guard は5ドメイン・月250,000通までです。データを残す期間（3か月、1年など）もプランで変わります。</p>
+<h3>DMARCの設定代行と分析ツールは、どちらに頼めばいいですか？</h3>
+<p>DNSに入れる人がいない会社は、先に設定代行で SPF・DKIM・DMARC（p=none）を入れ、レポートを受け取れる状態を作ります。その後、レポートを読んで reject まで上げる段で、分析ツールか運用代行を使います。送信元がMicrosoft 365かGoogle Workspaceだけなら、無料の枠で足りることもあります。</p>
+<h3>メールに使っていないドメインの分も、分析ツールの料金がかかりますか？</h3>
+<p>dmarcianの料金表では、監視するドメイン（アクティブ）の数で上限が決まり、非アクティブのドメインは全プランで無制限です。使っていないドメインにはSPFに v=spf1 -all を置き、DMARCを reject にしておけば、届くレポートも少なくなります。</p>
+<h3>1年目の費用の合計は、どのくらいになりますか？</h3>
+<p>公式の料金だけで足すと、自社で書いて無料の監視を使えば0円、設定代行（IBAコーポレーション29,800円〜・税込）とdmarcian Basic の年払い（239.88 USD、税抜）なら3万円前後と米ドルの分、国内のベアメール DMARC分析のSILVERなら初期費用と12か月分で338,000円（税の表記なし）です。運用まで任せると、GMOの運用代行は12か月で1,320,000円（税込）です。</p>
+
 <div class="sources">
   <h3>出典（各社の公式サイト・公的機関の発表。2026年11月24日確認）</h3>
   <ul>
@@ -604,6 +688,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Microsoft Learn「カスタム ドメインで DKIM をメールに使用する方法」 <a href="https://learn.microsoft.com/ja-jp/defender-office-365/email-authentication-dkim-configure" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-office-365/email-authentication-dkim-configure</a></li>
     <li>Microsoft Defender for Office 365 Blog「Strengthening Email Ecosystem: Outlook’s New Requirements for High-Volume Senders」（2025年4月2日、4月30日更新） <a href="https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730" target="_blank" rel="noopener">techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730</a></li>
     <li>IETF RFC 7208（SPF）4.6.4 DNS Lookup Limits <a href="https://datatracker.ietf.org/doc/html/rfc7208#section-4.6.4" target="_blank" rel="noopener">datatracker.ietf.org/doc/html/rfc7208#section-4.6.4</a></li>
+      <li>domain-bannin DMARC導入の費用（コラム。構成の参考） <a href="https://domain-bannin.jp/blog/dmarc-implementation-cost" target="_blank" rel="noopener">domain-bannin.jp/blog/dmarc-implementation-cost</a></li>
+    <li>PowerDMARC 料金（2026年12月5日確認） <a href="https://powerdmarc.com/ja/power-dmarc-pricing-policy/" target="_blank" rel="noopener">powerdmarc.com/ja/power-dmarc-pricing-policy/</a></li>
+    <li>PowerDMARC DMARCの価格動向（コラム、2026年10月。構成の参考） <a href="https://powerdmarc.com/ja/dmarc-cost-pricing/" target="_blank" rel="noopener">powerdmarc.com/ja/dmarc-cost-pricing/</a></li>
+    <li>DMARC Report 料金（2026年12月5日確認） <a href="https://dmarcreport.com/ja/ryokin/" target="_blank" rel="noopener">dmarcreport.com/ja/ryokin/</a></li>
+    <li>Postmark DMARC（2026年12月5日確認） <a href="https://dmarc.postmarkapp.com/" target="_blank" rel="noopener">dmarc.postmarkapp.com/</a></li>
+    <li>Valimail 料金（2026年12月5日確認） <a href="https://www.valimail.com/pricing/" target="_blank" rel="noopener">www.valimail.com/pricing/</a></li>
+    <li>ベアメール DMARC分析（2026年12月5日確認） <a href="https://baremail.jp/lp/dmarc-analyze/" target="_blank" rel="noopener">baremail.jp/lp/dmarc-analyze/</a></li>
+    <li>IETF RFC 7489（DMARC）7.2 Aggregate Reports <a href="https://datatracker.ietf.org/doc/html/rfc7489#section-7.2" target="_blank" rel="noopener">datatracker.ietf.org/doc/html/rfc7489#section-7.2</a></li>
   </ul>
 </div>
 

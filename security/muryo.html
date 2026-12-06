@@ -57,7 +57,7 @@
  "headline": "無料で使えるセキュリティ診断ツールと、どこまで分かるか",
  "description": "Webサイトやドメインのセキュリティを無料で確かめられるサービスを、公開記録だけを見る型（whitehack.jp・Googleセーフ ブラウジング・トレンドマイクロ）、サイトにアクセスする型（Mozilla Observatory・SSL Labs・お名前.com ネットde診断・GMOネットde診断 Lite・AeyeScan）、チェックシート型（IPA 5分でできる自社診断・NTT東日本）に分け、何を調べるか・無料の範囲・有料版の料金を公式の事実だけで比較。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-11-24",
+ "dateModified": "2026-12-05",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -197,6 +197,70 @@
     "@type": "Answer",
     "text": "公開されている記録だけを見る型なら、相手のサーバーに通信しないので承諾は要りません。株式会社AIdollargameの whitehack.jp は、証明書の透明性ログ・公開DNS・WHOISだけを見て、なりすましメール対策・証明書・ドメインの期限・外部公開のサブドメインを確かめます。"
    }
+  },
+  {
+   "@type": "Question",
+   "name": "OWASP ZAPは無料ですか？会社の業務で使ってもいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ZAP（今の名前はZAPbyCheckmarx）は無料のオープンソースで、公式サイトから取得して使えます。公式の手引きは、攻撃の検査はテストの許可を得たアプリにだけ使うよう書いています。会社で使うなら、自社が管理していて、サイトを管理する制作会社やサーバー会社の了解も取れたサイトに限ります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Nessusは無料で使えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tenableの無料版NessusEssentialsは、登録フォームから申し込み、5IPまで調べられます。公式ページは、商用でない使い方に限り、企業の本番環境向けではないと書いているため、会社の業務の検査には使えません。2026年12月5日に公式ページで確認しました。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "無料の脆弱性診断ツールを、取引先や他社のサイトに使ってもいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "サイトに実際に検査の通信を送る道具（ZAP、Nikto、Greenboneなど）は、自社が管理するサイト以外に使ってはいけません。承諾のない検査は不正アクセス禁止法に触れるおそれがあります。公開の記録だけを見る道具（whitehack.jp、Googleセーフブラウジングなど）は相手のサーバーに通信しないので、承諾は要りません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "自社のサイトが攻撃されたかを、無料で調べられますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAのiLogScannerは無償で、WebサーバーのアクセスログとSSH・FTPのログから攻撃と思われる痕跡を数えます。検査の結果は外に送られないとIPAは書いています。ただし、POSTで送られる一般的な攻撃は検出できず、攻撃が成功したかはログの解析だけでは確実に判断できないとされています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "トレンドマイクロの無料セキュリティリスク診断は、誰でも申し込めますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "同社の製品のライセンスが無くても無料で申し込めると公式ページに書かれています。申込フォームから申し込み、ドメインは20件まで登録できます（VisionOneのアカウントがある場合は10件）。準備する物として、ドメインの情報、EntraIDやOktaなどのIDの基盤の情報、脆弱性のスキャナー（無い場合は同社のエージェントを入れる）が挙がっています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "横浜国立大学の「am I infected?」は使えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "横浜国立大学が「マルウェア感染・脆弱性診断サービス」として出しているページです。2026年12月5日に開くと、点検と強化のため停止中で、12月中旬に再開の予定と表示されていました。再開後の診断の中身は、当社では確かめられていません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "WordPressのサイトを無料で診断する方法はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "オープンソースのVulsは、WordPressの本体・テーマ・プラグインを既知の脆弱性と照らし合わせる対象にしています。ただしサーバーにSSHで入るか、サーバーでコマンドを動かす必要があるので、レンタルサーバーで使えるかは契約によります。外から見える設定だけなら、株式会社AIdollargameのwhitehack.jpで無料で数えられます（プラグインの版は調べません）。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "無料の道具と有料の診断は、どう使い分けますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "公開の記録や判定を見る道具で外から見える所を先に数え、サーバーにログインできる人がいればVulsなどでソフトの版を照らし合わせます。フォームや会員画面のプログラム、ログイン後の画面、権限の抜けは、型どおりの検査では見落としやすいので、人が確かめる有料の診断に回します。IPAは、型を絞った診断で穴が出なくても安全の宣言にはならないと書いています。"
+   }
   }
  ]
 }
@@ -332,7 +396,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">FREE CHECK GUIDE</div>
   <h1>無料で使えるセキュリティ診断ツールと、どこまで分かるか</h1>
-  <div class="meta"><span>2026 / 11 / 24</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+  <div class="meta"><span>2026 / 12 / 05 更新</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
 </div>
 <article class="body">
 
@@ -351,6 +415,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <div class="kadai"><p class="q">こんな困りごとはありませんか？</p><div class="qe">無料の診断を探している会社が止まるところ</div><div class="g"><div class="c"><div class="t">有料の診断はまだ早い</div><div class="e">FIRST STEP</div><ul><li>いきなり数十万円の診断は頼めない</li><li>自社に穴があるかどうかだけ先に知りたい</li></ul></div><div class="c"><div class="t">勝手に検査していいか分からない</div><div class="e">PERMISSION</div><ul><li>サーバーにアクセスする検査は、管理しているレンタルサーバーや制作会社の承諾が要るのか</li><li>止まったら困る</li></ul></div><div class="c"><div class="t">無料の範囲が分からない</div><div class="e">LIMIT</div><ul><li>無料期間のあと自動で課金されるのか</li><li>カードの登録が要るのか</li></ul></div></div></div>
 
+<p class="sitecheck-link">登録なしで使える当社の道具もあります。<a href="./sitecheck.html" style="color:#111111;text-decoration:underline;">サイトの無料セキュリティチェック</a>は、ドメインを入れるだけで、証明書の期限と外から見えるサブドメインを確かめられます。</p>
 <h2 data-en="THREE TYPES" class="blue">無料の診断は3つの形に分かれる</h2>
 <ul>
   <li>公開されている記録だけを見る型: 相手のサーバーに通信せず、DNS・証明書・WHOIS などの公開情報や、第三者の評判データを見る。承諾なしで使えるが、分かるのは外から見える範囲だけ。</li>
@@ -400,6 +465,35 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 
 <!-- round19 -->
+<!-- round22 -->
+<h2 data-en="FREE TOOLS">無料の道具ごとに、分かること・分からないこと・使ってよい相手</h2>
+<p>上の表の10サービスのほかに、無料の脆弱性診断の記事でよく名前が出る道具があります。オープンソースの検査ソフト、海外の会社の無料版、公的機関や大学が出している道具です。名前は同じ「無料の脆弱性診断」でも、調べる場所、登録の要否、使ってよい相手がそれぞれ違います。下の表は、2026年12月5日に各提供元の公式ページで確かめた内容です。「未確認」は公式ページで確かめられなかったという意味です。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>道具（提供元）</th><th>何が分かる</th><th>何が分からない・注意</th><th>登録</th><th>使ってよい相手</th></tr></thead><tbody>
+<tr><td>ZAP（ZAP by Checkmarx。無料のオープンソース）</td><td>指定したURLのサイトを巡回し、見つけたページ・機能・入力欄に疑似攻撃を送って、Webアプリの穴を一覧にする</td><td>Java 17以上が要る（macOS版のインストーラーは同梱）。結果の読み分けは自分で行う</td><td>ダウンロードして使う</td><td>公式は「テストの許可を得たアプリにだけ攻撃の検査を使う」と書いている</td></tr>
+<tr><td>Nikto（オープンソース。GPL v3）</td><td>Webサーバーに残った既知の危ないファイル、設定の不備、古いソフトなどを、コマンドで調べる</td><td>検査に使うデータのファイルはGPLの対象外と公式に書かれている。会社での使い方の条件は未確認</td><td>GitHubから取得</td><td>公式ページに記載なし（未確認）。自社が管理するサーバーだけに使う</td></tr>
+<tr><td>Greenbone Community Edition（旧称でOpenVASとも呼ばれる）</td><td>ネットワーク越しにOSやアプリの既知の脆弱性を調べ、報告を出す</td><td>無料版は、Oracle・Microsoft・Ciscoなど企業向けの製品を対象にしないと公式の比較表にある</td><td>未確認</td><td>自社が管理するサーバー・機器だけに使う</td></tr>
+<tr><td>Vuls（オープンソース。GPL-3.0）</td><td>サーバーにSSHで入るか、対象のサーバーでコマンドを動かして、入っているソフトの版を既知の脆弱性と照らし合わせる。WordPressの本体・テーマ・プラグインも対象</td><td>既知の脆弱性との照合なので、自社で作ったプログラムの入力欄の穴を試す道具ではない</td><td>GitHubから取得</td><td>サーバーにログインする権限が要るので、自社が管理するサーバーだけ</td></tr>
+<tr><td>Trivy（Aqua Security。Apache-2.0）</td><td>コンテナイメージ、ファイル、Gitのリポジトリ、仮想マシンのイメージ、Kubernetesの中にある既知の脆弱性、設定のミス、パスワードなどの書き込み</td><td>動いているサイトを外から試す道具ではない</td><td>GitHubから取得</td><td>手元にある自社のファイルやイメージ</td></tr>
+<tr><td>Nessus Essentials（Tenable）</td><td>ネットワークやサーバーの脆弱性を調べる。5 IPまで</td><td>公式は「商用でない使い方に限る」「企業の本番環境向けではない」と書いている。会社の業務の検査には使えない</td><td>登録フォームが要る</td><td>自宅や検証用の小さなネットワーク</td></tr>
+<tr><td>iLogScanner（IPA）</td><td>Webサーバー（Apache・IIS）のアクセスログと、SSH・FTPの認証ログから、攻撃と思われる痕跡を数える。自分のパソコンで動くJavaのプログラム</td><td>一般的なPOSTの送信を使う攻撃は、アクセスログに中身が残らないので検出できない。攻撃が成功したかは、ログの解析だけでは確実に判断できないとIPAが書いている</td><td>未確認</td><td>自社のサーバーのログ。IPAは検査の結果を外に送らないと書いている</td></tr>
+<tr><td>無料セキュリティリスク診断サービス（トレンドマイクロ）</td><td>外に公開しているサーバーを見つけ、設定の不備、開いているポート、脆弱性を一覧にしてリスクの点数を付ける。社員のID（Entra ID・Okta など）をつなぐと、過去の漏えいや弱いログインの設定も見る</td><td>同社のVision Oneを使う。脆弱性のスキャナーが無い会社は、同社の軽いエージェントを社内に入れる</td><td>申込フォームが要る。ドメインは20件まで（Vision Oneのアカウントがあれば10件）</td><td>自社のドメインとIDの基盤。同社の製品のライセンスが無くても無料</td></tr>
+<tr><td>am I infected?（横浜国立大学）</td><td>「マルウェア感染・脆弱性診断サービス」と書かれている</td><td>2026年12月5日に開くと、点検と強化のため停止中で、12月中旬に再開の予定と出ていた。診断の中身は未確認</td><td>未確認</td><td>未確認</td></tr>
+<tr><td>whitehack.jp（株式会社AIdollargame・当社）</td><td>公開されている記録だけを見て、なりすましメールの対策、証明書、ドメインの期限、外部公開のサブドメインを数える</td><td>相手のサーバーに接続しないので、サイトのプログラムの穴やサーバーのソフトの版は調べない</td><td>ドメインを入れるだけ</td><td>公開の記録を見るだけなので承諾は要らない</td></tr>
+</tbody></table></div>
+<p>表のうち、サイトやサーバーに実際に通信を送る道具（ZAP、Nikto、Greenbone、Nessus）は、自社が管理していて、管理している会社の了解も取れている相手にだけ使います。承諾のない検査は<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス禁止法</a>に触れるおそれがあります。取引先や競合のサイトを「試しに」検査するのは避けます。</p>
+
+<h2 data-en="WHERE FREE ENDS">無料の道具で足りる場面と、足りない場面</h2>
+<p>IPAは、Webサイトの穴を調べる手順をまとめた「ウェブ健康診断仕様」（2012年公開、13の診断項目）で、この診断は検査の型を絞り込んだものなので、穴が出なくても「安全の宣言にはつながらない」と書いています。無料の道具も同じで、決まった型に当てはまる穴しか見つけません。次のように分けると、無料で済む所と、人に頼む所が分かれます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>知りたいこと</th><th>無料で調べられるか</th><th>使う道具の例</th></tr></thead><tbody>
+<tr><td>なりすましメールの設定、証明書の期限、外に出ているサブドメイン</td><td>調べられる</td><td>whitehack.jp、上の10サービスの表のQualys SSL Labs</td></tr>
+<tr><td>Googleなどに危ないサイトと判定されていないか</td><td>調べられる</td><td>Google セーフ ブラウジング、トレンドマイクロ Site Safety Center</td></tr>
+<tr><td>サーバーに古いソフトや既知の穴が残っていないか</td><td>自社にサーバーへログインできる人がいれば調べられる</td><td>Vuls、Greenbone Community Edition</td></tr>
+<tr><td>既に攻撃の通信が来ていないか</td><td>ログを取り出せれば痕跡は数えられる。成功したかは別に確かめる</td><td>iLogScanner</td></tr>
+<tr><td>問い合わせフォームや会員画面のプログラムに穴が無いか</td><td>ZAPで型どおりの検査はできる。ログイン後の画面や、権限の抜けは人の確認が要る</td><td>ZAP、各社の無料お試し</td></tr>
+<tr><td>見つかった穴を誰がいつ直すか</td><td>道具では決まらない</td><td>制作会社、サーバー会社、機器の業者、セキュリティ担当の代行</td></tr>
+</tbody></table></div>
+<p>無料の道具を社内で回すときは、始める前に3つを決めておきます。1つ目は、検査してよい範囲（ドメイン、IPアドレス、検査の日時）と、管理している会社の了解。2つ目は、結果を見て判断する人。ZAPやGreenboneは一度に数十件の指摘を出すことがあり、本当に直すべき物かを見分ける人が要ります。3つ目は、直す人。サイトのプログラムは制作会社、サーバーのソフトはサーバー会社、VPN機器は入れた業者が直すのが普通です。この3つが社内で決まらない場合は、<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">有料の診断の料金</a>と、直す作業まで含むかを比べてから頼み先を選びます。</p>
+
 <h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
 <p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
@@ -413,6 +507,23 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <p>当社に頼む場合の範囲・流れ・料金は <a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断サービス（ホワイトハック）</a> にまとめています。</p>
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
+<h3>OWASP ZAPは無料ですか？会社の業務で使ってもいいですか？</h3>
+<p>ZAP（今の名前はZAP by Checkmarx）は無料のオープンソースで、公式サイトから取得して使えます。公式の手引きは、攻撃の検査はテストの許可を得たアプリにだけ使うよう書いています。会社で使うなら、自社が管理していて、サイトを管理する制作会社やサーバー会社の了解も取れたサイトに限ります。</p>
+<h3>Nessusは無料で使えますか？</h3>
+<p>Tenableの無料版Nessus Essentialsは、登録フォームから申し込み、5 IPまで調べられます。公式ページは、商用でない使い方に限り、企業の本番環境向けではないと書いているため、会社の業務の検査には使えません。2026年12月5日に公式ページで確認しました。</p>
+<h3>無料の脆弱性診断ツールを、取引先や他社のサイトに使ってもいいですか？</h3>
+<p>サイトに実際に検査の通信を送る道具（ZAP、Nikto、Greenbone など）は、自社が管理するサイト以外に使ってはいけません。承諾のない検査は不正アクセス禁止法に触れるおそれがあります。公開の記録だけを見る道具（whitehack.jp、Google セーフ ブラウジングなど）は相手のサーバーに通信しないので、承諾は要りません。</p>
+<h3>自社のサイトが攻撃されたかを、無料で調べられますか？</h3>
+<p>IPAのiLogScannerは無償で、WebサーバーのアクセスログとSSH・FTPのログから攻撃と思われる痕跡を数えます。検査の結果は外に送られないとIPAは書いています。ただし、POSTで送られる一般的な攻撃は検出できず、攻撃が成功したかはログの解析だけでは確実に判断できないとされています。</p>
+<h3>トレンドマイクロの無料セキュリティリスク診断は、誰でも申し込めますか？</h3>
+<p>同社の製品のライセンスが無くても無料で申し込めると公式ページに書かれています。申込フォームから申し込み、ドメインは20件まで登録できます（Vision Oneのアカウントがある場合は10件）。準備する物として、ドメインの情報、Entra IDやOktaなどのIDの基盤の情報、脆弱性のスキャナー（無い場合は同社のエージェントを入れる）が挙がっています。</p>
+<h3>横浜国立大学の「am I infected?」は使えますか？</h3>
+<p>横浜国立大学が「マルウェア感染・脆弱性診断サービス」として出しているページです。2026年12月5日に開くと、点検と強化のため停止中で、12月中旬に再開の予定と表示されていました。再開後の診断の中身は、当社では確かめられていません。</p>
+<h3>WordPressのサイトを無料で診断する方法はありますか？</h3>
+<p>オープンソースのVulsは、WordPressの本体・テーマ・プラグインを既知の脆弱性と照らし合わせる対象にしています。ただしサーバーにSSHで入るか、サーバーでコマンドを動かす必要があるので、レンタルサーバーで使えるかは契約によります。外から見える設定だけなら、株式会社AIdollargameのwhitehack.jpで無料で数えられます（プラグインの版は調べません）。</p>
+<h3>無料の道具と有料の診断は、どう使い分けますか？</h3>
+<p>公開の記録や判定を見る道具で外から見える所を先に数え、サーバーにログインできる人がいればVulsなどでソフトの版を照らし合わせます。フォームや会員画面のプログラム、ログイン後の画面、権限の抜けは、型どおりの検査では見落としやすいので、人が確かめる有料の診断に回します。IPAは、型を絞った診断で穴が出なくても安全の宣言にはならないと書いています。</p>
+
 <div class="sources">
   <h3>出典（各社・各機関の公式ページ。2026年11月24日確認）</h3>
   <ul>
@@ -426,6 +537,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>AeyeScan プラン <a href="https://www.aeyescan.jp/plan/" target="_blank" rel="noopener">www.aeyescan.jp/plan/</a></li>
     <li>IPA 5分でできる！情報セキュリティ自社診断 <a href="https://www.ipa.go.jp/security/guide/sme/5minutes.html" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/5minutes.html</a></li>
     <li>NTT東日本 ICT診断ツール <a href="https://business.ntt-east.co.jp/service/ict_shindan/lp/" target="_blank" rel="noopener">business.ntt-east.co.jp/service/ict_shindan/lp/</a></li>
+      <li>ZAP Getting Started（ZAP by Checkmarx） <a href="https://www.zaproxy.org/getting-started/" target="_blank" rel="noopener">www.zaproxy.org/getting-started/</a></li>
+    <li>Nikto（GitHub） <a href="https://github.com/sullo/nikto" target="_blank" rel="noopener">github.com/sullo/nikto</a></li>
+    <li>Greenbone Community Edition <a href="https://www.greenbone.net/en/community-edition/" target="_blank" rel="noopener">www.greenbone.net/en/community-edition/</a></li>
+    <li>Vuls（GitHub） <a href="https://github.com/future-architect/vuls" target="_blank" rel="noopener">github.com/future-architect/vuls</a></li>
+    <li>Trivy（GitHub・Aqua Security） <a href="https://github.com/aquasecurity/trivy" target="_blank" rel="noopener">github.com/aquasecurity/trivy</a></li>
+    <li>Tenable Nessus Essentials <a href="https://www.tenable.com/products/nessus/nessus-essentials" target="_blank" rel="noopener">www.tenable.com/products/nessus/nessus-essentials</a></li>
+    <li>IPA iLogScanner FAQ <a href="https://www.ipa.go.jp/security/vuln/ilogscanner/faq.html" target="_blank" rel="noopener">www.ipa.go.jp/security/vuln/ilogscanner/faq.html</a></li>
+    <li>IPA iLogScanner <a href="https://www.ipa.go.jp/security/vuln/ilogscanner/index.html" target="_blank" rel="noopener">www.ipa.go.jp/security/vuln/ilogscanner/index.html</a></li>
+    <li>トレンドマイクロ 無料セキュリティリスク診断サービス <a href="https://resources.trendmicro.com/jp-form-asm-free-diagnosis.html" target="_blank" rel="noopener">resources.trendmicro.com/jp-form-asm-free-diagnosis.html</a></li>
+    <li>横浜国立大学 am I infected? <a href="https://amii.ynu.codes/" target="_blank" rel="noopener">amii.ynu.codes/</a></li>
+    <li>IPA 安全なウェブサイトの作り方（ウェブ健康診断仕様） <a href="https://www.ipa.go.jp/security/vuln/websecurity/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/vuln/websecurity/about.html</a></li>
   </ul>
 </div>
 

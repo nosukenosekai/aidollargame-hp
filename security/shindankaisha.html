@@ -18,7 +18,7 @@
 <meta property="og:url" content="https://aidollargame.com/security/shindankaisha.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
 <meta property="og:locale" content="ja_JP">
-<meta property="article:published_time" content="2026-11-30">
+<meta property="article:published_time" content="2026-12-03">
 <meta property="article:author" content="AIdollargame 編集部">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="脆弱性診断の会社の比較">
@@ -56,8 +56,8 @@
  "@type": "Article",
  "headline": "脆弱性診断の会社を比べると、中小企業が直す作業まで頼める先は少ない",
  "description": "脆弱性診断の会社13件を、診断の種類・公式の料金・中小企業向けのプラン・報告書の後に直す作業まで頼めるかで比較。ランキングは付けず、PFUの1 IP 6万円、ネットde診断Liteの月4,280円など公式の金額だけを載せ、見積もりの文面と頼む順番まで書きました。",
- "datePublished": "2026-11-30",
- "dateModified": "2026-11-30",
+ "datePublished": "2026-12-03",
+ "dateModified": "2026-12-05",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -185,6 +185,70 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "無料のお試しとして、ネットde診断Liteの初回30日、AeyeScanの無料トライアル、お名前.comのレンタルサーバーとのセットがあります。当社のwhitehack.jpは、公開されている記録だけを見る無料の外部チェックです。いずれも、手で確かめる専門家の診断の代わりにはなりません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断ツールの月額はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "公式ページの料金では、お名前.comネットde診断が月330円から、GMOのネットde診断Liteが1ドメイン月4,280円（税抜）、VAddyが月19,800円〜99,800円（税別、3FQDN）、Securifyが月5万円から（年間契約）、GMOのネットde診断ASMが月4万円から（10ドメインから、最低2か月）です。2026年12月5日に各社の公式ページで確認しました。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "比較サイトの「おすすめ」の順位は、何で決まっていますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ASPICの脆弱性診断ツールの比較記事は、順位が資料のダウンロード数や閲覧数を元にしたもので、診断の精度やサービスの質の順位ではないと記事の中で断っています。ITトレンドの比較記事は、同サイトの利用者の人気の順位を使っています。並び順は、自社に合うかとは別の理由で決まっています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "比較記事では、脆弱性診断サービスの相場はいくらと書かれていますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ITトレンドの比較記事（2026年11月4日更新）は、月額の自動診断ツールを月4万〜12万円ほど、1回の脆弱性診断を10万円から100万円超としています。手動の診断や、ツールと手動を組み合わせた診断は個別の見積もりが多いとしています。公式に料金を出している会社の金額は、このページの比較表と費用相場のページにまとめています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "無料のお試しがある脆弱性診断サービスはどれですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "公式ページで確かめた範囲では、GMOのネットde診断Liteが初回30日無料、VAddyが1週間、AeyeScanがサイト1〜2件の無料トライアル、お名前.comネットde診断が申込月の末日まで無料です。株式会社AIdollargameのwhitehack.jpは、公開の記録だけを見る外部チェックを期間の区切りなく無料で使えます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断で、何の穴を調べてもらえますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Webアプリでは、IPAの「安全なウェブサイトの作り方」が取り上げるSQLインジェクション、クロスサイト・スクリプティング、CSRF、アクセス制御や認可制御の欠落など11種類が物差しになります。サーバーやVPN機器では、開いているポート、ソフトの版と既知の脆弱性、設定の不備を調べます。会社ごとに調べない項目もあるので、見積もりの段階で一覧をもらいます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ASMとは何ですか？脆弱性診断とどう違いますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "ASMは、会社が外に公開しているドメインやサーバーを洗い出し、把握していない入口が無いかを続けて見る仕組みです。脆弱性診断は決めた対象の穴を調べますが、ASMは対象を見つけるところから始めます。GMOのネットde診断ASMは10ドメインから月4万円〜で、詳しくはASMのページに書いています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "開発の流れに組み込める（CI/CD対応の）診断ツールはありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "VAddyは、公式の料金ページで全プランにCI連携が入っていると書いています。プログラムを書き換えて公開する前に、自動で検査を走らせる使い方です。会社のサイトの更新を制作会社に任せている会社では、使う場面はほとんどありません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "脆弱性診断の精度は、頼む前にどう確かめればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "精度を数字で公表している会社はほとんど無いため、外からは比べられません。代わりに、調べる穴の一覧（IPAの11種類のどれを調べるか）、ログイン後の画面を人が確かめるか、見つけた穴が本物かを人が確かめてから報告するかの3つを、見積もりの段階で聞きます。無料のお試しがあるツールは、自社のサイトで試して、指摘の数と中身を見てから決められます。"
    }
   }
  ]
@@ -321,7 +385,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">VENDOR COMPARISON</div>
   <h1>脆弱性診断の会社を比べると、中小企業が直す作業まで頼める先は少ない</h1>
-  <div class="meta"><span>2026 / 11 / 30</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
+  <div class="meta"><span>2026 / 12 / 05 更新</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
 </div>
 <article class="body">
 
@@ -453,6 +517,42 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=shindankaisha" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
 </div>
 
+<!-- round22 -->
+<h2 data-en="AUTO TOOLS">月額で続ける自動の診断ツールの料金と条件</h2>
+<p>「脆弱性診断 サービス おすすめ」で上に出る比較記事は、専門家の1回の診断よりも、毎日や毎月自動で回すツールを多く並べています。上の比較表に入れたツールに、比較記事でよく名前が出るツールを足して、公式ページの料金と条件を並べます。2026年12月5日に各社の公式ページで確かめた数字で、税の扱いは各社の表記のままです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>ツール（会社）</th><th>公式の料金</th><th>対象の数</th><th>無料のお試し</th><th>開発の流れへの組み込み（CI）</th><th>契約の条件</th></tr></thead><tbody>
+<tr><td>お名前.com ネットde診断（GMOインターネット）</td><td>月330円＋サービス維持調整費</td><td>1 FQDN</td><td>申込月の末日まで無料</td><td>記載なし</td><td>クレジットカード払い</td></tr>
+<tr><td>ネットde診断Lite（GMO サイバーセキュリティ byイエラエ）</td><td>1ドメイン月4,280円（税抜）</td><td>1ドメイン</td><td>初回30日無料</td><td>記載なし</td><td>記載なし</td></tr>
+<tr><td>ネットde診断 ASM 自走プラン（同）</td><td>月4万円〜（料金ページに税の表記なし）</td><td>10ドメインから</td><td>問い合わせで受付</td><td>記載なし</td><td>月契約・最低2か月</td></tr>
+<tr><td>ネットde診断 ASM 伴走プラン（同）</td><td>月12万円〜（同）。専門家の助言つき</td><td>10ドメインから</td><td>問い合わせで受付</td><td>記載なし</td><td>月契約・最低2か月</td></tr>
+<tr><td>VAddy Professional（ビットフォレスト）</td><td>月19,800円（税別）、年198,000円</td><td>3 FQDN、検査5項目</td><td>1週間</td><td>あり</td><td>月額または年額</td></tr>
+<tr><td>VAddy Enterprise（同）</td><td>月59,800円（税別）、年598,000円</td><td>3 FQDN、検査11項目</td><td>1週間</td><td>あり</td><td>月額または年額</td></tr>
+<tr><td>VAddy Advanced（同）</td><td>月99,800円（税別）、年998,000円</td><td>3 FQDN、検査18項目。IPAのチェックリストの全項目に対応と公式に記載</td><td>1週間</td><td>あり</td><td>月額または年額</td></tr>
+<tr><td>Securify（スリーシェイク）</td><td>Starter 月5万円、Basic 月10万円（税の表記なし）</td><td>Starter 1 IP/FQDN、Basic 3 IP/FQDN</td><td>未確認</td><td>未確認</td><td>年間契約</td></tr>
+<tr><td>AeyeScan（エーアイセキュリティラボ）</td><td>見積もり</td><td>見積もり</td><td>サイト1〜2件</td><td>未確認</td><td>見積もり</td></tr>
+</tbody></table></div>
+<p>表の料金を1年に直すと、ネットde診断Liteは5万1,360円（税抜）、VAddy Professionalは年額198,000円（税別）、Securify Starterは60万円、ASMの自走プランは48万円からです。ツールの料金に入っていないのは、結果を読んで本物の穴かを見分ける時間と、穴を直す作業です。ツールを選ぶ前に、結果のメールを誰が受け取り、誰が直すかを決めておくと、契約した後に通知が溜まるだけで終わる形を避けられます。</p>
+<p>開発の流れへの組み込み（CI）は、プログラムを書き換えて公開する前に、自動で検査を走らせる仕組みです。自社でサイトを開発していて、毎週のように画面を変える会社には意味があります。会社のサイトの更新を制作会社に任せている会社では使う場面がほとんど無いので、CIの有無で選ぶ必要はありません。</p>
+
+<h2 data-en="TEST ITEMS">診断の会社が「何を調べるか」を同じ物差しで比べる</h2>
+<p>比較記事は、診断の会社を「精度」「診断範囲」で比べるよう勧めています。ただ、精度は公式ページに数字で書かれていることがほとんど無く、外からは比べられません。比べられるのは、何の穴を調べるかの一覧です。物差しには、IPAの「安全なウェブサイトの作り方」（改訂第7版）が取り上げている11種類の穴が使えます。</p>
+<ol>
+<li>SQLインジェクション</li>
+<li>OSコマンド・インジェクション</li>
+<li>パス名パラメータの未チェック／ディレクトリ・トラバーサル</li>
+<li>セッション管理の不備</li>
+<li>クロスサイト・スクリプティング</li>
+<li>CSRF（クロスサイト・リクエスト・フォージェリ）</li>
+<li>HTTPヘッダ・インジェクション</li>
+<li>メールヘッダ・インジェクション</li>
+<li>クリックジャッキング</li>
+<li>バッファオーバーフロー</li>
+<li>アクセス制御や認可制御の欠落</li>
+</ol>
+<p>見積もりを頼むときに「IPAの安全なウェブサイトの作り方の11種類のうち、どれを調べますか。調べない物はどれですか」と聞くと、各社の答えを同じ表に並べられます。VAddyはAdvancedプランでIPAのチェックリストの全項目に対応すると公式ページに書いており、このように公的な一覧との対応を出している会社もあります。</p>
+<p>IPAは別冊の「ウェブ健康診断仕様」で、危険度の高い穴を中心に13の診断項目と判定の基準を公開しています。IPA自身が、検査の型を絞り込んだ診断なので、穴が出なくても安全の宣言にはつながらないと注意しています。ツールの自動の診断にも同じことが言えます。特に11番目の「アクセス制御や認可制御の欠落」（他人の注文や会員情報が見えてしまう穴）は、画面の意味を人が分かっていないと見つけにくい種類です。会員画面や管理画面があるサイトは、この項目を人が確かめるかを見積もりの段階で聞きます。</p>
+<p>サーバーやVPN機器の診断（プラットフォーム診断）について、ASPICの比較記事は、機器の情報、開いているポート、既知の脆弱性、動いているサービスの設定、アカウントの確認を診断項目に挙げています。何台を、社外と社内のどちらから調べるかで金額が変わるので、<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">費用相場のページ</a>の1 IPあたりの料金と合わせて比べます。</p>
+
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて当社が直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。大規模なペネトレーションテスト、スマートフォンアプリの診断、パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）、WAFは引き受けていないため、必要なときは上の表の会社と組み合わせます。</p>
 
@@ -479,8 +579,25 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>無料で脆弱性診断をしてくれる会社はありますか？</h3>
 <p>無料のお試しとして、ネットde診断Liteの初回30日、AeyeScanの無料トライアル、お名前.comのレンタルサーバーとのセットがあります。当社のwhitehack.jpは、公開されている記録だけを見る無料の外部チェックです。いずれも、手で確かめる専門家の診断の代わりにはなりません。</p>
 
+<h3>脆弱性診断ツールの月額はいくらですか？</h3>
+<p>公式ページの料金では、お名前.com ネットde診断が月330円から、GMOのネットde診断Liteが1ドメイン月4,280円（税抜）、VAddyが月19,800円〜99,800円（税別、3 FQDN）、Securifyが月5万円から（年間契約）、GMOのネットde診断 ASMが月4万円から（10ドメインから、最低2か月）です。2026年12月5日に各社の公式ページで確認しました。</p>
+<h3>比較サイトの「おすすめ」の順位は、何で決まっていますか？</h3>
+<p>ASPICの脆弱性診断ツールの比較記事は、順位が資料のダウンロード数や閲覧数を元にしたもので、診断の精度やサービスの質の順位ではないと記事の中で断っています。ITトレンドの比較記事は、同サイトの利用者の人気の順位を使っています。並び順は、自社に合うかとは別の理由で決まっています。</p>
+<h3>比較記事では、脆弱性診断サービスの相場はいくらと書かれていますか？</h3>
+<p>ITトレンドの比較記事（2026年11月4日更新）は、月額の自動診断ツールを月4万〜12万円ほど、1回の脆弱性診断を10万円から100万円超としています。手動の診断や、ツールと手動を組み合わせた診断は個別の見積もりが多いとしています。公式に料金を出している会社の金額は、このページの比較表と費用相場のページにまとめています。</p>
+<h3>無料のお試しがある脆弱性診断サービスはどれですか？</h3>
+<p>公式ページで確かめた範囲では、GMOのネットde診断Liteが初回30日無料、VAddyが1週間、AeyeScanがサイト1〜2件の無料トライアル、お名前.com ネットde診断が申込月の末日まで無料です。株式会社AIdollargameのwhitehack.jpは、公開の記録だけを見る外部チェックを期間の区切りなく無料で使えます。</p>
+<h3>脆弱性診断で、何の穴を調べてもらえますか？</h3>
+<p>Webアプリでは、IPAの「安全なウェブサイトの作り方」が取り上げるSQLインジェクション、クロスサイト・スクリプティング、CSRF、アクセス制御や認可制御の欠落など11種類が物差しになります。サーバーやVPN機器では、開いているポート、ソフトの版と既知の脆弱性、設定の不備を調べます。会社ごとに調べない項目もあるので、見積もりの段階で一覧をもらいます。</p>
+<h3>ASMとは何ですか？脆弱性診断とどう違いますか？</h3>
+<p>ASMは、会社が外に公開しているドメインやサーバーを洗い出し、把握していない入口が無いかを続けて見る仕組みです。脆弱性診断は決めた対象の穴を調べますが、ASMは対象を見つけるところから始めます。GMOのネットde診断 ASMは10ドメインから月4万円〜で、詳しくはASMのページに書いています。</p>
+<h3>開発の流れに組み込める（CI/CD対応の）診断ツールはありますか？</h3>
+<p>VAddyは、公式の料金ページで全プランにCI連携が入っていると書いています。プログラムを書き換えて公開する前に、自動で検査を走らせる使い方です。会社のサイトの更新を制作会社に任せている会社では、使う場面はほとんどありません。</p>
+<h3>脆弱性診断の精度は、頼む前にどう確かめればいいですか？</h3>
+<p>精度を数字で公表している会社はほとんど無いため、外からは比べられません。代わりに、調べる穴の一覧（IPAの11種類のどれを調べるか）、ログイン後の画面を人が確かめるか、見つけた穴が本物かを人が確かめてから報告するかの3つを、見積もりの段階で聞きます。無料のお試しがあるツールは、自社のサイトで試して、指摘の数と中身を見てから決められます。</p>
+
 <div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+  <h3>出典（公的機関・各社の公式サイト。2026年12月3日確認）</h3>
   <ul>
     <li>お名前.com ネットde診断 <a href="https://www.onamae.com/option/shindan/" target="_blank" rel="noopener">www.onamae.com/option/shindan/</a></li>
     <li>GMOインターネットグループ ネットde診断Lite 発表（2026年1月22日） <a href="https://group.gmo/news/article/9875/" target="_blank" rel="noopener">group.gmo/news/article/9875/</a></li>
@@ -502,6 +619,11 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>NIST SP 800-115 Technical Guide to Information Security Testing and Assessment（PDF） <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf" target="_blank" rel="noopener">nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-115.pdf</a></li>
     <li>IPA 情報セキュリティサービス基準適合サービスリスト 脆弱性診断サービス（PDF、2026年10月9日掲載） <a href="https://www.ipa.go.jp/security/ug65p90000019fc0-att/20261009_2.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/ug65p90000019fc0-att/20261009_2.pdf</a></li>
     <li>株式会社AIdollargame ホワイトハック 料金と始め方 <a href="https://aidollargame.com/security/#start" target="_blank" rel="noopener">aidollargame.com/security/#start</a></li>
+      <li>VAddy 料金プラン <a href="https://vaddy.net/ja/plan.html" target="_blank" rel="noopener">vaddy.net/ja/plan.html</a></li>
+    <li>GMOサイバー攻撃ネットde診断 料金 <a href="https://product.gmo-cybersecurity.com/net-de-shindan/price/" target="_blank" rel="noopener">product.gmo-cybersecurity.com/net-de-shindan/price/</a></li>
+    <li>IPA 安全なウェブサイトの作り方 <a href="https://www.ipa.go.jp/security/vuln/websecurity/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/vuln/websecurity/about.html</a></li>
+    <li>ASPIC 脆弱性診断ツール比較 <a href="https://www.aspicjapan.org/asu/article/2865" target="_blank" rel="noopener">www.aspicjapan.org/asu/article/2865</a></li>
+    <li>ITトレンド セキュリティ診断サービスの比較 <a href="https://it-trend.jp/security_assessment_service/article/61-596" target="_blank" rel="noopener">it-trend.jp/security_assessment_service/article/61-596</a></li>
   </ul>
 </div>
 

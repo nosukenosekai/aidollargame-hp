@@ -57,7 +57,7 @@
  "headline": "Microsoft 365・Google Workspaceで最初に入れるセキュリティ設定",
  "description": "Microsoft 365などのアカウントを乗っ取られて不正メールを送られる被害が2025年に見られた（警察庁ほか）。追加費用なしで使えるMicrosoftの「セキュリティの既定値群」の6項目、Google Workspaceの2段階認証の強制、管理者アカウントと外部共有の設定を、両社の公式ヘルプからまとめた。",
  "datePublished": "2026-11-25",
- "dateModified": "2026-11-25",
+ "dateModified": "2026-12-07",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -133,6 +133,70 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "入りません。両社とも管理画面に DMARC の設定画面は無く、ドメインの DNS に _dmarc の TXT レコードを自分で入れます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Office 365（Microsoft 365）で社外からのアクセスをIPで制限できますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "できます。MicrosoftEntra管理センターの条件付きアクセスで、会社のグローバルIPを「ネームドロケーション」に登録し、そこ以外からのサインインを［アクセスのブロック］にするポリシーを作ります。Microsoft365の管理センターには、この設定の画面はありません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Microsoft 365のIP制限に必要なライセンスは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MicrosoftEntraIDP1です（MicrosoftLearn）。Microsoft365BusinessPremium、Microsoft365E3・E5には含まれています。BusinessBasicとBusinessStandardには含まれないため、EntraIDP1（Microsoftの日本の価格ページで1ユーザー月1,049円相当、年払い・税別、2026年12月7日確認）を足すか、BusinessPremiumに切り替えます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Business StandardのままでIP制限はできますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "条件付きアクセスは使えません。Microsoft365に付いてくるのはMicrosoftEntraIDFreeで、Freeでは条件付きアクセスが使えないためです。SharePointとOneDriveだけなら、SharePoint管理センターの［ネットワークの場所］でIPを絞る方法もありますが、Teams・VivaEngage・Exchange以外のアプリからのファイルの利用は止まります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "IP制限をかけると、在宅勤務や出張中の社員はどうなりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "登録した場所の外からはサインインできなくなります。会社のVPNを通して使う形にすると、判定に使われるのはVPNの出口のIPなので、そのIPを登録しておけば社外からも使えます。特定の人だけ外から使わせる場合は、その人たちのグループをポリシーの対象から外します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "設定を誤って管理者も入れなくなったらどうしますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MicrosoftLearnは、ポリシーの対象から緊急用の管理者アカウントを外しておくよう勧めています。そのアカウントでサインインしてポリシーを直します。作るときに［レポート専用］で動かし、サインインのログで影響を見てからONにすると、締め出しを先に見つけられます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "IP制限の設定は、どのくらいで反映されますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "条件付きアクセスは、最初のサインインとトークンの更新のときに判定されます。トークンは既定で1時間ごとに更新されるため、社外のネットワークに移ってから止まるまで最大1時間ほどかかります。SharePointの［ネットワークの場所］は、設定から最長15分で反映されます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "固定のグローバルIPが無い回線でも使えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "条件付きアクセスはIPの範囲を登録する仕組みなので、外向きのIPが変わる回線では、登録したIPから外れた時点でサインインが止まります。プロバイダの固定IPのサービスを使うか、IPではなく国で絞る（国の場所）、全員に多要素認証を掛ける、のどれかを選びます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Microsoft 365のIPアドレスの一覧はどこで見られますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MicrosoftLearnの「Microsoft365のURLとIPアドレスの範囲」に載っています。これは会社のファイアウォールでMicrosoft365への通信を通すための一覧で、社外からのサインインを止める設定とは別のものです。Microsoftは毎月初めに必要に応じて更新し、新しいアドレスは使われる30日前に載せると書いています。"
    }
   }
  ]
@@ -268,7 +332,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">M365 / WORKSPACE</div>
   <h1>Microsoft 365・Google Workspaceで最初に入れるセキュリティ設定</h1>
-  <div class="meta"><span>2026 / 11 / 25</span><span>AIdollargame 編集部</span><span>読了 約5分</span></div>
+  <div class="meta"><span>2026 / 12 / 07 更新</span><span>AIdollargame 編集部</span><span>読了 約5分</span></div>
 </div>
 <article class="body">
 
@@ -328,6 +392,67 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 
 <!-- round19 -->
+<!-- round25 -->
+<h2 data-en="IP RESTRICTION">Microsoft 365（Office 365）に、会社のグローバルIPからだけサインインさせる手順</h2>
+<p>Microsoft 365へのサインインを会社の回線からだけに絞る設定は、Microsoft 365の管理センターではなく、Microsoft Entra 管理センターの「条件付きアクセス」で行います。会社の回線の外向きのIPアドレス（グローバルIP）を「ネームドロケーション（名前付きの場所）」として登録し、そこ以外からのサインインを止めるポリシーを作ります。以下はMicrosoft Learnの手順を、2026年12月7日に確かめてまとめたものです。</p>
+<h3>始める前に用意する物</h3>
+<ul>
+<li>Microsoft Entra ID P1を含むライセンス（下の表）。セキュリティの既定値群を使っている会社は、Microsoft Learnによると、条件付きアクセスに置き換えるときに既定値群を無効にする必要があり、無効にしたらすぐに多要素認証を求めるポリシーなどを入れるよう書かれています。</li>
+<li>「条件付きアクセス管理者」以上の役割を持つ管理者のアカウント。</li>
+<li>会社の回線のグローバルIP。社内のパソコンに付いている192.168.x.xや10.x.x.xのアドレスではなく、回線がインターネットに出るときのアドレスです。回線の契約書か、プロバイダの会員ページで確かめます。</li>
+<li>ポリシーの対象から外す緊急用の管理者アカウント（ブレークグラスアカウント）。設定を誤って全員が入れなくなったときに使います。</li>
+</ul>
+<h3>手順</h3>
+<ol>
+<li>Microsoft Entra 管理センターに入り、［Entra ID］→［条件付きアクセス］→［ネームドロケーション］を開く。</li>
+<li>［IP 範囲の場所］を選び、名前（例：本社の回線）と会社のグローバルIPを「203.0.113.10/32」のような形で入れる。［信頼できる場所としてマークする］にチェックを入れて作成する。</li>
+<li>［条件付きアクセス］→［ポリシー］→［新しいポリシー］で、ユーザーは［すべてのユーザー］を含め、緊急用の管理者アカウントを除外する。</li>
+<li>対象のリソースは［すべてのリソース］を選ぶ。</li>
+<li>［ネットワーク］を［はい］にし、含めるを［任意のネットワークまたは場所］、除外するを手順2で作った場所（または［すべての信頼できるネットワークと場所］）にする。</li>
+<li>［許可］で［アクセスのブロック］を選ぶ。</li>
+<li>［ポリシーの有効化］を［レポート専用］にして作成し、サインインのログで、ブロックされるはずの人だけが対象になっているかを数日見る。問題が無ければ［オン］に切り替える。</li>
+</ol>
+<h3>登録できるIPの決まり</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>Microsoft Learnに書かれている決まり</th></tr></thead><tbody>
+<tr><td>ネームドロケーションの数</td><td>195個まで</td></tr>
+<tr><td>1つの場所に入れられるIP範囲</td><td>2,000個まで</td></tr>
+<tr><td>範囲の大きさ</td><td>/8より狭い範囲だけ（/8そのものや、それより広い範囲は入れられない）</td></tr>
+<tr><td>IPv6</td><td>CIDRの形で入れる（例：2001:db8::1/128）</td></tr>
+<tr><td>社内のプライベートアドレス</td><td>判定に使われるのはインターネットに出るときのアドレス。社内のアドレスを登録しても意味が無い</td></tr>
+<tr><td>判定のタイミング</td><td>最初のサインインと、トークンの更新のとき（既定で1時間ごと）。社外に出てから止まるまで最大1時間ほどかかる</td></tr>
+<tr><td>VPN・クラウドのプロキシ経由</td><td>判定に使われるのはVPNやプロキシの出口のIP。社員の元のIPは使われない</td></tr>
+</tbody></table></div>
+
+<h2 data-en="LICENSE">グローバルIP制限に必要なライセンスと、Business Premiumに含まれるか</h2>
+<p>条件付きアクセスにはMicrosoft Entra ID P1が要ります。Microsoft 365のプランに最初から付いてくるのはMicrosoft Entra ID Freeで、Freeでは条件付きアクセスは使えません（Microsoft Learn、Microsoft Entraのライセンス）。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>使っているプラン</th><th>条件付きアクセス（IP制限）</th><th>使えるようにする方法</th></tr></thead><tbody>
+<tr><td>Microsoft 365 Business Basic</td><td>含まれない</td><td>Microsoft Entra ID P1を足すか、Business Premiumに切り替える</td></tr>
+<tr><td>Microsoft 365 Business Standard</td><td>含まれない</td><td>同上</td></tr>
+<tr><td>Microsoft 365 Business Premium</td><td>含まれる</td><td>追加の購入なし。Business系のプランは300ユーザーまで</td></tr>
+<tr><td>Office 365 E1・E3</td><td>含まれない（Microsoft Learnの表で、Office 365の列に条件付きアクセスの印が無い）</td><td>Microsoft Entra ID P1を足す</td></tr>
+<tr><td>Microsoft 365 E3・F1・F3</td><td>含まれる（Entra ID P1を含む）</td><td>追加の購入なし</td></tr>
+<tr><td>Microsoft 365 E5</td><td>含まれる（Entra ID P2を含む）</td><td>追加の購入なし</td></tr>
+</tbody></table></div>
+<p>Microsoft Entra ID P1を単体で足す場合、Microsoftの日本の価格ページでは1ユーザーあたり月1,049円相当（年払い、税別。2026年12月7日に確認）です。IP制限で止めたい人の分だけでなく、ポリシーの対象になる人の分が要ります。</p>
+<p>ライセンスの期限が切れても、作ったポリシーは自動では消えず、そのまま動きます。ただし編集はできなくなります（Microsoft Learn）。P1を外す前に、止めたいポリシーを自分で消しておきます。</p>
+
+<h2 data-en="OTHER WAYS">IPで絞る別の方法と、取り違えやすい2つの話</h2>
+<h3>SharePoint・OneDriveだけを絞る方法</h3>
+<p>SharePoint 管理センターの［アクセス制御］→［ネットワークの場所］で［特定の IP アドレス範囲からのアクセスのみを許可する］をONにすると、SharePointとOneDriveに入れる場所を絞れます。Microsoft Learnには次の注意が書かれています。</p>
+<ul>
+<li>自分のIPを必ず入れる。入れ忘れると、SharePointとOneDriveの管理センターにも入れなくなり、Microsoftのサポートに連絡するしかなくなる。</li>
+<li>設定が反映されるまで最長15分かかる。</li>
+<li>この設定に対応しているアプリはTeams、Viva Engage、Exchangeだけ。ほかのアプリからSharePointのファイルを開く操作は、社内の回線からでも止まる。</li>
+<li>社外のゲストと共有したファイルも、登録した範囲の外からは開けなくなる。</li>
+</ul>
+<p>Microsoftは、Office.comからの利用まで守るなら、条件付きアクセスで同じIP範囲を設定するよう勧めています。</p>
+<h3>「多要素認証の信頼できるIP」は使わない</h3>
+<p>多要素認証のサービス設定にも「信頼できるIP」という欄がありますが、Microsoft LearnはIPv4しか入らないことなどを理由に、この欄を使うことを勧めていません。会社の回線は、上の手順のネームドロケーションで登録します。</p>
+<h3>「Microsoft 365のIPアドレス一覧」は別の話</h3>
+<p>「Office 365 グローバルIP」で調べると、Microsoft 365のサーバーのIPアドレスとURLの一覧のページも出てきます。こちらは、会社のファイアウォールやプロキシで「Microsoft 365への通信を通す」ための一覧で、社外からのサインインを止める設定ではありません。Microsoftは、この一覧を毎月初めに必要に応じて更新し、新しいIPとURLは使われ始める30日前に載せると書いています。手で写すのではなく、Microsoftが用意している配信の仕組み（Webサービス）から取ります。</p>
+<h3>社外で働く人の扱い</h3>
+<p>在宅勤務や出張の人がいる会社では、社員が会社のVPNにつないでから使う形にすると、判定に使われるIPがVPNの出口のIPになり、会社のIPとして登録できます。VPN機器そのものの穴の確かめ方は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPNのセキュリティ</a>に、全員に多要素認証を掛ける手順は<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証の設定</a>にまとめています。IPの制限は、パスワードが漏れたときに社外から入られる範囲を狭める設定で、多要素認証の代わりにはなりません。</p>
+
 <h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
 <p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
@@ -342,6 +467,23 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>入りません。両社とも管理画面に DMARC の設定画面は無く、ドメインの DNS に _dmarc の TXT レコードを自分で入れます。</p>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
+<h3>Office 365（Microsoft 365）で社外からのアクセスをIPで制限できますか？</h3>
+<p>できます。Microsoft Entra 管理センターの条件付きアクセスで、会社のグローバルIPを「ネームドロケーション」に登録し、そこ以外からのサインインを［アクセスのブロック］にするポリシーを作ります。Microsoft 365の管理センターには、この設定の画面はありません。</p>
+<h3>Microsoft 365のIP制限に必要なライセンスは何ですか？</h3>
+<p>Microsoft Entra ID P1です（Microsoft Learn）。Microsoft 365 Business Premium、Microsoft 365 E3・E5には含まれています。Business BasicとBusiness Standardには含まれないため、Entra ID P1（Microsoftの日本の価格ページで1ユーザー月1,049円相当、年払い・税別、2026年12月7日確認）を足すか、Business Premiumに切り替えます。</p>
+<h3>Business StandardのままでIP制限はできますか？</h3>
+<p>条件付きアクセスは使えません。Microsoft 365に付いてくるのはMicrosoft Entra ID Freeで、Freeでは条件付きアクセスが使えないためです。SharePointとOneDriveだけなら、SharePoint 管理センターの［ネットワークの場所］でIPを絞る方法もありますが、Teams・Viva Engage・Exchange以外のアプリからのファイルの利用は止まります。</p>
+<h3>IP制限をかけると、在宅勤務や出張中の社員はどうなりますか？</h3>
+<p>登録した場所の外からはサインインできなくなります。会社のVPNを通して使う形にすると、判定に使われるのはVPNの出口のIPなので、そのIPを登録しておけば社外からも使えます。特定の人だけ外から使わせる場合は、その人たちのグループをポリシーの対象から外します。</p>
+<h3>設定を誤って管理者も入れなくなったらどうしますか？</h3>
+<p>Microsoft Learnは、ポリシーの対象から緊急用の管理者アカウントを外しておくよう勧めています。そのアカウントでサインインしてポリシーを直します。作るときに［レポート専用］で動かし、サインインのログで影響を見てからONにすると、締め出しを先に見つけられます。</p>
+<h3>IP制限の設定は、どのくらいで反映されますか？</h3>
+<p>条件付きアクセスは、最初のサインインとトークンの更新のときに判定されます。トークンは既定で1時間ごとに更新されるため、社外のネットワークに移ってから止まるまで最大1時間ほどかかります。SharePointの［ネットワークの場所］は、設定から最長15分で反映されます。</p>
+<h3>固定のグローバルIPが無い回線でも使えますか？</h3>
+<p>条件付きアクセスはIPの範囲を登録する仕組みなので、外向きのIPが変わる回線では、登録したIPから外れた時点でサインインが止まります。プロバイダの固定IPのサービスを使うか、IPではなく国で絞る（国の場所）、全員に多要素認証を掛ける、のどれかを選びます。</p>
+<h3>Microsoft 365のIPアドレスの一覧はどこで見られますか？</h3>
+<p>Microsoft Learnの「Microsoft 365 の URL と IP アドレスの範囲」に載っています。これは会社のファイアウォールでMicrosoft 365への通信を通すための一覧で、社外からのサインインを止める設定とは別のものです。Microsoftは毎月初めに必要に応じて更新し、新しいアドレスは使われる30日前に載せると書いています。</p>
+
 <div class="sources">
   <h3>出典（Microsoft・Googleの公式ヘルプ、警察庁ほかの公表資料。2026年11月25日確認）</h3>
   <ul>
@@ -353,6 +495,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Google Workspace 2段階認証プロセスを導入する <a href="https://knowledge.workspace.google.com/admin/security/deploy-2-step-verification?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/security/deploy-2-step-verification?hl=ja</a></li>
     <li>Google Workspace 小規模ビジネス向けセキュリティチェックリスト <a href="https://knowledge.workspace.google.com/admin/security/security-checklist-for-small-businesses-1-100-users?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/security/security-checklist-for-small-businesses-1-100-users?hl=ja</a></li>
     <li>Google Workspace セキュリティの状況ページ <a href="https://knowledge.workspace.google.com/business-continuity/security-and-monitoring/get-started-with-the-security-health-page?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/business-continuity/security-and-monitoring/get-started-with-the-security-health-page?hl=ja</a></li>
+      <li>Microsoft Learn 条件付きアクセス：場所ごとにアクセスをブロックする <a href="https://learn.microsoft.com/ja-jp/entra/identity/conditional-access/policy-block-by-location" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/entra/identity/conditional-access/policy-block-by-location</a></li>
+    <li>Microsoft Learn 条件付きアクセス ポリシー：ネットワーク信号の使用（ネームドロケーション） <a href="https://learn.microsoft.com/ja-jp/entra/identity/conditional-access/concept-assignment-network" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/entra/identity/conditional-access/concept-assignment-network</a></li>
+    <li>Microsoft Learn Microsoft Entra 条件付きアクセスの概要（ライセンス要件） <a href="https://learn.microsoft.com/ja-jp/entra/identity/conditional-access/overview" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/entra/identity/conditional-access/overview</a></li>
+    <li>Microsoft Learn Microsoft Entra ライセンス <a href="https://learn.microsoft.com/ja-jp/entra/fundamentals/licensing" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/entra/fundamentals/licensing</a></li>
+    <li>Microsoft Entra のプランと価格（日本・2026年12月7日確認） <a href="https://www.microsoft.com/ja-jp/security/business/microsoft-entra-pricing" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/microsoft-entra-pricing</a></li>
+    <li>Microsoft Learn Microsoft 365 および Office 365 プラン オプション（Business系は300ユーザーまで） <a href="https://learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/office-365-plan-options" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/office365/servicedescriptions/office-365-platform-service-description/office-365-plan-options</a></li>
+    <li>Microsoft Learn SharePoint と OneDrive へのネットワークの場所ベースのアクセス <a href="https://learn.microsoft.com/ja-jp/sharepoint/control-access-based-on-network-location" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/sharepoint/control-access-based-on-network-location</a></li>
+    <li>Microsoft Learn Microsoft 365 の URL と IP アドレスの範囲 <a href="https://learn.microsoft.com/ja-jp/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/microsoft-365/enterprise/urls-and-ip-address-ranges?view=o365-worldwide</a></li>
   </ul>
 </div>
 

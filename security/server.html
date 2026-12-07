@@ -57,7 +57,7 @@
  "headline": "DMARC・SPF・DKIMの設定場所（レンタルサーバー別）",
  "description": "中小企業のメールの87%はレンタルサーバー・プロバイダが中心（当社の1,571ドメイン調査）。エックスサーバー、ロリポップ、さくらのレンタルサーバ、お名前.com、KAGOYA、ヘテムル、ConoHa WING、カラフルボックス、CPI、Google Workspace、Microsoft 365で、SPF・DKIM・DMARCをどこで設定するかを公式ヘルプからまとめた。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-11-24",
+ "dateModified": "2026-12-07",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -137,6 +137,70 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "どちらも管理画面にDMARCの設定画面は無く、ドメインのDNSに _dmarc のTXTレコードを自分で入れます。両社とも p=none から始めて段階的に上げるよう勧めています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Windows Server 2016のサポートはいつ終わりますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftのライフサイクルのページでは、延長サポートの終了は2027年1月12日（米国太平洋時間。日本では13日）です。この日の月例のセキュリティ更新が最後で、それより後の更新はESUを買ったサーバーにだけ届きます。ESUは最長で2030年1月までです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Windows Server 2016のESUの価格はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Microsoftが金額を公開しているのはAzureArc経由の月額だけで、AzureRetailPricesAPIでは、Standardが1コア1時間1.1347円、Datacenterが1コア1時間6.5336円です（2026年12月7日取得）。8コアのStandardの仮想マシン1台なら1か月約6,627円です。ボリュームライセンスやCSPで年単位に買う場合の価格は公開の価格表で確認できず、販売店の見積もりになります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Azureに移せばWindows Server 2016のESUは無料ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "無料とは言い切れません。WindowsServer2012/2012R2ではAzure上のESUは追加料金なしでしたが、Azureの料金ページは、2016のESUについて「Azureでもオンプレミスでも同じ定価」と書いています。価格表には、Azureの仮想マシン向けに1vCPUあたり1時間1.1347円の項目があります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ESUを買うのに条件はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MicrosoftLearnでは、ソフトウェアアシュアランス（SA）か同等のサーバーサブスクリプションが要ります。SPLAで借りているサーバーはSAなしで買えます。サーバーに最初から入っていたOEM版だけで、SAもサブスクリプションも無い場合は条件を満たしません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ESUは何コア分払いますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "物理コアで数えるなら1台あたり最低16コア、仮想コアで数えるなら仮想マシン1台あたり最低8コアです（MicrosoftLearn）。4コアの仮想マシンでも8コア分を払います。Standardの物理コアのライセンスで守れる仮想マシンは2台まで、Datacenterは制限がありません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Windows Server 2016 EssentialsもESUを買えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "AzureArcでのESUについて、MicrosoftLearnが対象として書いているのはStandardとDatacenterだけです。Essentialsは対象に入っていないため、終了日までに別の版か別のサービスに移す計画が要ります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ESUを途中の年から買えますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "年単位のライセンスでは、2年目を買うには1年目、3年目を買うには2年目のライセンスが要ります（MicrosoftライフサイクルFAQ）。AzureArcの価格表にも2016の遡り請求の項目があり、遅れて申し込んでも過ぎた月の分は払う形です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ESUを買えばMicrosoftのサポートも受けられますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "受けられません。MicrosoftライフサイクルFAQでは、ESUにはテクニカルサポートが含まれず、別の有料サポートの契約がある場合でも、問い合わせはESUの導入や更新の不具合などに限られます。"
    }
   }
  ]
@@ -272,7 +336,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="hero">
   <div class="en">DMARC BY PROVIDER</div>
   <h1>DMARC・SPF・DKIMの設定場所（レンタルサーバー別）</h1>
-  <div class="meta"><span>2026 / 11 / 24</span><span>AIdollargame 編集部</span><span>読了 約5分</span></div>
+  <div class="meta"><span>2026 / 12 / 07 更新</span><span>AIdollargame 編集部</span><span>読了 約5分</span></div>
 </div>
 <article class="body">
 
@@ -334,6 +398,57 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 
 <!-- round19 -->
+<!-- round25 -->
+<h2 data-en="WINDOWS SERVER 2016">Windows Server 2016のサポート終了日と、ESUで延ばせる期間</h2>
+<p>社内にWindows Server 2016でファイルサーバーやメールの中継サーバーを置いている会社向けに、サポート終了の日付と、終了後もセキュリティ更新を受け取るための「拡張セキュリティ更新プログラム（ESU）」の条件を、Microsoftの公式ページだけでまとめます（2026年12月7日に確認）。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>日付・中身</th><th>出典</th></tr></thead><tbody>
+<tr><td>延長サポートの終了</td><td>2027年1月12日（米国太平洋時間。日本では13日）。この日の月例のセキュリティ更新が、ESUなしで受け取れる最後の更新</td><td>Microsoft ライフサイクル、Microsoft Tech Community（2026年2月20日公開・10月22日更新）</td></tr>
+<tr><td>ESUの1年目</td><td>2027年1月13日〜2028年1月11日</td><td>Microsoft ライフサイクルのページの表記</td></tr>
+<tr><td>ESUの2年目</td><td>2028年1月12日〜2029年1月9日</td><td>同上</td></tr>
+<tr><td>ESUの3年目</td><td>2029年1月10日〜2030年1月8日。これより後の延長は無い</td><td>同上</td></tr>
+<tr><td>ESUの中身</td><td>「緊急」「重要」と評価されたセキュリティ更新だけ。新しい機能、セキュリティ以外の修正、技術的な問い合わせへの対応は入らない</td><td>Microsoft ライフサイクルFAQ（ESU）</td></tr>
+<tr><td>対象のエディション</td><td>StandardとDatacenter。Essentialsなどほかのエディションは、ESUの対象として書かれていない</td><td>Microsoft Learn（Azure ArcによるESUの準備）</td></tr>
+</tbody></table></div>
+<p>延長サポートが終わったサーバーは、新しく見つかった穴が直らないまま動き続けます。社外から接続できるサーバー（リモートデスクトップやWebの画面を外に開けているもの）ほど、終了日の前に行き先を決めておく必要があります。</p>
+
+<h2 data-en="ESU PRICE">Windows Server 2016 ESUの買い方と価格（Microsoftが公開している金額だけ）</h2>
+<p>ESUの買い方は3通りあります。価格をMicrosoftが公開しているのは、Azure Arcという管理の仕組みを通して月額で払う方法だけです。ボリュームライセンスやCSP（クラウドの販売代理店）で年単位のライセンスを買う方法は、公開の価格表で金額を確認できませんでした（未確認）。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>買い方</th><th>払い方</th><th>価格（Microsoftの公開値）</th><th>条件</th></tr></thead><tbody>
+<tr><td>Azure Arc経由</td><td>月ごとにAzureの請求に載る。移行や廃止をしたらその月で止められる</td><td>Standard：1コア1時間 1.1347円。Datacenter：1コア1時間 6.5336円（2026年8月1日から有効。Azure Retail Prices APIで2026年12月7日に取得）</td><td>ソフトウェアアシュアランス（SA）か、同等のサーバーサブスクリプションが要る。SPLAで借りているサーバーはSAなしで可。設定は2026年8月3日から、課金は2027年1月13日から</td></tr>
+<tr><td>商用ライセンス（年単位）</td><td>1年目・2年目・3年目ごとに買う。2年目を買うには1年目が要る</td><td>公開の価格表では確認できず（未確認）。販売店かCSPパートナーに見積もりを取る</td><td>SAかサブスクリプションが要る。サーバーに最初から入っていたOEM版だけでは条件を満たさない</td></tr>
+<tr><td>Azureの仮想マシンに移す</td><td>仮想マシンの料金と一緒に請求</td><td>Azureの料金ページは、ESUは「Azureでも、オンプレミスでも、他のクラウドでも同じ定価」と書いている。価格表には「Windows Server Azure ESU」として1 vCPUあたり1時間1.1347円の項目がある（2026年9月1日から）</td><td>Windows Server 2012/2012 R2では、Azure上のESUは追加料金なしだった。2016で同じ扱いになるとMicrosoftが書いた文書は見つからなかった</td></tr>
+</tbody></table></div>
+<h3>何コア分を払うか</h3>
+<p>Microsoft Learnのライセンスの手引きでは、物理コアで数える場合は1台あたり最低16コア、仮想コアで数える場合は仮想マシン1台あたり最低8コアです。Standardの物理コアのライセンスで守れる仮想マシンは2台まで、Datacenterは台数の制限がありません。仮想コアで数えるときは、OSがDatacenterでもStandardを選びます。</p>
+<p>2016のESUでは、2012のときにあった2つの無料の扱いがありません。災害復旧用の待機サーバーを無料で含める特典と、Visual Studioのサブスクリプションで動かす開発・検証用のサーバーを無料で含める特典は、どちらも2016では使えないとMicrosoft Learnに書かれています。</p>
+<h3>計算例（Azure Arc経由、1か月を730時間として計算）</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>サーバーの形</th><th>数えるコア</th><th>1か月</th><th>1年</th><th>3年</th></tr></thead><tbody>
+<tr><td>Standardの仮想マシン1台（4コアでも最低の8コアで数える）</td><td>仮想8コア</td><td>約6,627円</td><td>約79,520円</td><td>約238,559円</td></tr>
+<tr><td>Standardの仮想マシン3台（各8コア）</td><td>仮想24コア</td><td>約19,880円</td><td>約238,559円</td><td>約715,678円</td></tr>
+<tr><td>Standardの物理サーバー1台（8コアでも最低の16コアで数える）</td><td>物理16コア</td><td>約13,253円</td><td>約159,040円</td><td>約477,119円</td></tr>
+<tr><td>Datacenterの物理サーバー1台（16コア）</td><td>物理16コア</td><td>約76,312円</td><td>約915,749円</td><td>約2,747,248円</td></tr>
+</tbody></table></div>
+<p>単価はAzure Retail Prices APIの円の表示をそのまま使い、2026年12月7日の値で計算しました。消費税の扱いはAPIに書かれていないため、請求の総額は未確認です。単価は変わることがあるので、契約の前にAzureの料金計算ツールで確かめてください。上の表のとおり、16コアのDatacenterの1か月分は、8コアのStandardの仮想マシン約11.5台分です。</p>
+<p>価格表には、2016のESUの「遡り請求（Back Billing）」の項目も載っています。Windows Server 2012のときは、サポート終了日より後にAzure Arcで申し込むと、終了日から申し込みまでの月の分を最初にまとめて払う決まりでした（Microsoft ライフサイクルFAQ）。後から申し込めば安くなる、という形にはなっていません。</p>
+
+<h2 data-en="DECIDE">ESUで延ばすか、移すかを決めるための棚卸し</h2>
+<p>ESUは「最長3年、更新だけを買う」仕組みで、Microsoftは最後の手段と書いています。延ばすか移すかは、次の項目を1台ずつ書き出してから決めます。</p>
+<ol>
+<li>サーバーの名前、役割（ファイル共有、Active Directory、会計ソフトのデータベース、メールの中継など）、置き場所（社内・データセンター・他社のクラウド）。</li>
+<li>エディション（Standard・Datacenter・Essentials）と、物理か仮想か、コアの数。</li>
+<li>ライセンスの入手経路。OEM版（サーバーに付いてきた物）か、ボリュームライセンスでSAが付いているか、CSPのサブスクリプションか。SAもサブスクリプションも無い場合、ESUを買う条件を満たしません。</li>
+<li>そのサーバーで動いている業務ソフトが、新しいWindows Serverで動くと販売元が書いているか。</li>
+<li>社外から接続できる入口（リモートデスクトップ、Webの画面、VPN機器の先）があるか。</li>
+<li>止めてよい日と時間。移行の作業日を決めるのに使います。</li>
+</ol>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>行き先</th><th>Microsoftの公式ページで確認できること</th></tr></thead><tbody>
+<tr><td>社内のまま新しい版に上げる</td><td>Microsoftの推奨はWindows Server 2025。2025では、クラスターでないサーバーなら最大4つ前の版から直接アップグレードできる（2016から2025は3つ前）</td></tr>
+<tr><td>新しい版のサーバーを作って移す</td><td>新しいサーバーを作り、業務ソフトとデータを移す。古いサーバーは移し終えたら止める</td></tr>
+<tr><td>ESUで最長3年延ばす</td><td>上の表の買い方と価格。延ばしている間も、技術的な問い合わせは受けられない</td></tr>
+<tr><td>Azureの仮想マシンに移す</td><td>2016のESUは、Azureの料金ページではAzureでも同じ定価と書かれている。移すだけで更新が無料になるとは限らない</td></tr>
+</tbody></table></div>
+<p>社外から接続できる入口が残っていないかは、外から確かめられます。株式会社AIdollargameのホワイトハック診断は、会社が把握していないサブドメインや、使い終わったのに残っているサーバーが外に出ていないかを確かめます（<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハックとは</a>）。サーバーの中のアップグレード作業は引き受けていません。</p>
+
 <h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
 <p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
@@ -350,6 +465,23 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>当社に頼む場合の範囲・流れ・料金は <a href="./dmarcservice.html" style="color:#111111;text-decoration:underline;">ホワイトハックのDMARC設定代行</a> にまとめています。</p>
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
 <p>自社のドメインのSPF・DMARCは、<a href="./mailcheck.html" style="color:#111111;text-decoration:underline;">DMARC・SPFの無料チェック</a>でその場で確かめられます。</p>
+<h3>Windows Server 2016のサポートはいつ終わりますか？</h3>
+<p>Microsoftのライフサイクルのページでは、延長サポートの終了は2027年1月12日（米国太平洋時間。日本では13日）です。この日の月例のセキュリティ更新が最後で、それより後の更新はESUを買ったサーバーにだけ届きます。ESUは最長で2030年1月までです。</p>
+<h3>Windows Server 2016のESUの価格はいくらですか？</h3>
+<p>Microsoftが金額を公開しているのはAzure Arc経由の月額だけで、Azure Retail Prices APIでは、Standardが1コア1時間1.1347円、Datacenterが1コア1時間6.5336円です（2026年12月7日取得）。8コアのStandardの仮想マシン1台なら1か月約6,627円です。ボリュームライセンスやCSPで年単位に買う場合の価格は公開の価格表で確認できず、販売店の見積もりになります。</p>
+<h3>Azureに移せばWindows Server 2016のESUは無料ですか？</h3>
+<p>無料とは言い切れません。Windows Server 2012/2012 R2ではAzure上のESUは追加料金なしでしたが、Azureの料金ページは、2016のESUについて「Azureでもオンプレミスでも同じ定価」と書いています。価格表には、Azureの仮想マシン向けに1 vCPUあたり1時間1.1347円の項目があります。</p>
+<h3>ESUを買うのに条件はありますか？</h3>
+<p>Microsoft Learnでは、ソフトウェアアシュアランス（SA）か同等のサーバーサブスクリプションが要ります。SPLAで借りているサーバーはSAなしで買えます。サーバーに最初から入っていたOEM版だけで、SAもサブスクリプションも無い場合は条件を満たしません。</p>
+<h3>ESUは何コア分払いますか？</h3>
+<p>物理コアで数えるなら1台あたり最低16コア、仮想コアで数えるなら仮想マシン1台あたり最低8コアです（Microsoft Learn）。4コアの仮想マシンでも8コア分を払います。Standardの物理コアのライセンスで守れる仮想マシンは2台まで、Datacenterは制限がありません。</p>
+<h3>Windows Server 2016 EssentialsもESUを買えますか？</h3>
+<p>Azure ArcでのESUについて、Microsoft Learnが対象として書いているのはStandardとDatacenterだけです。Essentialsは対象に入っていないため、終了日までに別の版か別のサービスに移す計画が要ります。</p>
+<h3>ESUを途中の年から買えますか？</h3>
+<p>年単位のライセンスでは、2年目を買うには1年目、3年目を買うには2年目のライセンスが要ります（Microsoft ライフサイクルFAQ）。Azure Arcの価格表にも2016の遡り請求の項目があり、遅れて申し込んでも過ぎた月の分は払う形です。</p>
+<h3>ESUを買えばMicrosoftのサポートも受けられますか？</h3>
+<p>受けられません。Microsoft ライフサイクルFAQでは、ESUにはテクニカルサポートが含まれず、別の有料サポートの契約がある場合でも、問い合わせはESUの導入や更新の不具合などに限られます。</p>
+
 <div class="sources">
   <h3>出典（各社の公式ヘルプ。2026年11月24日確認）</h3>
   <ul>
@@ -365,6 +497,15 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>CPI 送信ドメイン認証（PDF） <a href="https://www.cpi.ad.jp/archives/pdf/function/sender_domain_authentication.pdf" target="_blank" rel="noopener">www.cpi.ad.jp/archives/pdf/function/sender_domain_authentication.pdf</a></li>
     <li>Google Workspace DMARC を設定する <a href="https://knowledge.workspace.google.com/admin/security/set-up-dmarc?hl=ja" target="_blank" rel="noopener">knowledge.workspace.google.com/admin/security/set-up-dmarc?hl=ja</a></li>
     <li>Microsoft DMARC を構成する <a href="https://learn.microsoft.com/ja-jp/defender-office-365/email-authentication-dmarc-configure" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/defender-office-365/email-authentication-dmarc-configure</a></li>
+      <li>Microsoft ライフサイクル Windows Server 2016 <a href="https://learn.microsoft.com/ja-jp/lifecycle/products/windows-server-2016" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/lifecycle/products/windows-server-2016</a></li>
+    <li>Microsoft ライフサイクルFAQ 拡張セキュリティ更新プログラム <a href="https://learn.microsoft.com/ja-jp/lifecycle/faq/extended-security-updates" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/lifecycle/faq/extended-security-updates</a></li>
+    <li>Microsoft Learn Azure ArcによるWindows ServerのESUの準備（2016の節） <a href="https://learn.microsoft.com/en-us/azure/azure-arc/servers/prepare-extended-security-updates" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/azure-arc/servers/prepare-extended-security-updates</a></li>
+    <li>Microsoft Learn Windows ServerのESUライセンスの手引き（2016の節） <a href="https://learn.microsoft.com/en-us/azure/azure-arc/servers/license-extended-security-updates" target="_blank" rel="noopener">learn.microsoft.com/en-us/azure/azure-arc/servers/license-extended-security-updates</a></li>
+    <li>Microsoft Azure Arcの料金（Extended Security Updates enabled by Azure Arc） <a href="https://azure.microsoft.com/en-us/pricing/details/azure-arc/core-control-plane/" target="_blank" rel="noopener">azure.microsoft.com/en-us/pricing/details/azure-arc/core-control-plane/</a></li>
+    <li>Microsoft Azure Retail Prices API（2026年12月7日取得） <a href="https://prices.azure.com/api/retail/prices?currencyCode='JPY'&$filter=contains(meterName,'WS2016')" target="_blank" rel="noopener">prices.azure.com/api/retail/prices?currencyCode='JPY'&$filter=contains(meterName,'WS2016')</a></li>
+    <li>Microsoft Tech Community Windows Server 2016の終了の計画（2026年2月20日公開・10月22日更新） <a href="https://techcommunity.microsoft.com/t5/windows-it-pro-blog/plan-for-windows-server-2016-and-windows-10-2016-ltsb-end-of/ba-p/4496136" target="_blank" rel="noopener">techcommunity.microsoft.com/t5/windows-it-pro-blog/plan-for-windows-server-2016-and-windows-10-2016-ltsb-end-of/ba-p/4496136</a></li>
+    <li>Microsoft Tech Community Azure ArcによるWindows Server 2016 ESUの一般提供（2026年8月6日） <a href="https://techcommunity.microsoft.com/blog/azurearcblog/generally-available-windows-server-2016-extended-security-updates-enabled-by-azu/4543640" target="_blank" rel="noopener">techcommunity.microsoft.com/blog/azurearcblog/generally-available-windows-server-2016-extended-security-updates-enabled-by-azu/4543640</a></li>
+    <li>Microsoft Learn Windows Server 2012/2012 R2のESUの概要（アップグレードの経路） <a href="https://learn.microsoft.com/ja-jp/windows-server/get-started/extended-security-updates-overview" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/windows-server/get-started/extended-security-updates-overview</a></li>
   </ul>
 </div>
 

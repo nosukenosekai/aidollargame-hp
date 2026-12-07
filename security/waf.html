@@ -459,6 +459,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <div class="answer"><b>結論</b>WAFは、ホームページやフォームあての通信の中身を調べ、SQLインジェクションなどサイトの穴を狙う通信を止める仕組みです。費用は、AWS WAFがウェブACL 1つ月5ドルから、国内のクラウド型が月1万円前後からです（各社の公式の掲載額）。IPAはWAFを被害の緩和策と位置付けており、サイトのソフトの更新と脆弱性診断の代わりにはなりません。</div>
 
+<p class="rel-link">関連: <a href="/security/idsips.html" style="color:#111111;text-decoration:underline;">IDS・IPSとは（違いと仕組み、標的型攻撃の特徴）</a></p>
 <h2 data-en="WHAT IS WAF" class="blue">WAFとは：分かりやすく言うと、サイトあての通信の中身を調べて、攻撃の形をした通信を止める仕組み</h2>
 <p>WAF（ワフ、Web Application Firewall）は、ホームページや予約フォーム、ECサイトなどのウェブアプリケーションと、それを使う人の間に入り、やり取りされる通信の中身を調べる仕組みです。IPAの「Web Application Firewall 読本」（改訂第2版、2011年12月）は、WAFが利用者とウェブサイトの間のHTTP通信の内容を機械的に検査し、「悪いもの」と判定した通信に対して決めた処理を行うと説明しています。</p>
 <p>WAFが調べるのは、ブラウザからサイトに送られるリクエストの中身です。同じ読本は、検査の対象として次の3か所を挙げています。</p>

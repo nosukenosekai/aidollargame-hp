@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>工場のセキュリティガイドラインとは？経産省ガイドラインの構成と、中小の工場が最初の1か月でやること | AIdollargame</title>
+<meta name="description" content="工場のセキュリティガイドライン（経済産業省 Ver1.1・2025年4月11日）の構成と3つのステップ、中小向けAppendixの中身、最初の1か月でやること4週分の表、IPAの制御システムの資料6本、小島プレス工業・アサヒなど会社自身が公表した工場の被害3件を一次資料で整理。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/kojo.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="工場のセキュリティガイドラインとは？経産省ガイドラインの構成と、中小の工場が最初の1か月でやること">
+<meta property="og:description" content="工場のセキュリティガイドライン（経済産業省 Ver1.1・2025年4月11日）の構成と3つのステップ、中小向けAppendixの中身、最初の1か月でやること4週分の表、IPAの制御システムの資料6本、小島プレス工業・アサヒなど会社自身が公表した工場の被害3件を一次資料で整理。">
+<meta property="og:url" content="https://aidollargame.com/security/kojo.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-12-07">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="工場のセキュリティガイドライン">
+<meta name="twitter:description" content="工場のセキュリティガイドライン（経済産業省 Ver1.1・2025年4月11日）の構成と3つのステップ、中小向けAppendixの中身、最初の1か月でやること4週分の表、IPAの制御システムの資料6本、小島プレス工業・アサヒなど会社自身が公表した工場の被害3件を一次資料で整理。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "工場のセキュリティガイドライン",
+   "item": "https://aidollargame.com/security/kojo.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "工場のセキュリティガイドラインとは？経産省ガイドラインの構成と、中小の工場が最初の1か月でやること",
+ "description": "工場のセキュリティガイドライン（経済産業省 Ver1.1・2025年4月11日）の構成と3つのステップ、中小向けAppendixの中身、最初の1か月でやること4週分の表、IPAの制御システムの資料6本、小島プレス工業・アサヒなど会社自身が公表した工場の被害3件を一次資料で整理。",
+ "datePublished": "2026-12-07",
+ "dateModified": "2026-12-07",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部",
+  "url": "https://aidollargame.com/security/editorial.html"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  },
+  "url": "https://aidollargame.com/company.html",
+  "sameAs": [
+   "https://whitehack.jp/"
+  ]
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/kojo.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "工場 セキュリティ ガイドライン"
+  },
+  {
+   "@type": "Thing",
+   "name": "工場 サイバーセキュリティ"
+  },
+  {
+   "@type": "Thing",
+   "name": "工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン"
+  },
+  {
+   "@type": "Thing",
+   "name": "工場 セキュリティ 対策 中小企業"
+  },
+  {
+   "@type": "Thing",
+   "name": "工場 サイバー攻撃 事例"
+  },
+  {
+   "@type": "Thing",
+   "name": "工場 セキュリティ セミナー"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "工場のセキュリティガイドラインとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "経済産業省の「工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン」を指すことが多く、業界団体や会社が自ら工場の対策を企画・実行するときの手引きです。想定工場を例に、守る物の整理、対策の立案、実行と見直しの3つのステップで進め方を示しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "工場のガイドラインの最新版はどれですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "本編はVer1.1（2025年4月11日）が最新です（2026年12月7日に経済産業省のページで確認）。同じ日に、中小の製造業向けの解説書としてAppendix【工場セキュリティの重要性と始め方】Ver1.0が出ています。Ver1.1の変更はゾーンの考え方の図の転記だけと変更履歴に書かれています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "工場のセキュリティガイドラインは義務ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "義務ではありません。経済産業省は、業界団体や会社が自ら対策を企画・実行するときに参照する手引きとして作ったと説明しています。ただし取引先からの質問票や、SCS評価制度のような制度で、同じ考え方の対策を求められることはあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "中小の工場は何から始めればいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "経済産業省のAppendixは、新しい機器を買わずにできる対策から先に始めるよう書いています。被害が出たときの役割分担、助けを求める先と報告先の整理、機械が止まったときに手作業で回す手順と訓練、工場のネットワーク構成図と設備の把握が、最初の4つです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "費用をかけずにできる工場のセキュリティ対策は何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Appendixは、SECURITY ACTIONの活用、生産現場の担当者への教育、情報システムの部門と生産の部門の連携、役割分担と連絡先の整理、代わりの運用の準備と危険予知訓練へのサイバー攻撃の組み入れを挙げています。IPAのリスク分析ガイドのオンラインセミナーも受講料は無料です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "インターネットにつないでいない工場でも対策は要りますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "経済産業省は、インターネットにつながる機会が少ないと思われている工場でも不正な侵入を受けていると書いています。設備メーカーのリモート保守用のVPN装置や、持ち込まれる機器を通じて、つながっていないはずの機器が外とつながっていることがあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "工場のセキュリティのチェックリストはどこにありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "経済産業省のガイドラインのページで、付録E チェックリスト（Excel）が配られています。準備、組織的対策、運用的対策、技術的対策、サプライチェーン管理の35項目を、未実施から随時見直しまでの5段階で評価します。IPAのリスク分析ガイドにも、ファイアウォールの設定など5種のチェックリストがあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "工場がサイバー攻撃を受けた事例はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "小島プレス工業は2022年2月にランサムウェアの被害を受け、子会社が外部の会社との通信に使っていたリモート接続の機器の弱点から入られたと公表しました。トヨタ自動車は3月1日に国内14工場28ラインを止めたと発表しています。アサヒグループは2025年9月の攻撃で受注・出荷が止まりました。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "工場のネットワークはどう分ければいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Appendixの例では、事務の仕事をするOAゾーンと、製品ごとの制御ゾーンに分けています。分けるには、初期設定のままの標準ルーターではなく、通信を制御する設定を入れたルーターや、ファイアウォールとIDS・IPSを持つルーターが要ると書いています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "工場のセキュリティのセミナーや啓発の教材はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAの「制御システムのセキュリティリスク分析ガイド オンラインセミナー2026年度（下期）」が2026年12月1日から2027年3月31日まで、無料で配信されています。経済産業省のAppendixは、IPAの現場向け教材「セキュリティ道場」と警視庁の動画も教育の例に挙げています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "IPAの制御システムのセキュリティの資料には何がありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "リスク分析ガイド第2版（2026年4月版）と分析シート、海外を中心とした13のインシデント事例、侵入検知製品の導入手引書（2023年6月）、スマート工場の対策事例の調査報告書（2023年7月）などがあります。いずれもIPAの「制御システムのセキュリティ」のページから無料で入手できます。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">FACTORY SECURITY</div>
+  <h1>工場のセキュリティガイドラインとは？経産省ガイドラインの構成と、中小の工場が最初の1か月でやること</h1>
+  <div class="meta"><span>2026 / 12 / 07</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" width="1024" height="683" fetchpriority="high" decoding="async" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さってからまっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>工場のセキュリティガイドラインは、経済産業省の「工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン」（最新はVer1.1、2025年4月11日）で、守る物の整理、対策の立案、実行と見直しの3つのステップで工場の対策の進め方を示した手引きです。義務ではありません。中小の工場向けには同じ日にAppendix【工場セキュリティの重要性と始め方】が出ており、役割分担、連絡先、代わりに回す手順、ネットワーク構成図の把握など、機器を買わずにできる対策から始めるよう書いています。</div>
+
+<h2 data-en="WHAT IS THE GUIDELINE" class="blue">工場のセキュリティガイドラインとは：経済産業省の「工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン」</h2>
+<p>「工場のセキュリティガイドライン」と呼ばれているのは、経済産業省の産業サイバーセキュリティ研究会のワーキンググループ1（制度・技術・標準化）の工場サブワーキンググループがまとめた「工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン」です。業界団体や会社が自ら対策を企画し実行するときに参照する考え方と手順を「手引き」として示し、必要最小限と考えられる対策を、技術面から運用・管理面まで書いています。法律で義務づけられたものではありません。</p>
+<p>経済産業省は作った理由を、工場のシステムはインターネットにつながらない前提で設計されてきたが、IoT化や自動化で外とつながる機会が増え、つながる機会が少ないと思われている工場でも不正な侵入を受けている、と説明しています。金銭や情報を目当てに特定の工場が狙われることもあれば、たまたま攻撃した先が工場だったということもあり、どの工場も攻撃を受ける可能性があると認識する必要がある、とも書いています。</p>
+<h3>今公開されている文書（2026年12月7日に経済産業省のページで確認）</h3>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>文書</th><th>版と公表日</th><th>主な対象</th><th>中身</th></tr></thead><tbody>
+<tr><td class="n">ガイドライン本編</td><td>Ver1.0：2022年11月16日、Ver1.1：2025年4月11日</td><td>工場のセキュリティを企画する担当者、業界団体</td><td>想定工場を例にした対策の進め方。付録AからFまで</td></tr>
+<tr><td class="n">付録E チェックリスト（Excel）</td><td>本編と同じ</td><td>工場の担当者</td><td>35項目を5段階で自己評価する表</td></tr>
+<tr><td class="n">別冊・Appendix【スマート化を進める上でのポイント】</td><td>別冊Ver1.0：2024年4月、Appendix Ver1.1</td><td>工場のデータをクラウドなどで使う会社</td><td>外とつなぐときのゾーンの考え方</td></tr>
+<tr><td class="n">Appendix【工場セキュリティの重要性と始め方】</td><td>Ver1.0：2025年4月11日</td><td>中小規模の製造業の経営層と、工場のセキュリティ担当に選ばれた人</td><td>本編の解説書。被害の例、費用をかけずにできる対策、守る物の決め方</td></tr>
+<tr><td class="n">概要資料・チラシ・英語版</td><td>各版に対応</td><td>社内や取引先への説明用</td><td>本編とAppendixの要点</td></tr>
+</tbody></table></div>
+<p>Ver1.1の変更履歴は1行で、ステップ1-6にスマート化のAppendixの「ゾーン設定における考え方の概要図」を転記したことだけが書かれています。Ver1.0で対策を進めてきた会社が、Ver1.1に合わせて進め方を変える必要は大きくありません。</p>
+<p>付録Eのチェックリスト35項目の中身と、外から確かめられる項目の対応表は <a href="./kojoservice.html" style="color:#111111;text-decoration:underline;">工場・製造業のセキュリティ診断</a> にまとめています。業種ごとのガイドラインの一覧は <a href="./gyoshu.html" style="color:#111111;text-decoration:underline;">建設業・工場・学校のセキュリティ対策</a> にあります。</p>
+<h2 data-en="STRUCTURE" class="amber">ガイドライン本編の構成：3つのステップと6つの付録</h2>
+<p>本編は、架空の「想定工場」を置き、その工場で対策を企画して入れるまでを順に説明する作りです。章立ては次のとおりです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>章</th><th>書いてあること</th><th>進めると手元に残る物</th></tr></thead><tbody>
+<tr><td class="n">1 はじめに</td><td>目的と、ガイドラインが扱う範囲</td><td>工場のシステムとは何を指すか</td></tr>
+<tr><td class="n">2 想定工場</td><td>想定する会社、組織、生産ライン、業務、データ、ゾーン</td><td>自社の工場と比べるための見本</td></tr>
+<tr><td class="n">3.1 ステップ1</td><td>経営層の方針や法令などの求め、業務、守る物を整理し、重要度を付け、ネットワークをゾーンに分ける（1-1から1-7）</td><td>業務の一覧、守る物の一覧、ゾーンの区切り</td></tr>
+<tr><td class="n">3.2 ステップ2</td><td>対策の方針を決め、想定する脅威ごとに、システムの組み方と物理面の対策を当てる</td><td>ゾーンごとの対策の表</td></tr>
+<tr><td class="n">3.3 ステップ3</td><td>対策を実行し、機器の導入から廃棄までと、取引先・委託先の対策を、見直し続ける</td><td>見直しの計画</td></tr>
+<tr><td class="n">付録A〜D</td><td>用語、工場に求められる法令・規格・取引先からの要求、対策の度合いの例、参考資料</td><td>取引先から聞かれたときの根拠</td></tr>
+<tr><td class="n">付録E</td><td>チェックリスト</td><td>自社の今の点数</td></tr>
+<tr><td class="n">付録F</td><td>調達仕様書のテンプレート（記載例）</td><td>設備やシステムを買うときに、メーカーへ求めるセキュリティの書き方</td></tr>
+</tbody></table></div>
+<p>本編は128ページあり、中小の工場の担当者が最初から全部に目を通すのは負担が大きい分量です。経済産業省はそのために、次の節のAppendix【工場セキュリティの重要性と始め方】を2025年4月に別に出しています。</p>
+<h2 data-en="HOW TO START" class="blue">Appendix【工場セキュリティの重要性と始め方】に書いてあること</h2>
+<p>このAppendixは、工場を持つ中小規模の製造業の経営層と、工場のセキュリティ担当に選ばれた人に向けた本編の解説書です。第2章は経営層、工場長、製造部長などに向けて重要性を、第3章は担当者に向けて始め方を書いています。経営層に必要性を説明するとき、取引先に対策を求めるときの参考にも使えるとしています。</p>
+<h3>工場が攻撃されたときに起きること</h3>
+<p>Appendixは、生産停止、不良品の出荷、機密情報の漏えいなどに加え、発注元の会社とネットワークでつながっている場合に、自社が発注元への攻撃の踏み台にされた例があるとして、取引の停止、賠償金の支払い、新しい取引の機会を失うことを挙げています。1つの部品の生産が止まると、その部品を使う製品の製造と出荷まで止まるので、自社の製品が止まったら誰に響くかを日頃から把握しておくよう求めています。</p>
+<h3>費用をかけずにできる対策</h3>
+<p>Appendixは、新しい設備や機器を入れなくてもできる対策から先に始めるべきだとして、次を挙げています。</p>
+<ul>
+<li>平常時：SECURITY ACTIONなどで社内の意識を上げる。生産現場の担当者にセキュリティの教育をする（IPAの現場向けの教材「セキュリティ道場」や警視庁の動画を例示）。情報システムの部門と生産の部門が連携する体制を作る。</li>
+<li>攻撃を想定した準備：被害が出たときの役割分担を決める。助けを求める先を確かめておく（お助け隊サービスの事業者、日本ネットワークセキュリティ協会が紹介する緊急対応の会社、登録セキスペ、システムを任せているベンダ）。報告先を整理する（犯罪が疑われるときは警察、個人情報が漏れたときは個人情報保護委員会、攻撃が疑われるときはIPAやJPCERT/CC）。一部の設備が止まっても製造が完全に止まらないよう、手作業で代わりに回す体制を作り、危険予知訓練（KYT）にサイバー攻撃を入れて訓練する。</li>
+</ul>
+<h3>守る物の決め方：業務の重要度を大・中・小で付ける</h3>
+<p>Appendixは、工場の製造に関わる業務をすべて書き出し、止まったときの影響で重要度を付けるよう求めています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>重要度</th><th>Appendixの基準の例</th><th>想定工場での例</th></tr></thead><tbody>
+<tr><td class="n">大</td><td>止まると、その日のうちに生産に支障が出る。許せない品質の悪化が大きく出る</td><td>PLCから工作機械に指示を出す生産そのもの（代わりの手段が無い）</td></tr>
+<tr><td class="n">中</td><td>止まると、2〜3日のうちに生産に支障が出る</td><td>生産の指示や状況の監視（手作業でも一定は回せる）</td></tr>
+<tr><td class="n">小</td><td>止まっても生産に支障が出る可能性は低い</td><td>生産計画の入力（紙でも管理している）</td></tr>
+</tbody></table></div>
+<p>次に、設備・機器・データ（スイッチやルーターなどのネットワーク機器、生産管理のサーバー、SCADA、パソコン、PLC、工作機械、生産計画やレシピのデータ）を書き出し、どの業務で使っているかを結び付けて資産の重要度を決めます。最後に工場のネットワーク構成図を書き、業務のつながりと重要度で業務をまとめ、まとめた単位で守る物を決めます。</p>
+<h3>ネットワークを分ける：3種類のルーターの違い</h3>
+<p>Appendixの想定工場は、事務の仕事をするOAゾーンと、製品ごとの制御ゾーン2つ、合わせて3つに分けています。分けるために使うルーターの違いを、次のように説明しています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>ルーター</th><th>中身</th><th>Appendixの評価</th></tr></thead><tbody>
+<tr><td class="n">標準ルーター</td><td>回線の契約で貸し出されるルーターや、初期設定のまま使っている市販のルーター</td><td>有害な通信を通してしまう場合があり、守りは限られる</td></tr>
+<tr><td class="n">通信制御付きルーター</td><td>通信を制御する設定をきちんと入れたルーター</td><td>宛先と送り元で通信を制御するので一定の守りになる</td></tr>
+<tr><td class="n">高機能ルーター</td><td>ファイアウォールや侵入検知・防御（IDS・IPS）の機能を持つルーター</td><td>通信の中身まで確かめて制御するので、大きな守りが見込める</td></tr>
+</tbody></table></div>
+<h3>機器ごとの対策の段階：止まったときの影響で強さを変える</h3>
+<p>Appendixの表3-7は、ゾーンの中の機器ごとの対策を、その機器が止まったときの影響に応じて3段階に分けています。「中」と「大」は、左の欄の対策に足すものです。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>対策</th><th>最低限</th><th>影響が中</th><th>影響が大</th></tr></thead><tbody>
+<tr><td class="n">通信の制限</td><td>不要なサービスを止める</td><td>通信先を限る</td><td>ファイアウォールを入れる</td></tr>
+<tr><td class="n">使わない差し込み口</td><td>端子にキャップをする</td><td>ソフトで止める（サービスの停止、USBの種類の制限など）</td><td>物理的に使えなくする</td></tr>
+<tr><td class="n">送受信するデータ</td><td>なし</td><td>暗号化と鍵の管理</td><td>鍵を厳しく守る</td></tr>
+<tr><td class="n">使う人の制限</td><td>不要な利用者を消す、パスワードの決まりを作る</td><td>1人ずつのIDで認証する</td><td>多要素認証</td></tr>
+<tr><td class="n">動かすプログラム</td><td>不要なプログラムを止める・消す、利用者のグループを管理する</td><td>グループごとに実行の権限を与える</td><td>実行を制御する道具を使う</td></tr>
+<tr><td class="n">ログ</td><td>システムのログを取る（処理の重さに気を付ける）</td><td>操作のログを取り、ほかと連携する</td><td>ログを分析する仕組みを作る</td></tr>
+</tbody></table></div>
+<p>最低限の欄は、どれも設定の変更や部品の取り付けで済む物です。重要度が小の業務の機器でも、この列だけはそろえておくと、表の上から順に穴を減らせます。</p>
+<h3>ベンダに頼むときは「機器の名前」ではなく「目標と条件」を伝える</h3>
+<p>Appendixは、工場の担当者だけで新しい機器を置いて正しく設定するのは難しく、情報システムの部門や、システムを任せているベンダと組むことが多いとしています。そのとき、目的や運用を伝えずに「ファイアウォールを入れてほしい」と手段だけを伝えると、狙った働きをしないファイアウォールが置かれるなど、意図しない状態になり得ると書いています。避けるために、安全・品質・工程・費用（SQDC）の4つの視点で、どの攻撃から、どの設備への影響を、どの程度減らすかを「対策の目標と実施条件」として決め、工場、情報システムの部門、経営者の間で合意してから、ベンダに伝えるよう求めています。</p>
+<h3>Appendixが挙げる、うまくいかなかった3つの例</h3>
+<ul>
+<li>ファイアウォールを入れたのに、通信を止める設定が初期のまま、リモートデスクトップの通信が許可されたまま、ファイアウォール自体の更新もされておらず、不正に侵入された。</li>
+<li>ラインの変更で機器を足すとき、動かすことを優先して、組み立ての段階で全部の通信を許可したまま放置された。</li>
+<li>工場の機器と機能の洗い出しが足りず、ファイアウォールの設定で既存の機器の通信まで止め、動作が不安定になって工場が止まるおそれがあった。</li>
+</ul>
+<p>3つとも、機器を買ったかどうかではなく、設定の中身と、入れた後に誰が見直すかが決まっていなかったことが原因として書かれています。</p>
+<h2 data-en="FIRST MONTH" class="amber">中小の工場が最初の1か月でやること</h2>
+<p>下の表は、経済産業省のAppendixとチェックリストの項目を、社内にセキュリティの担当者がいない中小の工場が4週間で進める順に、当社が並べ直したものです。週の割り振りは当社の目安で、ガイドラインが決めたものではありません。どれも新しい機器を買わずに始められます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>週</th><th>やること</th><th>誰が</th><th>終わったときに手元にある物</th><th>根拠</th></tr></thead><tbody>
+<tr><td class="n">1週目</td><td>工場のセキュリティの担当者を決める。SECURITY ACTIONの一つ星を宣言する。被害が出たときの役割分担と、連絡先（ベンダ、設備メーカー、警察、IPA、JPCERT/CC、個人情報保護委員会）を1枚にまとめる</td><td>経営者と工場長</td><td>担当者の名前、連絡先の一覧</td><td>Appendix 2.3.2、チェックリスト1-1〜1-5</td></tr>
+<tr><td class="n">2週目</td><td>製造に関わる業務を全部書き出し、大・中・小を付ける。設備・機器・データを書き出し、どの業務で使うかを結び付ける</td><td>担当者と現場の班長</td><td>業務の一覧、資産の一覧</td><td>Appendix 3.2.1〜3.2.2、チェックリスト2-6</td></tr>
+<tr><td class="n">3週目</td><td>工場のネットワーク構成図を書く。インターネットや取引先とつながる経路（回線のルーター、設備メーカーのリモート保守用のVPN装置、クラウドへの接続）に印を付ける。ルーターが初期設定のままか、全部の通信を許可していないか、リモートデスクトップが開いていないか、更新は誰の担当かを確かめる</td><td>担当者とベンダ、設備メーカー</td><td>構成図、外とつながる経路の一覧、機器ごとの更新の担当</td><td>Appendix 3.3、チェックリスト3-3・3-6・4-1</td></tr>
+<tr><td class="n">4週目</td><td>重要度が大の業務について、機械が止まったときに手作業で回す手順を書き、1回訓練する。使っていない利用者を消す。チェックリストで今の点数を付け、次に費用をかける場所（ゾーン分けなど）を決める</td><td>担当者、工場長、経営者</td><td>代わりに回す手順、チェックリストの点数、次の見積もりの依頼先</td><td>Appendix 2.3.2・3.3.2、付録E</td></tr>
+</tbody></table></div>
+<p>3週目の「外とつながる経路」は、次の節の公表例で多くの会社が入られた場所です。設備メーカーが置いたVPN装置は、工場の担当者が存在を知らないこともあります。Appendixの表3-7は、機器が止まったときの影響が小さい物でも、不要なサービスを止める、使わない差し込み口にキャップをする、不要な利用者を消してパスワードの決まりを作る、システムのログを取る、の4つを最低限として挙げています。</p>
+<h3>2か月目からやること</h3>
+<p>1か月で手元にそろうのは、ガイドライン本編のステップ1（業務と守る物の整理）で作る材料です。2か月目からは、本編のステップ2に沿って、重要度が大の業務を受け持つゾーンから順に、ルーターの入れ替えや通信の制限などの見積もりを取ります。経済産業省のAppendixは、多額の費用をかけるのではなく、製品の供給を止めないために欠かせない設備に絞って対策を入れることが肝要だとしています。対策を入れた後は、ラインの変更や機器の追加のたびにファイアウォールの設定を見直す担当を決め、チェックリストの点数を年に1回など決まった時期に付け直します。</p>
+<h2 data-en="DISCLOSED INCIDENTS" class="blue">工場で実際に公表された被害（被害を受けた会社自身の公表から）</h2>
+<p>警察庁の統計では、2025年のランサムウェアの被害226件のうち、業種で最も多いのは製造業の91件でした（<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェアとは</a>）。ここでは、被害を受けた会社が自社のサイトや適時開示で公表した内容だけを並べます。報道だけに出ている原因や金額は載せていません。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>会社と時期</th><th>会社が公表した経緯</th><th>入った経路（会社の公表）</th><th>工場への影響（公表）</th></tr></thead><tbody>
+<tr><td class="n">小島プレス工業（自動車部品、2022年2月）</td><td>2月26日21時頃にファイルサーバーの障害を検知し、23時頃に感染と脅迫の文面を確認。27日未明に取引先と外とのネットワークを遮断し、全サーバーを止めた</td><td>子会社が特定の外部の会社との専用の通信に独自に使っていたリモート接続の機器に弱点があり、そこから子会社、さらに本体のネットワークに入られた（3月31日の調査報告書）</td><td>28日はネットワーク遮断前に受け取ったデータで生産を続けたが、翌日分の取引先とのデータのやり取りの代わりの手段が無く、取引先に連絡した。トヨタ自動車は3月1日に国内14工場28ラインすべてを止め、2日に再開したと発表</td></tr>
+<tr><td class="n">NITTAN（自動車部品、2022年9月）</td><td>9月13日早朝に、サーバーへのランサムウェアとみられる不正なアクセスを確認し、すぐにネットワークを遮断した（同日の適時開示）</td><td>第1報には書かれていない</td><td>第1報には書かれていない</td></tr>
+<tr><td class="n">アサヒグループホールディングス（飲料・食品、2025年9月）</td><td>9月29日にサイバー攻撃によるシステム障害を公表し、国内グループ会社の受注・出荷業務とお客様相談室などの業務が止まった。10月3日の第2報で、サーバーがランサムウエアによる攻撃を受けたと確認</td><td>障害の約10日前に、グループの拠点にあるネットワーク機器を経由して侵入され、主要なデータセンターでパスワードの弱さを突かれて管理者の権限を奪われた（2026年2月18日公表）</td><td>アサヒビールは全国6工場の製造を10月2日から再開し、出荷は一部ずつ戻した（10月6日公表）。受注のシステムの再開は12月2日〜3日</td></tr>
+</tbody></table></div>
+<p>3社の公表に共通するのは、入口が社員のメールではなく、外の会社や拠点とつなぐための機器だった点です。アサヒグループホールディングスは再発防止策の1つ目にVPN装置の全面的な廃止を挙げ、小島プレス工業は子会社や取引先にも再発防止策を共有するとしています。外から見える入口の確かめ方は <a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断サービス</a> に、工場向けにどこまでを外から診断できるかは <a href="./kojoservice.html" style="color:#111111;text-decoration:underline;">工場・製造業のセキュリティ診断</a> にあります。</p>
+<p>経済産業省のAppendixも、2022年3月に自動車の内外装部品の会社がランサムウェアで全サーバーが止まり、大手自動車メーカーの国内14工場28ラインが止まって約1万3,000台の生産に響いた例を、会社名を伏せて載せています。</p>
+<h2 data-en="IPA RESOURCES" class="amber">IPAの制御システムのセキュリティの資料</h2>
+<p>IPAは「制御システムのセキュリティ」のページに、工場や設備を持つ会社向けの資料をまとめています。経済産業省のガイドラインが「何をするか」を示すのに対して、IPAの資料は「どう分析するか」「どう入れるか」の手順が中心です。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>資料</th><th>公開と版</th><th>中身</th><th>向いている場面</th></tr></thead><tbody>
+<tr><td class="n">制御システムのセキュリティリスク分析ガイド</td><td>初版2017年10月2日、第2版（2026年4月版）</td><td>資産ベースと事業被害ベースの2つの詳しいリスク分析の手順。Excelの分析シート、ファイアウォールの設定や外部記憶媒体など5種のチェックリスト、別冊の事例集</td><td>ガイドラインのステップ1・2を自社で深く進めたいとき</td></tr>
+<tr><td class="n">同ガイドのオンラインセミナー2026年度（下期）</td><td>2026年12月1日から2027年3月31日まで配信</td><td>YouTubeの講義動画3本（概要編約35分は申込前でも見られる）。受講料無料、定員約400名</td><td>担当者が最初に全体像をつかむとき</td></tr>
+<tr><td class="n">制御システム関連のサイバーインシデント事例</td><td>2019年から順に13事例</td><td>海外の停電、半導体製造会社のランサムウェアによる操業停止（2018年）など、事例ごとの攻撃の流れ</td><td>経営層への説明、訓練の筋書き</td></tr>
+<tr><td class="n">産業用制御システム向け侵入検知製品等の導入手引書</td><td>2023年6月19日</td><td>工場向けの侵入検知製品を入れるときの構築・試験運用・本格運用の進め方と注意点</td><td>工場のネットワークに見張りを入れるとき（<a href="./idsips.html" style="color:#111111;text-decoration:underline;">IDS・IPSとは</a>）</td></tr>
+<tr><td class="n">スマート工場化でのシステムセキュリティ対策事例 調査報告書</td><td>2023年7月31日</td><td>国内の先進的な工場1社の対策と8社へのヒアリング。設計から廃棄までの段階ごとの対策と、経済産業省のガイドラインとの対応表</td><td>工場のデータを外で使う計画があるとき</td></tr>
+<tr><td class="n">OTサイバーセキュリティの基礎：資産インベントリガイダンス（米国CISA等の翻訳）</td><td>翻訳を公開</td><td>工場の機器の一覧の作り方</td><td>2週目の資産の一覧を作るとき</td></tr>
+</tbody></table></div>
+<p>経済産業省のAppendixは、現場向けの教育の例として、IPAの「現場向け制御セキュリティ教育：セキュリティ道場」と、警視庁の動画「Counter Cyber Attack」の制御システムへの攻撃の回を挙げています。工場のセキュリティのセミナーや啓発の教材を探している会社は、まずこの2つと、上のIPAのセミナーから始めると費用がかかりません。</p>
+<h2 data-en="CUSTOMER REQUESTS" class="blue">取引先から工場のセキュリティを求められたとき</h2>
+<p>Appendixは、国内外で工場のセキュリティに関わる制度が整い始めているとして、IoT製品のセキュリティの基準を定めた「セキュリティ要件適合評価及びラベリング制度（JC-STAR）」、欧州の「サイバーレジリエンス法」、サプライチェーンを構成する会社が一定の対策をしているかを見る「サプライチェーン強化に向けたセキュリティ対策評価制度」を挙げ、経済安全保障の面からも取引先から工場のセキュリティを求められることが十分考えられる、と書いています。評価制度の中身は <a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度（星3・星4）</a> にまとめています。</p>
+<p>取引先の質問票に答えるときは、ガイドライン本編の付録Eのチェックリストで付けた点数と、1か月目に作った担当者・連絡先・構成図・代わりに回す手順が、そのまま説明の材料になります。付録Fの調達仕様書のテンプレートは、逆に自社が設備メーカーや構築会社に、納める設備のセキュリティをどこまで求めるかを書くときに使えます。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=kojo" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて当社が直すセキュリティ担当の代行です。製造業の会社では、設備メーカーのリモート保守用のVPN装置や会社のサイトなど、外から見える入口を診断し、スタンダードでは見つけた穴を当社が直します。工場の中の生産設備や制御機器、ネットワークの分け方の設計、パソコンの監視（EDR）、WAFは引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
+
+
+<h2>よくある質問</h2>
+<h3>工場のセキュリティガイドラインとは何ですか？</h3>
+<p>経済産業省の「工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン」を指すことが多く、業界団体や会社が自ら工場の対策を企画・実行するときの手引きです。想定工場を例に、守る物の整理、対策の立案、実行と見直しの3つのステップで進め方を示しています。</p>
+<h3>工場のガイドラインの最新版はどれですか？</h3>
+<p>本編はVer1.1（2025年4月11日）が最新です（2026年12月7日に経済産業省のページで確認）。同じ日に、中小の製造業向けの解説書としてAppendix【工場セキュリティの重要性と始め方】Ver1.0が出ています。Ver1.1の変更はゾーンの考え方の図の転記だけと変更履歴に書かれています。</p>
+<h3>工場のセキュリティガイドラインは義務ですか？</h3>
+<p>義務ではありません。経済産業省は、業界団体や会社が自ら対策を企画・実行するときに参照する手引きとして作ったと説明しています。ただし取引先からの質問票や、SCS評価制度のような制度で、同じ考え方の対策を求められることはあります。</p>
+<h3>中小の工場は何から始めればいいですか？</h3>
+<p>経済産業省のAppendixは、新しい機器を買わずにできる対策から先に始めるよう書いています。被害が出たときの役割分担、助けを求める先と報告先の整理、機械が止まったときに手作業で回す手順と訓練、工場のネットワーク構成図と設備の把握が、最初の4つです。</p>
+<h3>費用をかけずにできる工場のセキュリティ対策は何ですか？</h3>
+<p>Appendixは、SECURITY ACTIONの活用、生産現場の担当者への教育、情報システムの部門と生産の部門の連携、役割分担と連絡先の整理、代わりの運用の準備と危険予知訓練へのサイバー攻撃の組み入れを挙げています。IPAのリスク分析ガイドのオンラインセミナーも受講料は無料です。</p>
+<h3>インターネットにつないでいない工場でも対策は要りますか？</h3>
+<p>経済産業省は、インターネットにつながる機会が少ないと思われている工場でも不正な侵入を受けていると書いています。設備メーカーのリモート保守用のVPN装置や、持ち込まれる機器を通じて、つながっていないはずの機器が外とつながっていることがあります。</p>
+<h3>工場のセキュリティのチェックリストはどこにありますか？</h3>
+<p>経済産業省のガイドラインのページで、付録E チェックリスト（Excel）が配られています。準備、組織的対策、運用的対策、技術的対策、サプライチェーン管理の35項目を、未実施から随時見直しまでの5段階で評価します。IPAのリスク分析ガイドにも、ファイアウォールの設定など5種のチェックリストがあります。</p>
+<h3>工場がサイバー攻撃を受けた事例はありますか？</h3>
+<p>小島プレス工業は2022年2月にランサムウェアの被害を受け、子会社が外部の会社との通信に使っていたリモート接続の機器の弱点から入られたと公表しました。トヨタ自動車は3月1日に国内14工場28ラインを止めたと発表しています。アサヒグループは2025年9月の攻撃で受注・出荷が止まりました。</p>
+<h3>工場のネットワークはどう分ければいいですか？</h3>
+<p>Appendixの例では、事務の仕事をするOAゾーンと、製品ごとの制御ゾーンに分けています。分けるには、初期設定のままの標準ルーターではなく、通信を制御する設定を入れたルーターや、ファイアウォールとIDS・IPSを持つルーターが要ると書いています。</p>
+<h3>工場のセキュリティのセミナーや啓発の教材はありますか？</h3>
+<p>IPAの「制御システムのセキュリティリスク分析ガイド オンラインセミナー2026年度（下期）」が2026年12月1日から2027年3月31日まで、無料で配信されています。経済産業省のAppendixは、IPAの現場向け教材「セキュリティ道場」と警視庁の動画も教育の例に挙げています。</p>
+<h3>IPAの制御システムのセキュリティの資料には何がありますか？</h3>
+<p>リスク分析ガイド第2版（2026年4月版）と分析シート、海外を中心とした13のインシデント事例、侵入検知製品の導入手引書（2023年6月）、スマート工場の対策事例の調査報告書（2023年7月）などがあります。いずれもIPAの「制御システムのセキュリティ」のページから無料で入手できます。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年12月7日確認）</h3>
+  <ul>
+    <li>経済産業省 工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン <a href="https://www.meti.go.jp/policy/netsecurity/wg1/factorysystems_guideline.html" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/wg1/factorysystems_guideline.html</a></li>
+    <li>同ガイドライン Ver1.1（2025年4月11日、PDF） <a href="https://www.meti.go.jp/policy/netsecurity/wg1/factorysystems_guideline_ver1.1.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/wg1/factorysystems_guideline_ver1.1.pdf</a></li>
+    <li>同ガイドライン 付録E チェックリスト（Excel） <a href="https://www.meti.go.jp/policy/netsecurity/wg1/factorysystems_guideline_checklist.xlsx" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/wg1/factorysystems_guideline_checklist.xlsx</a></li>
+    <li>同ガイドライン Appendix【工場セキュリティの重要性と始め方】Ver1.0（2025年4月11日、PDF） <a href="https://www.meti.go.jp/policy/netsecurity/wg1/factorysystems_guideline_appendix02.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/wg1/factorysystems_guideline_appendix02.pdf</a></li>
+    <li>経済産業省 工場におけるサイバーセキュリティ（チラシ、PDF） <a href="https://www.meti.go.jp/policy/netsecurity/wg1/factory-guide-flyer.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/wg1/factory-guide-flyer.pdf</a></li>
+    <li>IPA 制御システムのセキュリティ <a href="https://www.ipa.go.jp/security/controlsystem/index.html" target="_blank" rel="noopener">www.ipa.go.jp/security/controlsystem/index.html</a></li>
+    <li>IPA 制御システムのセキュリティリスク分析ガイド 第2版 <a href="https://www.ipa.go.jp/security/controlsystem/riskanalysis.html" target="_blank" rel="noopener">www.ipa.go.jp/security/controlsystem/riskanalysis.html</a></li>
+    <li>IPA 制御システムのセキュリティリスク分析ガイド オンラインセミナー2026年度（下期） <a href="https://www.ipa.go.jp/security/seminar/controlsystem/riskanalysis2026-2h.html" target="_blank" rel="noopener">www.ipa.go.jp/security/seminar/controlsystem/riskanalysis2026-2h.html</a></li>
+    <li>IPA 制御システム関連のサイバーインシデント事例 <a href="https://www.ipa.go.jp/security/controlsystem/incident.html" target="_blank" rel="noopener">www.ipa.go.jp/security/controlsystem/incident.html</a></li>
+    <li>IPA 産業用制御システム向け侵入検知製品等の導入手引書 <a href="https://www.ipa.go.jp/security/controlsystem/icsidshandbook.html" target="_blank" rel="noopener">www.ipa.go.jp/security/controlsystem/icsidshandbook.html</a></li>
+    <li>IPA スマート工場化でのシステムセキュリティ対策事例 調査報告書 <a href="https://www.ipa.go.jp/security/controlsystem/securityreport-smartfactory-2023.html" target="_blank" rel="noopener">www.ipa.go.jp/security/controlsystem/securityreport-smartfactory-2023.html</a></li>
+    <li>小島プレス工業 ウィルス感染被害によるシステム停止事案発生のお知らせ（2022年3月1日、PDF） <a href="https://www.kojima-tns.co.jp/wp-content/uploads/2022/08/%E3%82%A6%E3%82%A3%E3%83%AB%E3%82%B9%E6%84%9F%E6%9F%93%E8%A2%AB%E5%AE%B3%E3%81%AB%E3%82%88%E3%82%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%81%9C%E6%AD%A2%E4%BA%8B%E6%A1%88%E7%99%BA%E7%94%9F%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-2.pdf" target="_blank" rel="noopener">www.kojima-tns.co.jp/wp-content/uploads/2022/08/%E3%82%A6%E3%82%A3%E3%83%AB%E3%82%B9%E6%84%9F%E6%9F%93%E8%A2%AB%E5%AE%B3%E3%81%AB%E3%82%88%E3%82%8B%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%81%9C%E6%AD%A2%E4%BA%8B%E6%A1%88%E7%99%BA%E7%94%9F%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-2.pdf</a></li>
+    <li>小島プレス工業 システム停止事案調査報告書（第1報）（2022年3月31日） <a href="https://www.kojima-tns.co.jp/news/news0003406/" target="_blank" rel="noopener">www.kojima-tns.co.jp/news/news0003406/</a></li>
+    <li>トヨタ自動車 Resumption of Operations at Domestic Plants from March 2 (Wed.)（2022年3月1日） <a href="https://global.toyota/en/newsroom/corporate/36964956.html" target="_blank" rel="noopener">global.toyota/en/newsroom/corporate/36964956.html</a></li>
+    <li>NITTAN 当社サーバーへの不正アクセスに関するお知らせ（2022年9月13日、適時開示PDF） <a href="https://www2.jpx.co.jp/disc/64930/140120220913532082.pdf" target="_blank" rel="noopener">www2.jpx.co.jp/disc/64930/140120220913532082.pdf</a></li>
+    <li>アサヒグループホールディングス サイバー攻撃によるシステム障害発生について（第2報）（2025年10月3日） <a href="https://www.asahigroup-holdings.com/newsroom/detail/20251003-0104.html" target="_blank" rel="noopener">www.asahigroup-holdings.com/newsroom/detail/20251003-0104.html</a></li>
+    <li>アサヒビール 全6工場稼働・一部出荷再開および新商品発売延期のお知らせ（2025年10月6日） <a href="https://www.asahibeer.co.jp/news/2025/1006.html" target="_blank" rel="noopener">www.asahibeer.co.jp/news/2025/1006.html</a></li>
+    <li>アサヒグループホールディングス サイバー攻撃被害の再発防止策とガバナンス体制の強化について（2026年2月18日） <a href="https://www.asahigroup-holdings.com/newsroom/detail/20260218-0101.html" target="_blank" rel="noopener">www.asahigroup-holdings.com/newsroom/detail/20260218-0101.html</a></li>
+    <li>警察庁 令和7年におけるサイバー空間をめぐる脅威の情勢等について（PDF） <a href="https://www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf" target="_blank" rel="noopener">www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=kojo" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./kojoservice.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">工場・製造業のセキュリティ診断</div></a>
+    <a href="./gyoshu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">建設業・工場・学校のセキュリティ対策【2026年版】</div></a>
+    <a href="./vpnservice.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">VPN機器の診断サービス</div></a>
+    <a href="./scs.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SCS評価制度（星3・星4）【2026年版】</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=kojo" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

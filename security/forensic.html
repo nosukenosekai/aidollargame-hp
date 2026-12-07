@@ -469,8 +469,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>報告が要るのは、要配慮個人情報、財産的被害のおそれがある情報（カード番号など）、不正の目的による漏えい、1,000人を超える漏えいの4つです（個人情報保護委員会）。確報の期限までに調査を終えるには、調査会社に期限を最初に伝えておきます（<a href="./roei.html" style="color:#111111;text-decoration:underline;">報告の義務と期限</a>）。</p>
 <h3>調べたい記録は、日がたつと消える</h3>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>記録</th><th>何もしない場合に残る期間</th><th>出典</th></tr></thead><tbody>
-<tr><td>AWS CloudTrail のイベント履歴（管理の操作）</td><td>過去90日</td><td>AWS公式ユーザーガイド。90日より前を残すには証跡（trail）を作る</td></tr>
-<tr><td>Microsoft 365 の監査ログ（監査 Standard）</td><td>180日（2023年10月17日以降の記録）</td><td>Microsoft Learn</td></tr>
+<tr><td><a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a> CloudTrail のイベント履歴（管理の操作）</td><td>過去90日</td><td>AWS公式ユーザーガイド。90日より前を残すには証跡（trail）を作る</td></tr>
+<tr><td><a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365</a> の監査ログ（監査 Standard）</td><td>180日（2023年10月17日以降の記録）</td><td>Microsoft Learn</td></tr>
 <tr><td>Microsoft 365 の監査ログ（E5 などの監査 Premium）</td><td>Exchange・SharePoint・OneDrive・Entra の記録は1年、その他は180日</td><td>Microsoft Learn</td></tr>
 <tr><td>Windows のイベントログ</td><td>決めた容量を超えると古い順に消える</td><td>Microsoft Learn（このページのよくある質問を参照）</td></tr>
 </tbody></table></div>
@@ -483,7 +483,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>おかしいと気づいた日時と、そのときの画面や通知（写真でよい）</li>
 <li>疑わしい期間（いつから、いつまで）</li>
 <li>使っているクラウドのサービス名（Microsoft 365、Google Workspace、AWS など）</li>
-<li>調査で答えを出したい問い（例えば「顧客名簿が外に出たか」「退職者が何を持ち出したか」）</li>
+<li>調査で答えを出したい問い（例えば「顧客名簿が外に出たか」「<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者</a>が何を持ち出したか」）</li>
 <li>サイバー保険の証券と、保険会社の事故の窓口</li>
 </ul>
 <h3>見積書で確かめること</h3>
@@ -504,7 +504,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 
 <h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
-<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
+<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
 <h2>よくある質問</h2>
 <h3>フォレンジック調査の費用相場はいくらですか？</h3>

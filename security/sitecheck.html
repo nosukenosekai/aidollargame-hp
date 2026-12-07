@@ -370,7 +370,7 @@ function run(){
   out+=row(a[0].AD===true?true:null,'DNSSEC（DNSの答えの改ざん防止）',a[0].AD===true?'DNSSECの検証が通りました。':'DNSSECの検証が通りませんでした（設定していない場合も含みます）。');
   var spf=txts(a[2]).filter(function(t){return /^v=spf1/i.test(t)});var dm=txts(a[3]).filter(function(t){return /^v=DMARC1/i.test(t)});var p=dm.length?(((dm[0].match(/;\s*p=([a-z]+)/i)||[])[1]||'').toLowerCase()):'';
   out+=row(spf.length===1&&(p==='reject'||p==='quarantine')?true:(spf.length===0||dm.length===0?false:null),'メールのなりすまし対策（SPF・DMARC）','SPF: '+(spf.length===0?'なし':(spf.length>1?spf.length+'つ（1つにまとめる必要があります）':'あり'))+'。DMARC: '+(dm.length?'あり（ポリシー '+esc(p||'不明')+'）':'なし')+'。詳しくは <a href="./mailcheck.html" style="color:#111111;text-decoration:underline;">DMARC・SPFのチェック</a> で確かめられます。');
-  out+='<p style="margin-top:14px">この道具が見ているのは、誰でも見られる公開の記録だけです。フォームやログイン画面の穴、古い版のソフト、VPN機器の修正の有無は、持ち主の承諾を得て外から試さないと分かりません（<a href="./hitsuyo.html" style="color:#111111;text-decoration:underline;">脆弱性診断とは</a>）。</p>';
+  out+='<p style="margin-top:14px">この道具が見ているのは、誰でも見られる公開の記録だけです。フォームやログイン画面の穴、古い版のソフト、VPN機器の修正の有無は、持ち主の承諾を得て外から試さないと分かりません（<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断とは</a>）。</p>';
   $('sc-r').innerHTML=out;$('sc-b').disabled=false;
  }).catch(function(){$('sc-r').innerHTML='<p>問い合わせに失敗しました。少し待ってからもう一度お試しください。</p>';$('sc-b').disabled=false});
 }
@@ -391,11 +391,11 @@ $('sc-b').addEventListener('click',run);$('sc-d').addEventListener('keydown',fun
 <p>公開の記録から分かるのは、外から見える入口の数と、期限や設定の有無までです。入口に穴があるかどうかは分かりません。例えば次のものは、サイトの持ち主の承諾を得たうえで、外から実際に試して確かめる必要があります。</p>
 <ul>
 <li>お問い合わせフォームやログイン画面に、入力の仕方で中のデータを抜き出せる穴（SQLインジェクションなど）が無いか</li>
-<li>WordPress や Movable Type などのソフトが、修正の出ている古い版のまま動いていないか</li>
-<li>VPN機器に、修正の出ている穴が残っていないか。パスワードだけで入れる状態になっていないか</li>
+<li><a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPress</a> や Movable Type などのソフトが、修正の出ている古い版のまま動いていないか</li>
+<li><a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>に、修正の出ている穴が残っていないか。<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>だけで入れる状態になっていないか</li>
 <li>管理画面が、誰でも開ける場所に出ていないか</li>
 </ul>
-<p>この違いは <a href="./muryo.html" style="color:#111111;text-decoration:underline;">無料で使えるセキュリティ診断ツールと、どこまで分かるか</a> と <a href="./hitsuyo.html" style="color:#111111;text-decoration:underline;">脆弱性診断とは</a> に詳しく書いています。</p>
+<p>この違いは <a href="./muryo.html" style="color:#111111;text-decoration:underline;">無料で使えるセキュリティ診断ツールと、どこまで分かるか</a> と <a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断とは</a> に詳しく書いています。</p>
 
 <h2 data-en="HOW TO READ" class="amber">結果の読み方と、次にやること</h2>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>結果</th><th>次にやること</th></tr></thead><tbody>
@@ -464,9 +464,9 @@ $('sc-b').addEventListener('click',run);$('sc-d').addEventListener('keydown',fun
   <h3>RELATED ARTICLES</h3>
   <div class="rgrid">
     <a href="./mailcheck.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">DMARC・SPFのチェック</div></a>
-    <a href="./muryo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">無料のセキュリティ診断の比較【2026年版】</div></a>
-    <a href="./asm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ASM診断とサブドメイン乗っ取り【2026年版】</div></a>
-    <a href="./ssl.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SSL証明書の有効期限の短縮【2026年版】</div></a>
+    <a href="./muryo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">無料のセキュリティ診断の比較</div></a>
+    <a href="./asm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ASM診断とサブドメイン乗っ取り</div></a>
+    <a href="./ssl.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SSL証明書の有効期限の短縮</div></a>
   </div>
 </div>
 <div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">

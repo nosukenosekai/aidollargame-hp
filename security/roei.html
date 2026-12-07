@@ -415,7 +415,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <!-- round19 -->
 <!-- round22 -->
 <h2 data-en="WHERE TO REPORT">ランサムウェアの報告義務：報告先ごとの期限と、義務かどうかの早見表</h2>
-<p>ランサムウェアの被害を受けた会社が出す報告は、1か所ではありません。法律で決まった報告、契約で決まった報告、義務ではないが出すよう求められている届出が混ざっています。下の表は、個人情報保護委員会、内閣府・関係省庁の公表資料と、国家サイバー統括室の「サイバーセキュリティ関係法令Q&Aハンドブック」に書いてあることだけで、報告先ごとに並べたものです。</p>
+<p>ランサムウェアの被害を受けた会社が出す報告は、1か所ではありません。法律で決まった報告、契約で決まった報告、義務ではないが出すよう求められている届出が混ざっています。下の表は、個人情報保護委員会、内閣府・関係省庁の公表資料と、国家サイバー統括室の「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>関係法令Q&Aハンドブック」に書いてあることだけで、報告先ごとに並べたものです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>報告先</th><th>義務か</th><th>期限</th><th>当てはまる会社・根拠</th></tr></thead><tbody>
 <tr><td>個人情報保護委員会（業種によっては権限が委任された省庁）</td><td>義務</td><td>速報: 知った時点から概ね3〜5日以内。確報: 30日以内、不正アクセスやランサムウェアなど不正の目的のおそれがあれば60日以内</td><td>個人データの漏えい等（おそれを含む）が4つの場合のどれかに当たる会社。ランサムウェアは人数にかかわらず当たる（個人情報保護法 第26条）</td></tr>
 <tr><td>本人</td><td>義務</td><td>状況に応じて速やかに</td><td>上と同じ場合。通知が難しいときは公表などで代える（個人情報保護法 第26条第2項）</td></tr>
@@ -426,7 +426,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td>委託元（取引先）</td><td>委託を受けた個人データなら、委員会への報告に代えて通知できる</td><td>速やかに</td><td>委託先が委託元に通知すれば、委託先の委員会への報告は免除される。それ以外の取引先への連絡は契約で決まる</td></tr>
 <tr><td>警察</td><td>法律上の義務なし</td><td>決まりなし。早い相談が望ましいとされる</td><td>都道府県警察のサイバー犯罪相談窓口、最寄りの警察署（ハンドブック Q8）</td></tr>
 <tr><td>IPA</td><td>任意</td><td>決まりなし</td><td>コンピュータウイルス・不正アクセスの届出（IPAは協力のお願いとしている）</td></tr>
-<tr><td>保険会社</td><td>法律上の義務なし。保険の契約で決まる</td><td>約款による（当社は各社の約款を確かめていない。未確認）</td><td>サイバー保険などに入っている会社。費用の支払いの条件に連絡の期限が入っていることがあるので、約款を先に見る</td></tr>
+<tr><td>保険会社</td><td>法律上の義務なし。保険の契約で決まる</td><td>約款による（当社は各社の約款を確かめていない。未確認）</td><td><a href="./hoken.html" style="color:#111111;text-decoration:underline;">サイバー保険</a>などに入っている会社。費用の支払いの条件に連絡の期限が入っていることがあるので、約款を先に見る</td></tr>
 <tr><td>証券取引所（適時開示）</td><td>規程上、必要な場合がある</td><td>規程による</td><td>上場会社。投資の判断に大きな影響がある場合（有価証券上場規程 第402条など。ハンドブック Q7）</td></tr>
 <tr><td>EUの監督機関</td><td>EUの法令上の義務</td><td>知ってから72時間以内</td><td>EUの人の個人データを扱っていて、GDPRが当てはまる会社（GDPR 第33条）</td></tr>
 </tbody></table></div>
@@ -458,7 +458,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>共通様式は、マイナンバーを含む漏えいにも、個人データの漏えいにも使えます。様式は1つでも、送る先はそれぞれです。1通送れば全ての機関に届く仕組みではありません。報告の中身のうち、侵入の入口（古いVPN機器、外に出ている管理画面など）は、早く分かるほど速報と確報が書きやすくなります。入口の調べ方は <a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェアの対策</a> と <a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN脆弱性診断</a> のページにまとめています。</p>
 
 <h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
-<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
+<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
 <h2>よくある質問</h2>
 <h3>個人情報が漏えいしたら報告は義務ですか？</h3>

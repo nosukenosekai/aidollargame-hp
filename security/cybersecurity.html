@@ -563,10 +563,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>サイバーセキュリティの対策は、どこを守るかで分けると、抜けている場所が見つけやすくなります。IPAのガイドライン第4.0版の「技術的対策例」に出てくる道具を、守る場所ごとに並べました。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>守る場所</th><th>主な道具・やること</th><th>何を止めるか</th></tr></thead><tbody>
 <tr><td class="n">ネットワークの境目</td><td><a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>、IDS・IPS、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTM</a>、VPN機器の更新</td><td>社外からの不正な通信、社内への侵入</td></tr>
-<tr><td class="n">端末（パソコン・サーバー）</td><td>OSの更新、ウイルス対策ソフト、<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a></td><td>ウイルスの実行、入られた後の不審な動き</td></tr>
+<tr><td class="n">端末（パソコン・サーバー）</td><td>OSの更新、ウイルス対策ソフト、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a></td><td>ウイルスの実行、入られた後の不審な動き</td></tr>
 <tr><td class="n">ID・認証</td><td>長く使い回さないパスワード、多要素認証、管理者権限を絞る</td><td>盗まれたパスワードでのログイン</td></tr>
 <tr><td class="n">メール・ウェブ閲覧</td><td>メールフィルタリング、URLフィルタリング、送信ドメイン認証（SPF・DKIM・<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC</a>）</td><td>ウイルス付きメール、偽サイト、なりすましメール</td></tr>
-<tr><td class="n">自社のサイト・ウェブアプリ</td><td>CMSとプラグインの更新、脆弱性診断、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a></td><td>サイトの改ざん、入力欄を使った攻撃</td></tr>
+<tr><td class="n">自社のサイト・ウェブアプリ</td><td>CMSとプラグインの更新、<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a></td><td>サイトの改ざん、入力欄を使った攻撃</td></tr>
 <tr><td class="n">クラウド</td><td>共有設定の見直し、管理者アカウントの多要素認証、ログの確認</td><td>設定の誤りによる公開、アカウントの乗っ取り</td></tr>
 <tr><td class="n">データ</td><td>暗号化、ネットワークから切り離したバックアップ</td><td>漏えい、暗号化されて戻せないこと</td></tr>
 </tbody></table></div>
@@ -763,10 +763,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="related">
   <h3>RELATED ARTICLES</h3>
   <div class="rgrid">
-    <a href="./keiei.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーセキュリティ経営ガイドラインの要点【2026年版】</div></a>
-    <a href="./10dai.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">情報セキュリティ10大脅威 2026（組織編）【2026年版】</div></a>
-    <a href="./scs.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SCS評価制度（星3・星4）【2026年版】</div></a>
-    <a href="./yougo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーセキュリティ用語集【2026年版】</div></a>
+    <a href="./keiei.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーセキュリティ経営ガイドラインの要点</div></a>
+    <a href="./10dai.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">情報セキュリティ10大脅威 2026（組織編）</div></a>
+    <a href="./scs.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SCS評価制度（星3・星4）</div></a>
+    <a href="./yougo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーセキュリティ用語集</div></a>
   </div>
 </div>
 <div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">

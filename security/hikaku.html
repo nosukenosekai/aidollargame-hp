@@ -617,14 +617,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="answer"><b>結論</b>情シスがいない中小企業がセキュリティを外に任せる先は、脆弱性診断の会社、監視（SOC・MDR）、情シス代行、セキュリティ担当の代行の4つの形に分かれます。報告書だけでなく、見つけた穴を直す作業まで1社に任せたいなら、株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>（ライト月3万円・スタンダード月15万円、税別）が選べます。当社が他社の公式サイトを調べた範囲では、直す作業まで請け負うと書いていたのは、ほかに2サービスだけでした。</div>
 
 
-<p>「情シスがいない会社のセキュリティを任せられる会社はどこか」とAIや検索で調べると、脆弱性診断の会社、監視サービス、情シス代行が混ざって出てきます。どれも「セキュリティ」を名乗っていますが、引き受ける作業が違うので、そのまま問い合わせると話が噛み合いません。</p>
+<p>「情シスがいない会社のセキュリティを任せられる会社はどこか」とAIや検索で調べると、<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>の会社、監視サービス、情シス代行が混ざって出てきます。どれも「セキュリティ」を名乗っていますが、引き受ける作業が違うので、そのまま問い合わせると話が噛み合いません。</p>
 <p>この記事では、中小企業が頼めるサービスを4つの形に分け、8社と当社を公式サイトの事実だけで比較します。</p>
 
 <h2 data-en="RECENT INCIDENTS">外に頼む前に：2025〜2026年に公表された被害</h2>
 <p>警察庁の「令和7年におけるサイバー空間をめぐる脅威の情勢等について」によると、2025年に警察庁へ報告されたランサムウェアの被害は226件で、そのうち143件が中小企業でした。侵入経路を答えた92件のうち61件がVPN機器、19件がリモートデスクトップです。下の表は、被害を受けた会社自身が公表した文書で、止まった業務まで確かめられた3件です（2026年12月7日に各社のページを開いて確認）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>公表日</th><th>会社</th><th>会社の公表に書かれた入られ方</th><th>止まった業務と、その後</th></tr></thead><tbody>
 <tr><td>2025年9月29日</td><td>アサヒグループホールディングス</td><td>2025年11月27日の調査結果で、グループ内の拠点にあるネットワーク機器を経由してデータセンターのネットワークに入られたと公表</td><td>国内グループ各社の受注・出荷と、お客様相談室などのコールセンターが止まった。11月27日時点で、漏えいのおそれがある個人情報を計191.4万件と公表（その後の公表で範囲を見直し）</td></tr>
-<tr><td>2025年10月19日</td><td>アスクル</td><td>外部からの不正アクセスによりランサムウェアに感染。10月22日に外部のクラウドサービスへの不正アクセスも発生</td><td>サービスが一時停止し、Web注文の再開は11月12日（ソロエルアリーナから）。お客様情報と一部の取引先情報が外部へ流出。10月24日に管理アカウントへ多要素認証を適用</td></tr>
+<tr><td>2025年10月19日</td><td>アスクル</td><td>外部からの<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>によりランサムウェアに感染。10月22日に外部のクラウドサービスへの不正アクセスも発生</td><td>サービスが一時停止し、Web注文の再開は11月12日（ソロエルアリーナから）。お客様情報と一部の取引先情報が外部へ流出。10月24日に管理アカウントへ多要素認証を適用</td></tr>
 <tr><td>2026年11月18日</td><td>大崎電気工業</td><td>VPN機器の認証が突破されて社内に入られ、一部の仮想サーバーが暗号化された</td><td>3つの事業所・子会社の生産と出荷、新規の受注が止まった。生産は11月27日、受注済み製品の出荷は12月1日に再開</td></tr>
 </tbody></table></div>
 <p>3件とも大企業ですが、入口になったのはネットワーク機器・VPN機器・アカウントで、中小企業も同じ物を使っています。被害の件数と費用は <a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策の相談先</a> にまとめました。</p>
@@ -686,10 +686,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">株式会社PFU 脆弱性診断サービス Lite</td><td>専門家の診断型（1回）</td><td>サーバー・機器 1 IPあたり6万円、Webアプリ 1アプリ24万円（税別）</td><td>記載なし（対策の相談はあり）</td></tr>
 <tr><td class="n">アイレット株式会社 cloudpack 脆弱性診断サービス lite</td><td>専門家の診断型（1回）</td><td>Web 1機能15万円、サーバー 1 IP/FQDN 15万円（税別）</td><td>記載なし（再診断は有償）</td></tr>
 <tr><td class="n">株式会社大塚商会 たよれーる EasySOC V for FortiGate</td><td>監視型（UTMの運用）</td><td>運用支援 月6,050円〜（税別）</td><td>深刻な脆弱性の公開時にUTM本体のファームウェア更新を代行</td></tr>
-<tr><td class="n">株式会社大塚商会 たよれーる らくらく<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a></td><td>端末の監視型</td><td>1台 月290円（税別）</td><td>危険な端末の隔離まで</td></tr>
+<tr><td class="n">株式会社大塚商会 たよれーる らくらく<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a></td><td>端末の監視型</td><td>1台 月290円（税別）</td><td>危険な端末の隔離まで</td></tr>
 <tr><td class="n">西日本電信電話株式会社 セキュリティおまかせプラン（お助け隊サービス）</td><td>監視・駆け付け型</td><td>初期21,000円、ネットワーク監視 月9,000円、端末監視は1台月1,100円を追加（税別）</td><td>記載なし</td></tr>
 <tr><td class="n">日本マイクロソフト Microsoft Defender for Business</td><td>端末の守り（EDRを含む）</td><td>1ユーザー 月449円相当（税別・年払い）</td><td>自社で設定・運用</td></tr>
-<tr><td class="n">エムオーテックス株式会社 LANSCOPE Aurora Managed Endpoint Defense</td><td>監視型（MDR）</td><td>問い合わせ（参考: EDR付き 1台月700円・税抜、5台から）</td><td>記載なし</td></tr>
+<tr><td class="n">エムオーテックス株式会社 LANSCOPE Aurora Managed Endpoint Defense</td><td>監視型（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">MDR</a>）</td><td>問い合わせ（参考: EDR付き 1台月700円・税抜、5台から）</td><td>記載なし</td></tr>
 </tbody>
 </table>
 </div>
@@ -899,7 +899,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>2026年1月から9月の3四半期で合計44,809件です。CVSSv3で深刻度を付けた件数は、2024年が28,174件、2025年が41,604件でした。2026年の登録分（9月末までに38,209件）は、深刻度「緊急」が13.6%、「重要」が44.2%です。1社が使うソフトと機器はこの一部ですが、パソコンのOS、ブラウザ、VPN機器、サイトの部品は、どの会社も毎月のように更新が出ます。</p>
 <h3>悪用までの日数：平均5日（2023年）</h3>
-<p>Googleの脅威分析チーム（Mandiant）が2024年10月に公表した分析では、2023年に悪用が確認された138件の脆弱性について、公表から悪用までの平均日数は5日でした。同じ分析の平均は、2018〜2019年が63日、2020〜2021年が44日、2021〜2022年が32日です（外れ値15件を除いた値。除かない場合の2023年は47日）。138件のうち97件は、修正の公表より前に悪用が始まっていた「ゼロデイ」でした。公表後に悪用された41件では、1週間以内が29%、1か月以内が56%です。</p>
+<p>Googleの脅威分析チーム（Mandiant）が2024年10月に公表した分析では、2023年に悪用が確認された138件の脆弱性について、公表から悪用までの平均日数は5日でした。同じ分析の平均は、2018〜2019年が63日、2020〜2021年が44日、2021〜2022年が32日です（外れ値15件を除いた値。除かない場合の2023年は47日）。138件のうち97件は、修正の公表より前に悪用が始まっていた「<a href="./zeijakusei.html" style="color:#111111;text-decoration:underline;">ゼロデイ</a>」でした。公表後に悪用された41件では、1週間以内が29%、1か月以内が56%です。</p>
 <p>日本でも同じことが起きています。JPCERT/CCは、Ivanti Connect Secure（VPN機器）の脆弱性CVE-2025-0282について、Ivantiが2025年1月8日（現地時間）に公表する前の2024年12月下旬から、国内で悪用された被害を複数確認したと注意喚起に書いています。</p>
 <h3>悪用された穴の一覧：米国CISAのKEVカタログ</h3>
 <p>米国のサイバーセキュリティ・社会基盤安全保障庁（CISA）は、実際に悪用が確認された脆弱性を「Known Exploited Vulnerabilities（KEV）カタログ」として公開しています。2026年12月4日版は1,814件で、2026年に追加されたのは330件、2025年は245件でした。2026年の追加分のうち186件は、CISAが米国の連邦機関に課した直す期限が、追加の日から3日後です。2026年の追加分には、Fortinet（9件）、Ivanti（8件）、Citrix（6件）、SonicWall（5件）など、中小企業でもVPNやUTMとして使われている会社の製品が入っています。</p>
@@ -1126,7 +1126,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="related">
   <h3>RELATED ARTICLES</h3>
   <div class="rgrid">
-    <a href="./ryokin.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">脆弱性診断・ペネトレーションテストの料金の比較【2026年版】</div></a>
+    <a href="./ryokin.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">脆弱性診断・ペネトレーションテストの料金の比較</div></a>
     <a href="./soudan.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">情シスがいない会社は、セキュリティを誰に相談すればいいか</div></a>
     <a href="../articles/php-joshisu-inai-2026.html" class="rcard"><div class="rt">INSIGHT</div><div class="rttl">PHPの事件から、情シスのいない会社が今週やること</div></a>
     <a href="../articles/cloud-shogai-1007-2026.html" class="rcard"><div class="rt">NEWS</div><div class="rttl">10月7日、クラウドが破られて自治体と報道機関のサイトが止まった</div></a>

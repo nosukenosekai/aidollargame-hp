@@ -462,7 +462,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">IDS・IPS</td><td>通信の中身に、既知の攻撃の形や普段と違う動きが無いか。IDSは見つけて知らせ、IPSは止める</td><td>出入口の内側、またはUTM・NGFWの中</td><td><a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMの違い</a></td></tr>
 <tr><td class="n">WAF</td><td>ホームページやフォームあての通信の中身（SQLインジェクションなど）</td><td>ウェブサーバーの手前</td><td><a href="./waf.html" style="color:#111111;text-decoration:underline;">WAFとは</a></td></tr>
 <tr><td class="n">UTM</td><td>上のいくつかを1台にまとめたもの</td><td>出入口</td><td><a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a></td></tr>
-<tr><td class="n">ウイルス対策ソフト（EPP）・EDR</td><td>パソコンの中のファイルとプログラムの動き</td><td>パソコン・サーバー1台ずつ</td><td><a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR・XDR・MDRの違い</a></td></tr>
+<tr><td class="n">ウイルス対策ソフト（EPP）・<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a></td><td>パソコンの中のファイルとプログラムの動き</td><td>パソコン・サーバー1台ずつ</td><td><a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR・XDR・MDRの違い</a></td></tr>
 </tbody></table></div>
 <p>NISTの文書も、状態の管理と手順の分析ができるファイアウォールでも、本格的な侵入検知・防御の仕組み（IDPS）には及ばないと書いています。ファイアウォールは「誰と、どの番号で話してよいか」を決め、IPSやWAFは「話している中身が危なくないか」を見て、ウイルス対策ソフトは「パソコンに入ってきた物が危なくないか」を見ます。どれか1つで他の代わりにはなりません。</p>
 
@@ -564,7 +564,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td>スタティック（静的）パケットフィルタ</td><td>送り元と宛先のIPアドレスとポート番号を、管理者が書いた決まったルールに上から順に照らす。どのルールにも合わない通信は止める。行きと帰りの両方向のルールを書く必要がある</td><td>パケットフィルタリング</td><td>トレンドマイクロ</td></tr>
 <tr><td>ダイナミック（動的）パケットフィルタ</td><td>社内から始まった通信を見て、その返事だけを通す一時的なルールを自動で作る。返事の分の番号を常に開けておかなくて済む</td><td>ステートフルインスペクション（トレンドマイクロは同じものとして説明）</td><td>トレンドマイクロ</td></tr>
 <tr><td>サーキットレベルゲートウェイ</td><td>中身ではなく、TCPでつながった「回線」の単位で見る。送り元からの接続をいったん受け、改めて宛先につなぎ直す</td><td>アプリケーションプロキシ（中身を見ない分、軽い）</td><td>トレンドマイクロ</td></tr>
-<tr><td>仮想ファイアウォール</td><td>専用の機器ではなく、VMware ESXi・Hyper-V・KVMなどの仮想化の上や、AWS・Azure・Google Cloudなどのクラウドの上でソフトとして動く</td><td>置き場所の違い。中身は次世代ファイアウォールなどと同じ</td><td>シスコ</td></tr>
+<tr><td>仮想ファイアウォール</td><td>専用の機器ではなく、VMware ESXi・Hyper-V・KVMなどの仮想化の上や、<a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a>・Azure・Google Cloudなどのクラウドの上でソフトとして動く</td><td>置き場所の違い。中身は次世代ファイアウォールなどと同じ</td><td>シスコ</td></tr>
 <tr><td>クラウドネイティブ ファイアウォール</td><td>クラウドの上の業務システムを守るために作られ、通信の量に合わせて自動で台数や能力を増やす</td><td>置き場所の違い</td><td>シスコ</td></tr>
 <tr><td>AI搭載ファイアウォール</td><td>決めたルールに加えて、機械学習で通信の流れを分析し、普段と違う型を見つける。ルールの管理の自動化を支援するものもある</td><td>次世代ファイアウォールの機能の1つ</td><td>シスコ</td></tr>
 </tbody></table></div>
@@ -695,7 +695,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <h3>RELATED ARTICLES</h3>
   <div class="rgrid">
     <a href="./network.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ファイアウォールとルーターの対策</div></a>
-    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
+    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
     <a href="./waf.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">WAFとは・費用と誤検知</div></a>
     <a href="./xdr.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">XDR・MDR・SOARとは（違い）</div></a>
   </div>

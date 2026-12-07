@@ -458,7 +458,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <div class="words"><p>このページに出てくる言葉</p><dl><dt>SOC（ソック）</dt><dd>会社のネットワークや機器の記録を交代で見張り、おかしな動きを見つけたら知らせるチーム。</dd><dt>SIEM（シーム）</dt><dd>いろいろな機器の記録を1か所に集めて、怪しい組み合わせを探すソフト。</dd><dt>MDR</dt><dd>見張りに加えて、怪しいパソコンをネットワークから切り離すところまで、外の会社が代わりにやるサービス。</dd><dt>IDS／IPS</dt><dd>不正な通信を見つけて知らせる仕組みがIDS、見つけたら自動で止める仕組みがIPS。</dd><dt>EDR</dt><dd>パソコン1台ずつの動きを記録し、ウイルスが入った後の動きを見つけるソフト。</dd><dt>ログ</dt><dd>機器やソフトが残す「いつ・誰が・何をしたか」の記録。</dd></dl></div>
 
-<p class="rel-link">EDRの仕組みと、ウイルス対策ソフト・XDR・MDRとの違いは、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDRとは</a>にまとめています。</p>
+<p class="rel-link">EDRの仕組みと、<a href="./antivirus.html" style="color:#111111;text-decoration:underline;">ウイルス対策ソフト</a>・XDR・MDRとの違いは、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDRとは</a>にまとめています。</p>
 <p class="rel-link">関連: <a href="/security/idsips.html" style="color:#111111;text-decoration:underline;">IDS・IPSとは（違いと仕組み、標的型攻撃の特徴）</a></p>
 <h2 data-en="FIVE WORDS" class="blue">SOC・SIEM・IDS/IPS・NDR・MDRは何が違うか（1枚の表）</h2>
 <p>見積書や営業資料には、SOC、SIEM、IDS、IPS、NDR、<a href="./xdr.html" style="color:#111111;text-decoration:underline;">MDR</a>といった英字が説明なしで並びます。この5つは同じ種類の言葉ではありません。SOCは見張る人の組織、SIEM・IDS/IPS・NDRは見張るための道具、MDRは見張りと対応を外の会社に任せるサービスの形です。まずこの分け方で並べると、見積もりの中身が読めるようになります。</p>
@@ -579,7 +579,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>2類は、2024年3月15日にIPAがサービス基準2.0版で作った区分です。中規模以上の中小企業向けに価格の条件をゆるめ、監視する端末の数を50台以上に増やす、クラウドの監視を足す、毎月の相談や訪問を足す、のいずれかを1類に加えることが登録の条件です。</li>
 </ul>
 <p>お助け隊サービスはデジタル化・AI導入補助金のセキュリティ対策推進枠の対象です（<a href="./hiyo.html" style="color:#111111;text-decoration:underline;">費用と補助金</a>）。IPAの利用者向けサイトでは、これまでに全国で1万社を超える企業に導入されたとする経済産業省のコメントが載っています。</p>
-<p>お助け隊サービスの4つの要件には、サイトやVPN機器の脆弱性診断と、見つけた穴を直す作業は入っていません。監視は入ってきた通信や端末の動きを見るもので、外から見える機器の古い版のままのファームウェアや、なりすましメールを止める設定の不足は、別に確かめます（<a href="./hitsuyo.html" style="color:#111111;text-decoration:underline;">脆弱性診断は必要か</a>）。</p>
+<p>お助け隊サービスの4つの要件には、サイトやVPN機器の<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>と、見つけた穴を直す作業は入っていません。監視は入ってきた通信や端末の動きを見るもので、外から見える機器の古い版のままのファームウェアや、なりすましメールを止める設定の不足は、別に確かめます（<a href="./hitsuyo.html" style="color:#111111;text-decoration:underline;">脆弱性診断は必要か</a>）。</p>
 
 <h2 data-en="HOW TO CHOOSE" class="blue">中小企業がSOC・MDRを選ぶときに確かめる7つ</h2>
 <ol>
@@ -747,10 +747,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="related">
   <h3>RELATED ARTICLES</h3>
   <div class="rgrid">
-    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
-    <a href="./komon.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">セキュリティ顧問・SOC・運用代行の比較【2026年版】</div></a>
-    <a href="./gaichu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のセキュリティ外注【2026年12月最新】外注できる7業務と費用相場、情</div></a>
-    <a href="./hiyo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のセキュリティ対策の費用と補助金【2026年版】</div></a>
+    <a href="./utm.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">UTMとEDRの違いとは？EPP・XDR・MDR・ファイ</div></a>
+    <a href="./komon.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">セキュリティ顧問・SOC・運用代行の比較</div></a>
+    <a href="./gaichu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のセキュリティ外注外注できる7業務と費用相場、情</div></a>
+    <a href="./hiyo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のセキュリティ対策の費用と補助金</div></a>
   </div>
 </div>
 <div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">

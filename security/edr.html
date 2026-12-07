@@ -371,14 +371,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>このページは、EDRで調べた人の疑問を1枚で片付けるための総まとめです。費用の細かい表は <a href="./edrhiyo.html" style="color:#111111;text-decoration:underline;">EDRの価格相場と選び方</a>、XDR・MDR・SIEMの定義の比べ方は <a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR・XDR・MDRの違い</a>、監視を外に任せる仕組みは <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOCとMDRのページ</a> に分けて書いています。</p>
 
 <h2 data-en="WHY EDR" class="amber">EDRが必要になった理由：ウイルス対策ソフトを入れていても、ランサムウェアは見つからなかった</h2>
-<p>中小企業の多くは、既にウイルス対策ソフトを入れています。IPA（情報処理推進機構）の「2024年度 中小企業における情報セキュリティ対策に関する実態調査」では、ウイルス対策ソフト・サービスを入れている中小企業は80.0%でした。それでもEDRが話題になるのは、警察庁の統計で次のことが分かっているからです。</p>
+<p>中小企業の多くは、既にウイルス対策ソフトを入れています。IPA（情報処理推進機構）の「2024年度 中小企業における<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>対策に関する実態調査」では、ウイルス対策ソフト・サービスを入れている中小企業は80.0%でした。それでもEDRが話題になるのは、警察庁の統計で次のことが分かっているからです。</p>
 <ul>
 <li>2025年に警察庁へ報告されたランサムウェアの被害は226件で、そのうち143件が中小企業でした。</li>
 <li>被害に遭った組織へのアンケートでは、回答119件のうち105件がウイルス対策ソフトなどを入れていました。しかし、ランサムウェアを検出できたのは、回答89件のうち25件でした。</li>
 <li>入口として答えた92件のうち、VPN機器が61件（66.3%）、リモートデスクトップが19件（20.7%）でした。メールの添付ファイルからは2件です。</li>
 </ul>
-<p>今のランサムウェアの犯人は、ウイルスの入ったファイルを送りつけるより、VPN機器の穴や盗んだパスワードで社内に入り、正規の管理ツールを使って社内のパソコンやサーバーを渡り歩いてから、最後に暗号化します。ファイルの形で悪いものを見分けるウイルス対策ソフトでは、この「正規のツールを使った怪しい動き」が見えにくくなります。EDRは、ファイルが悪いかどうかではなく、「このパソコンで、ふだんと違う順番で何が動いたか」を記録して見るため、侵入の途中で気付ける可能性が上がります。ランサムウェアの手口と統計の全体は <a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェアとは</a> にまとめています。</p>
-<p>IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版には、VPN機器の入れ替えで後継機種を約半年待つと決めた間にランサムウェアに感染し、その後にEDR、バックアップ、監視サービスを入れた会社の事例が載っています（日本ネットワークセキュリティ協会の調査より）。被害の後で入れる会社が多いのが、EDRの実情です。</p>
+<p>今のランサムウェアの犯人は、ウイルスの入ったファイルを送りつけるより、VPN機器の穴や盗んだ<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>で社内に入り、正規の管理ツールを使って社内のパソコンやサーバーを渡り歩いてから、最後に暗号化します。ファイルの形で悪いものを見分けるウイルス対策ソフトでは、この「正規のツールを使った怪しい動き」が見えにくくなります。EDRは、ファイルが悪いかどうかではなく、「このパソコンで、ふだんと違う順番で何が動いたか」を記録して見るため、侵入の途中で気付ける可能性が上がります。ランサムウェアの手口と統計の全体は <a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェアとは</a> にまとめています。</p>
+<p>IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版には、VPN機器の入れ替えで後継機種を約半年待つと決めた間にランサムウェアに感染し、その後にEDR、<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>、監視サービスを入れた会社の事例が載っています（日本ネットワークセキュリティ協会の調査より）。被害の後で入れる会社が多いのが、EDRの実情です。</p>
 
 <h2 data-en="HOW EDR WORKS" class="blue">EDRの仕組み：記録する、見つける、つなげる、止める、直す</h2>
 <p>EDRの製品ごとに呼び方は違いますが、Microsoft Defender for Endpoint の公式の説明を基にすると、EDRがすることは次の5つに分けられます。</p>
@@ -412,7 +412,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">XDR</td><td>Extended Detection and Response</td><td>パソコンに加え、メール、アカウント、クラウド、ネットワークの記録</td><td>別々の守りの記録を1つの画面でつなげ、1つの事故として見せる</td><td>道具（警告を見る人が要る）</td></tr>
 <tr><td class="n">MDR</td><td>Managed Detection and Response</td><td>EDR（やXDR）の警告</td><td>外の専門チームが警告を見て、切り離しなどの対応まで代わりに行う</td><td>人の仕事（サービス）</td></tr>
 <tr><td class="n">SOC</td><td>Security Operation Center</td><td>EDR、UTM、ログなどの警告</td><td>警告を見張って分析し、知らせる組織。対応まで含むかは契約による</td><td>人の仕事（組織）</td></tr>
-<tr><td class="n">UTM</td><td>Unified Threat Management</td><td>事務所の出入口を通る通信</td><td>ファイアウォール、侵入防止、ウイルスの検査をまとめて出入口で行う</td><td>道具（機器）</td></tr>
+<tr><td class="n">UTM</td><td>Unified Threat Management</td><td>事務所の出入口を通る通信</td><td><a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>、侵入防止、ウイルスの検査をまとめて出入口で行う</td><td>道具（機器）</td></tr>
 </tbody></table></div>
 <p>ポイントは、EDRとXDRは「道具」で、MDRとSOCは「人の仕事」だという点です。EDRを買っても、警告を誰も見なければ、記録が残るだけで事故は止まりません。MDRはEDR（やXDR）の警告を見るサービスなので、EDRと組にして契約します。</p>
 <p>個別の違いは、それぞれのページで細かく書いています。</p>
@@ -431,7 +431,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">2. 販売会社のSOCが分析して知らせる</td><td>販売会社のSOC</td><td>契約による</td><td>らくらくEDRは端末の隔離も行う。現地での対応は別途有償</td><td>大塚商会 たよれーる らくらくEDR 1台月290円</td></tr>
 <tr><td class="n">3. MDR（お助け隊の端末監視型を含む）</td><td>外の専門チーム</td><td>24時間の監視を含むものが多い</td><td>サービスによっては、事前に決めた範囲で代わりに切り離す。駆け付けを含むものもある</td><td>お助け隊の端末監視型21件は1台月500円〜2,000円（IPAの価格一覧、2026年10月31日時点）、ESET PROTECT MDR Lite 1ライセンス年14,300円（26〜49ライセンス）</td></tr>
 </tbody></table></div>
-<p>社内にセキュリティの担当者がいない会社は、2か3の形になります。IPAの「サイバーセキュリティお助け隊サービス」は、相談窓口、異常の監視、緊急時の駆け付け、簡易サイバー保険の4つを1つにまとめることを登録の条件にしており、端末監視型の月額は1台2,000円以下（税抜）と基準で決まっています。条件がそろった一覧から選べるため、比べる手間が減ります。お助け隊の一覧の数え方とネットワーク監視型の料金は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOCとMDRのページ</a> にあります。</p>
+<p>社内にセキュリティの担当者がいない会社は、2か3の形になります。IPAの「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>お助け隊サービス」は、<a href="./soudan.html" style="color:#111111;text-decoration:underline;">相談窓口</a>、異常の監視、緊急時の駆け付け、簡易<a href="./hoken.html" style="color:#111111;text-decoration:underline;">サイバー保険</a>の4つを1つにまとめることを登録の条件にしており、端末監視型の月額は1台2,000円以下（税抜）と基準で決まっています。条件がそろった一覧から選べるため、比べる手間が減ります。お助け隊の一覧の数え方とネットワーク監視型の料金は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOCとMDRのページ</a> にあります。</p>
 <p>どの形でも、契約の前に社内で次の4つを決めておきます。</p>
 <ol>
 <li>守るパソコンとサーバーの一覧。一覧に無いパソコンや私物のパソコンには、EDRもMDRも届きません（<a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODのページ</a>）。</li>
@@ -456,7 +456,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="MAIN PRODUCTS" class="amber">主なEDR製品：公式サイトで中身と料金を確かめられた物</h2>
 <p>EDRの製品は多くありますが、ここでは当社が公式サイトで中小企業向けの中身や料金を確かめられたものだけを並べます。並び順に評価の意味はありません。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>製品</th><th>会社</th><th>公式に書かれている中身</th><th>公式の料金</th></tr></thead><tbody>
-<tr><td class="n">Microsoft Defender for Business</td><td>日本マイクロソフト</td><td>最大300ユーザーの中小企業向け。EDR、自動の調査と修復、脆弱性管理を含む。Windows、Mac、iOS、Androidに対応。サーバーは追加のライセンスが要る。Microsoft 365 Business Premium に含まれる</td><td>1ユーザー月449円相当（税別・年払い）、1人で最大5台</td></tr>
+<tr><td class="n">Microsoft Defender for Business</td><td>日本マイクロソフト</td><td>最大300ユーザーの中小企業向け。EDR、自動の調査と修復、脆弱性管理を含む。Windows、Mac、iOS、Androidに対応。サーバーは追加のライセンスが要る。<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365</a> Business Premium に含まれる</td><td>1ユーザー月449円相当（税別・年払い）、1人で最大5台</td></tr>
 <tr><td class="n">CrowdStrike Falcon Go / Pro / Enterprise</td><td>クラウドストライク</td><td>Goは1社100台まで。いずれもMDRは含まない。24時間のMDRを含むのは Falcon Complete</td><td>1台年59.99ドル / 99.99ドル / 184.99ドル（年払い）。Completeは見積もり</td></tr>
 <tr><td class="n">ESET PROTECT MDR Lite / Ultimate</td><td>キヤノンマーケティングジャパン</td><td>EDRと監視サービスの組み合わせ。Liteは26ライセンスから、Ultimateは100ライセンスから</td><td>Lite 1ライセンス年14,300円（26〜49、税抜・希望小売価格）。Ultimateは見積もり</td></tr>
 <tr><td class="n">たよれーる らくらくEDR</td><td>大塚商会</td><td>大塚商会のSOCが記録を分析し、対処が要る脅威をメールで知らせる。端末の隔離も行う</td><td>1台月290円（税別）。現地での対応は別途有償</td></tr>
@@ -467,7 +467,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="LIMITS OF EDR" class="blue">EDRでできないこと：入れても残る5つの穴</h2>
 <p>EDRはパソコンとサーバーの中を見る道具です。次の5つは、EDRを入れても守りの範囲に入りません。契約の前に知っておくと、EDRの外で何を誰が守るかを決められます。</p>
 <ol>
-<li>EDRを入れられない機器：VPN機器、ルーター、UTM、複合機、NAS、ネットワークカメラの中は見えません。警察庁のアンケートでは入口の66.3%がVPN機器で、犯人が最初に入ってくる機器にはEDRが無いことが多く、EDRが警告を出すのは、そこから社内のパソコンに広がった後になります。VPN機器の穴の確かめ方は <a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性</a>、NASは <a href="./nas.html" style="color:#111111;text-decoration:underline;">NASのランサムウェア対策</a> にあります。</li>
+<li>EDRを入れられない機器：VPN機器、ルーター、UTM、<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>、NAS、ネットワークカメラの中は見えません。警察庁のアンケートでは入口の66.3%がVPN機器で、犯人が最初に入ってくる機器にはEDRが無いことが多く、EDRが警告を出すのは、そこから社内のパソコンに広がった後になります。VPN機器の穴の確かめ方は <a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性</a>、NASは <a href="./nas.html" style="color:#111111;text-decoration:underline;">NASのランサムウェア対策</a> にあります。</li>
 <li>EDRキラー：パソコンに入った犯人が、暗号化の直前にEDRやウイルス対策ソフトを止めるために使う道具です。スロバキアのセキュリティ会社ESETは2026年3月19日、実際の攻撃で使われているEDRキラーを90種近く追跡していると公表しました。管理画面で「急に記録が途絶えたパソコン」を見る運用が要ります。</li>
 <li>除外の設定と入れ忘れ：業務ソフトが止められないように監視から外したフォルダや、EDRを入れ忘れたパソコンは、EDRにとって見えない場所になります。</li>
 <li>アカウントの乗っ取り：Microsoft 365 や Google Workspace に、盗んだIDとパスワードでクラウドから直接ログインされた場合、パソコンの中では何も起きないため、EDRは気付きません。多要素認証で防ぎます（<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証のページ</a>）。</li>
@@ -511,7 +511,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて当社が直すセキュリティ担当の代行です。EDRが見られないVPN機器や外から見える管理画面の穴を、入られる前に塞ぐところを受け持ちます。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。EDRの販売、パソコンの監視（EDR・MDR）、WAFは引き受けていません。無料の外部チェックは whitehack.jp で使えます。</p>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて当社が直すセキュリティ担当の代行です。EDRが見られないVPN機器や外から見える管理画面の穴を、入られる前に塞ぐところを受け持ちます。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。EDRの販売、パソコンの監視（EDR・MDR）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。無料の外部チェックは whitehack.jp で使えます。</p>
 
 
 <h2>よくある質問</h2>

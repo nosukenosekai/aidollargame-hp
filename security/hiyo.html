@@ -417,7 +417,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <h2 data-en="PRICE" class="blue">対策ごとの料金の目安（公式に料金を出しているもの）</h2>
 <ul>
-  <li>脆弱性診断: ツールの自動診断は月数百円〜月数万円、専門家の1回の診断は6万円〜60万円以上。詳しくは<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の料金の比較</a>。</li>
+  <li><a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>: ツールの自動診断は月数百円〜月数万円、専門家の1回の診断は6万円〜60万円以上。詳しくは<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の料金の比較</a>。</li>
   <li>監視と駆け付け（お助け隊サービス）: IPAの基準で、ネットワーク監視型は月額1万円以下（税抜）。</li>
   <li>なりすましメール対策の設定: 1ドメイン5,500円（税込）〜。詳しくは<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">設定代行の比較</a>。</li>
   <li>セキュリティ担当の代行（当社のホワイトハック）: ライト月3万円、スタンダード月15万円（税別）。社員を1人雇うと給料だけで年609.8万円（厚生労働省 job tag）です。</li>
@@ -430,7 +430,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <thead><tr><th>制度</th><th>対象になる費用</th><th>補助率・上限</th><th>申請期間（今申請できるか）</th></tr></thead>
 <tbody>
 <tr><td class="n">デジタル化・AI導入補助金2026 セキュリティ対策推進枠（国）</td><td>IPAの「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>お助け隊サービスリスト」に載り、IT導入支援事業者が登録したサービスの利用料（最大2年分）</td><td>中小企業1/2以内、小規模事業者2/3以内。5万〜150万円</td><td>7次締切は2026年12月1日17時。2026年度の最終締切は2027年1月7日17時。今申請できる</td></tr>
-<tr><td class="n">東京都 サイバーセキュリティ対策促進助成金（令和8年度）</td><td>UTM、<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>、VPN、ログ管理などの機器・サービス、標的型メール訓練。<a href="./action.html" style="color:#111111;text-decoration:underline;">SECURITY ACTION</a> 二つ星の宣言が必要。診断の費用は対象外</td><td>1/2以内、10万〜500万円</td><td>第3回は2027年1月8日〜15日（予定）。今はまだ受付していない</td></tr>
+<tr><td class="n">東京都 サイバーセキュリティ対策促進助成金（令和8年度）</td><td>UTM、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>、VPN、ログ管理などの機器・サービス、標的型メール訓練。<a href="./action.html" style="color:#111111;text-decoration:underline;">SECURITY ACTION</a> 二つ星の宣言が必要。診断の費用は対象外</td><td>1/2以内、10万〜500万円</td><td>第3回は2027年1月8日〜15日（予定）。今はまだ受付していない</td></tr>
 <tr><td class="n">大阪府泉佐野市 サイバーセキュリティ対策促進補助金</td><td>お助け隊サービスリストのサービスを市内の事業所に入れる費用</td><td>1/2以内、50万円</td><td>2026年11月12日〜2027年3月31日（先着順、市の予算に達したら終了）。今申請できる</td></tr>
 <tr><td class="n">山口県 サイバーセキュリティ対策促進補助金</td><td>セキュリティ対策の機器設備費、委託費など</td><td>1/2以内、50万円</td><td>予算上限に達して受付終了</td></tr>
 <tr><td class="n">小規模事業者持続化補助金（第20回）</td><td>販路開拓のための経費。公募要領にセキュリティ対策を対象とする記載はなく、パソコン・サーバー・ルーターなどは対象外</td><td>2/3以内、50万円〜</td><td>2026年12月15日まで。セキュリティ対策の費用に使う根拠は公募要領に無い</td></tr>
@@ -476,12 +476,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td>サイト（Webアプリ）の診断</td><td>1アプリ、1機能、画面遷移の数</td><td>ログイン・問い合わせ・会員登録・検索などの機能の数と、画面の数</td><td>PFU: 1アプリ24万円（30画面遷移まで）。アイレット: 1機能15万円（4リクエストまで）</td></tr>
 <tr><td>パソコンの監視（お助け隊サービスの端末監視）</td><td>1台ごとの月額</td><td>パソコンとサーバーの台数</td><td>IPAの一覧（2026年10月31日時点）で1台月500円〜2,000円。契約は1年か2年</td></tr>
 <tr><td>UTMで社外との出入りを監視（お助け隊サービスのネットワーク監視）</td><td>監視できる台数ごとの月額＋初期費用</td><td>拠点の数、拠点ごとのインターネット回線、つないでいる機器の台数</td><td>IPAの一覧（2026年11月6日時点）で月6,000円（100台まで）〜。初期費用は0円の例から499,000円の例まで</td></tr>
-<tr><td>ウイルス対策ソフトの導入と保守</td><td>台数</td><td>パソコンの台数とOS</td><td>リプラス: ESET が1台年10,800円＋導入基本料（10台ごとに50,000円）</td></tr>
+<tr><td><a href="./antivirus.html" style="color:#111111;text-decoration:underline;">ウイルス対策ソフト</a>の導入と保守</td><td>台数</td><td>パソコンの台数とOS</td><td>リプラス: ESET が1台年10,800円＋導入基本料（10台ごとに50,000円）</td></tr>
 <tr><td>なりすましメール対策の設定</td><td>ドメイン</td><td>メールに使っているドメインの数と、メールを送っているサービス（会計ソフト、メール配信など）</td><td><a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARCの設定</a> にまとめています</td></tr>
 </tbody></table></div>
 <p>表の数字に加えて、次の4つも書いて渡します。どれも、見積もりの金額や日程を左右します。</p>
 <ul>
-<li>使っているクラウドのサービス（Microsoft 365、Google Workspace、会計ソフトなど）と、管理者のアカウントを持っている人の数</li>
+<li>使っているクラウドのサービス（<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365</a>、Google Workspace、会計ソフトなど）と、管理者のアカウントを持っている人の数</li>
 <li>サイトやメールのサーバーを持っている会社（自社か、制作会社・レンタルサーバーの会社か）。診断には持ち主の承諾が要ります</li>
 <li>止めてはいけない曜日と時間帯（営業中の予約サイト、月末の請求など）</li>
 <li>いつまでに要るか（取引先のチェックシートの期限、サイトの公開日、補助金の締切）</li>
@@ -497,7 +497,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>時期: 2027年2月末までに報告書が要る。平日9時〜18時は止められない</li>
 <li>見積書に分けて書いてほしいこと: 初期費用、月額、再診断の料金、夜間・休日の作業の料金、契約期間</li>
 </ol>
-<p>見積もりの段階では、管理者のパスワードを渡しません。契約してから、頼む会社専用のアカウントを作って渡します。</p>
+<p>見積もりの段階では、管理者の<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を渡しません。契約してから、頼む会社専用のアカウントを作って渡します。</p>
 <h2 data-en="CHECKLIST">見積書で確かめる12項目</h2>
 <p>同じ「月1万円」でも、初期費用や契約期間、夜間の作業が別料金かどうかで、払う額は変わります。届いた見積書を、次の12項目で確かめます。右の欄は、各社の公式ページやIPAの一覧に実際に書かれていた例です（2026年12月7日確認）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>確かめること</th><th>公式ページやIPAの一覧に書かれていた例</th></tr></thead><tbody>
@@ -521,7 +521,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>UTMでのネットワーク監視（2年使う場合）: 大阪商工会議所の商工会議所サイバーセキュリティお助け隊サービス（会員、100台まで月6,000円・初期費用0円）は、6,000円×24か月＝144,000円。設置を地域のIT事業者に頼むと15,000円が加わります。大塚商会のEasySOC Plus2（20台まで月6,050円・初期費用499,000円・契約2年）は、6,050円×24か月＋499,000円＝644,200円です。</li>
 </ul>
 <p>月額はほとんど同じでも、2年の総額は4倍以上違います。差の多くは初期費用（機器の本体、設置の計画、設定）です。どちらが合うかは、守りたい物と社内の機器の構成で決まるので、金額の差だけで決めず、上の12項目の中身と並べて確かめます。</p>
-<p>株式会社AIdollargameの <a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a> の料金は、スポット診断5万円から、ライト月3万円、スタンダード月15万円（いずれも税別）です。見つかった穴を当社が直す作業はスタンダードに入っています。パソコンの監視（EDR）とWAFは引き受けていないので、上の表の端末監視が要る場合は、お助け隊サービスなどに別に頼みます。</p>
+<p>株式会社AIdollargameの <a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a> の料金は、スポット診断5万円から、ライト月3万円、スタンダード月15万円（いずれも税別）です。見つかった穴を当社が直す作業はスタンダードに入っています。パソコンの監視（EDR）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていないので、上の表の端末監視が要る場合は、お助け隊サービスなどに別に頼みます。</p>
 
 <h2>よくある質問</h2>
 <h3>中小企業のセキュリティ対策の費用はいくらですか？</h3>

@@ -613,7 +613,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>取引先からのチェックシートとSCS評価制度の星3の要求事項を並べ、足りない項目を埋める</li>
 <li>チェックリストで「やっている」と答えた項目が、外から見て本当に塞がっているかを確かめる（下の節）</li>
 </ol>
-<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を見つけて当社が直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（いずれも税別、スタンダードは直す作業まで）。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません（<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>）。</p>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を見つけて当社が直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（いずれも税別、スタンダードは直す作業まで）。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません（<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>）。</p>
 
 <h2 data-en="WHAT THIS MISSES" class="blue">このチェックリストで分からないこと</h2>
 <p>自社診断は、社内でやっているかどうかを自分で答えるものです。サイトや VPN 機器、メールの設定が、外から見て本当に塞がっているかは分かりません。例えば「OS・ソフトを最新にしている」と答えても、外に出ている VPN 機器のファームウェアが古い版のままのことがあります。外からの確認は、株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>や、<a href="./muryo.html" style="color:#111111;text-decoration:underline;">無料の診断ツール</a>で確かめられます。</p>
@@ -659,7 +659,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h2 data-en="NCO POINTS">医療機関以外も使える追加の確認項目（国家サイバー統括室 2026年10月）</h2>
 <p>内閣官房国家サイバー統括室は2026年10月9日、Webシステムの穴、委託先を経由した侵入、データの管理の甘さから個人情報が盗まれる事案が複数起きているとして、対策のポイントを出しました。厚生労働省も医療機関に向けて同じ文書を周知しています。大量の個人情報を持つ会社が、上のチェックリストに足して確かめる項目として使えます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>分野</th><th>主な確認項目</th></tr></thead><tbody>
-<tr><td>Webシステム</td><td>OS・CMS・アプリの更新、サポートが終わった製品を使わない、使っていない機能の停止、定期的な脆弱性診断、不要なポートを閉じる、多要素認証、管理者アカウントを最小にする、<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者</a>のアカウントをすぐ止める、ログの保管、外からの異常なログインの試行を把握する</td></tr>
+<tr><td>Webシステム</td><td>OS・CMS・アプリの更新、サポートが終わった製品を使わない、使っていない機能の停止、定期的な<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>、不要なポートを閉じる、多要素認証、管理者アカウントを最小にする、<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者</a>のアカウントをすぐ止める、ログの保管、外からの異常なログインの試行を把握する</td></tr>
 <tr><td>委託先</td><td>委託先の方針と責任の分け方、再委託先を含む管理状況、認証の取得や監査の結果を契約のあとも続けて確かめる。契約に漏えい時の報告義務を書く。渡す情報を最小にし、業務が終わったら消してもらう</td></tr>
 <tr><td>データ</td><td>どこに何の情報があるかの棚卸し、使い終えた情報の削除、閲覧と更新の権限を分ける、保存データと通信の暗号化、パスワードを平文で保存しない、クラウドの公開設定とアクセス権限の確認、大量のデータの持ち出しの監視</td></tr>
 </tbody></table></div>

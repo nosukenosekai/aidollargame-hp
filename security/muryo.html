@@ -474,11 +474,11 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td>Nikto（オープンソース。GPL v3）</td><td>Webサーバーに残った既知の危ないファイル、設定の不備、古いソフトなどを、コマンドで調べる</td><td>検査に使うデータのファイルはGPLの対象外と公式に書かれている。会社での使い方の条件は未確認</td><td>GitHubから取得</td><td>公式ページに記載なし（未確認）。自社が管理するサーバーだけに使う</td></tr>
 <tr><td>Greenbone Community Edition（旧称でOpenVASとも呼ばれる）</td><td>ネットワーク越しにOSやアプリの既知の脆弱性を調べ、報告を出す</td><td>無料版は、Oracle・Microsoft・Ciscoなど企業向けの製品を対象にしないと公式の比較表にある</td><td>未確認</td><td>自社が管理するサーバー・機器だけに使う</td></tr>
 <tr><td>Vuls（オープンソース。GPL-3.0）</td><td>サーバーにSSHで入るか、対象のサーバーでコマンドを動かして、入っているソフトの版を既知の脆弱性と照らし合わせる。WordPressの本体・テーマ・プラグインも対象</td><td>既知の脆弱性との照合なので、自社で作ったプログラムの入力欄の穴を試す道具ではない</td><td>GitHubから取得</td><td>サーバーにログインする権限が要るので、自社が管理するサーバーだけ</td></tr>
-<tr><td>Trivy（Aqua Security。Apache-2.0）</td><td>コンテナイメージ、ファイル、Gitのリポジトリ、仮想マシンのイメージ、Kubernetesの中にある既知の脆弱性、設定のミス、パスワードなどの書き込み</td><td>動いているサイトを外から試す道具ではない</td><td>GitHubから取得</td><td>手元にある自社のファイルやイメージ</td></tr>
+<tr><td>Trivy（Aqua Security。Apache-2.0）</td><td>コンテナイメージ、ファイル、Gitのリポジトリ、仮想マシンのイメージ、Kubernetesの中にある既知の脆弱性、設定のミス、<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>などの書き込み</td><td>動いているサイトを外から試す道具ではない</td><td>GitHubから取得</td><td>手元にある自社のファイルやイメージ</td></tr>
 <tr><td>Nessus Essentials（Tenable）</td><td>ネットワークやサーバーの脆弱性を調べる。5 IPまで</td><td>公式は「商用でない使い方に限る」「企業の本番環境向けではない」と書いている。会社の業務の検査には使えない</td><td>登録フォームが要る</td><td>自宅や検証用の小さなネットワーク</td></tr>
 <tr><td>iLogScanner（IPA）</td><td>Webサーバー（Apache・IIS）のアクセスログと、SSH・FTPの認証ログから、攻撃と思われる痕跡を数える。自分のパソコンで動くJavaのプログラム</td><td>一般的なPOSTの送信を使う攻撃は、アクセスログに中身が残らないので検出できない。攻撃が成功したかは、ログの解析だけでは確実に判断できないとIPAが書いている</td><td>未確認</td><td>自社のサーバーのログ。IPAは検査の結果を外に送らないと書いている</td></tr>
 <tr><td>無料セキュリティリスク診断サービス（トレンドマイクロ）</td><td>外に公開しているサーバーを見つけ、設定の不備、開いているポート、脆弱性を一覧にしてリスクの点数を付ける。社員のID（Entra ID・Okta など）をつなぐと、過去の漏えいや弱いログインの設定も見る</td><td>同社のVision Oneを使う。脆弱性のスキャナーが無い会社は、同社の軽いエージェントを社内に入れる</td><td>申込フォームが要る。ドメインは20件まで（Vision Oneのアカウントがあれば10件）</td><td>自社のドメインとIDの基盤。同社の製品のライセンスが無くても無料</td></tr>
-<tr><td>am I infected?（横浜国立大学）</td><td>「マルウェア感染・脆弱性診断サービス」と書かれている</td><td>2026年12月5日に開くと、点検と強化のため停止中で、12月中旬に再開の予定と出ていた。診断の中身は未確認</td><td>未確認</td><td>未確認</td></tr>
+<tr><td>am I infected?（横浜国立大学）</td><td>「<a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェア</a>感染・脆弱性診断サービス」と書かれている</td><td>2026年12月5日に開くと、点検と強化のため停止中で、12月中旬に再開の予定と出ていた。診断の中身は未確認</td><td>未確認</td><td>未確認</td></tr>
 <tr><td>whitehack.jp（株式会社AIdollargame・当社）</td><td>公開されている記録だけを見て、なりすましメールの対策、証明書、ドメインの期限、外部公開のサブドメインを数える</td><td>相手のサーバーに接続しないので、サイトのプログラムの穴やサーバーのソフトの版は調べない</td><td>ドメインを入れるだけ</td><td>公開の記録を見るだけなので承諾は要らない</td></tr>
 </tbody></table></div>
 <p>表のうち、サイトやサーバーに実際に通信を送る道具（ZAP、Nikto、Greenbone、Nessus）は、自社が管理していて、管理している会社の了解も取れている相手にだけ使います。承諾のない検査は<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス禁止法</a>に触れるおそれがあります。取引先や競合のサイトを「試しに」検査するのは避けます。</p>
@@ -496,7 +496,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>無料の道具を社内で回すときは、始める前に3つを決めておきます。1つ目は、検査してよい範囲（ドメイン、IPアドレス、検査の日時）と、管理している会社の了解。2つ目は、結果を見て判断する人。ZAPやGreenboneは一度に数十件の指摘を出すことがあり、本当に直すべき物かを見分ける人が要ります。3つ目は、直す人。サイトのプログラムは制作会社、サーバーのソフトはサーバー会社、VPN機器は入れた業者が直すのが普通です。この3つが社内で決まらない場合は、<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">有料の診断の料金</a>と、直す作業まで含むかを比べてから頼み先を選びます。</p>
 
 <h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
-<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
+<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
 <h2>よくある質問</h2>
 <h3>Webサイトのセキュリティ診断を無料でできるサービスはありますか？</h3>

@@ -509,7 +509,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>警察庁の「令和7年におけるサイバー空間をめぐる脅威の情勢等について」は、会社などを狙うランサムウェア攻撃の代表的な流れを次のように説明しています。右の列は、2025年10月に被害に遭ったアスクル株式会社が公表した調査結果（第13報、2025年12月12日）で、同じ段階に当たる出来事です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>段階</th><th>犯人がすること（警察庁の説明）</th><th>実際の例（アスクルの公表）</th></tr></thead><tbody>
 <tr><td class="n">1 侵入</td><td>VPN機器などの直していない脆弱性、漏れた認証情報、簡単なパスワード、設定の不備を使ってネットワークに入る</td><td>例外的に<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>を付けていなかった業務委託先向けの管理者アカウントのIDとパスワードが漏れ、使われた</td></tr>
-<tr><td class="n">2 権限の奪取と探索</td><td>管理者の権限を奪い、セキュリティ製品を止めようとしながら、社内を探して重要なデータとバックアップを探す</td><td>ネットワークを偵察して認証情報を集め、<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>などのセキュリティ対策ソフトを止めてサーバー間を移動し、必要な権限を取った</td></tr>
+<tr><td class="n">2 権限の奪取と探索</td><td>管理者の権限を奪い、セキュリティ製品を止めようとしながら、社内を探して重要なデータとバックアップを探す</td><td>ネットワークを偵察して認証情報を集め、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>などのセキュリティ対策ソフトを止めてサーバー間を移動し、必要な権限を取った</td></tr>
 <tr><td class="n">3 データの窃取</td><td>データをクラウドストレージなどへ送って盗む</td><td>データの一部が盗まれ、犯人によって公開された</td></tr>
 <tr><td class="n">4 暗号化</td><td>ランサムウェアを動かして暗号化する。復旧を妨げるため、バックアップも一緒に暗号化することが多い</td><td>複数のサーバーにランサムウェアを展開して一斉に暗号化し、同時にバックアップファイルも削除した</td></tr>
 <tr><td class="n">5 脅迫と痕跡の消去</td><td>脅迫状（ランサムノート）を置いて連絡と支払いを求め、ログや使った道具を消して終わる</td><td>一部の通信ログとアクセスログが失われ、閲覧された範囲を完全には特定できなかった</td></tr>
@@ -588,7 +588,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">払えば元に戻る</td><td>警察庁は、払っても復号が保証されるわけではないと説明している。二重恐喝型では盗まれたデータの問題も残る</td></tr>
 </tbody></table></div>
 <p>どれも「1つの対策をしているから大丈夫」という考え方の穴を示しています。入口を塞ぐ、入られたら気付く、暗号化されても戻す、の3つを別々に用意しておく必要があります。</p>
-<h2 data-en="LATEST CASES" class="blue">直近に発表されたランサムウェアの被害（発表元の文書を確かめて毎日追記）</h2><p>会社や公的機関が自分で発表したランサムウェアの被害を、発表元の文書を当社が開いて確かめてから、発表の日ごとに足していきます。報道だけで発表元の文書を確かめられないものは載せません。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>発表日</th><th>発表元</th><th>止まった業務</th><th>何が起きたか</th></tr></thead><tbody><!-- daily-incidents:start --><tr><td class="n">2026年12月1日</td><td><a href="https://www.osaki.co.jp/ja/notice/20261201.html" style="color:#111111;text-decoration:underline;" rel="noopener" target="_blank">大崎電気工業株式会社</a></td><td>埼玉事業所・岩手大崎電気・大崎プラテックの生産、受注済み製品の出荷、新規の受注</td><td>11月17日に一部の仮想サーバーの暗号化を確認。生産は11月27日、受注済み製品の出荷は12月1日に再開。新規の受注は12月7日以降に順次（第三報追補版）</td></tr><tr><td class="n">2026年12月3日</td><td><a href="https://www.b-en-g.co.jp/jp/news/2026-12-03-news2.html" style="color:#111111;text-decoration:underline;" rel="noopener" target="_blank">株式会社ビジネスエンジニアリング</a></td><td>会計・販売管理のクラウドサービスの一部（顧客3社）と、サプライチェーン管理のハウジングサービスの一部（顧客1社）</td><td>11月30日、顧客に提供しているサービスの一部が不正アクセスを受け、データが暗号化された。情報漏えいの有無は調査中（第1報）</td></tr><!-- daily-incidents:end --></tbody></table></div><h2 data-en="CASES IN JAPAN" class="amber">日本のランサムウェアの被害例（当事者と国の公表から）</h2>
+<h2 data-en="LATEST CASES" class="blue">直近に発表されたランサムウェアの被害（発表元の文書を確かめて毎日追記）</h2><p>会社や公的機関が自分で発表したランサムウェアの被害を、発表元の文書を当社が開いて確かめてから、発表の日ごとに足していきます。報道だけで発表元の文書を確かめられないものは載せません。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>発表日</th><th>発表元</th><th>止まった業務</th><th>何が起きたか</th></tr></thead><tbody><!-- daily-incidents:start --><tr><td class="n">2026年12月1日</td><td><a href="https://www.osaki.co.jp/ja/notice/20261201.html" style="color:#111111;text-decoration:underline;" rel="noopener" target="_blank">大崎電気工業株式会社</a></td><td>埼玉事業所・岩手大崎電気・大崎プラテックの生産、受注済み製品の出荷、新規の受注</td><td>11月17日に一部の仮想サーバーの暗号化を確認。生産は11月27日、受注済み製品の出荷は12月1日に再開。新規の受注は12月7日以降に順次（第三報追補版）</td></tr><tr><td class="n">2026年12月3日</td><td><a href="https://www.b-en-g.co.jp/jp/news/2026-12-03-news2.html" style="color:#111111;text-decoration:underline;" rel="noopener" target="_blank">株式会社ビジネスエンジニアリング</a></td><td>会計・販売管理のクラウドサービスの一部（顧客3社）と、サプライチェーン管理のハウジングサービスの一部（顧客1社）</td><td>11月30日、顧客に提供しているサービスの一部が不正アクセスを受け、データが暗号化された。<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>の有無は調査中（第1報）</td></tr><!-- daily-incidents:end --></tbody></table></div><h2 data-en="CASES IN JAPAN" class="amber">日本のランサムウェアの被害例（当事者と国の公表から）</h2>
 <p>被害に遭った組織自身が公表した報告書と、国の機関が当事者から聞き取ってまとめた資料に書かれた事実だけを並べます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>時期・組織</th><th>起きたこと</th><th>入口・原因として公表されたこと</th><th>出典</th></tr></thead><tbody>
 <tr><td class="n">2021年10月 つるぎ町立半田病院（徳島県）</td><td>10月31日未明、電子カルテなどの院内システムがLockBit 2.0に感染し、カルテが見られなくなった。救急と新規患者の受け入れを一時止め、通常診療の再開は2022年1月4日</td><td>VPN装置の脆弱性を悪用して侵入したと思われる</td><td>同院「コンピュータウイルス感染事案有識者会議調査報告書」（2022年6月）</td></tr>
@@ -798,9 +798,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="related">
   <h3>RELATED ARTICLES</h3>
   <div class="rgrid">
-    <a href="./ransomware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】ランサムウェア対策、中小企業はどこに相談するか</div></a>
+    <a href="./ransomware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ランサムウェア対策、中小企業はどこに相談するか</div></a>
     <a href="./malware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">マルウェアとは・感染時の手順</div></a>
-    <a href="./sareta.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">【2026年12月最新】サイバー攻撃されたら最初にやること</div></a>
+    <a href="./sareta.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバー攻撃されたら最初にやること</div></a>
     <a href="./backup.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">会社のバックアップのやり方と費用</div></a>
   </div>
 </div>

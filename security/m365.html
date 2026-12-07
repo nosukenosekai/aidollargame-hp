@@ -449,12 +449,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>「多要素認証の信頼できるIP」は使わない</h3>
 <p>多要素認証のサービス設定にも「信頼できるIP」という欄がありますが、Microsoft LearnはIPv4しか入らないことなどを理由に、この欄を使うことを勧めていません。会社の回線は、上の手順のネームドロケーションで登録します。</p>
 <h3>「Microsoft 365のIPアドレス一覧」は別の話</h3>
-<p>「Office 365 グローバルIP」で調べると、Microsoft 365のサーバーのIPアドレスとURLの一覧のページも出てきます。こちらは、会社のファイアウォールやプロキシで「Microsoft 365への通信を通す」ための一覧で、社外からのサインインを止める設定ではありません。Microsoftは、この一覧を毎月初めに必要に応じて更新し、新しいIPとURLは使われ始める30日前に載せると書いています。手で写すのではなく、Microsoftが用意している配信の仕組み（Webサービス）から取ります。</p>
+<p>「Office 365 グローバルIP」で調べると、Microsoft 365のサーバーのIPアドレスとURLの一覧のページも出てきます。こちらは、会社の<a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>やプロキシで「Microsoft 365への通信を通す」ための一覧で、社外からのサインインを止める設定ではありません。Microsoftは、この一覧を毎月初めに必要に応じて更新し、新しいIPとURLは使われ始める30日前に載せると書いています。手で写すのではなく、Microsoftが用意している配信の仕組み（Webサービス）から取ります。</p>
 <h3>社外で働く人の扱い</h3>
 <p>在宅勤務や出張の人がいる会社では、社員が会社のVPNにつないでから使う形にすると、判定に使われるIPがVPNの出口のIPになり、会社のIPとして登録できます。VPN機器そのものの穴の確かめ方は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPNのセキュリティ</a>に、全員に多要素認証を掛ける手順は<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証の設定</a>にまとめています。IPの制限は、パスワードが漏れたときに社外から入られる範囲を狭める設定で、多要素認証の代わりにはなりません。</p>
 
 <h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
-<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
+<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
 <h2>よくある質問</h2>
 <h3>Microsoft 365のセキュリティの既定値群とは何ですか？</h3>

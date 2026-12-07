@@ -348,12 +348,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="answer"><b>結論</b>工場のセキュリティガイドラインは、経済産業省の「工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン」（最新はVer1.1、2025年4月11日）で、守る物の整理、対策の立案、実行と見直しの3つのステップで工場の対策の進め方を示した手引きです。義務ではありません。中小の工場向けには同じ日にAppendix【工場セキュリティの重要性と始め方】が出ており、役割分担、連絡先、代わりに回す手順、ネットワーク構成図の把握など、機器を買わずにできる対策から始めるよう書いています。</div>
 
 <h2 data-en="WHAT IS THE GUIDELINE" class="blue">工場のセキュリティガイドラインとは：経済産業省の「工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン」</h2>
-<p>「工場のセキュリティガイドライン」と呼ばれているのは、経済産業省の産業サイバーセキュリティ研究会のワーキンググループ1（制度・技術・標準化）の工場サブワーキンググループがまとめた「工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン」です。業界団体や会社が自ら対策を企画し実行するときに参照する考え方と手順を「手引き」として示し、必要最小限と考えられる対策を、技術面から運用・管理面まで書いています。法律で義務づけられたものではありません。</p>
+<p>「工場のセキュリティガイドライン」と呼ばれているのは、経済産業省の産業<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>研究会のワーキンググループ1（制度・技術・標準化）の工場サブワーキンググループがまとめた「工場システムにおけるサイバー・フィジカル・セキュリティ対策ガイドライン」です。業界団体や会社が自ら対策を企画し実行するときに参照する考え方と手順を「手引き」として示し、必要最小限と考えられる対策を、技術面から運用・管理面まで書いています。法律で義務づけられたものではありません。</p>
 <p>経済産業省は作った理由を、工場のシステムはインターネットにつながらない前提で設計されてきたが、IoT化や自動化で外とつながる機会が増え、つながる機会が少ないと思われている工場でも不正な侵入を受けている、と説明しています。金銭や情報を目当てに特定の工場が狙われることもあれば、たまたま攻撃した先が工場だったということもあり、どの工場も攻撃を受ける可能性があると認識する必要がある、とも書いています。</p>
 <h3>今公開されている文書（2026年12月7日に経済産業省のページで確認）</h3>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>文書</th><th>版と公表日</th><th>主な対象</th><th>中身</th></tr></thead><tbody>
 <tr><td class="n">ガイドライン本編</td><td>Ver1.0：2022年11月16日、Ver1.1：2025年4月11日</td><td>工場のセキュリティを企画する担当者、業界団体</td><td>想定工場を例にした対策の進め方。付録AからFまで</td></tr>
-<tr><td class="n">付録E チェックリスト（Excel）</td><td>本編と同じ</td><td>工場の担当者</td><td>35項目を5段階で自己評価する表</td></tr>
+<tr><td class="n">付録E <a href="./checklist.html" style="color:#111111;text-decoration:underline;">チェックリスト</a>（Excel）</td><td>本編と同じ</td><td>工場の担当者</td><td>35項目を5段階で自己評価する表</td></tr>
 <tr><td class="n">別冊・Appendix【スマート化を進める上でのポイント】</td><td>別冊Ver1.0：2024年4月、Appendix Ver1.1</td><td>工場のデータをクラウドなどで使う会社</td><td>外とつなぐときのゾーンの考え方</td></tr>
 <tr><td class="n">Appendix【工場セキュリティの重要性と始め方】</td><td>Ver1.0：2025年4月11日</td><td>中小規模の製造業の経営層と、工場のセキュリティ担当に選ばれた人</td><td>本編の解説書。被害の例、費用をかけずにできる対策、守る物の決め方</td></tr>
 <tr><td class="n">概要資料・チラシ・英語版</td><td>各版に対応</td><td>社内や取引先への説明用</td><td>本編とAppendixの要点</td></tr>
@@ -380,8 +380,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>費用をかけずにできる対策</h3>
 <p>Appendixは、新しい設備や機器を入れなくてもできる対策から先に始めるべきだとして、次を挙げています。</p>
 <ul>
-<li>平常時：SECURITY ACTIONなどで社内の意識を上げる。生産現場の担当者にセキュリティの教育をする（IPAの現場向けの教材「セキュリティ道場」や警視庁の動画を例示）。情報システムの部門と生産の部門が連携する体制を作る。</li>
-<li>攻撃を想定した準備：被害が出たときの役割分担を決める。助けを求める先を確かめておく（お助け隊サービスの事業者、日本ネットワークセキュリティ協会が紹介する緊急対応の会社、登録セキスペ、システムを任せているベンダ）。報告先を整理する（犯罪が疑われるときは警察、個人情報が漏れたときは個人情報保護委員会、攻撃が疑われるときはIPAやJPCERT/CC）。一部の設備が止まっても製造が完全に止まらないよう、手作業で代わりに回す体制を作り、危険予知訓練（KYT）にサイバー攻撃を入れて訓練する。</li>
+<li>平常時：<a href="./action.html" style="color:#111111;text-decoration:underline;">SECURITY ACTION</a>などで社内の意識を上げる。生産現場の担当者にセキュリティの教育をする（IPAの現場向けの教材「セキュリティ道場」や警視庁の動画を例示）。情報システムの部門と生産の部門が連携する体制を作る。</li>
+<li>攻撃を想定した準備：被害が出たときの役割分担を決める。助けを求める先を確かめておく（お助け隊サービスの事業者、日本ネットワークセキュリティ協会が紹介する緊急対応の会社、登録セキスペ、システムを任せているベンダ）。報告先を整理する（犯罪が疑われるときは警察、個人情報が漏れたときは個人情報保護委員会、攻撃が疑われるときはIPAやJPCERT/CC）。一部の設備が止まっても製造が完全に止まらないよう、手作業で代わりに回す体制を作り、危険予知訓練（KYT）に<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>を入れて訓練する。</li>
 </ul>
 <h3>守る物の決め方：業務の重要度を大・中・小で付ける</h3>
 <p>Appendixは、工場の製造に関わる業務をすべて書き出し、止まったときの影響で重要度を付けるよう求めています。</p>
@@ -396,7 +396,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="tblwrap"><table class="cmp"><thead><tr><th>ルーター</th><th>中身</th><th>Appendixの評価</th></tr></thead><tbody>
 <tr><td class="n">標準ルーター</td><td>回線の契約で貸し出されるルーターや、初期設定のまま使っている市販のルーター</td><td>有害な通信を通してしまう場合があり、守りは限られる</td></tr>
 <tr><td class="n">通信制御付きルーター</td><td>通信を制御する設定をきちんと入れたルーター</td><td>宛先と送り元で通信を制御するので一定の守りになる</td></tr>
-<tr><td class="n">高機能ルーター</td><td>ファイアウォールや侵入検知・防御（IDS・IPS）の機能を持つルーター</td><td>通信の中身まで確かめて制御するので、大きな守りが見込める</td></tr>
+<tr><td class="n">高機能ルーター</td><td><a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>や侵入検知・防御（IDS・IPS）の機能を持つルーター</td><td>通信の中身まで確かめて制御するので、大きな守りが見込める</td></tr>
 </tbody></table></div>
 <h3>機器ごとの対策の段階：止まったときの影響で強さを変える</h3>
 <p>Appendixの表3-7は、ゾーンの中の機器ごとの対策を、その機器が止まったときの影響に応じて3段階に分けています。「中」と「大」は、左の欄の対策に足すものです。</p>
@@ -404,7 +404,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">通信の制限</td><td>不要なサービスを止める</td><td>通信先を限る</td><td>ファイアウォールを入れる</td></tr>
 <tr><td class="n">使わない差し込み口</td><td>端子にキャップをする</td><td>ソフトで止める（サービスの停止、USBの種類の制限など）</td><td>物理的に使えなくする</td></tr>
 <tr><td class="n">送受信するデータ</td><td>なし</td><td>暗号化と鍵の管理</td><td>鍵を厳しく守る</td></tr>
-<tr><td class="n">使う人の制限</td><td>不要な利用者を消す、パスワードの決まりを作る</td><td>1人ずつのIDで認証する</td><td>多要素認証</td></tr>
+<tr><td class="n">使う人の制限</td><td>不要な利用者を消す、<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>の決まりを作る</td><td>1人ずつのIDで認証する</td><td><a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a></td></tr>
 <tr><td class="n">動かすプログラム</td><td>不要なプログラムを止める・消す、利用者のグループを管理する</td><td>グループごとに実行の権限を与える</td><td>実行を制御する道具を使う</td></tr>
 <tr><td class="n">ログ</td><td>システムのログを取る（処理の重さに気を付ける）</td><td>操作のログを取り、ほかと連携する</td><td>ログを分析する仕組みを作る</td></tr>
 </tbody></table></div>
@@ -448,7 +448,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">スマート工場化でのシステムセキュリティ対策事例 調査報告書</td><td>2023年7月31日</td><td>国内の先進的な工場1社の対策と8社へのヒアリング。設計から廃棄までの段階ごとの対策と、経済産業省のガイドラインとの対応表</td><td>工場のデータを外で使う計画があるとき</td></tr>
 <tr><td class="n">OTサイバーセキュリティの基礎：資産インベントリガイダンス（米国CISA等の翻訳）</td><td>翻訳を公開</td><td>工場の機器の一覧の作り方</td><td>2週目の資産の一覧を作るとき</td></tr>
 </tbody></table></div>
-<p>経済産業省のAppendixは、現場向けの教育の例として、IPAの「現場向け制御セキュリティ教育：セキュリティ道場」と、警視庁の動画「Counter Cyber Attack」の制御システムへの攻撃の回を挙げています。工場のセキュリティのセミナーや啓発の教材を探している会社は、まずこの2つと、上のIPAのセミナーから始めると費用がかかりません。</p>
+<p>経済産業省のAppendixは、現場向けの教育の例として、IPAの「現場向け制御<a href="./kyoiku.html" style="color:#111111;text-decoration:underline;">セキュリティ教育</a>：セキュリティ道場」と、警視庁の動画「Counter Cyber Attack」の制御システムへの攻撃の回を挙げています。工場のセキュリティのセミナーや啓発の教材を探している会社は、まずこの2つと、上のIPAのセミナーから始めると費用がかかりません。</p>
 <h2 data-en="CUSTOMER REQUESTS" class="blue">取引先から工場のセキュリティを求められたとき</h2>
 <p>Appendixは、国内外で工場のセキュリティに関わる制度が整い始めているとして、IoT製品のセキュリティの基準を定めた「セキュリティ要件適合評価及びラベリング制度（JC-STAR）」、欧州の「サイバーレジリエンス法」、サプライチェーンを構成する会社が一定の対策をしているかを見る「サプライチェーン強化に向けたセキュリティ対策評価制度」を挙げ、経済安全保障の面からも取引先から工場のセキュリティを求められることが十分考えられる、と書いています。評価制度の中身は <a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度（星3・星4）</a> にまとめています。</p>
 <p>取引先の質問票に答えるときは、ガイドライン本編の付録Eのチェックリストで付けた点数と、1か月目に作った担当者・連絡先・構成図・代わりに回す手順が、そのまま説明の材料になります。付録Fの調達仕様書のテンプレートは、逆に自社が設備メーカーや構築会社に、納める設備のセキュリティをどこまで求めるかを書くときに使えます。</p>
@@ -466,7 +466,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて当社が直すセキュリティ担当の代行です。製造業の会社では、設備メーカーのリモート保守用のVPN装置や会社のサイトなど、外から見える入口を診断し、スタンダードでは見つけた穴を当社が直します。工場の中の生産設備や制御機器、ネットワークの分け方の設計、パソコンの監視（EDR）、WAFは引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を見つけて当社が直すセキュリティ担当の代行です。製造業の会社では、設備メーカーのリモート保守用のVPN装置や会社のサイトなど、外から見える入口を診断し、スタンダードでは見つけた穴を当社が直します。工場の中の生産設備や制御機器、ネットワークの分け方の設計、パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別）です。</p>
 
 
 <h2>よくある質問</h2>
@@ -529,9 +529,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <h3>RELATED ARTICLES</h3>
   <div class="rgrid">
     <a href="./kojoservice.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">工場・製造業のセキュリティ診断</div></a>
-    <a href="./gyoshu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">建設業・工場・学校のセキュリティ対策【2026年版】</div></a>
+    <a href="./gyoshu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">建設業・工場・学校のセキュリティ対策</div></a>
     <a href="./vpnservice.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">VPN機器の診断サービス</div></a>
-    <a href="./scs.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SCS評価制度（星3・星4）【2026年版】</div></a>
+    <a href="./scs.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SCS評価制度（星3・星4）</div></a>
   </div>
 </div>
 <div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">

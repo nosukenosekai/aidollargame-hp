@@ -300,6 +300,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -321,9 +332,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>会社のバックアップとは、仕事のデータの写しを、元と同じ出来事で一緒に失われない場所に作り、壊れたときに戻せるようにしておくことです。基本は3つ持ち・2種類の媒体・1つは社外の3-2-1ルールで、ランサムウェアに備えて写しの1つをオフラインか書き換えできない設定にします。警察庁の調査では、2025年にバックアップから戻せたのは99件のうち20件で、戻せなかった理由の最多は「バックアップも暗号化・消去された」でした。</div>
+<div class="answer"><b>結論</b>会社のバックアップとは、仕事のデータの写しを、元と同じ出来事で一緒に失われない場所に作り、壊れたときに戻せるようにしておくことです。基本は3つ持ち・2種類の媒体・1つは社外の3-2-1ルールで、ランサムウェアに備えて写しの1つをオフラインか書き換えできない設定にします。警察庁の調査では、2025年にバックアップから戻せたのは99件のうち20件で、戻せなかった理由の最多は「バックアップも暗号化・消去された」でした。</div><details class="toc"><summary>この記事の目次（9）</summary><ol><li><a href="#s1">バックアップとは（会社のデータの場合）</a></li><li><a href="#s2">バックアップの3-2-1ルールとは</a></li><li><a href="#s3">ランサムウェアで暗号化されないバックアップ</a></li><li><a href="#s4">イミュータブルバックアップとは・費用はいくらか</a></li><li><a href="#s5">AWSのバックアップの費用（AWS Backup・東京リージョン）</a></li><li><a href="#s6">Azureのバックアップの費用（Azure Backup・東日本）</a></li><li><a href="#s7">会社のバックアップのやり方（7つの手順）</a></li><li><a href="#s8">BCPとサイバー攻撃（サイバーテロ）への備え</a></li><li><a href="#s9">自社のバックアップを確かめる10の質問</a></li></ol></details>
 
-<h2 data-en="WHAT IS BACKUP" class="blue">バックアップとは（会社のデータの場合）</h2>
+<h2 id="s1" data-en="WHAT IS BACKUP" class="blue">バックアップとは（会社のデータの場合）</h2>
 <p>バックアップとは、仕事に使っているデータの写しを別の場所に作っておき、元のデータが壊れたり消えたりしたときに、その写しから元に戻せるようにしておくことです。中小企業庁の「中小企業BCP策定運用指針」は、情報についての代わりの手段をバックアップと呼び、中核の事業を続けるのに必要な情報を、電子データか紙かを問わず複製し、同じ災害で被災しない場所に保存しておくことを例に挙げています。</p>
 <p>この定義には2つの条件が入っています。1つ目は「写しがあること」、2つ目は「元と同じ出来事で一緒に失われない場所にあること」です。会社のパソコンの中に同じファイルを2つ置いても、パソコンが壊れれば両方なくなります。社内のNASにコピーしても、社内のネットワークに侵入した犯人がNASまで暗号化すれば、写しも使えなくなります。バックアップの良し悪しは、写しの数よりも、どの出来事から写しが守られているかで決まります。</p>
 <h3>会社で写しを取っておくデータ</h3>
@@ -338,7 +349,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 
 <p>最後の行の設定情報は見落とされやすい項目です。データだけ戻せても、サーバーや業務ソフトの設定を一から作り直すと何日もかかります。ルーターやVPN機器の設定ファイル、業務ソフトの設定、アカウントの一覧も写しを取る対象に入れます。</p>
-<h2 data-en="3-2-1 RULE" class="amber">バックアップの3-2-1ルールとは</h2>
+<h2 id="s2" data-en="3-2-1 RULE" class="amber">バックアップの3-2-1ルールとは</h2>
 <p>3-2-1ルールは、写しの数と置き場所の決め方を3つの数字で表したものです。米国の政府機関US-CERT（今のCISAの前身の1つ）向けにカーネギーメロン大学が2012年に作った資料「Data Backup Options」は、次のように説明しています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>数字</th><th>中身</th><th>守る相手</th></tr></thead><tbody>
 <tr><td class="n">3</td><td>大事なファイルは3つ持つ。元のデータ1つと、バックアップ2つ</td><td>1つの写しが壊れること</td></tr>
@@ -350,7 +361,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>社員10〜30人の会社での3-2-1の例</h3>
 <ul><li>元のデータ：社内のNAS（共有フォルダ）と、会計ソフトの入ったパソコン</li><li>写し1：NASの中のスナップショット（数時間前、昨日の状態に戻すための写し）</li><li>写し2：クラウドのバックアップ（社外。書き換えられない設定にする）か、曜日ごとに入れ替えて持ち帰る外付けHDD（社外・オフライン）</li></ul>
 <p>この形では、NASの故障はスナップショットかクラウドで、社屋の火災はクラウドか持ち帰ったHDDで、ランサムウェアは書き換えられないクラウドかオフラインのHDDで戻します。どの写しがどの出来事から守られているかを1行ずつ確かめると、穴が見つかります。NAS自体の守り方は<a href="./nas.html" style="color:#111111;text-decoration:underline;">NASのランサムウェア対策</a>にメーカー5社の公式の案内を並べています。</p>
-<h2 data-en="RANSOMWARE-PROOF BACKUP" class="blue">ランサムウェアで暗号化されないバックアップ</h2>
+<h2 id="s3" data-en="RANSOMWARE-PROOF BACKUP" class="blue">ランサムウェアで暗号化されないバックアップ</h2>
 <p>バックアップを取っている会社でも、ランサムウェアの被害から戻せていません。警察庁の「令和7年におけるサイバー空間をめぐる脅威の情勢等について」のアンケートでは、2025年の被害でバックアップを取っていたのは116件のうち105件でしたが、バックアップから元に戻せたのは99件のうち20件でした。戻せなかった理由の最多は「バックアップも暗号化・消去された」（72件のうち48件）です。埼玉県警察も2025年5月の注意喚起で、2024年の被害企業の約9割がバックアップを取っていたのに、復旧できたのは約26％で、主な原因は「バックアップも暗号化された」ことだと書いています。</p>
 <p>警察庁は、バックアップはなるべくこまめに取り、ネットワークから切り離してオフラインで保存するなど、データの重要性に応じて暗号化されないように備えることを勧めています。暗号化されないバックアップには、次の3つの作り方があります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>作り方</th><th>仕組み</th><th>手間と弱いところ</th></tr></thead><tbody>
@@ -360,7 +371,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 
 <p>3つに共通する考え方は、本番のシステムを乗っ取った犯人が、同じ権限でバックアップまで消せないようにすることです。バックアップの管理画面に本番と同じパスワードでログインできる状態では、どの方式を選んでも守れません。バックアップの管理アカウントには本番と別のパスワードと2段階認証を付けます（<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証のページ</a>）。何世代、何日分を残すかは、<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策のページ</a>のIPAの考え方の表を見てください。</p>
-<h2 data-en="IMMUTABLE BACKUP" class="amber">イミュータブルバックアップとは・費用はいくらか</h2>
+<h2 id="s4" data-en="IMMUTABLE BACKUP" class="amber">イミュータブルバックアップとは・費用はいくらか</h2>
 <p>イミュータブルバックアップは、一度書き込んだら決めた期間が過ぎるまで変更も削除もできない形で保存するバックアップです。「一度書いて何度も読む」という意味でWORM（Write Once Read Many）とも呼びます。クラウドの大手2社とNASのメーカーは、次の名前でこの仕組みを出しています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>提供元</th><th>機能の名前</th><th>公式の説明の要点</th></tr></thead><tbody>
 <tr><td class="n"><a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a></td><td>AWS Backup ボールトロック</td><td>ガバナンスモードは十分な権限のある利用者が解除できる。コンプライアンスモードは、猶予期間（最短3日・72時間）が過ぎると、利用者もAWSも設定の変更や削除ができない。ボールトロック自体は追加料金なし</td></tr>
@@ -379,7 +390,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 
 <p>この4行では、論理エアギャップボールトの単価は通常の保管庫の1.15倍です（当社が価格表の数字から計算）。ボールトロックそのものは無料ですが、AWSはロックした保管庫のバックアップは保持期間が終わるまで消せないので、保持期間の設定を誤ると意図しない保管料がかかり続けると注意しています。保持期間を「無期限」にしたままロックしないことが、費用面で最初に確かめる点です。Azureの不変コンテナーは、Azure Backupの料金表に不変性の追加料金の項目は確認できず（未確認）、保管料は保持するデータの量で決まります。</p>
-<h2 data-en="AWS BACKUP COST" class="blue">AWSのバックアップの費用（AWS Backup・東京リージョン）</h2>
+<h2 id="s5" data-en="AWS BACKUP COST" class="blue">AWSのバックアップの費用（AWS Backup・東京リージョン）</h2>
 <p>AWS Backupは、AWSの上にあるデータと、社内のサーバーやNASのデータを、決めた計画どおりに写して保管するサービスです。料金は、保管している量、戻した量、別のリージョンへの転送量で決まり、月額の固定料金はありません。東京リージョンの主な単価は次のとおりです（AWS Price List、2026年11月29日更新。税別の米ドル）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>単価</th></tr></thead><tbody>
 <tr><td class="n">S3のバックアップの保管（ウォーム）</td><td>1GBあたり月0.06ドル</td></tr>
@@ -393,7 +404,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 
 <p>EC2のディスク（EBS）のスナップショットは、AWS Backupで管理してもEBSの料金として請求されます（AWSの論理エアギャップボールトの説明）。例えば、S3に置いた500GBのデータを、ほぼ同じ量で保管し続けると、保管料は500GB×0.06ドルで月30ドルです（当社の計算。世代を重ねて変わった分が増えると保管量も増えます）。実際の請求はAWS Pricing Calculatorで見積もります。</p>
-<h2 data-en="AZURE BACKUP COST" class="amber">Azureのバックアップの費用（Azure Backup・東日本）</h2>
+<h2 id="s6" data-en="AZURE BACKUP COST" class="amber">Azureのバックアップの費用（Azure Backup・東日本）</h2>
 <p>Azure Backupの料金は、守る対象1つごとの「保護されたインスタンス」の月額と、保管したデータ量の料金の合計です。料金ページは、保護インスタンスの料金を「50GB以下」「50GBを超え500GBまで」「500GBを超えたら500GBごと」の段階に分けています。MicrosoftのAzure Retail Prices APIで、東日本（japaneast）の単価は次のとおりでした（2026年11月30日取得。米ドル）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>単価</th></tr></thead><tbody>
 <tr><td class="n">Azure VMの保護インスタンス</td><td>1つあたり月10ドル</td></tr>
@@ -408,7 +419,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>Microsoftは、料金の見積もりの説明で、本番のバックアップには別のリージョンに写しが残るGRSを勧め、開発やテスト用ならLRSでよいとしています。例えば、使用量500GBのサーバー1台をGRSで守ると、保護インスタンス10ドルと保管500GB×0.0448ドル＝22.4ドルで、月32.4ドルほどから始まります（当社の計算。毎日変わる量と保持期間で保管量が増えます）。料金ページは、表示の価格は見積もりで、契約の種類、購入日、為替で実際の価格が変わると書いています。</p>
 <h3>Microsoft 365のメールやOneDriveのバックアップ</h3>
 <p>Microsoft 365のメール、OneDrive、SharePointは、Microsoft 365 バックアップというサービスで写しを取れます。定価は守る対象の量1GiBあたり月0.15ドルの従量課金です（Microsoft Learn）。Microsoft 365とGoogle Workspaceの乗っ取りを防ぐ設定は<a href="./m365.html" style="color:#111111;text-decoration:underline;">クラウドのメールとファイルの設定のページ</a>にまとめています。</p>
-<h2 data-en="HOW TO BACK UP" class="blue">会社のバックアップのやり方（7つの手順）</h2>
+<h2 id="s7" data-en="HOW TO BACK UP" class="blue">会社のバックアップのやり方（7つの手順）</h2>
 <ol>
 <li>守るデータを書き出す。上の表のように、データの種類、置き場所、消えたら止まることを1行ずつ書く。</li>
 <li>戻す目標を決める。「何日前の状態に戻れば業務を続けられるか」と「何時間以内に戻したいか」を、データごとに決める。会計は前日の状態で足りても、受注の記録は数時間前まで要る、のように違う。</li>
@@ -436,12 +447,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 
 <p>表の「守れる」「守れない」は、当社が各方式の仕組みから整理したものです。製品ごとの細かい違いは、各社の公式の説明で確かめてください。</p>
-<h2 data-en="BCP AND CYBER ATTACK" class="amber">BCPとサイバー攻撃（サイバーテロ）への備え</h2>
+<h2 id="s8" data-en="BCP AND CYBER ATTACK" class="amber">BCPとサイバー攻撃（サイバーテロ）への備え</h2>
 <p>BCP（事業継続計画）は、中小企業BCP策定運用指針の定義では、自然災害、大火災、テロ攻撃などの緊急事態に遭ったときに、事業資産の損害を最小限にとどめつつ、中核の事業を続けるか早く戻すために、普段から行う活動と緊急時の方法を決めておく計画です。地震や水害の計画はあっても、<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>を想定した計画は少数です。警察庁のアンケートでは、2025年にランサムウェアの被害に遭った組織のうち、サイバー攻撃を想定した業務継続計画を作っていたのは111件のうち20件でした。業務への影響を答えた117件では、全業務が止まったのが9件、一部の業務に影響が出たのが97件です。</p>
 <p>指針は事前対策の例として、データを持ち運べるハードディスクに写して安全な地区の施設に置くこと、業者のデータバックアップサービスを入れることを挙げています。サイバー攻撃を計画に入れるときは、次の4点を書き足します。</p>
 <ul><li>システムが止まっている間の業務の回し方（紙の受注票、電話での確認など、手作業の手順）</li><li>どの業務のデータから戻すかの順番と、戻す担当者</li><li>連絡先（警察、取引先、保険会社、委託先）。初動と届け出の先は<a href="./sareta.html" style="color:#111111;text-decoration:underline;">サイバー攻撃されたら最初にやること</a>に一覧にしています</li><li>訓練の日程。警察庁は、関係者との連絡、警察への通報・相談、広報、バックアップによる復旧の手順を、被害を想定した訓練で確かめておくことを勧めています</li></ul>
 <p>警察庁は、実際の被害では日頃の運用の課題で、バックアップからの復旧がうまくいかない事例もあると書いています。2025年のアンケートでも、戻せなかった理由のうち19件は運用の不備でした。バックアップは、取ったことではなく、戻せたことを訓練で確かめて初めてBCPの中で使えます。</p>
-<h2 data-en="CHECKLIST" class="blue">自社のバックアップを確かめる10の質問</h2>
+<h2 id="s9" data-en="CHECKLIST" class="blue">自社のバックアップを確かめる10の質問</h2>
 <ol><li>業務が止まるデータの一覧があるか。</li><li>データごとに「何日前まで戻ればよいか」が決まっているか。</li><li>写しが元のデータと合わせて3つ以上あるか。</li><li>写しが2種類以上の媒体にあるか。</li><li>写しの1つが社外にあるか。</li><li>写しの1つがオフラインか、書き換えできない設定か。</li><li>バックアップの管理画面のパスワードは本番と別で、2段階認証が付いているか。</li><li>複数の時点（世代）に戻せるか。</li><li>この1年に、実際に戻して開けることを確かめたか。</li><li>機器とソフトの設定、アカウントの一覧も写しを取っているか。</li></ol>
 <p>侵入の入口になりやすいVPN機器やリモートデスクトップの穴は、バックアップとは別に塞ぐ必要があります。入口の守り方は<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策のページ</a>と<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器のページ</a>にあります。</p>
 
@@ -449,11 +460,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=backup" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
@@ -471,6 +477,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>オフライン（取り終えたら外す外付けHDDやテープ）、書き換えできない設定のストレージ（イミュータブル）、本番と別のアカウントと認証で守った場所の3つのどれかで、1つは写しを作ります。警察庁のアンケートでは、2025年にバックアップから戻せたのは99件のうち20件で、戻せなかった理由の最多は「バックアップも暗号化・消去された」でした。バックアップの管理画面のパスワードを本番と分けることも欠かせません。</p>
 <h3>イミュータブルバックアップの費用はいくらですか？</h3>
 <p>AWSの東京リージョンの価格表では、S3のバックアップの保管料が通常の保管庫で1GBあたり月0.06ドル、書き換えできない論理エアギャップボールトで0.069ドルです。AWS Backupのボールトロック自体は追加料金がかかりません。ただしロックすると保持期間が終わるまで消せないため、その間の保管料はかかり続けます。</p>
+<details class="more-q"><summary>ほかの質問を見る（4件）</summary>
 <h3>AWSのバックアップの費用はいくらですか？</h3>
 <p>AWS Backupは月額の固定料金がなく、保管量、戻した量、転送量で決まります。東京リージョンでは、S3のバックアップの保管が1GBあたり月0.06ドル、戻すのが1GBあたり0.024ドル、復元テストが復旧ポイント1回あたり1.80ドルです（AWS Price List、2026年11月29日更新）。500GBを保管し続けると、保管料は月30ドルほどです。</p>
 <h3>Azureのバックアップの費用はいくらですか？</h3>
@@ -479,10 +486,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>中小企業BCP策定運用指針は、BCPの対象の緊急事態にテロ攻撃を含めています。警察庁のアンケートでは、2025年にランサムウェアの被害に遭った組織のうち、サイバー攻撃を想定したBCPを作っていたのは111件のうち20件でした。システムが止まった間の手作業の手順、戻す順番、連絡先、復旧の訓練を書き足します。</p>
 <h3>バックアップはどのくらいの頻度で、何世代残せばよいですか？</h3>
 <p>IPAの資料は決まった日数や世代の数を示しておらず、気付くまでに時間がかかっても壊れる前の時点に戻せるように、複数の世代を残すことを求めています。警察庁はバックアップをなるべくこまめに取ることを勧めています。「何日前の状態に戻れば業務を続けられるか」と「侵入から気付くまでに何日かかりそうか」から逆算して決めます。</p>
+</details>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年11月30日確認）（16件）</summary>
   <ul>
     <li>中小企業庁 中小企業BCP策定運用指針 1.1 BCP（事業継続計画）とは <a href="https://www.chusho.meti.go.jp/bcp/contents/level_c/bcpgl_01_1.html" target="_blank" rel="noopener">www.chusho.meti.go.jp/bcp/contents/level_c/bcpgl_01_1.html</a></li>
     <li>中小企業庁 中小企業BCP策定運用指針 6. 事前対策メニュー <a href="https://www.chusho.meti.go.jp/bcp/contents/level_c/bcpgl_06.html" target="_blank" rel="noopener">www.chusho.meti.go.jp/bcp/contents/level_c/bcpgl_06.html</a></li>
@@ -501,7 +508,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Microsoft Learn Azure Backup の Immutable Vault の概念 <a href="https://learn.microsoft.com/ja-jp/azure/backup/backup-azure-immutable-vault-concept" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/azure/backup/backup-azure-immutable-vault-concept</a></li>
     <li>Microsoft Learn Microsoft 365 バックアップ の価格モデル <a href="https://learn.microsoft.com/ja-jp/microsoft-365/backup/backup-pricing" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/microsoft-365/backup/backup-pricing</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -518,15 +525,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./bcp.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーBCPの作り方（中小企業が決める12項目）</div></a>
     <a href="./m365.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">Microsoft 365・Google Workspaceのセキュリティ設定【</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=backup" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

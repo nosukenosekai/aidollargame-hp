@@ -428,6 +428,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -449,9 +460,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>サイバーセキュリティとは、電子的な情報が漏れない・消えない・壊れないようにし、情報システムとネットワークを安全に動かす対策が取られ、その状態が保たれていることで、サイバーセキュリティ基本法第2条がこう定義しています。紙の情報まで含む情報セキュリティより、守る範囲が電子の情報とシステムに絞られています。日本では2025年7月1日に国家サイバー統括室が発足し、2026年10月1日にサイバー対処能力強化法（能動的サイバー防御）が施行されました。</div>
+<div class="answer"><b>結論</b>サイバーセキュリティとは、電子的な情報が漏れない・消えない・壊れないようにし、情報システムとネットワークを安全に動かす対策が取られ、その状態が保たれていることで、サイバーセキュリティ基本法第2条がこう定義しています。紙の情報まで含む情報セキュリティより、守る範囲が電子の情報とシステムに絞られています。日本では2025年7月1日に国家サイバー統括室が発足し、2026年10月1日にサイバー対処能力強化法（能動的サイバー防御）が施行されました。</div><details class="toc"><summary>この記事の目次（16）</summary><ol><li><a href="#s1">サイバーセキュリティとは：法律の定義</a></li><li><a href="#s2">情報セキュリティとの違い</a></li><li><a href="#s3">サイバーセキュリティ基本法の中身</a></li><li><a href="#s4">日本のサイバーセキュリティの体制：2022〜2027年の流れ</a></li><li><a href="#s5">能動的サイバー防御とは</a></li><li><a href="#s6">2025年12月のサイバーセキュリティ戦略</a></li><li><a href="#s7">数字で見る日本のサイバー脅威（警察庁・2025年）</a></li><li><a href="#s8">サイバー攻撃が会社に与える影響</a></li><li><a href="#s9">サイバー攻撃の主な種類</a></li><li><a href="#s10">サイバーセキュリティ対策の種類：守る場所で分ける</a></li><li><a href="#s11">企業がやること：法律と国の指針から</a></li><li><a href="#s12">社員一人一人が気を付けること（総務省）</a></li><li><a href="#s13">サイバーセキュリティの公的な相談先</a></li><li><a href="#s14">サイバーセキュリティでよく出る言葉</a></li><li><a href="#s15">サイバーセキュリティ緊急対策パッケージ（2026年11月6日）：4つの柱と中小企業に関わること</a></li><li><a href="#s16">業種ごとのサイバーセキュリティの決まり：政府機関・重要インフラ・病院・医療機器</a></li></ol></details>
 
-<h2 data-en="WHAT IS CYBERSECURITY" class="blue">サイバーセキュリティとは：法律の定義</h2>
+<h2 id="s1" data-en="WHAT IS CYBERSECURITY" class="blue">サイバーセキュリティとは：法律の定義</h2>
 <p>サイバーセキュリティとは、パソコン、サーバー、スマートフォン、ネットワークと、その中を流れる電子的な情報を、盗まれる、書き換えられる、止められるといった被害から守り、その守りが保たれている状態のことです。日本ではサイバーセキュリティ基本法（平成26年法律第104号）の第2条が、言葉の意味を決めています。</p>
 <p>第2条は、サイバーセキュリティを、電子的方式、磁気的方式その他人の知覚によっては認識することができない方式（電磁的方式）で記録・発信・伝送・受信される情報の「漏えい、滅失又は毀損の防止その他の当該情報の安全管理のために必要な措置」と、「情報システム及び情報通信ネットワークの安全性及び信頼性の確保のために必要な措置」が講じられ、「その状態が適切に維持管理されていること」と定めています（e-Gov法令検索、2026年10月1日施行の版）。</p>
 <h3>定義を3つに分けて読む</h3>
@@ -462,7 +473,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>定義の終わりが「措置が講じられ、その状態が適切に維持管理されていること」になっている点に注意が必要です。対策を1回入れただけでは足りず、その状態を保ち続けることまでを、法律はサイバーセキュリティと呼んでいます。</p>
 
-<h2 data-en="DIFFERENCE" class="amber">情報セキュリティとの違い</h2>
+<h2 id="s2" data-en="DIFFERENCE" class="amber">情報セキュリティとの違い</h2>
 <p>サイバーセキュリティと情報セキュリティは、重なる部分が大きい言葉ですが、守る範囲が違います。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>比べる点</th><th>情報セキュリティ</th><th>サイバーセキュリティ</th></tr></thead><tbody>
 <tr><td class="n">定義の出どころ</td><td>JIS Q 27000（<a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMS</a>の用語の規格）。「情報の機密性、完全性及び可用性の維持」</td><td>サイバーセキュリティ基本法第2条</td></tr>
@@ -474,7 +485,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>会社の中の実務では、2つを分けて別々の担当を置く必要はありません。情報セキュリティの3要素（機密性・完全性・可用性）と7要素、対策の分け方、ISMSは<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティとは</a>にまとめています。このページでは、法律と国の体制、つまりサイバーセキュリティという言葉に固有の部分を中心に書きます。</p>
 
-<h2 data-en="BASIC ACT" class="blue">サイバーセキュリティ基本法の中身</h2>
+<h2 id="s3" data-en="BASIC ACT" class="blue">サイバーセキュリティ基本法の中身</h2>
 <p>サイバーセキュリティ基本法は2014年11月に成立し、2015年1月9日にサイバーセキュリティ戦略本部が置かれました。その後の改正で中身が変わっており、2026年10月1日に施行された版（令和7年法律第43号による改正）の主な条文は次のとおりです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>条</th><th>決めていること</th></tr></thead><tbody>
 <tr><td class="n">第1条 目的</td><td>情報の自由な流通を確保しつつ、サイバーセキュリティに関する施策を総合的に進め、経済社会の活力の向上、国民が安全で安心して暮らせる社会、国際社会の平和と安全、日本の安全保障に寄与する</td></tr>
@@ -490,7 +501,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>第7条の「その他の事業者」には、IT企業ではない一般の会社も入ります。ただし書き方は「努める」で、守らないと罰則がある義務ではありません。社員数十人の会社に、国への届出や報告を新たに義務として課す条文は、この法律にはありません（国への報告の義務がかかるのは、下で書く基幹インフラの事業者です）。</p>
 <p>2015年の設置当時、戦略本部の本部長は内閣官房長官でした。今の条文では内閣総理大臣が本部長で、2025年7月1日の首相官邸の発表では、全閣僚が本部員になっています。</p>
 
-<h2 data-en="JAPAN SYSTEM" class="amber">日本のサイバーセキュリティの体制：2022〜2027年の流れ</h2>
+<h2 id="s4" data-en="JAPAN SYSTEM" class="amber">日本のサイバーセキュリティの体制：2022〜2027年の流れ</h2>
 <p>日本の体制は、2025年から2026年にかけて大きく変わりました。公式の資料で日付を確かめられたものだけを並べます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>時期</th><th>出来事</th><th>確かめた資料</th></tr></thead><tbody>
 <tr><td class="n">2022年12月</td><td>国家安全保障戦略が閣議決定され、能動的サイバー防御を導入する方針が示される</td><td>警察庁「令和7年におけるサイバー空間をめぐる脅威の情勢等について」</td></tr>
@@ -505,7 +516,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>国家サイバー統括室（NCO）とは</h3>
 <p>国家サイバー統括室は、内閣官房に置かれた、日本全体のサイバー対策の司令塔の組織です。2025年7月1日の発足式で、石破総理（当時）は「日本全体のサイバー対策の司令塔組織」と訓示しています。前身は2015年1月に置かれた内閣サイバーセキュリティセンター（NISC）で、長は内閣サイバー官です。ウェブサイトは cyber.go.jp で、IPAの「中小企業の情報セキュリティ対策ガイドライン」も、最新動向を発信している公的機関として、IPA、警察庁サイバー警察局と並べて国家サイバー統括室を挙げています。古い資料や記事でNISCと書かれているものは、今は国家サイバー統括室を指すと読み替えます。</p>
 
-<h2 data-en="ACTIVE CYBER DEFENSE" class="blue">能動的サイバー防御とは</h2>
+<h2 id="s5" data-en="ACTIVE CYBER DEFENSE" class="blue">能動的サイバー防御とは</h2>
 <p>能動的サイバー防御は、重大な<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>を、被害が出る前に見つけて止めるための国の取り組みです。警察庁の資料によると、サイバー対処能力強化法と整備法は、「官民連携の強化」「通信情報の利用」と、攻撃に使われるサーバなどへの「アクセス・無害化措置」の3つを柱にしています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>柱</th><th>中身</th><th>始まる時期</th></tr></thead><tbody>
 <tr><td class="n">官民連携の強化</td><td>電力・水道・通信・金融などの基幹インフラの事業者（内閣府の資料で15分野・258事業者）が、使っている重要なコンピュータの製品名などを国に届け出て、被害を国に報告する。国は協議会を作り、脆弱性や攻撃の情報を守秘義務付きで共有する</td><td>報告は2026年10月1日から。導入済みの機器の届出は2027年3月まで</td></tr>
@@ -514,7 +525,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>一般の中小企業が新しく義務を負う仕組みではありませんが、関係が出る場面はあります。基幹インフラの事業者に機器やソフトを納めている会社は、国が脆弱性を見つけたときに情報を受け取り、対応を求められることがあります。基幹インフラの事業者から仕事を受けている会社は、取引先が国へ報告する立場になるので、事故のときの連絡や、聞かれる対策が増える可能性があります。法律の詳しい要点は<a href="./keiei.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ経営ガイドラインの要点</a>の後半にまとめています。</p>
 
-<h2 data-en="STRATEGY 2025" class="amber">2025年12月のサイバーセキュリティ戦略</h2>
+<h2 id="s6" data-en="STRATEGY 2025" class="amber">2025年12月のサイバーセキュリティ戦略</h2>
 <p>国家サイバー統括室の「サイバーセキュリティ戦略の概要」（2025年12月23日）によると、新しい戦略は、国家安全保障戦略とサイバー対処能力強化法に基づく取り組みを含めて、今後5年を念頭に施策の目標と方針を示したものです。「情報の自由な流通の確保」「法の支配」「開放性」「自律性」「多様な主体の連携」の5つの原則を引き続き基本原則とし、国がこれまで以上に積極的な役割を果たすことを明確にしています。施策は次の3本です。</p>
 <ol>
 <li>深刻化するサイバー脅威に対する防御・抑止：国が要となる防御・抑止、能動的サイバー防御を含む多様な手段の組み合わせ、政府から民間への積極的な情報提供</li>
@@ -523,7 +534,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>2本目に中小企業とベンダーが名指しで入っている点が、中小企業にとっての要点です。取引先の大企業から求められる対策の水準を決める仕組みとして、経済産業省と国家サイバー統括室が「サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）」を準備しています（<a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度とは</a>）。</p>
 
-<h2 data-en="THREAT DATA" class="blue">数字で見る日本のサイバー脅威（警察庁・2025年）</h2>
+<h2 id="s7" data-en="THREAT DATA" class="blue">数字で見る日本のサイバー脅威（警察庁・2025年）</h2>
 <p>警察庁の「令和7年におけるサイバー空間をめぐる脅威の情勢等について」（2026年公表）の数字です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>2025年の数字</th></tr></thead><tbody>
 <tr><td class="n">警察庁のセンサーが検知した脆弱性探索などの不審なアクセス</td><td>1日・1IPアドレス当たり9,605.7件（前年比0.9%増）。大部分が海外から</td></tr>
@@ -536,7 +547,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>警察庁は、NICTの観測で不特定多数の機器を狙うアクセスが全体の半数以上を占めたことについて、インターネット上に公開された機器やサービスが、常に第三者に探されている前提で運用されている今の状況を示すものだと書いています。社外からつながるVPN機器や管理画面は、会社の規模に関係なく毎日探されている、ということです。</p>
 <p>個人情報の漏えいでは、個人情報保護委員会が処理した事業者からの漏えい等の報告が、令和7年度に17,139件ありました（令和6年度は19,056件、同委員会の年次報告）。</p>
 
-<h2 data-en="IMPACT" class="blue">サイバー攻撃が会社に与える影響</h2>
+<h2 id="s8" data-en="IMPACT" class="blue">サイバー攻撃が会社に与える影響</h2>
 <p>サイバーセキュリティの対策は、被害に遭ったときの費用と期間と比べて決めることになります。警察庁が2025年にランサムウェアの被害に遭った組織に聞いたアンケートでは、次の結果が出ています（統計編125〜133頁）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>聞いたこと</th><th>結果</th></tr></thead><tbody>
 <tr><td class="n">調査・復旧費用の総額（回答89件）</td><td>1,000万円以上が46件で、5割を超える。1億円以上は5件</td></tr>
@@ -545,7 +556,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">サイバー攻撃を想定した業務継続計画（BCP）</td><td>作っていた組織は約18%（111件中20件）</td></tr>
 </tbody></table></div>
 <p>IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版は、対策を怠った会社が受ける不利益を、金銭の損失、顧客の喪失、事業の停止、従業員への影響の4つにまとめ、取締役が対策でベストを尽くさなかった場合は、善管注意義務違反や任務懈怠（けたい）による損害賠償責任を問われると書いています。被害額の内訳は<a href="./higai.html" style="color:#111111;text-decoration:underline;">中小企業のサイバー攻撃被害の実態</a>にあります。</p>
-<h2 data-en="ATTACK TYPES" class="amber">サイバー攻撃の主な種類</h2>
+<h2 id="s9" data-en="ATTACK TYPES" class="amber">サイバー攻撃の主な種類</h2>
 <p>サイバーセキュリティで守る相手になるサイバー攻撃の主な種類を、会社で起きる被害の形で並べました。どれも、詳しい手口と対策は表の右の列のページにあります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>種類</th><th>何が起きるか</th><th>詳しいページ</th></tr></thead><tbody>
 <tr><td class="n">ランサムウェア</td><td>社内のデータを暗号化され、元に戻す代わりとデータを公開しない代わりに金銭を求められる</td><td><a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェアとは</a></td></tr>
@@ -559,7 +570,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>IPAの「情報セキュリティ10大脅威 2026」組織編では、1位がランサム攻撃による被害、2位がサプライチェーンや委託先を狙った攻撃、3位がAIの利用をめぐるサイバーリスク（初めて選ばれた）でした。</p>
 
-<h2 data-en="LAYERS" class="blue">サイバーセキュリティ対策の種類：守る場所で分ける</h2>
+<h2 id="s10" data-en="LAYERS" class="blue">サイバーセキュリティ対策の種類：守る場所で分ける</h2>
 <p>サイバーセキュリティの対策は、どこを守るかで分けると、抜けている場所が見つけやすくなります。IPAのガイドライン第4.0版の「技術的対策例」に出てくる道具を、守る場所ごとに並べました。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>守る場所</th><th>主な道具・やること</th><th>何を止めるか</th></tr></thead><tbody>
 <tr><td class="n">ネットワークの境目</td><td><a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>、IDS・IPS、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTM</a>、VPN機器の更新</td><td>社外からの不正な通信、社内への侵入</td></tr>
@@ -573,7 +584,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>どの道具も1つで全部の場所を守ることはできません。社外からの入口（ネットワークの境目、ID、自社のサイト）を先に固め、入られた後に気付く仕組み（端末の監視、ログ）と、戻す仕組み（バックアップ）を足していく順番が、警察庁のランサムウェア対策の並びとも合います。</p>
 <h3>対策を6つの働きで整理する：NISTのサイバーセキュリティフレームワーク</h3>
 <p>米国国立標準技術研究所（NIST）の「サイバーセキュリティフレームワーク（CSF）2.0」（2024年2月公開）は、対策を6つの働きに分けています。統治（Govern：方針と責任を決める）、識別（Identify：守る資産とリスクを知る）、防御（Protect：入られないようにする）、検知（Detect：入られたことに気付く）、対応（Respond：被害を止める）、復旧（Recover：元に戻す）です。上の表の道具の多くは防御に入ります。中小企業で抜けやすいのは、検知（警告を誰が見るか）と復旧（バックアップから実際に戻せるか）です。</p>
-<h2 data-en="FOR COMPANIES" class="blue">企業がやること：法律と国の指針から</h2>
+<h2 id="s11" data-en="FOR COMPANIES" class="blue">企業がやること：法律と国の指針から</h2>
 <p>サイバーセキュリティ基本法第7条は、一般の会社にも、自主的かつ積極的にサイバーセキュリティの確保に努めることを求めています。具体的に何をするかは、法律ではなく国の指針に書かれています。会社の規模で、見る指針が分かれます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>指針</th><th>出している機関</th><th>主な対象</th><th>中身</th></tr></thead><tbody>
 <tr><td class="n">サイバーセキュリティ経営ガイドライン Ver3.0（2023年3月24日）</td><td>経済産業省・IPA</td><td>大企業と中小企業（小規模事業者を除く）</td><td>経営者が認識すべき3原則と、担当幹部に指示すべき重要10項目</td></tr>
@@ -599,7 +610,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>使える国の支援</h3>
 <p>IPAは、中小企業向けに、相談、異常の監視、緊急時の駆け付けなどをひとまとめにした民間のサービスを「サイバーセキュリティお助け隊サービス」として認めて公開しています。デジタル化・AI導入補助金2026の「セキュリティ対策推進枠」は、お助け隊サービスリストに載ったサービスの利用料（最大2年分）を補助します（補助額5万円〜150万円、補助率は中小企業2分の1以内、小規模事業者3分の2以内。中小企業基盤整備機構の事務局サイト）。相談先の一覧は<a href="./soudan.html" style="color:#111111;text-decoration:underline;">情シスがいない会社のセキュリティの相談先</a>にあります。</p>
 
-<h2 data-en="FOR EVERYONE" class="blue">社員一人一人が気を付けること（総務省）</h2>
+<h2 id="s12" data-en="FOR EVERYONE" class="blue">社員一人一人が気を付けること（総務省）</h2>
 <p>サイバーセキュリティ基本法第9条は、国民にもサイバーセキュリティへの関心と理解を深め、必要な注意を払うよう努めることを求めています。総務省の「国民のためのサイバーセキュリティサイト」は、一般の利用者が最低限意識してほしいこととして、次の3つを挙げています。</p>
 <ol>
 <li>推測できる簡単なパスワードを利用しないようにしよう</li>
@@ -608,7 +619,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>その他に意識してほしいこととして、セキュリティ対策ソフトを使う、古い<a href="./wifi.html" style="color:#111111;text-decoration:underline;">Wi-Fi</a>機器を使わない、個人を特定できる情報を不用意に公開しない、使わなくなった機器を放置しない、の4つも挙げています。職場での対策は、システムを利用する人向け、システムを管理する人向け、経営層向けの3つに分けて説明しています。会社で社員に伝えるときは、この3つと、IPAの情報セキュリティ6か条を合わせて1枚にすると、パスワード、更新、不審なリンクという共通の3点が重なって見えます。社員教育の進め方は<a href="./kyoiku.html" style="color:#111111;text-decoration:underline;">社員のセキュリティ教育</a>にまとめています。</p>
 <p>家庭のルーターやネットワークカメラなどのIoT機器も、初期のパスワードのままだと乗っ取られて攻撃に使われることがあります。総務省はIoT機器の対策の取り組み（NOTICE）を、システム・サービス別の対策の1つとして案内しています。テレワークで自宅の機器から会社につなぐ場合は、自宅の機器も会社の入口の一部になります（<a href="./telework.html" style="color:#111111;text-decoration:underline;">テレワークのセキュリティ</a>）。</p>
-<h2 data-en="CONTACTS" class="amber">サイバーセキュリティの公的な相談先</h2>
+<h2 id="s13" data-en="CONTACTS" class="amber">サイバーセキュリティの公的な相談先</h2>
 <p>被害に遭ったとき、または対策を相談したいときの、公的な窓口です。番号と受付時間は各機関の公式ページの記載によります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>窓口</th><th>使う場面</th><th>受け付け方</th></tr></thead><tbody>
 <tr><td class="n">警察（最寄りの警察署、都道府県警察のサイバー犯罪相談窓口）</td><td>ランサムウェア、不正アクセス、不正送金などの被害の通報・相談</td><td>電話、窓口、オンライン受付</td></tr>
@@ -617,7 +628,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">個人情報保護委員会</td><td>個人情報が漏れた、または漏れたおそれがあるときの報告</td><td>オンラインの報告フォーム</td></tr>
 </tbody></table></div>
 <p>連絡する順番と、それぞれに何を伝えるかは<a href="./sareta.html" style="color:#111111;text-decoration:underline;">サイバー攻撃されたら最初にやること</a>に、民間の相談先も含めた一覧は<a href="./soudan.html" style="color:#111111;text-decoration:underline;">情シスがいない会社のセキュリティの相談先</a>にまとめています。</p>
-<h2 data-en="WORDS" class="amber">サイバーセキュリティでよく出る言葉</h2>
+<h2 id="s14" data-en="WORDS" class="amber">サイバーセキュリティでよく出る言葉</h2>
 <p>サイバーセキュリティの資料でよく出てくるのに、意味が分かりにくい言葉を短く説明します。製品の名前（UTM、EDR、WAF、SOCなど）は<a href="./yougo.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ用語集</a>にまとめています。</p>
 <ul>
 <li>脆弱性（ぜいじゃくせい）：ソフトや機器の、犯人に悪用される欠陥。メーカーが直す更新を出すので、当てれば塞がる。</li>
@@ -632,17 +643,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=cybersecurity" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 <!-- round16 -->
-<h2 data-en="EMERGENCY PACKAGE">サイバーセキュリティ緊急対策パッケージ（2026年11月6日）：4つの柱と中小企業に関わること</h2>
+<h2 id="s15" data-en="EMERGENCY PACKAGE">サイバーセキュリティ緊急対策パッケージ（2026年11月6日）：4つの柱と中小企業に関わること</h2>
 <p>サイバーセキュリティ緊急対策パッケージは、サイバーセキュリティに関する関係閣僚会議が2026年11月6日に決めた、政府の当面の施策のまとめです。決定文は、最近の<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>の多くで、既知の脆弱性の放置、サイトの設定の不備、開発時の対策の不足など、自社や委託先の基本的な対策が足りていなかったと書いています。そのうえで、AIの進展によってこうした隙が短い時間で大規模に突かれるようになった、と位置づけています。</p>
 <p>パッケージは4つの柱でできています。</p>
 <ol><li>AIも活用した基本的な対策の徹底：既知の脆弱性への対応、正しい設定、委託先の管理を「当たり前」にし、保有する個人情報を必要な範囲に絞る。IPAに、高性能のAIを使い、模擬的な攻撃テスト（<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテスト</a>）を行う「トップガン人材」などのチームを11月中に立ち上げる。</li><li>情報収集・集約、捜査・分析体制の強化：攻撃の情報を国家サイバー統括室を中心に集めて分析し、社会に共有する。</li><li>サイバー攻撃への対処の戦略的な実施：政府主導の脅威ハンティング（攻撃の痕跡を能動的に探すこと）などを進める。</li><li>被害者支援・被害拡大防止策の強化：警察の相談窓口や無料の相談窓口を整える。</li></ol>
@@ -655,7 +661,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td>SCS評価制度</td><td>経済産業省と国家サイバー統括室が作る、取引先に求める対策の水準を星で示す制度（<a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度</a>）</td><td>令和9年3月頃に運用開始</td></tr>
 </tbody></table></div>
 <p>パッケージは関係閣僚会議の決定で、法律ではありません。決定文の中で中小企業に新しい義務を課す施策は確認できず（未確認）です。ただし決定文は、政府・自治体・企業を問わず、発注者・委託先・経営層のそれぞれが責任を持って基本的な対策を講じる、と書いています。決定文が挙げた「既知の脆弱性の放置」と「設定の不備」は、外からの診断で見つけられる種類の穴です。</p>
-<h2 data-en="SECTOR RULES">業種ごとのサイバーセキュリティの決まり：政府機関・重要インフラ・病院・医療機器</h2>
+<h2 id="s16" data-en="SECTOR RULES">業種ごとのサイバーセキュリティの決まり：政府機関・重要インフラ・病院・医療機器</h2>
 <p>サイバーセキュリティ基本法は一般の会社に細かい義務を課していませんが、業種によっては国が決めた基準や、別の法令の義務があります。主なものを並べます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>対象</th><th>決まりの名前</th><th>中身</th></tr></thead><tbody>
 <tr><td>国の行政機関と独立行政法人</td><td>政府機関等のサイバーセキュリティ対策のための統一基準群（令和7年度版）</td><td>サイバーセキュリティ戦略本部が2025年6月27日に決定。政府機関の対策の基準で、委託先に求める対策も含む</td></tr>
@@ -681,6 +687,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>第7条で、IT企業以外を含む「その他の事業者」に、自主的かつ積極的にサイバーセキュリティの確保に努め、国の施策に協力するよう努めることを求めています。書き方は努力義務で、罰則はありません。国への届出や被害の報告の義務がかかるのは、サイバー対処能力強化法の基幹インフラの事業者です。</p>
 <h3>能動的サイバー防御とは何ですか？</h3>
 <p>重大なサイバー攻撃を被害が出る前に見つけて止める国の取り組みで、2025年5月に成立したサイバー対処能力強化法と整備法が根拠です。官民連携の強化、通信情報の利用、攻撃に使われるサーバーなどへのアクセス・無害化措置の3つを柱にしています。法律の施行は2026年10月1日で、通信情報の利用は2027年秋の予定です。</p>
+<details class="more-q"><summary>ほかの質問を見る（20件）</summary>
 <h3>国家サイバー統括室とは何ですか？NISCとの違いは？</h3>
 <p>内閣官房に置かれた日本全体のサイバー対策の司令塔の組織で、2025年7月1日に、内閣サイバーセキュリティセンター（NISC）を改組して発足しました。長は内閣サイバー官です。古い資料でNISCと書かれている窓口や資料は、今は国家サイバー統括室（ウェブサイトは cyber.go.jp）に引き継がれています。</p>
 <h3>日本のサイバーセキュリティ戦略は最新版がいつですか？</h3>
@@ -722,10 +729,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>よく出るものは、NCO（国家サイバー統括室）、IPA（情報処理推進機構）、JPCERT/CC（JPCERTコーディネーションセンター）、<a href="./csirt.html" style="color:#111111;text-decoration:underline;">CSIRT</a>（社内の事故対応チーム）、SOC（監視の拠点）、EDR（パソコンの監視と対処の仕組み）、MFA（多要素認証）、WAF（サイトへの攻撃の通信を止める仕組み）、VPN（社外から社内に入る暗号化した通り道）です。ほかの言葉は <a href="./yougo.html" style="color:#111111;text-decoration:underline;">セキュリティ用語集</a> にまとめています。</p>
 <h3>サイバーセキュリティにAIはどう使われていますか？量子コンピュータの影響は？</h3>
 <p>両方の向きで使われています。2026年11月の緊急対策パッケージは、AIによって脆弱性の発見から攻撃までの時間が短くなったと書き、守る側として、IPAに高性能のAIを使ったペネトレーションテストのチームを置くこと、政府システムや自治体のサイトでAIを使った脆弱性診断を行うことを挙げています。量子技術の進展については、高性能AIの悪用と並べて、将来の脅威への備えとして中長期に検討する課題としています。</p>
+</details>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年12月2日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年12月2日確認）（24件）</summary>
   <ul>
     <li>e-Gov法令検索 サイバーセキュリティ基本法（平成26年法律第104号、2026年10月1日施行の版） <a href="https://laws.e-gov.go.jp/law/426AC1000000104" target="_blank" rel="noopener">laws.e-gov.go.jp/law/426AC1000000104</a></li>
     <li>e-Gov法令検索 重要電子計算機に対する不正な行為による被害の防止に関する法律（令和7年法律第42号） <a href="https://laws.e-gov.go.jp/law/507AC0000000042" target="_blank" rel="noopener">laws.e-gov.go.jp/law/507AC0000000042</a></li>
@@ -752,7 +759,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>経済産業省 サプライチェーン強化に向けたセキュリティ対策評価制度 <a href="https://www.meti.go.jp/policy/netsecurity/scs.html" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/scs.html</a></li>
     <li>IPA 2024年度 中小企業における情報セキュリティ対策の実態調査 <a href="https://www.ipa.go.jp/security/reports/sme/sme-survey2024.html" target="_blank" rel="noopener">www.ipa.go.jp/security/reports/sme/sme-survey2024.html</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -769,15 +776,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./scs.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">SCS評価制度（星3・星4）</div></a>
     <a href="./yougo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーセキュリティ用語集</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=cybersecurity" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

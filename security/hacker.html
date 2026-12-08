@@ -460,6 +460,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -481,9 +492,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>ホワイトハッカーは、サイバー攻撃と同じ技術を、システムの持ち主の承諾を得て守るために使う人です。犯人のハッキングと技術は同じで、違いは承諾の有無だけです。不正アクセス禁止法は承諾を得た行為を不正アクセスから外しており、承諾なしに入れる状態にすれば3年以下の拘禁刑または100万円以下の罰金です（第11条）。</div>
+<div class="answer"><b>結論</b>ホワイトハッカーは、サイバー攻撃と同じ技術を、システムの持ち主の承諾を得て守るために使う人です。犯人のハッキングと技術は同じで、違いは承諾の有無だけです。不正アクセス禁止法は承諾を得た行為を不正アクセスから外しており、承諾なしに入れる状態にすれば3年以下の拘禁刑または100万円以下の罰金です（第11条）。</div><details class="toc"><summary>この記事の目次（12）</summary><ol><li><a href="#s1">ホワイトハッカーとは：持ち主の承諾を得て、攻撃と同じ手順で守る人</a></li><li><a href="#s2">ハッカーとは・クラッカーとの違い</a></li><li><a href="#s3">ハッキングとは：分かりやすく言うと、鍵の無い人が入れる状態を作ること</a></li><li><a href="#s4">ハッキングの罪：どの法律で、何年以下か</a></li><li><a href="#s5">許可を得た診断と不正アクセスの違い：分けるのは書面の承諾</a></li><li><a href="#s6">ペネトレーションテストとは・侵入テストとは</a></li><li><a href="#s7">ホワイトハッカーに依頼する費用：試す範囲で桁が変わる</a></li><li><a href="#s8">ホワイトハッカーの会社に頼むときに確かめる6つ</a></li><li><a href="#s9">「ハッキングされました」と思ったら（会社のサイト・メール）</a></li><li><a href="#s10">ハッキングされたか調べる方法（会社のメール・サイト・VPN機器）</a></li><li><a href="#s11">ハッキングを予防する：中小企業が先にやること</a></li><li><a href="#s12">ホワイトハッカーになるには：国の育成の場と、練習してよい場所</a></li></ol></details>
 
-<h2 data-en="WHITE HAT HACKER" class="blue">ホワイトハッカーとは：持ち主の承諾を得て、攻撃と同じ手順で守る人</h2>
+<h2 id="s1" data-en="WHITE HAT HACKER" class="blue">ホワイトハッカーとは：持ち主の承諾を得て、攻撃と同じ手順で守る人</h2>
 <p>ホワイトハッカーは、<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>と同じ知識と技術を、システムを守るために使う人を指す呼び名です。会社の担当者から見ると、ホワイトハッカーに頼む仕事は「自社のサイトやメール、<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>を、犯人と同じ手順で外から試してもらい、入られる穴を先に見つけてもらうこと」です。英語ではエシカルハッカー（倫理的なハッカー）、ホワイトハットハッカーとも呼ばれます。</p>
 <p>ホワイトハッカーという言葉には、法律や国の制度で決まった定義がありません。「ホワイトハッカー」という名前の国家資格もありません。サイバー攻撃をする人と同じ技術を使うので、技術の中身では区別できません。区別は、調べる相手のシステムを管理する人から承諾を得ているかどうかで付きます。日本の<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>禁止法も、同じ行為を「承諾を得てするもの」かどうかで、犯罪かどうかを分けています（後の節）。</p>
 <h3>会社がホワイトハッカーに頼む仕事</h3>
@@ -498,7 +509,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ホワイトハッカーの資格は無いため、頼む先の技術者を確かめる手がかりとしては、国家資格の情報処理安全確保支援士（登録セキスペ）があります。IPAの発表では、2026年10月1日時点の登録者は26,424名です。登録セキスペは、IPAの検索サービスで、利用登録なしに公開情報を調べられます（探し方は<a href="./soudan.html" style="color:#111111;text-decoration:underline;">サイバー攻撃の相談窓口一覧</a>に書いています）。ただし、登録セキスペであることは知識の証明であり、ペネトレーションテストの経験の証明ではありません。経験は、過去の診断の件数と報告書の見本で確かめます。</p>
 <p>なお、当社のサービス名「ホワイトハック」と、人を指す「ホワイトハッカー」は別の言葉です。違いは<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハックとは</a>のページに書いています。</p>
 
-<h2 data-en="HACKER AND CRACKER" class="amber">ハッカーとは・クラッカーとの違い</h2>
+<h2 id="s2" data-en="HACKER AND CRACKER" class="amber">ハッカーとは・クラッカーとの違い</h2>
 <p>ハッカーは、もともと悪い意味の言葉ではありません。インターネットの用語集として1996年に公開されたRFC 1983（Internet Users' Glossary）は、ハッカーを、システム、特にコンピューターやネットワークの中の仕組みを深く理解することを楽しむ人と説明しています。そのうえで、悪い意味で「ハッカー」と言うのは誤用で、その場合は「クラッカー」が正しいと書いています。同じ用語集は、クラッカーを、許可なくコンピューターに入ろうとする人としています。</p>
 <p>日本の報道や日常の会話では、許可なく入る人もハッカーと呼ばれることが多く、言葉の使い分けは定着していません。そこで、帽子の色で呼び分ける言い方が使われます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>呼び名</th><th>持ち主の承諾</th><th>していること</th><th>日本の法律での扱い</th></tr></thead><tbody>
@@ -508,7 +519,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>会社の担当者が覚えておくことは1つです。「頼まれていないのに、貴社のサイトの穴を見つけました」と連絡してくる人や会社は、承諾なしに調べた可能性があります。その連絡が営業の入口になっている場合でも、まず調べ方が法律の範囲かどうかを確かめ、必要なら警察のサイバー犯罪相談窓口に相談します。善意で他社の穴を見つけた人の正しい連絡先は、後の節のIPAの届出制度です。</p>
 
-<h2 data-en="WHAT IS HACKING" class="blue">ハッキングとは：分かりやすく言うと、鍵の無い人が入れる状態を作ること</h2>
+<h2 id="s3" data-en="WHAT IS HACKING" class="blue">ハッキングとは：分かりやすく言うと、鍵の無い人が入れる状態を作ること</h2>
 <p>ハッキングという言葉も、法律の用語ではありません。法律が処罰の対象にしているのは「不正アクセス行為」で、不正アクセス禁止法の第2条4項が3つの形を定めています。総務省の説明に沿って言い換えると、次のとおりです。</p>
 <ol>
 <li>他人のIDと<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を入力して、本来は使う権限が無いのに使える状態にする。</li>
@@ -530,7 +541,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>他人のIDとパスワードを使った399件で、IDとパスワードをどう手に入れたかを見ると、「パスワードの設定・管理の甘さにつけ込んで入手」が84件、「フィッシングサイトから入手」が77件です。悪用されたサービスは「社員・会員用等の専用サイト」が122件（30.6%）で最も多く、次いでコミュニティサイト92件、ネットショッピング67件、ネットバンキング46件でした。検挙された人の年齢は20代が91人、14〜19歳が81人、30代が41人です。</p>
 <p>数字から分かるのは、映画のように画面に文字が流れて入るハッキングよりも、使い回されたパスワードやフィッシングで盗まれたIDで、正面のログイン画面から入る手口が大半だということです。会社の守りとしては、<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>と<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者のアカウント削除</a>が、この数字に直接対応します。ただし、検挙件数は捕まった件数で、VPN機器の穴を突くような攻撃は海外から行われ、検挙に至らないものが多い点に注意が要ります。IPAへの届出では、VPN機器の穴を入口にした<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>が主な被害として挙がっています（最後の節）。</p>
 
-<h2 data-en="IS HACKING A CRIME" class="amber">ハッキングの罪：どの法律で、何年以下か</h2>
+<h2 id="s4" data-en="IS HACKING A CRIME" class="amber">ハッキングの罪：どの法律で、何年以下か</h2>
 <p>ハッキングに関わる罪は、不正アクセス禁止法と刑法に分かれています。2025年6月1日から、懲役と禁錮は拘禁刑に一本化されました。下の表は、e-Gov法令検索に載っている現行の条文（不正アクセス禁止法は2025年6月1日施行の版、刑法は2026年5月21日施行の版）で確認したものです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>行為</th><th>法律と条文</th><th>罰則</th></tr></thead><tbody>
 <tr><td class="n">不正アクセス行為（他人のIDとパスワードを使う、穴を突いて入る）</td><td>不正アクセス禁止法 第3条・第11条</td><td>3年以下の拘禁刑または100万円以下の罰金</td></tr>
@@ -545,7 +556,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>2025年の検挙事例として公表資料には、盗んだIDとパスワードで通信会社のサーバーに入りeSIMを不正に取得した中高生3人の事件や、<a href="./genai.html" style="color:#111111;text-decoration:underline;">生成AI</a>を一部使って大手ECサイトに似せたフィッシングサイトを公開した事件（識別符号不正要求行為）が載っています。同じ年に不正アクセス禁止法違反で補導または検挙された人の最年少は10歳です。好奇心やいたずらでも、罪になるかどうかは目的ではなく行為で決まります。</p>
 <p>社員が業務で知ったIDとパスワードを使って、退職後に元の会社のシステムに入る行為も、同じ第3条の不正アクセス行為です。公表資料のアクセス管理者向けの注意にも、元従業員や委託先によるものが挙がっています。</p>
 
-<h2 data-en="WRITTEN CONSENT" class="blue">許可を得た診断と不正アクセスの違い：分けるのは書面の承諾</h2>
+<h2 id="s5" data-en="WRITTEN CONSENT" class="blue">許可を得た診断と不正アクセスの違い：分けるのは書面の承諾</h2>
 <p>ホワイトハッカーの診断も、犯人のハッキングも、パソコンの上で起きることは同じです。不正アクセス禁止法の第2条4項は、不正アクセス行為の定義から「アクセス管理者がするもの」と「アクセス管理者の承諾を得てするもの」を外しています。つまり、許可を得た診断と不正アクセスを分けるのは、技術ではなく、システムを管理する人の承諾です。</p>
 <h3>承諾をくれるのは誰か</h3>
 <p>法律の言う「アクセス管理者」は、そのコンピューターの動作を管理する人です。会社のサイトの場合、次の点に気を付けます。</p>
@@ -570,7 +581,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>IPAは、2018年のホワイトハッカー勉強会の資料で、稼働中のサイトを調べると意図せず止めてしまったり、不正アクセスとして訴えられたりするおそれがあるとして、自分が管理するシステム以外を調べないよう呼びかけています。他社のサイトの穴に偶然気付いた場合は、IPAの「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>早期警戒パートナーシップ」に届け出ると、IPAがサイトの運営者に連絡します。</p>
 <p>IPAの届出状況（2026年10月22日公開）では、2026年7〜9月のサイトに関する届出は61件、受付開始からの累計は13,666件です。同じ期間に修正が完了した19件のうち15件（79%）は、運営者に連絡してから90日以内に直っていました。自社にIPAから脆弱性の連絡が届いたときは、迷惑メールと決めつけず、IPAの公式サイトに載っている連絡先に自分から問い合わせて確かめてから対応します。</p>
 
-<h2 data-en="PENETRATION TEST" class="amber">ペネトレーションテストとは・侵入テストとは</h2>
+<h2 id="s6" data-en="PENETRATION TEST" class="amber">ペネトレーションテストとは・侵入テストとは</h2>
 <p>ペネトレーションテストは、侵入テストとも呼ばれ、ホワイトハッカーに頼む仕事の中心です。米国の標準を作るNISTの文書SP 800-115は、ペネトレーションテストを、評価する人が現実の攻撃をまねて、アプリやシステム、ネットワークの守りをすり抜ける方法を探す試験と定めています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>検査</th><th>確かめること</th><th>終わり方</th></tr></thead><tbody>
 <tr><td class="n">脆弱性診断</td><td>穴があるか、どこにいくつあるか</td><td>穴の一覧と危険の大きさ</td></tr>
@@ -579,7 +590,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>経済産業省の情報セキュリティサービス基準（第4版）では、ペネトレーションテストは脆弱性診断のオプションという扱いです。種類ごとの料金と、頼める会社の比較は<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>と<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>に、公式サイトの事実だけで載せています。バグバウンティも、どこまで試してよいかを公開の規約で先に決め、その範囲の承諾として扱う仕組みです。</p>
 
-<h2 data-en="COST TO HIRE" class="blue">ホワイトハッカーに依頼する費用：試す範囲で桁が変わる</h2>
+<h2 id="s7" data-en="COST TO HIRE" class="blue">ホワイトハッカーに依頼する費用：試す範囲で桁が変わる</h2>
 <p>会社がホワイトハッカーに頼む仕事は、多くが「ペネトレーションテスト（疑似攻撃）」か「脆弱性診断」です。公式サイトに載っている料金の例を、試す範囲ごとに並べました（詳しくは<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>）。</p>
 <div style="overflow-x:auto;"><table class="cmp"><thead><tr><th>試す範囲</th><th>公式の料金の例</th></tr></thead><tbody>
 <tr><td>Webアプリ（会員機能・ログインのあるサイト）</td><td>CyberCrew 20万円〜（税別、CMS・WordPress）／lanjut 1対象45万円（税別）</td></tr>
@@ -590,7 +601,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>依頼するときは、試してよい範囲と日時を書面で決めます。書面の承諾が無い検査は、頼んだ側も不正アクセスに問われるおそれがあります（上の「許可を得た診断と不正アクセスの違い」）。頼み方と料金は<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>にまとめています。</p>
 
-<h2 data-en="HIRING A WHITE HAT" class="blue">ホワイトハッカーの会社に頼むときに確かめる6つ</h2>
+<h2 id="s8" data-en="HIRING A WHITE HAT" class="blue">ホワイトハッカーの会社に頼むときに確かめる6つ</h2>
 <ol>
 <li>承諾書を先に求めるか: 対象と期間と止める手順を書面にしてから始める会社か。書面無しに「すぐ見ます」と言う会社は避ける。</li>
 <li>誰が試すか: 担当する技術者の資格（登録セキスペなど）と、同じ規模の診断の経験。</li>
@@ -601,7 +612,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>情シスがいない会社が外に任せる形の全体は<a href="./hikaku.html" style="color:#111111;text-decoration:underline;">中小企業のサイバーセキュリティ会社の比較</a>に、外注できる業務の分け方は<a href="./gaichu.html" style="color:#111111;text-decoration:underline;">中小企業のセキュリティ外注</a>にまとめています。</p>
 
-<h2 data-en="HACKED" class="amber">「ハッキングされました」と思ったら（会社のサイト・メール）</h2>
+<h2 id="s9" data-en="HACKED" class="amber">「ハッキングされました」と思ったら（会社のサイト・メール）</h2>
 <p>「ハッキングされた」と感じる場面は、大きく3つに分かれます。どれに当たるかで、最初にすることが違います。</p>
 <h3>1. 「あなたのパソコンをハッキングした」というメールが届いた</h3>
 <p>アダルトサイトを見ている姿を撮った、ばらまかれたくなければビットコインを払え、という脅しのメールです。IPAは2018年から注意を呼びかけており、送信元が受信した人自身のアドレスに偽装されている場合があること、過去に使ったパスワードが書かれている場合があること、映像の添付やリンクは無く、払わなかったために映像がばらまかれた事例は確認されていないことを説明しています。IPAの勧める対処は、無視して仮想通貨を払わないこと、書かれたパスワードを今も使っていれば変え、2段階認証を設定することです。送信元の表示は偽装できるため、自分のアドレスから届いたように見えても、それだけで乗っ取られた証拠にはなりません。社員に届く偽メールの見分け方は<a href="./phishing.html" style="color:#111111;text-decoration:underline;">会社のフィッシング・迷惑メール対策</a>に書いています。</p>
@@ -617,17 +628,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=hacker" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 <!-- round16 -->
-<h2 data-en="CHECK">ハッキングされたか調べる方法（会社のメール・サイト・VPN機器）</h2><p>会社がハッキングされたかどうかは、犯人が入るときに通る場所の記録で確かめます。パソコンの画面がおかしくなるより先に、ログイン履歴や設定に跡が残ることが多いからです。社内にセキュリティ担当がいない会社でも、次の4か所は管理者の画面から見られます。</p><h3>1. メールアカウント（Microsoft 365・Google Workspace）</h3><ul><li>ログイン履歴に、行ったことの無い国や、誰も働いていない深夜のログインが無いか。</li><li>受信したメールを外部のアドレスへ自動で転送する設定や、特定のメールを自動で消す設定が、知らないうちに作られていないか。取引先との請求のメールを盗み見るために、犯人がよく作る設定です。</li><li>送信済みに、覚えのないメールが無いか。取引先から「変なメールが届いた」と言われたら、まずここを見ます。</li></ul><p>設定の場所は<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceのセキュリティ設定</a>に、振込先の変更を求める偽メールの見分け方は<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺の対策</a>に書いています。</p><h3>2. 会社のサイト</h3><ul><li>CMSの管理画面に、作った覚えのない管理者のユーザーが無いか。</li><li>Googleで「site:自社のドメイン」と検索して、扱っていない商品名や外国語のページが出てこないか。</li><li>スマホと、検索結果からのリンクの両方で開いて、別のサイトに飛ばされないか。</li></ul><h3>3. VPN機器・ルーター</h3><ul><li>機器のソフト（ファームウェア）の版が、メーカーの注意喚起に載った版のままになっていないか。</li><li>ログに、深夜の成功したログインや、知らないアカウントが無いか。メーカーが侵入の跡の確かめ方を公開している場合は、その手順で確かめます。</li></ul><p>警察庁の2025年の集計では、ランサムウェアの侵入経路とされた機器71件のうち31件は最新のパッチを当てていました。更新した後も、更新の前に入られていないかを確かめる必要があります。</p><h3>4. パソコン</h3><ul><li>ファイルの名前の末尾が見慣れない文字に変わり、開けなくなっていないか（ランサムウェア）。</li><li>入れた覚えのない遠隔操作ソフトが無いか。偽のセキュリティ警告から電話をかけ、入れさせられる例があります。</li></ul><p>1つでも当てはまれば、ハッキングされた前提で動きます。パソコンの電源は切らずにネットワークから外し、記録を消さないようにして、<a href="./sareta.html" style="color:#111111;text-decoration:underline;">サイバー攻撃されたら最初にやること</a>の順に進めます。whitehack.jp のような外からの無料チェックで分かるのは、今見えている穴の数です。既に入られているかどうかは、上の4か所の記録で確かめます。</p><h2 data-en="PREVENTION">ハッキングを予防する：中小企業が先にやること</h2><p>IPAは、中小企業がまず取り組む対策として「情報セキュリティ5か条」を示しています。1つ目がOSやソフトウェアを常に最新の状態にすること、2つ目が<a href="./antivirus.html" style="color:#111111;text-decoration:underline;">ウイルス対策ソフト</a>を入れること、3つ目がパスワードを強くすること、4つ目が共有設定を見直すこと、5つ目が脅威や攻撃の手口を知ることです。5か条に取り組むと宣言すると、IPAの「<a href="./action.html" style="color:#111111;text-decoration:underline;">SECURITY ACTION</a>」の一つ星を使えます。</p><p>このページで見てきた数字に当てはめると、会社の予防は次の順になります。</p><ol><li>メールと社外から使うサービスに多要素認証を入れる。2025年に検挙された不正アクセス407件のうち399件は、他人のIDとパスワードを使う手口でした。パスワードが漏れても、2つ目の確認でログインを止められます（<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証の入れ方</a>）。</li><li>パスワードを使い回さない。IDとパスワードの入手の手口では、パスワードの設定や管理の甘さにつけ込んだものが84件、フィッシングサイトから入手したものが77件でした（<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワードの管理</a>）。</li><li>退職した人と使っていない人のアカウントを消す。元従業員が知っているIDとパスワードで入る例も公表資料に載っています。</li><li>VPN機器・ルーター・サイトのCMSを更新する。パソコンだけでなく、インターネットにつながる機器はすべて更新の対象です。警察庁の集計では、ランサムウェアの侵入経路の6割以上がVPN機器でした。</li><li>電話やメールでパスワードを聞かれても答えない、と社内で決める。管理者を名乗る電話で聞き出す手口は、IPAが古くから注意を呼びかけているソーシャルエンジニアリングです。</li></ol><p>自社の対策の抜けは、<a href="./checklist.html" style="color:#111111;text-decoration:underline;">中小企業のセキュリティ対策チェックリスト</a>で1つずつ確かめられます。</p><h2 data-en="BECOME">ホワイトハッカーになるには：国の育成の場と、練習してよい場所</h2><p>ホワイトハッカーになるための決まった資格や学校はありません。技術を身に付ける場として、国の機関が運営する育成の場と、練習用に作られた大会があります。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>名前</th><th>運営</th><th>対象</th><th>中身</th></tr></thead><tbody><tr><td>セキュリティ・キャンプ全国大会</td><td>IPAが事務局</td><td>22歳以下（13歳以上）</td><td>応募課題の書類審査に通った人が参加する。ほかに25歳以下のネクスト、15歳以下のジュニア、各地のミニキャンプがある</td></tr><tr><td>SecHack365</td><td>NICT（情報通信研究機構）</td><td>25歳以下</td><td>1年間かけてセキュリティの課題に取り組む長期のハッカソン</td></tr><tr><td>SECCON</td><td>SECCON事務局（JNSA事務局内）</td><td>大会ごとに定める</td><td>CTF（旗取り形式の技術の競技）。SECCON 15は2027年2月20〜21日の開催と公式サイトに掲載</td></tr><tr><td>情報処理安全確保支援士（登録セキスペ）</td><td>IPA（試験と登録）</td><td>年齢制限なし</td><td>国家資格。2026年10月1日時点の登録者は26,424名</td></tr></tbody></table></div><p>年齢の条件は、IPAとNICTの公式サイトの記載です。社会人や年齢の条件を超えた人は、登録セキスペの勉強と、CTFや練習用に公開された環境での練習が中心になります。</p><p>練習で気を付けることは1つです。IPAは2018年のホワイトハッカー勉強会の資料で、自分が管理するシステム以外を調べないよう呼びかけています。稼働中の他人のサイトを「練習」として調べると、承諾が無い限り不正アクセス禁止法の対象になり得ます。練習は、自分で用意した環境か、CTFのように試すことが許された場で行います。会社が社内で人を育てるか外に任せるかの考え方は、<a href="./jinzai.html" style="color:#111111;text-decoration:underline;">セキュリティ人材の確保</a>にまとめています。</p>
+<h2 id="s10" data-en="CHECK">ハッキングされたか調べる方法（会社のメール・サイト・VPN機器）</h2><p>会社がハッキングされたかどうかは、犯人が入るときに通る場所の記録で確かめます。パソコンの画面がおかしくなるより先に、ログイン履歴や設定に跡が残ることが多いからです。社内にセキュリティ担当がいない会社でも、次の4か所は管理者の画面から見られます。</p><h3>1. メールアカウント（Microsoft 365・Google Workspace）</h3><ul><li>ログイン履歴に、行ったことの無い国や、誰も働いていない深夜のログインが無いか。</li><li>受信したメールを外部のアドレスへ自動で転送する設定や、特定のメールを自動で消す設定が、知らないうちに作られていないか。取引先との請求のメールを盗み見るために、犯人がよく作る設定です。</li><li>送信済みに、覚えのないメールが無いか。取引先から「変なメールが届いた」と言われたら、まずここを見ます。</li></ul><p>設定の場所は<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceのセキュリティ設定</a>に、振込先の変更を求める偽メールの見分け方は<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺の対策</a>に書いています。</p><h3>2. 会社のサイト</h3><ul><li>CMSの管理画面に、作った覚えのない管理者のユーザーが無いか。</li><li>Googleで「site:自社のドメイン」と検索して、扱っていない商品名や外国語のページが出てこないか。</li><li>スマホと、検索結果からのリンクの両方で開いて、別のサイトに飛ばされないか。</li></ul><h3>3. VPN機器・ルーター</h3><ul><li>機器のソフト（ファームウェア）の版が、メーカーの注意喚起に載った版のままになっていないか。</li><li>ログに、深夜の成功したログインや、知らないアカウントが無いか。メーカーが侵入の跡の確かめ方を公開している場合は、その手順で確かめます。</li></ul><p>警察庁の2025年の集計では、ランサムウェアの侵入経路とされた機器71件のうち31件は最新のパッチを当てていました。更新した後も、更新の前に入られていないかを確かめる必要があります。</p><h3>4. パソコン</h3><ul><li>ファイルの名前の末尾が見慣れない文字に変わり、開けなくなっていないか（ランサムウェア）。</li><li>入れた覚えのない遠隔操作ソフトが無いか。偽のセキュリティ警告から電話をかけ、入れさせられる例があります。</li></ul><p>1つでも当てはまれば、ハッキングされた前提で動きます。パソコンの電源は切らずにネットワークから外し、記録を消さないようにして、<a href="./sareta.html" style="color:#111111;text-decoration:underline;">サイバー攻撃されたら最初にやること</a>の順に進めます。whitehack.jp のような外からの無料チェックで分かるのは、今見えている穴の数です。既に入られているかどうかは、上の4か所の記録で確かめます。</p><h2 id="s11" data-en="PREVENTION">ハッキングを予防する：中小企業が先にやること</h2><p>IPAは、中小企業がまず取り組む対策として「情報セキュリティ5か条」を示しています。1つ目がOSやソフトウェアを常に最新の状態にすること、2つ目が<a href="./antivirus.html" style="color:#111111;text-decoration:underline;">ウイルス対策ソフト</a>を入れること、3つ目がパスワードを強くすること、4つ目が共有設定を見直すこと、5つ目が脅威や攻撃の手口を知ることです。5か条に取り組むと宣言すると、IPAの「<a href="./action.html" style="color:#111111;text-decoration:underline;">SECURITY ACTION</a>」の一つ星を使えます。</p><p>このページで見てきた数字に当てはめると、会社の予防は次の順になります。</p><ol><li>メールと社外から使うサービスに多要素認証を入れる。2025年に検挙された不正アクセス407件のうち399件は、他人のIDとパスワードを使う手口でした。パスワードが漏れても、2つ目の確認でログインを止められます（<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証の入れ方</a>）。</li><li>パスワードを使い回さない。IDとパスワードの入手の手口では、パスワードの設定や管理の甘さにつけ込んだものが84件、フィッシングサイトから入手したものが77件でした（<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワードの管理</a>）。</li><li>退職した人と使っていない人のアカウントを消す。元従業員が知っているIDとパスワードで入る例も公表資料に載っています。</li><li>VPN機器・ルーター・サイトのCMSを更新する。パソコンだけでなく、インターネットにつながる機器はすべて更新の対象です。警察庁の集計では、ランサムウェアの侵入経路の6割以上がVPN機器でした。</li><li>電話やメールでパスワードを聞かれても答えない、と社内で決める。管理者を名乗る電話で聞き出す手口は、IPAが古くから注意を呼びかけているソーシャルエンジニアリングです。</li></ol><p>自社の対策の抜けは、<a href="./checklist.html" style="color:#111111;text-decoration:underline;">中小企業のセキュリティ対策チェックリスト</a>で1つずつ確かめられます。</p><h2 id="s12" data-en="BECOME">ホワイトハッカーになるには：国の育成の場と、練習してよい場所</h2><p>ホワイトハッカーになるための決まった資格や学校はありません。技術を身に付ける場として、国の機関が運営する育成の場と、練習用に作られた大会があります。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>名前</th><th>運営</th><th>対象</th><th>中身</th></tr></thead><tbody><tr><td>セキュリティ・キャンプ全国大会</td><td>IPAが事務局</td><td>22歳以下（13歳以上）</td><td>応募課題の書類審査に通った人が参加する。ほかに25歳以下のネクスト、15歳以下のジュニア、各地のミニキャンプがある</td></tr><tr><td>SecHack365</td><td>NICT（情報通信研究機構）</td><td>25歳以下</td><td>1年間かけてセキュリティの課題に取り組む長期のハッカソン</td></tr><tr><td>SECCON</td><td>SECCON事務局（JNSA事務局内）</td><td>大会ごとに定める</td><td>CTF（旗取り形式の技術の競技）。SECCON 15は2027年2月20〜21日の開催と公式サイトに掲載</td></tr><tr><td>情報処理安全確保支援士（登録セキスペ）</td><td>IPA（試験と登録）</td><td>年齢制限なし</td><td>国家資格。2026年10月1日時点の登録者は26,424名</td></tr></tbody></table></div><p>年齢の条件は、IPAとNICTの公式サイトの記載です。社会人や年齢の条件を超えた人は、登録セキスペの勉強と、CTFや練習用に公開された環境での練習が中心になります。</p><p>練習で気を付けることは1つです。IPAは2018年のホワイトハッカー勉強会の資料で、自分が管理するシステム以外を調べないよう呼びかけています。稼働中の他人のサイトを「練習」として調べると、承諾が無い限り不正アクセス禁止法の対象になり得ます。練習は、自分で用意した環境か、CTFのように試すことが許された場で行います。会社が社内で人を育てるか外に任せるかの考え方は、<a href="./jinzai.html" style="color:#111111;text-decoration:underline;">セキュリティ人材の確保</a>にまとめています。</p>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて当社が直すセキュリティ担当の代行です。ペネトレーションテストは、ドメインの所有確認と書面の承諾がそろってから、承諾の範囲だけで行います。承諾の無い他社のサイトを調べる依頼、パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
@@ -642,6 +648,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>他人のIDとパスワードを使う、穴を突くなどして入れる状態にすると、不正アクセス禁止法の第3条違反で3年以下の拘禁刑または100万円以下の罰金です。ウイルスを作る・使うと刑法第168条の2で3年以下の拘禁刑または50万円以下の罰金、不正送金などは電子計算機使用詐欺で10年以下の拘禁刑です。</p>
 <h3>ホワイトハッカーの診断は違法になりませんか？</h3>
 <p>不正アクセス禁止法の第2条4項は、アクセス管理者の承諾を得てする行為を不正アクセス行為の定義から外しています。対象、期間、してよいことを書いた承諾書を、権限のある人の署名で先に交わせば、診断は承諾の範囲の行為です。レンタルサーバーやクラウドの規約で禁じられている試験（DoS攻撃など）はしません。</p>
+<details class="more-q"><summary>ほかの質問を見る（24件）</summary>
 <h3>ペネトレーションテストと侵入テストは同じですか？</h3>
 <p>同じものです。NISTのSP 800-115は、評価する人が現実の攻撃をまねて、守りをすり抜ける方法を探す試験と定めています。穴の有無を洗い出す脆弱性診断に対し、ペネトレーションテストはその穴を使ってどこまで入れるかを確かめます。</p>
 <h3>ホワイトハッカーに頼める会社はどう探せばよいですか？</h3>
@@ -691,10 +698,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>あります。不正アクセス禁止法が犯罪から外しているのは、アクセス管理者の承諾を得た行為だけで、善意や腕前は関係ありません。承諾の範囲の外のサーバーに触れる、頼まれていない他社のサイトを調べる、といった行為は不正アクセスになり得ます。IPAは2018年の資料で、自分が管理するシステム以外を調べないよう呼びかけています。</p>
 <h3>ホワイトハッカーは日本に何人いますか？</h3>
 <p>ホワイトハッカーには資格も登録制度も無いため、人数を数えた公的な統計は確認できず（未確認）です。近い数字として、国家資格の情報処理安全確保支援士（登録セキスペ）の登録者は、IPAの発表で2026年10月1日時点で26,424名です。ただし登録セキスペは知識の証明で、全員が診断や侵入テストをしているわけではありません。</p>
+</details>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年11月30日確認）（22件）</summary>
   <ul>
     <li>e-Gov法令検索 不正アクセス行為の禁止等に関する法律（2025年6月1日施行の版） <a href="https://laws.e-gov.go.jp/law/411AC0000000128" target="_blank" rel="noopener">laws.e-gov.go.jp/law/411AC0000000128</a></li>
     <li>e-Gov法令検索 刑法（第168条の2・第168条の3・第234条の2・第246条の2） <a href="https://laws.e-gov.go.jp/law/140AC0000000045" target="_blank" rel="noopener">laws.e-gov.go.jp/law/140AC0000000045</a></li>
@@ -719,7 +726,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>NICT SecHack365 <a href="https://sechack365.nict.go.jp/" target="_blank" rel="noopener">sechack365.nict.go.jp/</a></li>
     <li>SECCON <a href="https://www.seccon.jp/" target="_blank" rel="noopener">www.seccon.jp/</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -736,15 +743,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./hitsuyo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業に脆弱性診断は必要か</div></a>
     <a href="./sareta.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバー攻撃されたら最初にやること</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=hacker" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

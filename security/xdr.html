@@ -464,6 +464,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -485,10 +496,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>XDRは、パソコンに加えてメール、アカウント、クラウド、ネットワークの記録を突き合わせ、攻撃を見つけて止めるところまでつなげる道具です（Microsoft・トレンドマイクロ）。MDRはEDRやXDRの見張りと対応を外の専門チームに任せるサービス、SOARは見つけた後の対応の手順を自動で進める道具です。社員が数十人までの会社が契約を考えるのは主にEDRとMDRで、XDR・SIEM・SOARは社内に監視の担当者がいる会社か、監視サービスの会社が中で使う道具です。</div>
+<div class="answer"><b>結論</b>XDRは、パソコンに加えてメール、アカウント、クラウド、ネットワークの記録を突き合わせ、攻撃を見つけて止めるところまでつなげる道具です（Microsoft・トレンドマイクロ）。MDRはEDRやXDRの見張りと対応を外の専門チームに任せるサービス、SOARは見つけた後の対応の手順を自動で進める道具です。社員が数十人までの会社が契約を考えるのは主にEDRとMDRで、XDR・SIEM・SOARは社内に監視の担当者がいる会社か、監視サービスの会社が中で使う道具です。</div><details class="toc"><summary>この記事の目次（11）</summary><ol><li><a href="#s1">EDR・XDR・MDR・NDR・SIEM・SOARの違い：「何を見るか」と「誰が動かすか」で分ける</a></li><li><a href="#s2">XDRとは：分かりやすく言うと、別々の守りの記録を1つの画面でつなげる道具</a></li><li><a href="#s3">MDRとは：EDR（やXDR）の見張りと対応を、外の専門チームに任せるサービス</a></li><li><a href="#s4">NDRとSIEMを短く：どちらも「読む人」がいて初めて動く</a></li><li><a href="#s5">SOARとは：見つけた後の対応の手順を、決めたとおりに自動で進める道具</a></li><li><a href="#s6">中小企業はどれを入れるか：4つの問いで決める</a></li><li><a href="#s7">EDR・MDRを入れる前に、社内で決めておく4つ</a></li><li><a href="#s8">XDR・MDRの見積もりで確かめる5つ</a></li><li><a href="#s9">EDRとは何の略で、何ができるか：記録、切り離し、ハンティング</a></li><li><a href="#s10">EDRとEPP・振る舞い検知・NDR・ITDRの違い</a></li><li><a href="#s11">EDRで検知できないもの：EDRキラー、入っていない機器、除外の設定</a></li></ol></details>
 
 <p class="rel-link">EDRの仕組みと、ウイルス対策ソフト・XDR・MDRとの違いは、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDRとは</a>にまとめています。</p>
-<h2 data-en="SIX WORDS" class="blue">EDR・XDR・MDR・NDR・SIEM・SOARの違い：「何を見るか」と「誰が動かすか」で分ける</h2>
+<h2 id="s1" data-en="SIX WORDS" class="blue">EDR・XDR・MDR・NDR・SIEM・SOARの違い：「何を見るか」と「誰が動かすか」で分ける</h2>
 <p>見積書や製品の説明に並ぶ英字6つは、同じ種類の言葉ではありません。3つの問いで分けると整理できます。</p>
 <ul>
 <li>どこの記録を見るか（パソコン、社内の通信、ログ全体、複数の場所）。</li>
@@ -517,7 +528,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>社員が数十人までの会社で、この6つを全部そろえることはまずありません。実際には、1と6（EDRとMDR）の組み合わせか、1と2が同じ会社の製品の中で動く形がほとんどです。</p>
 
-<h2 data-en="WHAT IS XDR" class="amber">XDRとは：分かりやすく言うと、別々の守りの記録を1つの画面でつなげる道具</h2>
+<h2 id="s2" data-en="WHAT IS XDR" class="amber">XDRとは：分かりやすく言うと、別々の守りの記録を1つの画面でつなげる道具</h2>
 <p>Microsoftの説明では、XDR（Extended Detection and Response、拡張された検知と対応）は、エンドポイント（パソコン・サーバー）、ネットワーク、クラウド、メール、ID（アカウント）からデータを取り込み、<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>を見つけて、調べて、対応するための統合された仕組みです。トレンドマイクロは、XDRは2018年に登場し、もともとEDRの発展形として考えられたと説明しています。</p>
 <h3>XDRの仕組み：4つの段階（Microsoftの説明）</h3>
 <ol>
@@ -539,16 +550,16 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>トレンドマイクロは、XDRはSIEMの代わりではなく、SIEMを補うものと位置付けています。Microsoftも、SIEMは組織全体のログを集めて見えるようにする道具、XDRはそこにリアルタイムの検知、自動の対応、複数の場所をまたぐ突き合わせを足すもの、と説明しています。SIEMはどんな機器のログも取り込めますが、取り込んだ後の規則づくりと判断を人が担います。XDRは、取り込める範囲が対応した製品に限られる代わりに、製品を作る会社の脅威の情報で判定し、対応まで自動でつなげます。</p>
 <p>XDRの定義は製品を作る会社ごとに少しずつ違い、公的機関が定めたXDRの定義は確認できず（未確認）です。製品の説明を比べるときは、上の「どこの記録を取り込むか」と「どこまで自動で止めるか」の2つで見ると、同じ物差しで比べられます。</p>
 
-<h2 data-en="WHAT IS MDR" class="blue">MDRとは：EDR（やXDR）の見張りと対応を、外の専門チームに任せるサービス</h2>
+<h2 id="s3" data-en="WHAT IS MDR" class="blue">MDRとは：EDR（やXDR）の見張りと対応を、外の専門チームに任せるサービス</h2>
 <p>クラウドストライクの整理では、MDR（Managed Detection and Response）はEDRを「サービスとして」提供するもので、EDRを含む端末の守りの技術を外の会社が運用し、続けての監視、脅威の探索、優先順位付け、調査と修復、対応の案内を行います。同社は、MDRが向くのは、検知と対応の体制が整っていない組織、技術の不足を補いたい組織、専門の人材の確保に苦労している組織だとしています。</p>
 <p>XDRを外の会社に運用してもらう形は、MXDR（Managed XDR）と呼ばれます。クラウドストライクはMXDRをXDRとMDRを組み合わせた形と説明し、トレンドマイクロも、SIEMとXDR（この場合はMXDR）がMDRサービスの中心の部品だと書いています。</p>
 <p>MDRとSOCの違い（見張って知らせるか、止めるところまでするか）と、国の基準でそろえた「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>お助け隊サービス」との関係は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> の「SOCとMDRの違い」に書いています。このページでは繰り返しません。</p>
 
-<h2 data-en="WHAT IS NDR AND SIEM" class="amber">NDRとSIEMを短く：どちらも「読む人」がいて初めて動く</h2>
+<h2 id="s4" data-en="WHAT IS NDR AND SIEM" class="amber">NDRとSIEMを短く：どちらも「読む人」がいて初めて動く</h2>
 <p>NDR（Network Detection and Response）は、社内ネットワークを流れる通信のふるまいを見て、侵入した犯人が社内で広がる動きを探す道具です。EDRを入れられない<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>やカメラの周りの通信も見られます。SIEM（Security Information and Event Management）は、ファイアウォール、サーバー、パソコン、クラウドのログを1か所に集め、組み合わせて異常を探す道具です。</p>
 <p>2つとも、見つけたことを知らせる道具で、知らせを読んで判断する人がいないと、記録がたまるだけになります。仕組み、NDRとIDS/IPSの違い、SIEMの料金の決まり方は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> にまとめています。</p>
 
-<h2 data-en="WHAT IS SOAR" class="blue">SOARとは：見つけた後の対応の手順を、決めたとおりに自動で進める道具</h2>
+<h2 id="s5" data-en="WHAT IS SOAR" class="blue">SOARとは：見つけた後の対応の手順を、決めたとおりに自動で進める道具</h2>
 <p>Microsoftは、SOAR（Security Orchestration, Automation and Response）を3つの要素で説明しています。</p>
 <ul>
 <li>オーケストレーション: SIEM、EDR、XDR、アカウントの守りなど、別々の道具をつなぐ。</li>
@@ -559,7 +570,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>SIEMとSOARの違い</h3>
 <p>Microsoftの整理では、SIEMは「何が起きているか」を見つける道具で、SOARは見つけた後の対応を進める道具です。SOARは、つなぐ先の道具と、どの場合に何をするかの手順を先に作る必要があります。手順を作る担当者がいない会社が単独で入れても、動かす中身がありません。中小企業が自動の対応を使うのは、EDRやXDRの製品に入っている「パソコンを自動で切り離す」機能か、MDRの会社が持っている手順を通してのことがほとんどです。</p>
 
-<h2 data-en="WHICH ONE" class="amber">中小企業はどれを入れるか：4つの問いで決める</h2>
+<h2 id="s6" data-en="WHICH ONE" class="amber">中小企業はどれを入れるか：4つの問いで決める</h2>
 <p>6つの言葉のうち、社員が数十人までの会社が自分で契約を考えるのは、主にEDRとMDR（またはその組み合わせのサービス）です。XDR・SIEM・SOAR・NDRは、社内にSOCの担当者がいる会社か、監視サービスの会社が中で使う道具です。次の4つの問いに順に答えると、入れるものが決まります。</p>
 <h3>問い1：ウイルス対策ソフトは全台に入っているか</h3>
 <p>IPAの2024年度の調査では、中小企業の80.0%がウイルス対策ソフト・サービスを入れています。まだ入っていないパソコンがあれば、EDRより先にそこを埋めます。Windowsに付いている Microsoft Defender ウイルス対策が動いているかを確かめるだけで済む場合もあります。</p>
@@ -580,7 +591,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>この表は、各社の公式の説明とIPA・警察庁の資料から、当社が整理したものです。会社の事情によって変わります。</p>
 
-<h2 data-en="BEFORE YOU BUY" class="blue">EDR・MDRを入れる前に、社内で決めておく4つ</h2>
+<h2 id="s7" data-en="BEFORE YOU BUY" class="blue">EDR・MDRを入れる前に、社内で決めておく4つ</h2>
 <p>EDRやMDRは、契約した日から警告が届き始めます。警告が届いてから決めると、夜中に連絡を受けた人が判断できずに朝まで待つことになります。次の4つは、製品を選ぶ前に社内で決めておけます。</p>
 <ol>
 <li>パソコンの一覧。誰のパソコンが何台あり、どれにEDRを入れるか。私物のパソコンやスマートフォンで仕事をしている人がいるか（<a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODのページ</a>）。一覧に無いパソコンには、EDRもMDRも届きません。</li>
@@ -593,7 +604,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>EDRの製品には、怪しいと判定したファイルを人の承認なしに処理するかを選べるものがあります。Microsoftの説明では、Microsoft Defender for Endpoint の自動の調査と修復は、完全に自動、一部に承認が要る半自動（3段階）、自動の対応なし、から選べます。半自動で承認待ちになった操作は7日で期限が切れ、拒否と同じ扱いになります。完全に自動で行った操作は、管理画面の記録から元に戻せます。中小企業向けの Microsoft Defender for Business は完全に自動が既定で、この設定は変えられません。</p>
 <p>社内で作った表計算のマクロや、古い業務ソフトの動きが怪しいと判定されることもあります。自動で処理される設定の製品では、どの業務ソフトを例外として登録するかを、入れた直後の数週間で洗い出します。製品ごとの設定の幅は、見積もりの段階で確かめます。</p>
 
-<h2 data-en="QUOTE CHECK" class="blue">XDR・MDRの見積もりで確かめる5つ</h2>
+<h2 id="s8" data-en="QUOTE CHECK" class="blue">XDR・MDRの見積もりで確かめる5つ</h2>
 <p>監視サービス全般で確かめること（何分以内に知らせるか、ログを何日残すかなど）は <a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a> の「選ぶときに確かめる7つ」に書いています。XDR・MDRに特有の点は次の5つです。</p>
 <ol>
 <li>何の記録を取り込むか。「XDR」と書いてあっても、パソコンだけを見る製品もあります。メール、アカウント、クラウドのどれが入るかを一覧でもらいます。</li>
@@ -607,24 +618,19 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=xdr" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 <!-- round16 -->
-<h2 data-en="WHAT IS EDR">EDRとは何の略で、何ができるか：記録、切り離し、ハンティング</h2>
+<h2 id="s9" data-en="WHAT IS EDR">EDRとは何の略で、何ができるか：記録、切り離し、ハンティング</h2>
 <p>EDRは Endpoint Detection and Response の略で、日本語にすると「エンドポイント（パソコン・サーバー）での検知と対応」です。パソコンの中で起きた動きを記録し続け、怪しい動きを見つけて知らせ、そのパソコンを切り離すなどの対応まで遠隔で行う道具です。言葉は、当時米国の調査会社ガートナーにいたアントン・チュバキン氏が2013年7月に自分のブログで「Endpoint Threat Detection &amp; Response」と名付けたのが始まりで、その後 EDR と短く呼ばれるようになりました。</p>
 <h3>EDRが記録するもの（テレメトリ）</h3>
 <p>EDRがパソコンから集めて製品の会社のクラウドに送り続ける記録を、テレメトリと呼びます。Microsoft Defender for Endpoint の説明では、デバイスのタイムラインとして、どのプログラムがいつ起動し、どのプログラムを呼び出したか、どこへ通信したか、どのファイルを作ったか、などを時刻の順に並べて見られます。調査のときに集める記録の例として、Microsoftは、実行中のプロセス、ネットワークの接続、スケジュールされたタスク、サービス、自動で起動する設定、ログオンの記録などを挙げています。ウイルス対策ソフトが「このファイルは悪いか」を判定するのに対し、EDRは「このパソコンで何が起きたか」を後から追える形で残します。</p>
 <h3>EDRができること：Microsoft Defender for Endpoint の例</h3>
 <ul><li>検知：ふだんと違う動きを見つけて警告を出す。Microsoftは、検知を MITRE ATT&amp;CK（米国の非営利組織MITREがまとめた攻撃の手口の一覧）の手口に対応づけて表示すると説明している。</li><li>関連づけ：同じ事故に関わる複数の警告を1つのインシデントにまとめる。</li><li>切り離し（ネットワーク隔離）：感染の疑いがあるパソコンをネットワークから切り離す。切り離した後も、EDRの管理画面との通信だけは残るので、監視と調査を続けられる。</li><li>遠隔での調査と修復：管理画面からそのパソコンに接続して、ファイルの削除、プロセスの停止、証拠の収集を行う。</li><li>ハンティング（脅威ハンティング）：警告が出ていなくても、集めた記録に問い合わせの文を書いて、怪しい動きを自分から探す。Microsoftはこの機能を「高度な検出（advanced hunting）」と呼んでいる。</li></ul>
 <p>Microsoft Defender for Endpoint のプラン1でできる対応は、ウイルス対策スキャンの実行、デバイスの分離、ファイルの停止と隔離、ファイルのブロックまたは許可の登録に限られ、上に挙げた対応のすべてを使うにはプラン2が要るとMicrosoftは書いています。製品の名前に「Defender」と付いていても、どこまでできるかは契約のプランで変わります。</p>
-<h2 data-en="EDR VS OTHERS">EDRとEPP・振る舞い検知・NDR・ITDRの違い</h2>
+<h2 id="s10" data-en="EDR VS OTHERS">EDRとEPP・振る舞い検知・NDR・ITDRの違い</h2>
 <p>EDRと並べて出てくる言葉は、「どこを見るか」と「入る前に止めるか、入った後に見つけるか」で分けられます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>言葉</th><th>正式名</th><th>見るもの</th><th>EDRとの違い</th></tr></thead><tbody>
 <tr><td>EPP</td><td>Endpoint Protection Platform</td><td>パソコンに入ってくるファイルやプログラム</td><td>悪いものを入る前に止める。ウイルス対策ソフトがこれ。EDRは入った後の動きを記録して見つける</td></tr>
@@ -633,7 +639,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td>ITDR</td><td>Identity Threat Detection and Response</td><td>アカウント（ID）の使われ方</td><td>盗まれたIDと<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>でのログインや、管理者の権限の乗っ取りを見つける。Microsoftは、IDとアクセスの管理とXDRが交わる場所と説明している</td></tr>
 </tbody></table></div>
 <p>中小企業で多いのは、ウイルス対策ソフト（EPP）とEDRを同じ会社の製品で1つにまとめた形です。EPP・EDR・UTM・ファイアウォールの関係は<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a>に、NDRとIDS/IPSの仕組みは<a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMのページ</a>にあります。</p>
-<h2 data-en="EDR LIMITS">EDRで検知できないもの：EDRキラー、入っていない機器、除外の設定</h2>
+<h2 id="s11" data-en="EDR LIMITS">EDRで検知できないもの：EDRキラー、入っていない機器、除外の設定</h2>
 <p>EDRを入れても、見えない場所と止められない場面があります。契約の前に、次の3つを知っておくと、EDRの外で何を守るかを決められます。</p>
 <h3>1. EDRキラー：EDRそのものを止める道具</h3>
 <p>EDRキラーは、パソコンに入った犯人が、ファイルを暗号化する直前にEDRやウイルス対策ソフトを止めるために使う道具です。スロバキアのセキュリティ会社ESETは2026年3月19日、実際の攻撃で使われているEDRキラーを90種近く追跡していると公表しました。主な手口は、脆弱性のある正規のドライバー（パソコンの部品を動かすためのプログラム）を持ち込んで、OSの深い権限でEDRを止める方法（BYOVD）です。ESETは、脆弱なドライバーの読み込みを止めることが大事だとしつつ、ドライバーを使わない手口もあるため、それだけに頼らないよう書いています。EDRの管理画面で「急に記録が届かなくなったパソコン」に気づける人がいるかが、ここで分かれます。</p>
@@ -657,6 +663,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>MDR（Managed Detection and Response）は、EDRを含む端末の守りを外の会社が運用し、監視、脅威の探索、調査、隔離などの対応までを行うサービスです（クラウドストライクの説明）。IPAのお助け隊サービスの端末監視型はこれに近い形で、1台月500円〜2,000円（税抜き）です。</p>
 <h3>NDRとは何ですか？分かりやすく教えてください。</h3>
 <p>NDR（Network Detection and Response）は、社内ネットワークを流れる通信のふるまいを見て、侵入した犯人が社内で広がる動きを探す道具です。パソコンに入れるEDRと違い、EDRを入れられない複合機やカメラの周りの通信も見られます。</p>
+<details class="more-q"><summary>ほかの質問を見る（24件）</summary>
 <h3>SIEMとは何ですか？分かりやすく教えてください。</h3>
 <p>SIEM（Security Information and Event Management）は、ファイアウォール、サーバー、パソコン、クラウドのログを1か所に集め、組み合わせて異常を探す道具です。入れただけでは何も止めず、規則を作り警告を見る人がいて初めて動きます。中小企業では、監視サービスの会社が中で使う形が一般的です。</p>
 <h3>SOARとは何ですか？</h3>
@@ -706,10 +713,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>クラウドで記録を集めて判定する型のEDRは、パソコンから製品の会社のクラウドへの通信が要るため、完全に閉じた網ではそのままでは使えません。Microsoft Defender for Endpoint では、定義ファイルのオフラインでの更新はできますが、警告と記録はクラウドの管理画面に送られます。閉域網では、記録を社内のサーバーで管理する型の製品か、必要な宛先だけを外に通す設定を、製品の会社に確かめます。</p>
 <h3>EDRの検知率を比較した資料はありますか？</h3>
 <p>公的機関がEDRの検知率を比べて公表した資料は確認できず（未確認）です。製品を比べるときは、検知率の数字より、何の記録を何日残すか、自動で切り離すか、警告を誰が見るか、他の製品とつながるか、解約時に記録を受け取れるかを見積もりで確かめます。</p>
+</details>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年12月2日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年12月2日確認）（21件）</summary>
   <ul>
     <li>Microsoft XDRとは <a href="https://www.microsoft.com/ja-jp/security/business/security-101/what-is-xdr" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/security-101/what-is-xdr</a></li>
     <li>Microsoft SOARとは <a href="https://www.microsoft.com/ja-jp/security/business/security-101/what-is-soar" target="_blank" rel="noopener">www.microsoft.com/ja-jp/security/business/security-101/what-is-soar</a></li>
@@ -733,7 +740,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>ESET Research: A deep dive into EDR killers（2026年3月19日） <a href="https://www.eset.com/us/about/newsroom/research/eset-research-deep-dive-edr-killers-ransomware/" target="_blank" rel="noopener">www.eset.com/us/about/newsroom/research/eset-research-deep-dive-edr-killers-ransomware/</a></li>
     <li>MITRE ATT&CK Lateral Movement（TA0008） <a href="https://attack.mitre.org/tactics/TA0008/" target="_blank" rel="noopener">attack.mitre.org/tactics/TA0008/</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -750,15 +757,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./malware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">マルウェアとは・感染時の手順</div></a>
     <a href="./ransomware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ランサムウェア対策、中小企業はどこに相談するか</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=xdr" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

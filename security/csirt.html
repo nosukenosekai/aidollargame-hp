@@ -372,6 +372,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -393,14 +404,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>CSIRT構築は、日本シーサート協議会のCSIRTスタータキットV3に沿って、立ち上げ、現状把握、企画立案、構築、運用、再検討の6段階（STEP0〜5）で進めます。中小企業は専任の部署を作る必要はなく、連絡の窓口、止める判断をする人、外部の連絡先、年1回の机上演習を経営者の承認つきで文書にすれば、取引先が求める体制（サイバーセキュリティ経営ガイドラインの指示7）の中身を示せます。</div>
+<div class="answer"><b>結論</b>CSIRT構築は、日本シーサート協議会のCSIRTスタータキットV3に沿って、立ち上げ、現状把握、企画立案、構築、運用、再検討の6段階（STEP0〜5）で進めます。中小企業は専任の部署を作る必要はなく、連絡の窓口、止める判断をする人、外部の連絡先、年1回の机上演習を経営者の承認つきで文書にすれば、取引先が求める体制（サイバーセキュリティ経営ガイドラインの指示7）の中身を示せます。</div><details class="toc"><summary>この記事の目次（15）</summary><ol><li><a href="#s1">CSIRTとは：社内で起きたセキュリティ事故を受け付けて、対応をまとめる役目</a></li><li><a href="#s2">なぜ「CSIRTを作ってください」と言われるのか</a></li><li><a href="#s3">CSIRTの種類と、社内での置き方</a></li><li><a href="#s4">中小企業のCSIRT：社内に残す仕事と、外に頼める仕事</a></li><li><a href="#s5">CSIRT構築の手順：日本シーサート協議会のSTEP0〜5</a></li><li><a href="#s6">CSIRT構築にかかる期間：JPCERT/CCの工数の目安</a></li><li><a href="#s7">企画で決める項目：名前、ミッション、権限、扱う事故</a></li><li><a href="#s8">CSIRT構築マニュアルと雛形：無料で使える公的な資料</a></li><li><a href="#s9">サイバー攻撃の演習（机上演習）で、作ったCSIRTが動くかを確かめる</a></li><li><a href="#s10">CSIRT構築支援サービスの中身と料金</a></li><li><a href="#s11">日本シーサート協議会とFIRST：CSIRT同士のつながり</a></li><li><a href="#s12">取引先や親会社に「CSIRTを作った」と示すときにそろえる書類</a></li><li><a href="#s13">PSIRTとは：自社製品の脆弱性を受け付けて直し、利用者に知らせるチーム</a></li><li><a href="#s14">PSIRT立ち上げの手順：FIRSTの枠組みと、JPCERT/CCへの窓口の連絡</a></li><li><a href="#s15">EUのサイバーレジリエンス法（CRA）：製品の脆弱性の報告義務は2026年9月11日から</a></li></ol></details>
 
-<h2 data-en="WHAT IS CSIRT" class="blue">CSIRTとは：社内で起きたセキュリティ事故を受け付けて、対応をまとめる役目</h2>
+<h2 id="s1" data-en="WHAT IS CSIRT" class="blue">CSIRTとは：社内で起きたセキュリティ事故を受け付けて、対応をまとめる役目</h2>
 <p>CSIRT（シーサート）は Computer Security Incident Response Team の略です。日本シーサート協議会（NCA）は、CSIRTを「コンピュータセキュリティにかかるインシデントに対処するための組織の総称」と定め、インシデントの情報、脆弱性の情報、攻撃の予兆の情報を集めて分析し、対応の方針や手順を作る活動まで含めています。JPCERT/CCの「CSIRTガイド」（2021年11月30日）は、CSIRTを会社の中の「自衛消防団」にたとえています。普段は火元になりそうな所を点検し、火が出たら集まって消し、消えた後に原因を調べて同じ火を出さない手を打つ、という役回りです。</p>
 <p>大事なのは、CSIRTは新しい部署の名前ではなく、役目の名前だという点です。JPCERT/CCのCSIRTガイドは、CSIRTは必ずしもインシデント対応を専門に行う部署である必要はなく、必要なのは「インシデント対応を専門に行う機能」だと書いています。実装の形として、独立した部署、複数の部署の兼務者による部署横断、そして1人の担当者の3つを図で示しています。社員数十人から数百人の会社なら、兼務の数人、または1人で始めるのが普通の形です。</p>
 <p>CSIRTが受け持つのは、事故が起きた後の対応だけではありません。CSIRTガイドは、CSIRTの仕事を「インシデント発生前」（情報を集めて自社への影響を見る、手順書を整える、演習をする）、「発生時」（検知、優先順位付け、切り離しなどの対応）、「発生後」（原因を調べて再発を防ぐ）の3つに分けています。事故のときの一つひとつの作業の順番は<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応フロー</a>のページにまとめているので、このページでは「CSIRTという体制をどう作るか」に絞ります。</p>
 
-<h2 data-en="WHY NOW" class="amber">なぜ「CSIRTを作ってください」と言われるのか</h2>
+<h2 id="s2" data-en="WHY NOW" class="amber">なぜ「CSIRTを作ってください」と言われるのか</h2>
 <p>取引先や親会社から「CSIRTを作ってください」「CSIRTはありますか」と聞かれる元になっているのは、主に経済産業省とIPAの「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>経営ガイドライン Ver3.0」（2023年3月24日公開）です。経営者が担当の幹部に指示すべき重要10項目のうち、指示7「インシデント発生時の緊急対応体制の整備」に、CSIRTの名前が出てきます。IPAの解説ページ（2026年4月28日公開）に載っている指示7の中身は次の3つです。</p>
 <ol>
 <li>影響範囲や損害の特定、被害拡大防止を図るための初動対応、再発防止策の検討を適時に実施するため、制御系を含むサプライチェーン全体のインシデントに対応可能な体制（CSIRT等）を整備させる。</li>
@@ -410,7 +421,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>1つ目に「サプライチェーン全体」とあるため、大手企業は自社だけでなく、取引先や子会社にも同じ体制を求めるようになっています。ガイドライン全体の3原則と重要10項目は<a href="./keiei.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ経営ガイドラインの要点</a>にまとめています。体制づくりと人の確保は指示2・3の範囲で、経済産業省は付録F「サイバーセキュリティ体制構築・人材確保の手引き」（第2.0版、2022年6月15日）を出しています。</p>
 <p>一方で、日本シーサート協議会は「CSIRT構築に悩まれている担当者の皆様へ」というページで、省庁の呼びかけの多くは「CSIRTもしくはそれに準ずる機能を用意すること」という漠然としたもので、具体的にどんな機能をどう用意すべきかには触れていない、と書いています。大企業の形を「型」としてそのまま写そうとして、結果的に機能しないCSIRTができる例もあるとしています。依頼を受けた会社が最初に確かめるのは、相手が求めているのが「CSIRTという名前の組織」なのか、「事故のときに連絡がつき、判断できる体制」なのか、という点です。後で書くとおり、多くの場合は後者を文書で示せば足ります。</p>
 
-<h2 data-en="TYPES" class="blue">CSIRTの種類と、社内での置き方</h2>
+<h2 id="s3" data-en="TYPES" class="blue">CSIRTの種類と、社内での置き方</h2>
 <h3>サービス対象で分けた6つの種類</h3>
 <p>JPCERT/CCのCSIRTガイドは、CSIRTを「誰のインシデントに対応するか」（サービス対象。英語でConstituency）で6つに分けています。取引先から求められるのは、このうちの1つ目、組織内CSIRTです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>種類</th><th>サービス対象</th><th>何をするか（CSIRTガイドの説明）</th></tr></thead><tbody>
@@ -430,7 +441,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>スタータキットはコラムで「1人CSIRT」にも触れています。CSIRTの仕事を1人で行う形で、モデル1の最小単位という位置付けです。小さく始められて、社内の調整が要らずに速く動ける一方、1人でできる量に限りがあり、経営層の承認がないまま属人的になりやすいと書いています。いつの間にか1人でCSIRTの仕事をしている場合は、経営層の承認を得て、組織として動ける形に定義し直すことを求めています。</p>
 
-<h2 data-en="FOR SMALL COMPANIES" class="amber">中小企業のCSIRT：社内に残す仕事と、外に頼める仕事</h2>
+<h2 id="s4" data-en="FOR SMALL COMPANIES" class="amber">中小企業のCSIRT：社内に残す仕事と、外に頼める仕事</h2>
 <p>社員数十人から数百人の会社で、専任の担当者を何人も置くことは現実的ではありません。スタータキットは「まずは始めましょう」として、ステップにきっちり従う必要はなく、進めにくい所は課題として残し、小さく始めることを優先するよう書いています。既にある巨大企業のCSIRTも、最初は小さなものだったとしています。</p>
 <p>小さく始めるときに分けて考えるのが、社内に残す仕事と外に頼める仕事です。スタータキットは、SOC（監視）やフォレンジック（記録の調査）などの分析、リスクアセスメント、OSINT調査のように、高い技術力が要り、範囲を決めて頼める仕事は外部に向くとしています。一方で、関係者の調整や意思決定のように、自社の中でしかできない仕事は外部に向かないとしています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>仕事</th><th>社内に残すか、外に頼めるか</th><th>中小企業での担い手の例</th></tr></thead><tbody>
@@ -445,7 +456,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>このように分けると、中小企業のCSIRTの中身は「連絡がつく窓口」「判断する人と順番」「外部の連絡先の一覧」「年1回の演習」の4つにほぼ集約されます。どの仕事を社内で持ち、どれを外に頼むかの考え方は<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応フロー</a>のページのセキュリティ対応組織（SOC/CSIRT）の項にも書いています。人を雇うか、育てるか、外に頼むかの比較は<a href="./jinzai.html" style="color:#111111;text-decoration:underline;">セキュリティ人材</a>のページにまとめています。</p>
 
-<h2 data-en="SIX STEPS" class="blue">CSIRT構築の手順：日本シーサート協議会のSTEP0〜5</h2>
+<h2 id="s5" data-en="SIX STEPS" class="blue">CSIRT構築の手順：日本シーサート協議会のSTEP0〜5</h2>
 <p>CSIRTスタータキットV3は、CSIRTの作り方をSTEP0からSTEP5の6段階に分けています。STEP0〜3が「CSIRT構築フェーズ」、STEP4〜5が「CSIRT運用フェーズ」です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>段階</th><th>やること（スタータキットV3の内容）</th><th>中小企業での要点</th></tr></thead><tbody>
 <tr><td class="n">STEP0 構築プロジェクトの立ち上げ</td><td>CSIRTを作る目標（きっかけ）、メンバー、スケジュール、意思決定の流れを決める。</td><td>「取引先から求められた」をそのまま目標に書いてよい。メンバーは経営者、総務、IT担当の3人程度から。</td></tr>
@@ -457,7 +468,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>スタータキットは最後に、CSIRTを始めたら欧州で作られた成熟度評価のモデル「SIM3」で自己評価することを勧め、Open CSIRT Foundationの「SIM3 Online Tool」でFIRST Baselineのプロファイルを選ぶよう案内しています。</p>
 
-<h2 data-en="WORKLOAD" class="amber">CSIRT構築にかかる期間：JPCERT/CCの工数の目安</h2>
+<h2 id="s6" data-en="WORKLOAD" class="amber">CSIRT構築にかかる期間：JPCERT/CCの工数の目安</h2>
 <p>JPCERT/CCの「CSIRTマテリアル」構築フェーズの資料「組織内CSIRT構築の実践」（2021年11月30日）は、構築の実作業を8つに分け、それぞれの工数（期間）の目安を書いています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>作業</th><th>工数（期間）の目安</th><th>成果物</th></tr></thead><tbody>
 <tr><td class="n">1 キックオフ、スケジューリング</td><td>事前準備5〜10時間（2〜3日）、キックオフ会議1〜2時間（1日）</td><td>構築活動のためのプロジェクト憲章</td></tr>
@@ -471,7 +482,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>1から7までを足すと、社内の調整の1〜2か月を含めて、おおむね3〜4か月の計算になります。資料は、組織の状況に応じて手順の一部を省いたり順序を変えたりしてよいとしています。</p>
 
-<h2 data-en="WHAT TO DECIDE" class="blue">企画で決める項目：名前、ミッション、権限、扱う事故</h2>
+<h2 id="s7" data-en="WHAT TO DECIDE" class="blue">企画で決める項目：名前、ミッション、権限、扱う事故</h2>
 <p>STEP2の企画立案でスタータキットV3が挙げる項目のうち、取引先に説明するときに必ず聞かれるものを、決め方の例と一緒に並べます。</p>
 <h3>名称とミッション</h3>
 <p>スタータキットは、自社のCSIRTだと分かる名前を勧め、「自組織名-CSIRT」の形を一般的な例に挙げています。海外との連携に備えてアルファベットで名付けるCSIRTが多いとしています。ミッションは、何を目的にして何をするかを短い文で書きます。スタータキットの例は「〇〇〇-CSIRTは、セキュリティインシデントに組織的かつ迅速に対応する体制である。」で始まり、事故の未然防止と被害の最小化、事業の継続と社会的な信頼を続けて書いています。</p>
@@ -484,7 +495,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>広報方針と例外規定</h3>
 <p>同じような事故でも、公表の仕方によって称賛されることも、炎上することもあるとして、スタータキットは広報部門と方針を決めておくよう書いています。また、CSIRTの活動では、マルウェアの取り扱いや自社へのポートスキャンなど、社内の規程の例外になる作業をすることがあるため、例外規定を前もって作り、経営層の承認を得ておくよう勧めています。</p>
 
-<h2 data-en="MANUAL AND TEMPLATES" class="amber">CSIRT構築マニュアルと雛形：無料で使える公的な資料</h2>
+<h2 id="s8" data-en="MANUAL AND TEMPLATES" class="amber">CSIRT構築マニュアルと雛形：無料で使える公的な資料</h2>
 <p>「CSIRT 構築 マニュアル」で探す人が実際に使える無料の資料は、主に次のとおりです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>資料</th><th>出しているところ</th><th>中身</th></tr></thead><tbody>
 <tr><td class="n">CSIRTスタータキットV3（Web版・PDF版）</td><td>日本シーサート協議会（2025年10月）</td><td>STEP0〜5の構築の手順、体制のモデル、決める項目。V1は2007年、V2は2011年に公開</td></tr>
@@ -507,12 +518,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>フォームは、メールアドレスには「CSIRTのメンバーに直接届く代表アドレス」を書き、業務時間外の対応は自動応答や留守番電話などを考えるよう注記しています。社外に向けた記述書と、社内の手順書を分けて作る会社もあります。</p>
 
-<h2 data-en="TABLETOP EXERCISE" class="blue">サイバー攻撃の演習（机上演習）で、作ったCSIRTが動くかを確かめる</h2>
+<h2 id="s9" data-en="TABLETOP EXERCISE" class="blue">サイバー攻撃の演習（机上演習）で、作ったCSIRTが動くかを確かめる</h2>
 <p>経済産業省のガイドラインの指示7は、3つ目に実践的な演習を求めています。スタータキットV3も、運用を始める段階で、過去の事故や想定した事故をもとにシナリオを作り、関係する部門の人を集めて机上演習（参加者が机を囲んで、シナリオに沿って誰が何を決めるかを話し合う演習）を行うことを勧めています。演習の後は改善点をレポートにまとめ、STEP3で作った文書に戻すよう書いています。</p>
 <p>JPCERT/CCの資料は、演習の準備として、目的、範囲、目標値、評価の方法、演習の種類と日程を決め、関係するすべての部門に参加を頼み、シナリオと進行を用意する流れを示しています。CSIRTマテリアルには「付録：インシデント対応演習プログラム」もあります。</p>
 <p>社内に進行役がいれば、IPAが2025年4月15日に公開した「セキュリティインシデント対応机上演習教材（ランサムウェア感染シナリオ）」を無料で使えます。所要時間、人数、進め方、利用の条件は<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応フロー</a>のページの訓練の項にまとめています。CSIRTを作った直後の1回目は、この教材で「連絡網どおりに電話がつながるか」「止める判断を誰がするか」の2点だけを確かめるのが現実的です。</p>
 
-<h2 data-en="SUPPORT SERVICES" class="amber">CSIRT構築支援サービスの中身と料金</h2>
+<h2 id="s10" data-en="SUPPORT SERVICES" class="amber">CSIRT構築支援サービスの中身と料金</h2>
 <p>CSIRTの構築支援は、セキュリティ会社やシステム会社がコンサルティングとして提供しています。IIJの「IIJ CSIRT構築/運営アドバイザリソリューション」の公式ページでは、立ち上げを支える「初期設立支援サービス」（プロジェクト型）と、立ち上げ後の運営を支える「アドバイザリサービス」（月額型）の2つに分かれています。初期設立支援には、事前のワークショップ、標準のスケジュール、導入ガイドブック、各種のフロー図のサンプル、現状分析のチェックシートと文書の雛形、文書のレビューが含まれ、アドバイザリには月次の運営レビュー、文書の更新、相談対応、机上訓練の支援が含まれます。料金は初期費用、月額費用とも「個別見積もり」です。</p>
 <p>このページを書くにあたって各社の公式ページを確かめましたが、CSIRT構築支援の金額を公式ページに載せている会社は確認できず（未確認）でした。過去の報道記事に載った金額はありますが、公表から年数がたっており、今の価格と同じかは確かめられないため、ここには載せていません。見積もりを頼む前に、次の4つを決めておくと、各社の提案を同じ物差しで比べられます。</p>
 <ul>
@@ -523,11 +534,11 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>スタータキットが書くとおり、判断と社内の調整は外部に頼めません。構築支援を頼んでも、STEP2で決める権限とエスカレーションの中身は、自社の経営者が決めることになります。外部に頼める監視や調査の比較は<a href="./komon.html" style="color:#111111;text-decoration:underline;">セキュリティ代行・顧問・SOCの比較</a>のページにまとめています。</p>
 
-<h2 data-en="COMMUNITY" class="blue">日本シーサート協議会とFIRST：CSIRT同士のつながり</h2>
+<h2 id="s11" data-en="COMMUNITY" class="blue">日本シーサート協議会とFIRST：CSIRT同士のつながり</h2>
 <p>CSIRTには、他社のCSIRTと情報を交換するコミュニティがあります。スタータキットV3によると、日本シーサート協議会は2007年に6チームで始まり、2020年から社団法人となり、今は500以上の加盟組織があります。世界のCSIRTの集まりであるFIRST（Forum of Incident Response and Security Teams）には600以上のチームが加盟しているとしています。</p>
 <p>日本シーサート協議会の「加盟手続きについて」（Rev 3.1、2026年9月17日）によると、加盟には7つのステップがあり、既に加盟しているチームに推薦を頼む必要があります。推薦できるのは加盟から1年以上たった組織で、自社の関連会社やグループ会社以外のチームに頼むことを勧めています。費用は協議会の問い合わせページで案内されています。加盟の前でも、協議会に加盟していないCSIRTやCSIRTを作る前の担当者が無料で参加できる「シーサートワークショップ」が定期的に開かれており、有償のトレーニング「TRANSITS Workshop」は年2回（通常7月頃と11月頃）開かれています。</p>
 
-<h2 data-en="ANSWER THE REQUEST" class="amber">取引先や親会社に「CSIRTを作った」と示すときにそろえる書類</h2>
+<h2 id="s12" data-en="ANSWER THE REQUEST" class="amber">取引先や親会社に「CSIRTを作った」と示すときにそろえる書類</h2>
 <p>取引先の調査票や親会社からの依頼に答えるときは、名前だけのCSIRTではなく、指示7の3つの中身（体制、通知先と説明の体制、演習）を書類で示します。ここまでの資料から、そろえる書類を並べると次のとおりです。</p>
 <ol>
 <li>経営層の承認の記録：CSIRTを置くことを社長決裁や取締役会で決めた記録</li>
@@ -542,17 +553,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=csirt" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 <!-- round24 -->
-<h2 data-en="WHAT IS PSIRT">PSIRTとは：自社製品の脆弱性を受け付けて直し、利用者に知らせるチーム</h2>
+<h2 id="s13" data-en="WHAT IS PSIRT">PSIRTとは：自社製品の脆弱性を受け付けて直し、利用者に知らせるチーム</h2>
 <p>PSIRT（Product Security Incident Response Team）は、自社が作って売っている製品・ソフトウェア・サービスに脆弱性が見つかったとき、報告を受け付け、本当に脆弱性かを確かめ、修正版を作って、利用者に知らせるチームです。FIRST（世界のCSIRTの団体）の「PSIRT Services Framework」は、PSIRTを、組織が開発・販売する製品やサービスの脆弱性のリスクを特定・評価・対処するための組織内の機能と説明しています。最新は1.1版で、1.0版にはSoftware ISAC（コンピュータソフトウェア協会）とJPCERT/CCが訳した日本語版があります。</p>
 <p>CSIRTが守るのは自社の社内のネットワークと社員のパソコンで、PSIRTが守るのは客先で動いている自社の製品です。上の「サービス対象で分けた6つの種類」の表のうち、ベンダーチーム（PSIRT）にあたる役目を、手順まで分けて書きます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>CSIRT</th><th>PSIRT</th></tr></thead><tbody>
@@ -566,7 +572,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>1つの会社が両方を持つこともあります。FIRSTの文書は、PSIRTの組織の形（専任のチームか、開発の担当者が兼ねるか）を会社ごとに決めて文書にするよう書いており、決まった形は示していません。社員の少ない会社では、CSIRTの担当者がPSIRTの窓口を兼ねる形も取れます。</p>
 
-<h2 data-en="PSIRT SETUP">PSIRT立ち上げの手順：FIRSTの枠組みと、JPCERT/CCへの窓口の連絡</h2>
+<h2 id="s14" data-en="PSIRT SETUP">PSIRT立ち上げの手順：FIRSTの枠組みと、JPCERT/CCへの窓口の連絡</h2>
 <p>PSIRT Services Frameworkは、PSIRTの仕事を、立ち上げ前に固める土台（運用基盤）と、6つのサービスエリアに分けています。土台は戦略・戦術・運用の3つの区分で、合わせて10項目です。下の表の右の列は、社員が数十人の会社での決め方の例として当社が書いたものです。</p>
 <h3>立ち上げ前に決める10項目（運用基盤）</h3>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>区分</th><th>項目（日本語版の表記）</th><th>決め方の例</th></tr></thead><tbody>
@@ -611,7 +617,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>EUに製品を売っているなら、次の節のCRAの報告の手順と、報告を出す人。</li>
 </ul>
 
-<h2 data-en="EU CRA">EUのサイバーレジリエンス法（CRA）：製品の脆弱性の報告義務は2026年9月11日から</h2>
+<h2 id="s15" data-en="EU CRA">EUのサイバーレジリエンス法（CRA）：製品の脆弱性の報告義務は2026年9月11日から</h2>
 <p>CRA（規則 (EU) 2024/2847）は、ネットにつながる機器やソフトウェアなど「デジタル要素を持つ製品」をEUの市場に出す製造業者に、セキュリティの要件と脆弱性の扱いを義務づける規則です。2024年10月23日に成立し、2024年11月20日にEUの官報に載り、2024年12月10日に発効しました。EUで売る製品であれば、日本の会社が作った物も対象になります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>日付</th><th>始まること</th><th>条文</th></tr></thead><tbody>
 <tr><td>2024年12月10日</td><td>発効（官報に載った日の20日後）</td><td>第71条1項</td></tr>
@@ -650,6 +656,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>JPCERT/CCの「組織内CSIRT構築の実践」は、キックオフから設置までの7つの作業の工数を示しており、社内調整の1〜2か月を含めて足すと、おおむね3〜4か月になります。演習はその後に、数週間から数か月かけて行う目安です。社員の少ない会社では、現状把握のヒアリングが短く済むため、さらに短くなります。</p>
 <h3>CSIRT構築のマニュアルや雛形はどこで手に入りますか？</h3>
 <p>日本シーサート協議会の「CSIRTスタータキットV3」（Web版とPDF版）と、JPCERT/CCの「CSIRTマテリアル」が無料で公開されています。CSIRTマテリアルの構築フェーズには、プロジェクト憲章、スコープ記述書、現状把握、CSIRTの基本的な枠組み、CSIRT記述書（RFC 2350準拠）の5つのWordのフォームと作成例があります。</p>
+<details class="more-q"><summary>ほかの質問を見る（13件）</summary>
 <h3>CSIRTとSOCの違いは何ですか？</h3>
 <p>SOCは監視と分析を担う組織で、CSIRTは事故の受け付けから判断、社内外への連絡、再発防止までをまとめる組織です。ISOG-JとJNSAの「セキュリティ対応組織（SOC/CSIRT）の教科書」は、日本ではインシデント対応の中心をCSIRT、監視や深い分析を行う組織をSOCと呼ぶことが多いと説明しています。中小企業では、SOCを外部に頼み、CSIRTの判断の部分を社内に残す分け方が一般的です。</p>
 <h3>CSIRT構築支援サービスの料金はいくらですか？</h3>
@@ -678,9 +685,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ネットにつながる機器やソフトウェアをEUの市場に出していれば、作った会社が日本にあっても対象です。報告義務は2026年9月11日から、2027年12月11日より前に売り出した製品にも適用されます。規則の全体は2027年12月11日から適用されます。</p>
 <h3>CRAに違反すると、どうなりますか？</h3>
 <p>製造業者の義務（第13条・第14条）や附属書Iの要件を守らないと、1,500万ユーロか、前年度の世界の売上高の2.5%の高い方を上限に、制裁金が科され得ます（第64条2項）。金額は各国が決める罰則の上限です。</p>
+</details>
 
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年12月1日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年12月1日確認）（26件）</summary>
   <ul>
     <li>日本シーサート協議会 CSIRTスタータキット（V3 Web版・PDF版、CSIRT小史） <a href="https://www.nca.gr.jp/activity/pub_doc/csirtstarterkit.html" target="_blank" rel="noopener">www.nca.gr.jp/activity/pub_doc/csirtstarterkit.html</a></li>
     <li>日本シーサート協議会 CSIRTスタータキットV3 本文（Web版） <a href="https://www.nca.gr.jp/activity/pub_doc/CSIRTstarterKit_v3.html" target="_blank" rel="noopener">www.nca.gr.jp/activity/pub_doc/CSIRTstarterKit_v3.html</a></li>
@@ -709,7 +716,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>IPA IoT製品に対するセキュリティラベリング制度（JC-STAR）の運用を開始しました（2025年3月25日） <a href="https://www.ipa.go.jp/pressrelease/2024/press20250325.html" target="_blank" rel="noopener">www.ipa.go.jp/pressrelease/2024/press20250325.html</a></li>
     <li>IPA セキュリティ要件適合評価及びラベリング制度（JC-STAR） <a href="https://www.ipa.go.jp/security/jc-star/index.html" target="_blank" rel="noopener">www.ipa.go.jp/security/jc-star/index.html</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -726,15 +733,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./bcp.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーBCPの作り方（中小企業が決める12項目）</div></a>
     <a href="./keiei.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーセキュリティ経営ガイドラインの要点</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=csirt" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

@@ -383,6 +383,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 .cta p,.cta p a{color:#D6D9DE !important}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -406,7 +417,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <p>2026年1月から11月24日までに、日本で当事者が公式に発表した<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>・<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>の事例を19件まとめました。会社名・業種・侵入経路・影響は、当事者の発表に書いてあることだけを載せ、書いていない侵入経路は「記載なし」としています。</p>
 
-<h2 data-en="PATTERNS" class="blue">19件から見えること</h2>
+<details class="toc"><summary>この記事の目次（9）</summary><ol><li><a href="#s1">19件から見えること</a></li><li><a href="#s2">2026年に公表された事例（当事者の発表のみ）</a></li><li><a href="#s3">ランサムウェアの被害企業一覧（2026年に公表された9社）</a></li><li><a href="#s4">中小企業が自社に置き換えて確かめること</a></li><li><a href="#s5">ランサムウェアの復旧期間と費用：長引くほど高くなる（警察庁の2025年の調査）</a></li><li><a href="#s6">2025年のセキュリティインシデントは何件か：集計した組織で559件から1,782件まで違う</a></li><li><a href="#s7">情報セキュリティ10大脅威 2026（組織編）の順位と、2026年の事例の当てはめ</a></li><li><a href="#s8">警察庁の令和7年（2025年）の統計：被害の数字と、被害に遭った組織の備え</a></li><li><a href="#s9">この話題で当社に頼めること</a></li></ol></details><h2 id="s1" data-en="PATTERNS" class="blue">19件から見えること</h2>
 <ul>
   <li>侵入経路が書かれているもののうち、VPN機器・外部接続機器が5件（日本医科大学武蔵小杉病院、アサヒ、フェース、ワシントンホテル、両毛システムズ）。</li>
   <li>Webアプリ・<a href="./saas.html" style="color:#111111;text-decoration:underline;">SaaS</a>の脆弱性が4件（Eストアーを除く、ApplyNow、大興印刷、クー、ユミルリンク）。</li>
@@ -414,7 +425,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <li>委託先やSaaS事業者が起点のものが9件。自社が固くても、預けた先から漏れています。</li>
 </ul>
 
-<h2 data-en="CASES">2026年に公表された事例（当事者の発表のみ）</h2>
+<h2 id="s2" data-en="CASES">2026年に公表された事例（当事者の発表のみ）</h2>
 <div class="tblwrap">
 <table class="cmp" style="min-width:900px">
 <thead><tr><th>公表日</th><th>組織</th><th>業種</th><th>攻撃</th><th>侵入経路（当事者の記載）</th><th>影響</th><th>出典</th></tr></thead>
@@ -443,12 +454,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 <p class="note">アサヒは2025年9月、アスクルは2025年10月の事案です（アスクルの2026年の続報は侵入経路の記載がないため表から外しました）。上場・非上場は確かめていません。</p>
 
-<h2 data-en="RANSOMWARE VICTIMS" class="blue">ランサムウェアの被害企業一覧（2026年に公表された9社）</h2>
+<h2 id="s3" data-en="RANSOMWARE VICTIMS" class="blue">ランサムウェアの被害企業一覧（2026年に公表された9社）</h2>
 <p>上の19件のうちランサムウェアの7社に、12月に公表された2社を加えた一覧です。どれも当事者の発表を開いて確かめたものだけで、報道やリークサイトの情報は入れていません。入口を公表している5社は、すべてVPN機器・外部接続機器・ネットワーク機器でした。9社のうち4社は、ほかの会社からシステムを預かる委託先で、被害が取引先に広がっています。</p>
 <div style="overflow-x:auto;"><table class="cmp"><thead><tr><th>公表日</th><th>組織</th><th>業種</th><th>入口（当事者の記載）</th><th>影響</th></tr></thead><tbody><tr><td>2026/2/16</td><td>日本医科大学武蔵小杉病院</td><td>医療</td><td>医療機器保守用VPN装置</td><td>約1万人の個人情報の漏えいを確認（第3報）</td></tr><tr><td>2026/2/18</td><td>アサヒグループホールディングス（2025年9月の事案の調査結果）</td><td>酒類・飲料</td><td>拠点のネットワーク機器を経由</td><td>受注・出荷が停止。漏えいのおそれ約191万件</td></tr><tr><td>2026/4/14</td><td>YCC情報システム</td><td>情報システム受託（委託先）</td><td>記載なし</td><td>取引先から預かった情報の一部に漏えいのおそれ</td></tr><tr><td>2026/8/21</td><td>フェース</td><td>美容・EC</td><td>VPN機器を経由</td><td>データが暗号化・消去。全体の復旧は10月末頃の見込み</td></tr><tr><td>2026/9/7</td><td>ワシントンホテル</td><td>ホテル</td><td>外部接続機器を経由</td><td>一部サーバーが暗号化、バックアップから復旧</td></tr><tr><td>2026/9月</td><td>両毛システムズ</td><td>自治体・企業向けIT（委託先）</td><td>VPNのアカウントを悪用</td><td>委託元の伊勢崎市で児童生徒のアカウント3,789件</td></tr><tr><td>2026/10/7</td><td>IDCフロンティア</td><td>クラウド基盤（委託先）</td><td>記載なし（特定中）</td><td>東日本リージョンが停止、495の企業・自治体に影響</td></tr><tr><td>2026/12/1</td><td>大崎電気工業</td><td>製造</td><td>未確認</td><td>一部の仮想サーバーが暗号化。生産・出荷・新規の受注が止まり、生産は11月27日に再開（第三報追補版）</td></tr><tr><td>2026/12/3</td><td>ビジネスエンジニアリング</td><td>会計・販売管理のクラウド（委託先）</td><td>未確認</td><td>顧客に提供しているサービスの一部のデータが暗号化。情報漏えいの有無は調査中（第1報）</td></tr></tbody></table></div>
 <p>12月以降の発表は、<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェアとは</a>の「直近に発表されたランサムウェアの被害」に毎日追記しています。</p>
 
-<h2 data-en="LESSONS" class="amber">中小企業が自社に置き換えて確かめること</h2>
+<h2 id="s4" data-en="LESSONS" class="amber">中小企業が自社に置き換えて確かめること</h2>
 <ol>
   <li>VPN機器・外部接続機器のファームウェアは最新か。保守業者のために開けている入口はないか（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>）。</li>
   <li>管理画面やSaaSのアカウントに<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>が入っているか。</li>
@@ -461,18 +472,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">自社の入口を無料で確かめる</div>
   <p>VPN機器の名前や外に出ている管理画面など、事例の入口になった所の手がかりは、whitehack.jp で無料で確かめられます。公開されている記録だけを見るので、貴社のサーバーには接続しません。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-jirei" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 
 <!-- round13 -->
-<h2 data-en="RECOVERY TIME AND COST">ランサムウェアの復旧期間と費用：長引くほど高くなる（警察庁の2025年の調査）</h2>
+<h2 id="s5" data-en="RECOVERY TIME AND COST">ランサムウェアの復旧期間と費用：長引くほど高くなる（警察庁の2025年の調査）</h2>
 <p>警察庁は、ランサムウェアの被害に遭った企業・団体にアンケートを取り、「令和7年におけるサイバー空間をめぐる脅威の情勢等について」の統計編に載せています。2025年に復旧までの期間を答えた107件の内訳は次のとおりです（統計編125頁）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>復旧までの期間</th><th>件数</th><th>そのうち調査・復旧に1,000万円以上かかった割合（統計編127頁）</th></tr></thead><tbody><tr><td>即時〜1週間未満</td><td>29件</td><td>約28%</td></tr><tr><td>1週間〜1か月未満</td><td>31件</td><td>約61%</td></tr><tr><td>1か月〜2か月未満</td><td>15件</td><td>約50%</td></tr><tr><td>2か月以上</td><td>7件</td><td>100%（半数は1億円以上）</td></tr><tr><td>回答の時点で復旧中</td><td>25件</td><td>－</td></tr></tbody></table></div>
 <p>1か月未満で復旧したのは60件で、107件の約56%です。警察庁はこれを「5割強に留まる」と書き、被害が長期化する傾向にあるとしています。2026年上半期は、1か月未満で復旧した組織が5割弱でした。2か月以上かかった組織は、全てが1,000万円以上を払い、半数は1億円以上でした。割合は警察庁の図の数字を当社が足したものです。</p>
@@ -482,7 +488,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <!-- round19 -->
 <!-- round24 -->
-<h2 data-en="2025 COUNT">2025年のセキュリティインシデントは何件か：集計した組織で559件から1,782件まで違う</h2>
+<h2 id="s6" data-en="2025 COUNT">2025年のセキュリティインシデントは何件か：集計した組織で559件から1,782件まで違う</h2>
 <p>「2025年のセキュリティインシデントのランキング」として出回っている件数は、集計した組織ごとに数え方が違います。国や公的機関が、国内の全てのインシデントを件数で並べた一覧は確認できず（未確認）です。各組織が公表している数字と、その数え方は次のとおりです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>集計した組織</th><th>2025年の件数</th><th>何を数えたか</th><th>公表日</th></tr></thead><tbody>
 <tr><td>警察庁</td><td>ランサムウェアの被害報告226件（ほかに暗号化をしない脅迫の被害17件）</td><td>企業・団体から警察に報告されたランサムウェアの被害</td><td>2026年3月</td></tr>
@@ -492,7 +498,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>トレンドマイクロの集計で侵入口が分かった331件のうち、他の組織（委託先など）を経由したものが111件、Webサーバーが76件でした。デジタルアーツは、上半期は委託先を狙った攻撃、下半期は酒類の会社とオフィス用品の通販の会社のランサムウェアの被害が目立ったとしています。トレンドマイクロの集計では、侵入口が分かった事案の約3分の1が、他の組織を経由したものでした。2026年の事例でも、委託先やSaaS事業者が起点の事案は、上の表の19件のうち9件でした。</p>
 
-<h2 data-en="IPA TOP 10 2026">情報セキュリティ10大脅威 2026（組織編）の順位と、2026年の事例の当てはめ</h2>
+<h2 id="s7" data-en="IPA TOP 10 2026">情報セキュリティ10大脅威 2026（組織編）の順位と、2026年の事例の当てはめ</h2>
 <p>IPAは2026年1月29日に「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>10大脅威 2026」を公表しました。2025年に起きた事案から選んだもので、IPAは、順位は危険度でも対策の優先順位でもないとしています。右の列は、このページの表の2026年の事例のうち、当事者の発表の中身が当てはまるものを当社が並べたものです。各脅威の対策の要点は <a href="./10dai.html" style="color:#111111;text-decoration:underline;">情報セキュリティ10大脅威 2026（組織編）の要点</a> にまとめています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>順位</th><th>脅威（IPAの表記）</th><th>選ばれた回数（2016年以降）</th><th>このページの2026年の事例で当てはまるもの</th></tr></thead><tbody>
 <tr><td>1</td><td>ランサム攻撃による被害</td><td>11年連続11回目</td><td>日本医科大学武蔵小杉病院、アサヒグループホールディングス（2025年9月の事案）、YCC情報システム、フェース、ワシントンホテル、両毛システムズ、IDCフロンティア</td></tr>
@@ -508,7 +514,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>2025年版で10位だった「不注意による情報漏えい等」は、2026年版で外れました。個人編では「サポート詐欺（偽警告）による金銭被害」が7年連続で選ばれています。このページの表の四街道市社会福祉協議会は、職員が偽の警告画面を信じて電話し、パソコンを遠隔操作された事案で、組織の職員も同じ手口に遭っています。</p>
 
-<h2 data-en="NPA 2025 DATA">警察庁の令和7年（2025年）の統計：被害の数字と、被害に遭った組織の備え</h2>
+<h2 id="s8" data-en="NPA 2025 DATA">警察庁の令和7年（2025年）の統計：被害の数字と、被害に遭った組織の備え</h2>
 <p>警察庁は2026年3月に「令和7年におけるサイバー空間をめぐる脅威の情勢等について」を公表しました。下の数字は、本文と警察庁が一緒に出している統計データ（Excel）から当社が拾ったものです。復旧の期間と費用、バックアップから戻せたかは、上の節に書いています。</p>
 <h3>件数</h3>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>令和7年（2025年）</th><th>比べる数字</th></tr></thead><tbody>
@@ -536,7 +542,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>警察庁は、侵入口はインターネットにさらされた機器が多くを占め、メールの添付ファイルによる感染は少なくなっているとしています。上の数字では、侵入口になった機器の半分以上で未適用のパッチがあり、ウイルス対策ソフトを入れていた組織でも多くが検出していません。2024年に多かったLockBitとPhobos/8Baseは、国際共同捜査の後に減り（LockBit 31件から19件、Phobos/8Base 23件から1件）、2025年はQilinの割合が急に増えました。</p>
 <p>中小企業がこの数字から確かめることは、VPN機器とリモートデスクトップの入口を外に出していないか、出しているならパッチが当たっているか、の2つです。株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、サイト・メール・VPN機器の穴を外から調べて直すところまで引き受けます（スポット診断5万円〜、ライト月3万円、スタンダード月15万円、税別）。外から見えるVPN機器や管理画面の手がかりは whitehack.jp で無料で確かめられます。</p>
 
-<h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
+<h2 id="s9" data-en="ABOUT US">この話題で当社に頼めること</h2>
 <p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
 <h2>よくある質問</h2>
@@ -549,6 +555,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <h3>サイバー攻撃を受けた企業の一覧はありますか？</h3>
 <p>このページの表に、2026年1月から11月24日までに当事者が公式に発表した19件を載せています。東京商工リサーチの集計（2026年1月30日）では、2025年に上場企業とその子会社が公表した個人情報の漏えい・紛失事故は180件・158社で、そのうち「ウイルス感染・不正アクセス」が116件（64.4%）でした。2025年の最多は、AOKIホールディングス（快活CLUB）の729万87人分です。</p>
+<details class="more-q"><summary>ほかの質問を見る（15件）</summary>
 <h3>サイバー攻撃を受けた会社の一覧は、どこで確かめられますか？</h3>
 <p>国や公的機関が、被害に遭った会社の名前を一覧にして公表している資料は確認できず（未確認）です。会社名を確かめる確かな方法は、各社がサイトに出している「不正アクセスに関するお知らせ」などの発表を見ることです。このページでは、当事者の発表だけを集め、侵入経路が書かれていないものは「記載なし」としています。</p>
 <h3>サイバー攻撃やランサムウェアで倒産した会社はありますか？</h3>
@@ -581,9 +588,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>警察庁によると、令和7年のフィッシングの報告は245万4,297件、インターネットバンキングの不正送金は4,747件で被害額は約103億9,700万円でした。不正送金の手口の約9割がフィッシングで、法人の口座の被害は189件です。</p>
 <h3>サイバー犯罪の検挙件数は増えていますか？</h3>
 <p>警察庁によると、令和7年のサイバー犯罪の検挙件数は1万5,108件で過去最多でした。2024年は1万3,164件です。うち不正アクセス禁止法違反は431件でした。</p>
+</details>
 
-<div class="sources">
-  <h3>出典（各組織の公式発表。2026年11月24日確認）</h3>
+<details class="sources"><summary>出典（各組織の公式発表。2026年11月24日確認）（28件）</summary>
   <ul>
     <li>日本医科大学武蔵小杉病院（2026/2/16） <a href="https://www.nms.ac.jp/kosugi-h/news/_28834.html" target="_blank" rel="noopener">www.nms.ac.jp/kosugi-h/news/_28834.html</a></li>
     <li>アサヒグループホールディングス（2025年9月の事案の調査結果）（2026/2/18） <a href="https://www.asahigroup-holdings.com/newsroom/detail/20260218-0101.html" target="_blank" rel="noopener">www.asahigroup-holdings.com/newsroom/detail/20260218-0101.html</a></li>
@@ -614,7 +621,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>トレンドマイクロ 2025年の国内セキュリティインシデントを振り返る（2025年12月11日、2026年1月29日更新） <a href="https://www.trendmicro.com/ja_jp/jp-security/25/l/securitytrend-20251211-01.html" target="_blank" rel="noopener">www.trendmicro.com/ja_jp/jp-security/25/l/securitytrend-20251211-01.html</a></li>
     <li>デジタルアーツ 過去3年分の国内セキュリティインシデントを集計（2026年1月27日） <a href="https://digitalpr.jp/r/126955" target="_blank" rel="noopener">digitalpr.jp/r/126955</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>事例の<em>入口</em>、自社にもありませんか？</h3>
@@ -633,15 +640,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./higai.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のサイバー攻撃被害の実態</div></a>
     <a href="./sareta.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバー攻撃を受けたらどうなる・最初にやること</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-jirei" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

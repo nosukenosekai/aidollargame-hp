@@ -332,6 +332,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -353,10 +364,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>会社のウイルス対策は、全部のパソコンにウイルス対策ソフトを入れ、定義ファイルを自動で最新にしたうえで、会社が全台の状態を見られるようにすることが基本です（IPAの情報セキュリティ6か条）。Windows標準のMicrosoft Defender ウイルス対策はマルウェアの検知と駆除を行いますが、全台をまとめて見る管理画面とEDRは含まれず、Microsoftはそれらを法人向けのDefender for Business（1ユーザー月449円相当、税別）で提供しています。</div>
+<div class="answer"><b>結論</b>会社のウイルス対策は、全部のパソコンにウイルス対策ソフトを入れ、定義ファイルを自動で最新にしたうえで、会社が全台の状態を見られるようにすることが基本です（IPAの情報セキュリティ6か条）。Windows標準のMicrosoft Defender ウイルス対策はマルウェアの検知と駆除を行いますが、全台をまとめて見る管理画面とEDRは含まれず、Microsoftはそれらを法人向けのDefender for Business（1ユーザー月449円相当、税別）で提供しています。</div><details class="toc"><summary>この記事の目次（10）</summary><ol><li><a href="#s1">法人のウイルス対策とは：個人のパソコンとの違いは「会社が全台を見られるか」</a></li><li><a href="#s2">中小企業の導入率と、ウイルス対策をしないとどうなるか</a></li><li><a href="#s3">Microsoft Defenderで足りるか：Microsoftの公式の説明から分かること</a></li><li><a href="#s4">EPPとEDRの違い：ウイルス対策ソフトは「入らせない」、EDRは「入られた後に気付く」</a></li><li><a href="#s5">法人のウイルス対策ソフトの選び方：契約の前に確かめる8つ</a></li><li><a href="#s6">法人向けウイルス対策ソフトの費用：公式に出ている価格の例</a></li><li><a href="#s7">ウイルス対策ソフトが検知したとき、社員と管理者がすること</a></li><li><a href="#s8">ウイルス対策の除外設定：入れる前に知っておく「穴」の話</a></li><li><a href="#s9">ネットにつながないパソコン、古いOS、サーバー、Linuxのウイルス対策</a></li><li><a href="#s10">中小企業のウイルス対策の進め方：5つの手順</a></li></ol></details>
 
 <p class="rel-link">EDRの仕組みと、ウイルス対策ソフト・XDR・MDRとの違いは、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDRとは</a>にまとめています。</p>
-<h2 data-en="ANTIVIRUS FOR BUSINESS" class="blue">法人のウイルス対策とは：個人のパソコンとの違いは「会社が全台を見られるか」</h2>
+<h2 id="s1" data-en="ANTIVIRUS FOR BUSINESS" class="blue">法人のウイルス対策とは：個人のパソコンとの違いは「会社が全台を見られるか」</h2>
 <p>ウイルス対策ソフトは、パソコンやサーバーに入ってくるファイルや、動き出したプログラムを調べ、ウイルスなどの悪意のあるプログラム（マルウェア）を見つけて止めるソフトです。IPA（情報処理推進機構）の「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>6か条」（解説編、2026年9月）は、2つ目に「ウイルス対策ソフトを導入しよう！」を挙げ、IDや<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を盗む、遠隔操作をする、ファイルを勝手に暗号化するウイルスが増えているとして、次の対策例を示しています。</p>
 <ul>
 <li>パソコンなどの情報機器にウイルス対策ソフトを入れ、ウイルス定義ファイル（パターンファイル）を最新にする</li>
@@ -366,7 +377,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>会社のウイルス対策が個人のパソコンと違うのは、守る台数が多く、社員が自分で設定を変えたり、更新を止めたりできる点です。1台ずつ見て回る方法では、「どのパソコンの定義ファイルが古い版のままか」「誰がウイルス対策を切ったか」が分かりません。法人向けの製品の多くは、管理画面で全台の状態をまとめて見られることを中心にしています。製品を選ぶときも、検知の強さより先に、この「全台を会社が見られるか」を確かめます。</p>
 <p>ウイルスとマルウェアの違い、感染したときの手順、駆除の方法は <a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェアとは</a> にまとめています。このページでは、会社として何を入れ、どう管理するかを扱います。</p>
 
-<h2 data-en="ADOPTION AND RISK" class="amber">中小企業の導入率と、ウイルス対策をしないとどうなるか</h2>
+<h2 id="s2" data-en="ADOPTION AND RISK" class="amber">中小企業の導入率と、ウイルス対策をしないとどうなるか</h2>
 <p>IPAの「2024年度 中小企業における情報セキュリティ対策に関する実態調査」では、ウイルス対策ソフト・サービスを入れている中小企業は80.0%でした。同じ調査で、ファイアウォールは37.3%、特に導入しているものはないは6.5%です。この設問の回答の中で、ウイルス対策ソフトは最も多く選ばれています。</p>
 <p>裏を返すと、5社に1社は入れていない、または入れていると把握していないことになります。IPAの6か条の解説編は、ウイルスの主な入り口として次の3つを挙げています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>入り口</th><th>例（IPAの解説編）</th></tr></thead><tbody>
@@ -377,7 +388,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ウイルス対策ソフトが入っていないパソコンでこれらが起きると、止める仕組みが何も無い状態で、ファイルの暗号化やパスワードの盗み出しが進みます。会社のパソコンは共有フォルダや業務のシステムにつながっているため、1台の感染が他のパソコンやサーバーに広がることもあります。</p>
 <p>一方でIPAは同じ解説編で、ウイルス対策ソフトは新種のウイルスを見つけられない場合があり、ファイルが壊された後はウイルス対策ソフトだけでは元に戻せないため、<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>による復旧の対策も要ると書いています。ウイルス対策ソフトは「入れれば終わり」ではなく、OSの更新やバックアップと組み合わせる前提の道具です。</p>
 
-<h2 data-en="IS DEFENDER ENOUGH" class="blue">Microsoft Defenderで足りるか：Microsoftの公式の説明から分かること</h2>
+<h2 id="s3" data-en="IS DEFENDER ENOUGH" class="blue">Microsoft Defenderで足りるか：Microsoftの公式の説明から分かること</h2>
 <p>Windows 10・11には、最初からMicrosoft Defender ウイルス対策が入っています。「会社でもこれで足りるのか」は最も多い質問の1つですが、ここではMicrosoftの技術文書と公式ページに書かれていることだけで整理します。</p>
 <h3>Windowsに入っているMicrosoft Defender ウイルス対策ができること</h3>
 <p>Microsoftの技術文書は、Microsoft Defender ウイルス対策はWindows 10・11とWindows Serverで使え、機械学習やクラウドの情報を組み合わせて端末を守ると説明しています。決まった形に当てはまらないマルウェアを見つける異常検出が初期状態で有効で、動き出した後でも、プログラムの動き方を見て止める仕組み（動作のブロック）を持っています。Microsoftは、2015年に、決まった特徴（署名）と照らし合わせるだけの方式から、機械学習などで予測する方式へ移ったとしています。</p>
@@ -404,7 +415,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>体験版のウイルス対策ソフトの期限が切れたときに出る通知と、偽の「有効期限切れ」の警告の見分け方は <a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェアとは</a> にあります。</p>
 
-<h2 data-en="EPP AND EDR" class="amber">EPPとEDRの違い：ウイルス対策ソフトは「入らせない」、EDRは「入られた後に気付く」</h2>
+<h2 id="s4" data-en="EPP AND EDR" class="amber">EPPとEDRの違い：ウイルス対策ソフトは「入らせない」、EDRは「入られた後に気付く」</h2>
 <p>法人向けの製品の説明では、ウイルス対策ソフトをEPP（Endpoint Protection Platform）と呼ぶことが多くあります。EPPはマルウェアがパソコンに入る前、動き出す前に止めるもので、EDR（Endpoint Detection and Response）はパソコンの中の動きを記録し続け、入られた後の怪しい動きを見つけて知らせ、切り離すものです。2つは役目が違い、EDRは今のウイルス対策ソフトの上に足すもの、という順番になります。言葉の違いと各社の説明は <a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a>、EDRの見張りを外に任せるMDRまでの比べ方は <a href="./xdr.html" style="color:#111111;text-decoration:underline;">EDR・XDR・MDRの違い</a> にまとめています。</p>
 <h3>ウイルス対策ソフトの見つけ方の言葉</h3>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>言葉</th><th>中身</th></tr></thead><tbody>
@@ -415,7 +426,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">クラウドによる保護</td><td>見慣れないファイルの情報を製品の会社のクラウドに問い合わせ、最新の判定を受け取る</td></tr>
 </tbody></table></div>
 
-<h2 data-en="HOW TO CHOOSE" class="blue">法人のウイルス対策ソフトの選び方：契約の前に確かめる8つ</h2>
+<h2 id="s5" data-en="HOW TO CHOOSE" class="blue">法人のウイルス対策ソフトの選び方：契約の前に確かめる8つ</h2>
 <p>ウイルス対策ソフトの検知の強さを、会社が自分で比べるのは現実的ではありません。中小企業が選ぶときは、次の8つを販売店や製品の公式ページで確かめます。</p>
 <ol>
 <li>守りたい機器がすべて対象か。Windowsのパソコンだけか、Mac、Windowsサーバー、Linuxのサーバー、スマートフォンも入るか。サーバーは別の製品や追加のライセンスになることがあります（MicrosoftのDefender for Businessも、サーバーは追加のライセンス）。</li>
@@ -429,7 +440,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>「台数無制限」「最強」といった言葉で選ぶより、上の2〜4（管理画面、数え方、勝手に止められないこと）が会社の運用に合うかの方が、後の手間を大きく左右します。</p>
 
-<h2 data-en="PRICE" class="amber">法人向けウイルス対策ソフトの費用：公式に出ている価格の例</h2>
+<h2 id="s6" data-en="PRICE" class="amber">法人向けウイルス対策ソフトの費用：公式に出ている価格の例</h2>
 <p>各社の公式ページ、または販売元の公式ページに載っている価格だけを並べます。順位や評価は付けていません。価格は改定されることがあるので、契約の前に必ず公式ページで確かめてください。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>製品</th><th>中身</th><th>公式に出ている価格</th></tr></thead><tbody>
 <tr><td class="n">Microsoft Defender ウイルス対策</td><td>Windows 10・11に標準で入っているウイルス対策</td><td>Windowsに含まれる</td></tr>
@@ -442,7 +453,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ESETの価格は台数が増えるほど1ライセンスあたりが下がり、Entryは50〜99ライセンスで4,490円、100〜249ライセンスで3,570円です。トレンドマイクロのメーカーの標準価格表は資料請求の形で配られており、このページでは確認できませんでした（未確認）。EDRやMDR、お助け隊サービスの価格の上限は <a href="./utm.html" style="color:#111111;text-decoration:underline;">UTMとEDRの違い</a> と <a href="./hikaku.html" style="color:#111111;text-decoration:underline;">セキュリティ対策サービスの比較</a> に並べています。</p>
 <p>費用の比べ方の例として、社員10人・パソコン10台の会社で、Defender for Businessを全員に入れると月4,490円（税別）、ESET PROTECT Entryを10台に入れると年59,500円（税抜、月あたり約4,958円）です。どちらも、設定と日々の確認は自社で行う前提の価格です。</p>
 
-<h2 data-en="WHEN IT DETECTS" class="blue">ウイルス対策ソフトが検知したとき、社員と管理者がすること</h2>
+<h2 id="s7" data-en="WHEN IT DETECTS" class="blue">ウイルス対策ソフトが検知したとき、社員と管理者がすること</h2>
 <p>ウイルス対策ソフトの画面に「脅威が見つかりました」「隔離しました」と出たとき、社員が「消えたから大丈夫」と判断して誰にも言わないことが、会社にとっては一番困ります。隔離は、見つかったファイルを動かせない場所に移した、という意味です。そのファイルがどこから来たのか、他にも届いていないか、既に何かを実行した後ではないかは、隔離の知らせだけでは分かりません。</p>
 <h3>社員がすること</h3>
 <ul>
@@ -457,7 +468,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>知らせが「隔離できなかった」「削除に失敗した」の場合や、パスワードを盗むマルウェアの名前が出ている場合は、ネットワークから外して <a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェアに感染したときの手順</a> に進む</li>
 </ul>
 <p>検知が出た日時、端末、処理の結果、取った対応を1行ずつ残しておくと、同じことが繰り返されたときや、取引先から対策の状況を聞かれたときに説明できます。</p>
-<h2 data-en="EXCLUSIONS" class="amber">ウイルス対策の除外設定：入れる前に知っておく「穴」の話</h2>
+<h2 id="s8" data-en="EXCLUSIONS" class="amber">ウイルス対策の除外設定：入れる前に知っておく「穴」の話</h2>
 <p>業務のソフトがウイルス対策ソフトに止められる、データベースやバックアップの処理が極端に遅くなる、ということがあります。そのときに使うのが、特定のファイル、フォルダー、プログラムを検査から外す「除外設定」です。</p>
 <p>Microsoftは、除外や許可の設定を作ると守りに穴ができるとし、問題の原因を突き止めてからだけ使うよう書いています。誤検知のときは、まず知らせの中身を確かめ、ファイルをMicrosoftに送って判定を見直してもらうなど、除外の前に試す手順を挙げています。</p>
 <h3>自分で除外を作らなくてよいもの</h3>
@@ -470,7 +481,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>誰が、いつ、何のために作ったかを記録する。業者が導入のときに作った除外が、理由の分からないまま残ることがあります。</li>
 </ul>
 
-<h2 data-en="SPECIAL CASES" class="blue">ネットにつながないパソコン、古いOS、サーバー、Linuxのウイルス対策</h2>
+<h2 id="s9" data-en="SPECIAL CASES" class="blue">ネットにつながないパソコン、古いOS、サーバー、Linuxのウイルス対策</h2>
 <h3>ネットにつながっていないパソコン</h3>
 <p>工場の制御用や検査機器につないだパソコンなど、インターネットにつながない端末でも、USBメモリやCD-ROMから感染することはIPAの解説編が挙げているとおりです。Microsoftは、自動で更新を受け取れない端末向けに、Defender ウイルス対策の定義（セキュリティ インテリジェンス）の更新ファイルを公式サイトから手動で取ってきて入れる方法を用意しています。つながっていない端末ほど、更新の担当者と頻度を決めておく必要があります。</p>
 <h3>サポートが終わった古いWindows</h3>
@@ -478,7 +489,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>Windowsサーバー、Linux、仮想化の環境</h3>
 <p>Defender ウイルス対策はWindows Serverでも使えます。Linuxのサーバーには標準のウイルス対策は入っておらず、Microsoftの製品で守る場合はMicrosoft Defender for EndpointのLinux版（追加のライセンス）を使います。Hyper-Vなどの仮想化の土台のサーバーや、クラウドの仮想マシン（AWS、Azure）にウイルス対策を入れるときは、上の除外設定の考え方がそのまま当てはまります。AWS上のサーバーの守り方は <a href="./aws.html" style="color:#111111;text-decoration:underline;">AWSのセキュリティ対策</a> にあります。</p>
 
-<h2 data-en="SMB STEPS" class="amber">中小企業のウイルス対策の進め方：5つの手順</h2>
+<h2 id="s10" data-en="SMB STEPS" class="amber">中小企業のウイルス対策の進め方：5つの手順</h2>
 <ol>
 <li>会社の端末を一覧にする。パソコン、サーバー、<a href="./nas.html" style="color:#111111;text-decoration:underline;">NAS</a>など、社員の私物を業務に使っている端末も含めて、OSの版と、入っているウイルス対策ソフトを書き出します（私物の扱いは <a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODの対策</a>）。</li>
 <li>全台で、ウイルス対策が「動いているか」を確かめる。上の「プロバイダーの管理」で名前を見て、定義ファイルの日付が古くないかを見ます。体験版の期限が切れたまま放置されている端末が見つかることがあります。</li>
@@ -491,11 +502,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=antivirus" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
@@ -513,6 +519,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>EPPは、マルウェアがパソコンに入る前、動き出す前に止めるウイルス対策ソフトのことです。EDRは、パソコンの中の動きを記録し続け、入られた後の怪しい動きを見つけて知らせ、切り離します。役目が違うので、EDRは今のウイルス対策ソフトの上に足すものです。</p>
 <h3>法人向けウイルス対策ソフトの費用はいくらですか？</h3>
 <p>公式に出ている例では、Microsoft Defender for Businessが1ユーザー月449円相当（税別・年払い）、キヤノンマーケティングジャパンのESET PROTECT Entryが6〜10ライセンスで1ライセンス年5,950円（税抜、2026年12月1日改定）、ウイルスバスター ビジネスセキュリティサービス V5がNECの販売ページで新規1ライセンス6,791円（税別、1年）です。Windows標準のDefender ウイルス対策はWindowsに含まれています。</p>
+<details class="more-q"><summary>ほかの質問を見る（8件）</summary>
 <h3>中小企業はどのくらいウイルス対策ソフトを入れていますか？</h3>
 <p>IPAの「2024年度 中小企業における情報セキュリティ対策に関する実態調査」では、ウイルス対策ソフト・サービスを入れている中小企業は80.0%でした。同じ調査でファイアウォールは37.3%、特に導入しているものはないは6.5%です。</p>
 <h3>ウイルス対策をしないとどうなりますか？</h3>
@@ -529,10 +536,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>IPAはUSBメモリや納品物のCD-ROMからの感染を挙げており、つながっていない端末も対象です。Microsoftは、自動で更新を受け取れない端末向けに、Defender ウイルス対策の定義の更新ファイルを公式サイトから手動で取ってきて入れる方法を用意しています。更新の担当者と頻度を決めておきます。</p>
 <h3>ウイルス対策ソフトで振る舞い検知とは何ですか？</h3>
 <p>ファイルの見た目（既に知られているマルウェアの特徴）と照らし合わせるのではなく、動き出したプログラムが何をしているかを見て止める仕組みです。Microsoftは、Defender ウイルス対策が、動き出した後でもプログラムの動き方とプロセスのつながりを見て止められると説明しています。</p>
+</details>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年12月3日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年12月3日確認）（13件）</summary>
   <ul>
     <li>IPA 情報セキュリティ6か条 解説編（2026年9月、PDF） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/jouhousecurity6kajou(kaisetsuhen)_r16.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/jouhousecurity6kajou(kaisetsuhen)_r16.pdf</a></li>
     <li>IPA 中小企業の情報セキュリティ対策ガイドライン <a href="https://www.ipa.go.jp/security/guide/sme/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/about.html</a></li>
@@ -548,7 +555,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>キヤノンマーケティングジャパン ESET PROTECT Advanced 価格 <a href="https://canon.jp/biz/solution/security/it-sec/lineup/eset/product/ep-advanced-c/price" target="_blank" rel="noopener">canon.jp/biz/solution/security/it-sec/lineup/eset/product/ep-advanced-c/price</a></li>
     <li>NEC ウイルスバスター ビジネスセキュリティサービス 価格 <a href="https://jpn.nec.com/soft/trendmicro/vbbss/price.html" target="_blank" rel="noopener">jpn.nec.com/soft/trendmicro/vbbss/price.html</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -565,15 +572,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./xdr.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">XDR・MDR・SOARとは（違い）</div></a>
     <a href="./hikaku.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業におすすめのサイバーセキュリティ会社・サービス2</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=antivirus" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

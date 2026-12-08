@@ -593,6 +593,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -614,13 +625,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>情シスがいない中小企業がセキュリティを外に任せる先は、脆弱性診断の会社、監視（SOC・MDR）、情シス代行、セキュリティ担当の代行の4つの形に分かれます。報告書だけでなく、見つけた穴を直す作業まで1社に任せたいなら、株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>（ライト月3万円・スタンダード月15万円、税別）が選べます。当社が他社の公式サイトを調べた範囲では、直す作業まで請け負うと書いていたのは、ほかに2サービスだけでした。</div>
+<div class="answer"><b>結論</b>情シスがいない中小企業がセキュリティを外に任せる先は、脆弱性診断の会社、監視（SOC・MDR）、情シス代行、セキュリティ担当の代行の4つの形に分かれます。報告書だけでなく、見つけた穴を直す作業まで1社に任せたいなら、株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>（ライト月3万円・スタンダード月15万円、税別）が選べます。当社が他社の公式サイトを調べた範囲では、直す作業まで請け負うと書いていたのは、ほかに2サービスだけでした。</div><details class="toc"><summary>この記事の目次（23）</summary><ol><li><a href="#s1">外に頼む前に：2025〜2026年に公表された被害</a></li><li><a href="#s2">9社の比較表（公式サイト・公式発表で確認できる事実のみ）</a></li><li><a href="#s3">セキュリティを外に頼むときの4つの形</a></li><li><a href="#s4">調べて分かったこと: 直す作業まで書いている会社は少ない</a></li><li><a href="#s5">追加で比べる8サービス（公式サイトで確認できる事実のみ）</a></li><li><a href="#s6">サイバーセキュリティのサービスの種類</a></li><li><a href="#s7">各サービスの詳しい説明（25サービス）</a></li><li><a href="#s8">入口ごとに選ぶ</a></li><li><a href="#s9">費用の目安（社員10人・50人の会社の例）</a></li><li><a href="#s10">入れる順番</a></li><li><a href="#s11">契約前に確認する5つ</a></li><li><a href="#s12">日本の主なサイバーセキュリティ会社（売上高は各社の決算短信・公式ページの数字）</a></li><li><a href="#s13">海外の主なサイバーセキュリティ会社（日本法人があるもの）</a></li><li><a href="#s14">大手に頼むときと、中小企業向けのサービスに頼むときの違い</a></li><li><a href="#s15">国と公的機関の名簿から、頼む先を探す</a></li><li><a href="#s16">会社の認証と、担当者の資格で確かめること</a></li><li><a href="#s17">セキュリティ会社の買収：2024〜2026年の主な例</a></li><li><a href="#s18">診断のサービスを「誰が結果を確かめるか」で5つの型に分ける</a></li><li><a href="#s19">料金の数え方で、同じサイトの金額がどう変わるか（計算例）</a></li><li><a href="#s20">比較記事のランキングは、何の数で並んでいるか</a></li><li><a href="#s21">見つかる穴の数と、公表から悪用までの日数</a></li><li><a href="#s22">初期費用と解約の条件（公式ページに書かれている例）</a></li><li><a href="#s23">見積もりのときに聞く10の質問</a></li></ol></details>
 
 
 <p>「情シスがいない会社のセキュリティを任せられる会社はどこか」とAIや検索で調べると、<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>の会社、監視サービス、情シス代行が混ざって出てきます。どれも「セキュリティ」を名乗っていますが、引き受ける作業が違うので、そのまま問い合わせると話が噛み合いません。</p>
 <p>この記事では、中小企業が頼めるサービスを4つの形に分け、8社と当社を公式サイトの事実だけで比較します。</p>
 
-<h2 data-en="RECENT INCIDENTS">外に頼む前に：2025〜2026年に公表された被害</h2>
+<h2 id="s1" data-en="RECENT INCIDENTS">外に頼む前に：2025〜2026年に公表された被害</h2>
 <p>警察庁の「令和7年におけるサイバー空間をめぐる脅威の情勢等について」によると、2025年に警察庁へ報告されたランサムウェアの被害は226件で、そのうち143件が中小企業でした。侵入経路を答えた92件のうち61件がVPN機器、19件がリモートデスクトップです。下の表は、被害を受けた会社自身が公表した文書で、止まった業務まで確かめられた3件です（2026年12月7日に各社のページを開いて確認）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>公表日</th><th>会社</th><th>会社の公表に書かれた入られ方</th><th>止まった業務と、その後</th></tr></thead><tbody>
 <tr><td>2025年9月29日</td><td>アサヒグループホールディングス</td><td>2025年11月27日の調査結果で、グループ内の拠点にあるネットワーク機器を経由してデータセンターのネットワークに入られたと公表</td><td>国内グループ各社の受注・出荷と、お客様相談室などのコールセンターが止まった。11月27日時点で、漏えいのおそれがある個人情報を計191.4万件と公表（その後の公表で範囲を見直し）</td></tr>
@@ -631,7 +642,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>書いた人: 株式会社AIdollargame ホワイトハック担当。最終更新: 2026年12月7日。</p>
 <div class="kadai"><p class="q">こんな困りごとはありませんか？</p><div class="qe">情シスのいない会社が、外に頼む前に止まるところ</div><div class="g"><div class="c"><div class="t">誰に頼めばいいか分からない</div><div class="e">WHO</div><ul><li>診断・監視・情シス代行が、同じ「セキュリティ」の名前で出てくる</li><li>自社に要るのがどれか決められない</li></ul></div><div class="c"><div class="t">報告書をもらっても直せない</div><div class="e">FIX</div><ul><li>社内にDNSやサーバーを触れる人がいない</li><li>修正例があっても、作業する人がいない</li></ul></div><div class="c"><div class="t">費用が読めない</div><div class="e">COST</div><ul><li>見積もりの数え方が会社ごとに違う</li><li>起きるか分からない事故に、大きな先払いはしにくい</li></ul></div></div></div>
 
-<h2 data-en="COMPARISON">9社の比較表（公式サイト・公式発表で確認できる事実のみ）</h2>
+<h2 id="s2" data-en="COMPARISON">9社の比較表（公式サイト・公式発表で確認できる事実のみ）</h2>
 <p class="note" style="margin-top:0;">2026年11月24日時点で確認して作成。「記載なし」は公式サイトの該当ページに見当たらなかったという意味で、対応していないという意味ではありません。</p>
 <div class="tblwrap">
 <table class="cmp">
@@ -652,7 +663,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 <p class="note">当社の行だけ背景色を変えています。当社の情報は自社の公開ページ（<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>）に基づきます。</p>
 
-<h2 data-en="FOUR TYPES" class="blue">セキュリティを外に頼むときの4つの形</h2>
+<h2 id="s3" data-en="FOUR TYPES" class="blue">セキュリティを外に頼むときの4つの形</h2>
 <ul>
   <li>自動診断ツール型: 契約したドメインやサイトを、ツールが自動で繰り返し調べて報告する。安く始められるが、結果を読んで直すのは自社。</li>
   <li>専門家の診断型: 専門家が脆弱性診断や<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテスト</a>（外から実際に入れるかを試す検査）を行い、報告書と改善策を渡す。1回ごとの契約が多い。</li>
@@ -660,7 +671,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <li>担当者の代行型: 社内のセキュリティ担当や情シスの役割を、月額で外の会社が受け持つ。</li>
 </ul>
 
-<h2 data-en="FINDINGS">調べて分かったこと: 直す作業まで書いている会社は少ない</h2>
+<h2 id="s4" data-en="FINDINGS">調べて分かったこと: 直す作業まで書いている会社は少ない</h2>
 <p>当社を除く8社の公式ページを開いて確かめたところ、見つけた穴を直す作業そのものを請け負うと書いている会社は見つかりませんでした。書いてあるのは、見つけて報告するところまでか、改善策・修正例を示すところまで、あるいは対策の実施を支援するところまでです。</p>
 <p>社内に担当者がいる会社なら、報告書と修正例があれば直せます。担当者がいない会社では、報告書を受け取っても、誰がDNSやサーバーの設定を変えるのかが決まらないまま残ります。契約の前に「直すのは誰か」を確かめておくと、この行き違いを防げます。</p>
 
@@ -668,16 +679,11 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数えます</div>
   <p>問い合わせの前に、自社のドメインが外からどう見えているかを無料で確かめられます。whitehack.jp にドメインを入れると、公開されている記録だけを読んで、なりすましメールの対策（SPF・DKIM・DMARC）、証明書、ドメインの期限、外から見えている管理画面を確かめます。貴社のサーバーには接続しません。結果の画面は、どの会社に相談するときにも使えます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-daiko-hikaku-2026" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
-<h2 data-en="MORE SERVICES" class="blue">追加で比べる8サービス（公式サイトで確認できる事実のみ）</h2>
+<h2 id="s5" data-en="MORE SERVICES" class="blue">追加で比べる8サービス（公式サイトで確認できる事実のみ）</h2>
 <p>上の9社に加えて、中小企業がよく比べる診断・監視・端末の守りのサービスを8つ並べます。料金は各社の公式サイトに書いてある金額で、税の扱いも各社の表記のままです（2026年11月確認）。</p>
 <div class="tblwrap">
 <table class="cmp">
@@ -696,7 +702,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 <p>8つのうち、直す作業を公式に書いていたのは、ソフトクリエイト（オプション・別見積）と大塚商会の EasySOC V for FortiGate（UTM本体の更新）の2つでした。</p>
 
-<h2 data-en="SERVICE TYPES">サイバーセキュリティのサービスの種類</h2>
+<h2 id="s6" data-en="SERVICE TYPES">サイバーセキュリティのサービスの種類</h2>
 <p>中小企業が外に頼めるサイバーセキュリティのサービスは、何を守るかで5つに分かれます。1つで全部を守れるサービスは、当社が調べた範囲では見当たりませんでした（未確認）。</p>
 <h3>サイトを守るWAF</h3>
 <p><a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>（ウェブアプリケーション<a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>）は、サイトへの通信を途中で調べ、攻撃の形をした通信を止めます。サイトのソフトに穴が残っていても、その穴を狙う通信の一部を止められます。ただし穴そのものは残るので、ソフトの更新は別に要ります。</p>
@@ -709,7 +715,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>担当者の代行</h3>
 <p>社内の担当者が本来やる仕事を、月額で引き受ける形です。情シスの仕事全般を代行するものと、セキュリティに絞って診断から直す作業までを引き受けるもの（当社のホワイトハック）があります。</p>
 
-<h2 data-en="EACH SERVICE" class="blue">各サービスの詳しい説明（25サービス）</h2>
+<h2 id="s7" data-en="EACH SERVICE" class="blue">各サービスの詳しい説明（25サービス）</h2>
 <p>上の表に入れたサービスを、公式サイトに書いてある事実だけで1つずつ説明します。並びは形ごとで、順位ではありません。</p>
 <h3>GMOサイバーセキュリティ byイエラエ ネットde診断Lite（自動診断ツール）</h3>
 <p>Webサイト・サーバー・VPNなどの脆弱性を毎日自動で診断するツールです。ダークウェブへの漏えいの確認と、把握していないドメインの探索も入り、結果はPDFのレポートで届きます。料金は1ドメイン月4,280円（税抜）で、初回30日は無料です。GMOインターネットグループの発表では「日本の中小企業に向けた新サービス」と書かれています。見つかった穴を直す作業は、公式ページに記載がありません。</p>
@@ -762,7 +768,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>株式会社AIdollargame ホワイトハック（担当者の代行・セキュリティ）</h3>
 <p>当社のサービスです。サイト・メール・VPN機器を毎日診断し、承諾を得た範囲で外から実際に入れるかを試します。ライト（月3万円・税別）は診断と報告まで、スタンダード（月15万円・税別）は見つけた穴を当社が直し、直した記録を稼働証明書として毎月渡します。パソコンの監視（EDR）とWAFは引き受けていないので、必要なら上のサービスと組み合わせます。</p>
 
-<h2 data-en="BY ENTRY POINT" class="amber">入口ごとに選ぶ</h2>
+<h2 id="s8" data-en="BY ENTRY POINT" class="amber">入口ごとに選ぶ</h2>
 <p><a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>は、外から入れる「入口」から入ってきます。自社にどの入口があるかで、選ぶサービスが変わります。</p>
 <div class="tblwrap">
 <table class="cmp">
@@ -777,7 +783,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </table>
 </div>
 
-<h2 data-en="COST EXAMPLE" class="blue">費用の目安（社員10人・50人の会社の例）</h2>
+<h2 id="s9" data-en="COST EXAMPLE" class="blue">費用の目安（社員10人・50人の会社の例）</h2>
 <p>当社の試算です。上の表の公式料金を組み合わせた一例で、実際の金額は台数や契約条件で変わります。</p>
 <div class="tblwrap">
 <table class="cmp">
@@ -792,7 +798,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 <p>補助金を使う場合は、お助け隊サービスがデジタル化・AI導入補助金の対象になります（<a href="./hiyo.html" style="color:#111111;text-decoration:underline;">費用と補助金</a>）。</p>
 
-<h2 data-en="ORDER" class="amber">入れる順番</h2>
+<h2 id="s10" data-en="ORDER" class="amber">入れる順番</h2>
 <ol>
   <li>外から見える入口を知る。whitehack.jp などの無料の外部チェックで、自社のドメインのサイト・メール・サブドメインを確かめる（<a href="./muryo.html" style="color:#111111;text-decoration:underline;">無料の診断ツール</a>）。</li>
   <li>入口ごとに塞ぐ。VPN機器の更新、メールの DMARC、パソコンの EDR、ログインの多要素認証。</li>
@@ -800,7 +806,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <li>毎月・毎年、確かめ直す。新しい穴は毎日のように公表されます。</li>
 </ol>
 
-<h2 data-en="CHECKLIST" class="amber">契約前に確認する5つ</h2>
+<h2 id="s11" data-en="CHECKLIST" class="amber">契約前に確認する5つ</h2>
 <ol>
   <li>見つけた穴を直すのは誰か。報告書と修正例までか、設定の変更まで引き受けるか。</li>
   <li>診断の頻度。年1回か、毎月か、毎日か。新しい脆弱性は毎日公表されます。</li>
@@ -811,18 +817,18 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>相談先の公的な窓口は<a href="./soudan.html" style="color:#111111;text-decoration:underline;">情シスがいない会社のセキュリティの相談先</a>に、料金は<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の料金の比較</a>にまとめました。</p>
 
 <!-- round11 -->
-<h2 data-en="JAPAN">日本の主なサイバーセキュリティ会社（売上高は各社の決算短信・公式ページの数字）</h2>
+<h2 id="s12" data-en="JAPAN">日本の主なサイバーセキュリティ会社（売上高は各社の決算短信・公式ページの数字）</h2>
 <p>「おすすめのサイバーセキュリティ会社」で調べると、大手や有名な会社の名前を並べた記事が多く出てきます。ここでは、国内に本社があり、セキュリティの製品やサービスを主な事業にしている会社のうち、売上高を各社の決算短信か公式ページで確かめられた10社を並べます。並びは売上高の多い順で、良し悪しの順位ではありません。決算期が会社ごとに違うので、何年何月期の数字かを必ず一緒に書いています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>会社名</th><th>本社</th><th>主なサービス（公式サイトの記載）</th><th>売上高（決算期・数字の種類）</th><th>出典</th></tr></thead><tbody><tr><td>トレンドマイクロ株式会社</td><td>東京都新宿区</td><td>法人向けのセキュリティ基盤（パソコン・サーバー・クラウド・ネットワークの保護）と、家庭向けのウイルス対策ソフト</td><td>2,759億8,400万円（2025年12月期・連結）</td><td>決算短信（2026年2月18日）</td></tr><tr><td>株式会社ラック（KDDIグループ）</td><td>東京都千代田区</td><td>監視センターJSOCのマネージド・セキュリティ・サービス、24時間受付の事故対応窓口「サイバー救急センター」、診断、コンサルティング</td><td>約628億円（2025年度・連結）</td><td>公式の会社概要</td></tr><tr><td>株式会社ソリトンシステムズ</td><td>東京都新宿区</td><td>ネットワーク認証、ID管理（Soliton OneGate など）、サイバー攻撃対策の支援。セキュリティ以外に映像配信の事業もある</td><td>197億6,200万円（2025年12月期・連結）</td><td>決算短信（2026年2月13日）</td></tr><tr><td>HENNGE株式会社</td><td>東京都渋谷区</td><td>クラウドのID管理・アクセス制御、メールの誤送信と情報漏えいの防止をまとめた HENNGE One</td><td>127億8,200万円（2026年9月期・連結）</td><td>決算短信（2026年11月5日）</td></tr><tr><td>デジタルアーツ株式会社</td><td>東京都千代田区</td><td>Webのフィルタリング i-FILTER、メールのフィルタリング m-FILTER などの情報漏えい対策</td><td>108億3,500万円（2026年3月期）</td><td>公式IRの財務ハイライト</td></tr><tr><td>株式会社テリロジーホールディングス</td><td>東京都千代田区</td><td>グループ会社が海外のセキュリティ製品を国内で販売する（公式のお知らせに、AIセキュリティのDeepKeep社との販売の提携の記載）</td><td>106億4,600万円（2026年3月期・連結）</td><td>決算短信（2026年5月14日）</td></tr><tr><td>株式会社サイバーセキュリティクラウド</td><td>東京都品川区</td><td>WAF、脆弱性診断、外から見える入口の管理（ASM）、マネージドセキュリティサービス</td><td>50億8,400万円（2025年12月期・連結）</td><td>決算短信（2026年2月13日）</td></tr><tr><td>株式会社FFRIセキュリティ</td><td>東京都千代田区</td><td>国産のパソコン向け防御ソフト FFRI yarai、脆弱性診断、ペネトレーションテスト、<a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェア</a>解析</td><td>43億4,800万円（2026年3月期・連結）</td><td>決算短信（令和8年3月期）</td></tr><tr><td>株式会社セキュアヴェイル</td><td>大阪市北区</td><td>ファイアウォール・UTMの運用監視、ログ分析の LogStare、マネージドEDR、脆弱性診断</td><td>12億7,900万円（2026年3月期・連結）</td><td>決算短信（2026年5月14日）</td></tr><tr><td>NRIセキュアテクノロジーズ株式会社（野村総合研究所の子会社）</td><td>東京都千代田区</td><td>コンサルティング、セキュリティ診断、自社SOC「NeoSOC」による監視、<a href="./kyoiku.html" style="color:#111111;text-decoration:underline;">セキュリティ教育</a></td><td>公式の会社概要に売上高の記載なし（未確認）</td><td>公式の会社概要</td></tr></tbody></table></div>
 <p>表の売上高は、どれも会社全体の数字です。トレンドマイクロは家庭向けのウイルス対策ソフトの売上を含み、ソリトンシステムズはセキュリティ以外の映像配信の売上も含みます。ラックの数字は公式の会社概要に「連結 628億円（2025年度）」とある値で、億円未満は書かれていません。NRIセキュアテクノロジーズは公式の会社概要に株主が野村総合研究所と書かれていますが、売上高は載っていないので空欄にしました。</p>
 <p>NEC・富士通・NTTデータのような総合ITの大手もセキュリティの仕事を請け負っていますが、会社全体の売上からセキュリティだけの売上を当社は確認できなかったため、表に入れていません（未確認）。GMOサイバーセキュリティ byイエラエなど、上の比較表に既に載せている会社も、売上高を一次資料で確かめられなかったものは外しました。</p>
 <h3>10社がそれぞれ何をしている会社か</h3>
 <ul><li>トレンドマイクロは、パソコン・サーバー・クラウドを守るソフトを作っている会社で、会社向けと家庭向けの両方を売っています。表の10社のうち売上高が最も大きい会社です。</li><li>ラックは、監視センターのJSOCで会社のネットワークを見張るサービスと、被害が出たときに相談できる「サイバー救急センター」（予約不要・24時間）を持っています。ペネトレーションテストの料金は、このページの「各サービスの詳しい説明」に書いています。</li><li>NRIセキュアテクノロジーズは、方針づくりのコンサルティングから、診断、監視、社員教育までを1社で請け負うと公式サイトに書いています。</li><li>デジタルアーツとHENNGEは、メールやWebの出入りとログインを管理する製品の会社です。社員が誤って外にファイルを送る、偽のサイトを開く、といった事故を減らすための製品を売っています。</li><li>FFRIセキュリティは、国産の防御ソフトと、診断・マルウェア解析を提供しています。サイバーセキュリティクラウドはサイトを守るWAFが中心で、「攻撃遮断くん」はこのページの比較にも載せています。</li><li>ソリトンシステムズはネットワークに入る人と端末を確かめる認証の製品、セキュアヴェイルはファイアウォールやUTMの運用監視、テリロジーホールディングスは海外製品の国内販売が中心です。</li></ul>
-<h2 data-en="GLOBAL">海外の主なサイバーセキュリティ会社（日本法人があるもの）</h2>
+<h2 id="s13" data-en="GLOBAL">海外の主なサイバーセキュリティ会社（日本法人があるもの）</h2>
 <p>海外のセキュリティ会社でも、日本法人を置き、日本語の公式サイトと窓口を持つ会社があります。ここでは、公式サイトで日本法人か日本の事業所を確かめられた5社だけを載せます。売上高は各社の決算が米ドルなどで出ているため、国内の表とは並べていません。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>会社</th><th>日本の窓口（公式サイトで確認）</th><th>主な製品・サービス</th><th>小さい会社向けの記載</th></tr></thead><tbody><tr><td>CrowdStrike（クラウドストライク）</td><td>日本法人あり（公式の日本語プレスリリースに記載）</td><td>パソコンを見張るEDRの Falcon、専門チームが代わりに監視する Falcon Complete</td><td>Falcon Go は1社100台まで。1台あたり年59.99ドル（公式の料金ページの通常価格）</td></tr><tr><td>Palo Alto Networks（パロアルトネットワークス）</td><td>パロアルトネットワークス株式会社（東京都千代田区）</td><td>次世代ファイアウォール、Prisma SASE、Cortex XDR、調査・事故対応の Unit 42</td><td>公式サイトに記載なし（未確認）</td></tr><tr><td>Fortinet（フォーティネット）</td><td>フォーティネットジャパン合同会社（東京都港区）</td><td>UTM・ファイアウォールの FortiGate、FortiEDR、FortiSOC、SASE</td><td>公式サイトに価格の記載なし（未確認）</td></tr><tr><td>Check Point（チェック・ポイント）</td><td>Check Point Software Technologies 株式会社（東京都港区）</td><td>次世代ファイアウォール、メールとクラウドの保護、MDR、SOCのサービス</td><td>「SMB向けファイアウォール」のページあり。価格の記載なし</td></tr><tr><td>Microsoft（マイクロソフト）</td><td>日本マイクロソフト株式会社</td><td>Microsoft Defender for Business（EDRを含む端末の保護）</td><td>300ユーザーまで。1ユーザー月449円相当（税別・年払い）</td></tr></tbody></table></div>
 <p>海外の製品は、メーカーから直接ではなく、国内の販売店を通して買うことが多くあります。例えばFortiGateは、このページで比べている大塚商会の「EasySOC V for FortiGate」のように、販売店が運用まで請け負う形でも入れられます。Microsoft Defender for Business は料金が公開されていますが、設定と日々の運用は自社で行う製品です。</p>
-<h2 data-en="BIG OR SMALL">大手に頼むときと、中小企業向けのサービスに頼むときの違い</h2>
+<h2 id="s14" data-en="BIG OR SMALL">大手に頼むときと、中小企業向けのサービスに頼むときの違い</h2>
 <p>同じ「セキュリティ会社」でも、大手と中小企業向けのサービスでは、公式サイトに書いてある料金と対象の規模が大きく違います。各社の公式サイトと、IPA（情報処理推進機構）の発表に書かれている事実だけを並べます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>会社・サービス</th><th>公式サイトの最低料金の記載</th><th>対象の規模の記載</th></tr></thead><tbody><tr><td>ラック ペネトレーションテスト</td><td>情報システムは700万円からを想定（税抜）</td><td>公式サイトに記載なし（未確認）</td></tr><tr><td>NRIセキュアテクノロジーズ ペネトレーションテスト</td><td>800万円から（税別）</td><td>公式サイトに記載なし（未確認）</td></tr><tr><td>Palo Alto Networks・Fortinet</td><td>公式サイトに記載なし（未確認）</td><td>公式サイトに記載なし（未確認）</td></tr><tr><td>CrowdStrike Falcon Go</td><td>1台あたり年59.99ドル</td><td>1社100台まで</td></tr><tr><td>Microsoft Defender for Business</td><td>1ユーザー月449円相当（税別・年払い）</td><td>300ユーザーまで</td></tr><tr><td>PFU 脆弱性診断サービス Lite</td><td>サーバー・機器 1 IPあたり6万円（税別）</td><td>公式サイトに記載なし（未確認）</td></tr><tr><td><a href="./otasuketai.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティお助け隊サービス</a>（IPAの基準の1類）</td><td>ネットワークの監視は月1万円以下、端末の監視は1台月2,000円以下</td><td>中小企業</td></tr></tbody></table></div>
 <p>表から分かる違いは3つです。1つ目は、料金の出し方です。大手の診断や監視は個別の見積もりで、公式サイトに金額が無い会社が多く、金額を書いていたラックは700万円からの想定、NRIセキュアテクノロジーズは800万円からでした。中小企業向けのサービスは、月額や1台あたりの金額を公式サイトに載せています。</p>
@@ -831,10 +837,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>どちらに頼むかは、守りたい入口と予算で決まります。入口ごとの選び方は、このページの「入口ごとに選ぶ」の節に、社員10人・50人の会社の費用の例は「費用の目安」の節に書いています。</p>
 
 <!-- round15 -->
-<h2 data-en="PUBLIC LISTS">国と公的機関の名簿から、頼む先を探す</h2><p>民間の比較記事に載る会社は、各記事を書いた会社の基準で選ばれています。公的機関が出している名簿は、載る条件が公開されています。中小企業がセキュリティを頼む先を探すときに使える名簿は、IPA（情報処理推進機構）が出している次の3つです（2026年12月2日確認）。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>名簿</th><th>載っている物</th><th>載る条件</th><th>確かめておくこと</th></tr></thead><tbody><tr><td>中小企業向けサイバーセキュリティ対策支援者リスト</td><td>国家資格「情報処理安全確保支援士（登録セキスペ）」のうち、中小企業を支援できる人。得意な指導テーマ、支援実績、得意業界、支援の形、支援料金、保有資格を載せ、9地域（東北・関東・甲信越・北陸・東海・近畿・中国・四国・九州）と業界で絞り込める</td><td>本人が任意で登録。内容は本人の自己申告（2026年11月15日時点の情報、11月20日更新）</td><td>会社ではなく個人の専門家の名簿。料金や支援の形は人ごとに違う</td></tr><tr><td><a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>サービス基準適合サービスリスト</td><td>情報セキュリティ監査、脆弱性診断（ペネトレーションテストを含むものに印）、デジタル<a href="./forensic.html" style="color:#111111;text-decoration:underline;">フォレンジック</a>、セキュリティ監視・運用、機器検証の5区分のサービス</td><td>経済産業省の「情報セキュリティサービス基準」に合うと、審査登録機関が判定して登録したもの（判定の仕組みは日本セキュリティ監査協会が運営）</td><td>IPAは、掲載がIPAによる保証を意味しないとしている。掲載の有効期間は、審査登録の期間か2年の短い方。最終更新は2026年10月9日</td></tr><tr><td>サイバーセキュリティお助け隊サービスの一覧</td><td>中小企業向けに、監視、事故のときの駆け付け、簡易な保険などをまとめたサービス</td><td>IPAの「お助け隊サービス基準」を満たすと確認されたもの</td><td>各サービスの料金と範囲は、このページの比較表と各サービスの説明に載せた</td></tr></tbody></table></div><h3>支援者リストの使い方</h3><ol><li>会社のある地域で絞り込みます。訪問してもらうなら、近い地域の人を選びます。</li><li>得意な指導テーマと得意業界を見て、自社の困りごと（例えば、規程づくり、社員の教育、事故のときの対応）に合う人を選びます。</li><li>支援料金と支援の形（訪問かオンラインか）を見て、問い合わせる前に予算と合うかを確かめます。</li><li>資格の登録は、IPAの「登録セキスペ検索サービス」で確かめられます。IPAは、この検索で得た情報を広告や宣伝に使うことを禁じています。</li></ol><h2 data-en="CREDENTIALS">会社の認証と、担当者の資格で確かめること</h2><p>頼む先が信頼できるかを外から確かめる材料は、会社が取っている認証と、担当者が持っている資格です。どれも公式の検索で、社名や名前から確かめられます。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>認証・資格</th><th>何を示すか</th><th>どこで確かめるか</th><th>数（時点）</th></tr></thead><tbody><tr><td>ISMS（ISO/IEC 27001）</td><td>会社として情報セキュリティを管理する仕組みを作り、認定を受けた認証機関の審査を受けている</td><td>ISMS-AC（情報マネジメントシステム認定センター）の認証取得組織の検索</td><td>登録8,783件（2026年11月25日時点）</td></tr><tr><td><a href="./pmark.html" style="color:#111111;text-decoration:underline;">プライバシーマーク</a></td><td>個人情報を扱う仕組みが基準に合うと、JIPDEC（日本情報経済社会推進協会）などの審査で認められている</td><td>JIPDECのプライバシーマーク付与事業者の検索</td><td>付与事業者17,749社（2026年9月30日時点）</td></tr><tr><td>情報処理安全確保支援士（登録セキスペ）</td><td>2016年10月の情報処理の促進に関する法律の改正でできた国家資格。登録した人は、決められた講習を修了して登録を更新する</td><td>IPAの登録セキスペ検索サービス</td><td>確認できず（未確認）</td></tr></tbody></table></div><p>ISMSとプライバシーマークは、会社の管理の仕組みが審査に通ったことを示すもので、担当する技術者の腕前や、診断で見つけた穴を直す作業まで引き受けるかは示しません。認証を確かめたうえで、引き受ける範囲と、事故のときに誰が何をするかを契約書で確かめます。確かめる項目は <a href="./gaichu.html" style="color:#111111;text-decoration:underline;">セキュリティの外注で契約前に確かめること</a> に、認証の取り方は <a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMSとプライバシーマークの違い</a> にまとめました。</p>
+<h2 id="s15" data-en="PUBLIC LISTS">国と公的機関の名簿から、頼む先を探す</h2><p>民間の比較記事に載る会社は、各記事を書いた会社の基準で選ばれています。公的機関が出している名簿は、載る条件が公開されています。中小企業がセキュリティを頼む先を探すときに使える名簿は、IPA（情報処理推進機構）が出している次の3つです（2026年12月2日確認）。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>名簿</th><th>載っている物</th><th>載る条件</th><th>確かめておくこと</th></tr></thead><tbody><tr><td>中小企業向けサイバーセキュリティ対策支援者リスト</td><td>国家資格「情報処理安全確保支援士（登録セキスペ）」のうち、中小企業を支援できる人。得意な指導テーマ、支援実績、得意業界、支援の形、支援料金、保有資格を載せ、9地域（東北・関東・甲信越・北陸・東海・近畿・中国・四国・九州）と業界で絞り込める</td><td>本人が任意で登録。内容は本人の自己申告（2026年11月15日時点の情報、11月20日更新）</td><td>会社ではなく個人の専門家の名簿。料金や支援の形は人ごとに違う</td></tr><tr><td><a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>サービス基準適合サービスリスト</td><td>情報セキュリティ監査、脆弱性診断（ペネトレーションテストを含むものに印）、デジタル<a href="./forensic.html" style="color:#111111;text-decoration:underline;">フォレンジック</a>、セキュリティ監視・運用、機器検証の5区分のサービス</td><td>経済産業省の「情報セキュリティサービス基準」に合うと、審査登録機関が判定して登録したもの（判定の仕組みは日本セキュリティ監査協会が運営）</td><td>IPAは、掲載がIPAによる保証を意味しないとしている。掲載の有効期間は、審査登録の期間か2年の短い方。最終更新は2026年10月9日</td></tr><tr><td>サイバーセキュリティお助け隊サービスの一覧</td><td>中小企業向けに、監視、事故のときの駆け付け、簡易な保険などをまとめたサービス</td><td>IPAの「お助け隊サービス基準」を満たすと確認されたもの</td><td>各サービスの料金と範囲は、このページの比較表と各サービスの説明に載せた</td></tr></tbody></table></div><h3>支援者リストの使い方</h3><ol><li>会社のある地域で絞り込みます。訪問してもらうなら、近い地域の人を選びます。</li><li>得意な指導テーマと得意業界を見て、自社の困りごと（例えば、規程づくり、社員の教育、事故のときの対応）に合う人を選びます。</li><li>支援料金と支援の形（訪問かオンラインか）を見て、問い合わせる前に予算と合うかを確かめます。</li><li>資格の登録は、IPAの「登録セキスペ検索サービス」で確かめられます。IPAは、この検索で得た情報を広告や宣伝に使うことを禁じています。</li></ol><h2 id="s16" data-en="CREDENTIALS">会社の認証と、担当者の資格で確かめること</h2><p>頼む先が信頼できるかを外から確かめる材料は、会社が取っている認証と、担当者が持っている資格です。どれも公式の検索で、社名や名前から確かめられます。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>認証・資格</th><th>何を示すか</th><th>どこで確かめるか</th><th>数（時点）</th></tr></thead><tbody><tr><td>ISMS（ISO/IEC 27001）</td><td>会社として情報セキュリティを管理する仕組みを作り、認定を受けた認証機関の審査を受けている</td><td>ISMS-AC（情報マネジメントシステム認定センター）の認証取得組織の検索</td><td>登録8,783件（2026年11月25日時点）</td></tr><tr><td><a href="./pmark.html" style="color:#111111;text-decoration:underline;">プライバシーマーク</a></td><td>個人情報を扱う仕組みが基準に合うと、JIPDEC（日本情報経済社会推進協会）などの審査で認められている</td><td>JIPDECのプライバシーマーク付与事業者の検索</td><td>付与事業者17,749社（2026年9月30日時点）</td></tr><tr><td>情報処理安全確保支援士（登録セキスペ）</td><td>2016年10月の情報処理の促進に関する法律の改正でできた国家資格。登録した人は、決められた講習を修了して登録を更新する</td><td>IPAの登録セキスペ検索サービス</td><td>確認できず（未確認）</td></tr></tbody></table></div><p>ISMSとプライバシーマークは、会社の管理の仕組みが審査に通ったことを示すもので、担当する技術者の腕前や、診断で見つけた穴を直す作業まで引き受けるかは示しません。認証を確かめたうえで、引き受ける範囲と、事故のときに誰が何をするかを契約書で確かめます。確かめる項目は <a href="./gaichu.html" style="color:#111111;text-decoration:underline;">セキュリティの外注で契約前に確かめること</a> に、認証の取り方は <a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMSとプライバシーマークの違い</a> にまとめました。</p>
 
 <!-- round16 -->
-<h2 data-en="M&amp;A">セキュリティ会社の買収：2024〜2026年の主な例</h2>
+<h2 id="s17" data-en="M&amp;A">セキュリティ会社の買収：2024〜2026年の主な例</h2>
 <p>「セキュリティ会社 買収」で調べる人が知りたいのは、どの会社がどこを買ったか、そして自社が使っているサービスに影響があるかです。各社の公式発表で確かめられた例を並べます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>買った会社</th><th>買われた会社と事業</th><th>時期と内容（公式発表）</th></tr></thead><tbody>
 <tr><td>KDDI</td><td>ラック（監視センターJSOC、事故対応の「サイバー救急センター」、診断）</td><td>2024年11月26日に公開買付けの開始を発表。1株1,160円、総額約246億円。完全子会社にすることが目的</td></tr>
@@ -850,7 +856,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>会社の規模や買収の有無は、頼む先の良し悪しを決めるものではありません。頼む先を選ぶときは、このページの「契約前に確認する5つ」と「会社の認証と、担当者の資格で確かめること」の節で、引き受ける範囲と事故のときの対応を確かめます（<a href="./gaichu.html" style="color:#111111;text-decoration:underline;">セキュリティの外注で契約前に確かめること</a>）。</p>
 
 <!-- round23 -->
-<h2 data-en="WHO CHECKS THE RESULT">診断のサービスを「誰が結果を確かめるか」で5つの型に分ける</h2>
+<h2 id="s18" data-en="WHO CHECKS THE RESULT">診断のサービスを「誰が結果を確かめるか」で5つの型に分ける</h2>
 <p>「セキュリティ診断 ツール 比較」で上に出る比較記事は、サービスを価格帯で3つに分けたり、「自動診断のみ」「手動診断＋自動診断」「バグバウンティ」「無料のソフト」の4つに分けたりしています。分け方の違いは、ツールが見つけた結果を人が確かめるかどうかと、人がツールの届かない所まで試すかどうかです。この2つで分けると、診断のサービスは次の5つの型になります。公式の料金は2026年12月6日に各社の公式ページで確かめた物で、税の扱いは各社の表記のままです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>型</th><th>穴を探すのは誰か</th><th>結果を確かめるのは誰か</th><th>料金の数え方</th><th>公式の料金の例</th><th>注意すること</th></tr></thead><tbody>
 <tr><td>1. ツールだけ（月額で続ける）</td><td>クラウドの診断ツールが毎日・毎月自動で回る</td><td>契約した会社の社員</td><td>月額。対象のドメインやIPの数</td><td>各社の月額は<a href="./shindankaisha.html" style="color:#111111;text-decoration:underline;">脆弱性診断の会社の比較</a>の表に載せています</td><td>結果のメールを読んで、本物の穴かを見分ける人が社内に要る</td></tr>
@@ -865,7 +871,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ブルートーンの「AIセキュリティ診断」は、AIエージェントが複数の攻撃の手法を組み合わせて診断し、エンジニアが誤検知の有無と危険度、対応の優先度を判断してからレポートを出す形です。公式ページには、本番の環境ではなくテスト環境に対して行うと書かれています。テスト環境を持っていない会社では、診断の前に、本番と同じ作りの環境を用意できるかを確かめます。</p>
 <p>2つの型の違いは、穴を探す手が人かどうかです。2の型でも報告書の誤検知は減りますが、ツールが試さない種類の穴（例えば、他人の注文や会員情報が見えてしまうアクセス制御の穴）は、そもそも結果に出てきません。会員画面や管理画面があるサイトは、3の型か、人が手で試す範囲を見積もりに書いてもらいます。</p>
 
-<h2 data-en="PRICE CALCULATION">料金の数え方で、同じサイトの金額がどう変わるか（計算例）</h2>
+<h2 id="s19" data-en="PRICE CALCULATION">料金の数え方で、同じサイトの金額がどう変わるか（計算例）</h2>
 <p>人が行う診断の料金は、大きく分けて「FQDN単位の定額」と「画面・ページ・機能の数で増える」の2つの数え方があります。レイ・イージス・ジャパンの2つの診断は、公式ページに画面数やリクエスト数による追加料金は無いと書かれています。サイバーセキュリティクラウドのWebアプリ標準診断は、40ページ分を含めて135万円からで、10ページごとに20万円が足されます（税別）。この2社の公式の料金で、ページの数だけを変えて計算すると次のようになります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>サイトの大きさ（1つのFQDN）</th><th>FQDN単位の定額（レイ・イージス・ジャパン AIリモート脆弱性診断）</th><th>ページの数で増える（サイバーセキュリティクラウド Webアプリ標準診断）</th></tr></thead><tbody>
 <tr><td>40ページ</td><td>138万円</td><td>135万円〜</td></tr>
@@ -875,7 +881,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>計算は公式ページの基本の料金だけで行い、オプションや個別の見積もりで変わる分は入れていません。レイ・イージス・ジャパンの料金は税の表記が無く、サイバーセキュリティクラウドは税別です。ページの数が少ないサイトでは数え方の違いで差は出にくく、ページの数が多いサイトほど定額の方が安くなります。反対に、問い合わせの画面だけを調べたい場合は、1機能15万円（アイレット、税別）や、30画面遷移まで24万円（PFU、税別）のように、小さく頼める数え方の方が安く済みます。各社の1回の料金は<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>の表にまとめています。</p>
 <p>1年で考えるときは、診断の回数も掛けます。サイトを年に1回だけ大きく変える会社なら、変えた後に1回診断すれば足ります。毎月のように画面を足す会社は、1回の診断を何度も頼むより、1の型（月額のツール）で毎月回し、画面を大きく変えたときだけ2か3の型を頼む組み合わせを見積もりで比べます。株式会社AIdollargameのホワイトハックは、1回だけのスポット診断を5万円から、毎日の診断と毎月の報告をライト月3万円、見つけた穴を当社が直すところまでをスタンダード月15万円（いずれも税別）で引き受けています。</p>
 
-<h2 data-en="HOW RANKINGS ARE MADE">比較記事のランキングは、何の数で並んでいるか</h2>
+<h2 id="s20" data-en="HOW RANKINGS ARE MADE">比較記事のランキングは、何の数で並んでいるか</h2>
 <p>比較記事の「ランキング」や「おすすめ」の順番は、診断の精度で並んでいるとは限りません。ASPICの脆弱性診断ツールの記事は、総合順位を、ASPICに載っているサービスの資料のダウンロード数（2025年11月〜2026年10月）を60%、ページの閲覧数（2026年8月〜10月）を40%の比率で合わせて計算したと書いています。同じ記事は、この順位が診断の精度やサービスの品質の順位ではないと断っています。ITトレンドの比較ページは、並び順の決め方をページの中で確かめられませんでした（未確認）。</p>
 <p>順位の代わりに、どの会社にも同じ質問をして、答えを1つの表に並べると比べられます。</p>
 <ol>
@@ -888,7 +894,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>契約の前に確かめる項目（直すのは誰か、対象の範囲、事故のときの対応など）は、このページの「契約前に確認する5つ」に書いています。</p>
 
 <!-- round27 -->
-<h2 data-en="CVE AND DAYS TO EXPLOIT">見つかる穴の数と、公表から悪用までの日数</h2>
+<h2 id="s21" data-en="CVE AND DAYS TO EXPLOIT">見つかる穴の数と、公表から悪用までの日数</h2>
 <p>セキュリティ会社に何を頼むかを決める前に、穴（脆弱性）がどのくらいの数と速さで出てくるかを知っておくと、年1回の診断で足りるか、毎月の点検が要るかを判断できます。数字はすべて公的機関と、調べた会社自身の公表です。</p>
 <h3>穴の数：IPAのデータベースに2026年は9か月で4万件超</h3>
 <p>IPAが運営する脆弱性対策情報データベース「JVN iPedia」の登録状況（2026年第3四半期、2026年10月21日公表）によると、四半期ごとの登録件数は次のとおりです。</p>
@@ -906,7 +912,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>米国のサイバーセキュリティ・社会基盤安全保障庁（CISA）は、実際に悪用が確認された脆弱性を「Known Exploited Vulnerabilities（KEV）カタログ」として公開しています。2026年12月4日版は1,814件で、2026年に追加されたのは330件、2025年は245件でした。2026年の追加分のうち186件は、CISAが米国の連邦機関に課した直す期限が、追加の日から3日後です。2026年の追加分には、Fortinet（9件）、Ivanti（8件）、Citrix（6件）、SonicWall（5件）など、中小企業でもVPNやUTMとして使われている会社の製品が入っています。</p>
 <p>セキュリティ会社を比べるときは、この速さに合わせて「新しい穴が公表されたとき、何日以内に自社の機器を調べてくれるか」を聞きます。年1回の診断は、その時点の穴を一覧にするには足りますが、次の診断までの間に出た穴は見ていません。</p>
 
-<h2 data-en="INITIAL FEE AND CANCELLATION">初期費用と解約の条件（公式ページに書かれている例）</h2>
+<h2 id="s22" data-en="INITIAL FEE AND CANCELLATION">初期費用と解約の条件（公式ページに書かれている例）</h2>
 <p>月額が近くても、初期費用、最低の契約期間、途中でやめるときの扱いで、払う総額は変わります。この記事で取り上げたサービスのうち、公式ページかIPAの紹介ページに初期費用か契約期間が書かれていたものを並べます（金額は各社の表記のまま。2026年11月24日〜12月7日確認）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>サービス</th><th>初期費用</th><th>契約期間の書き方</th></tr></thead><tbody>
 <tr><td>GMOサイバーセキュリティ byイエラエ ネットde診断Lite</td><td>記載なし（初回30日無料）</td><td>記載なし（料金は1ドメイン月4,280円・税抜の月額）</td></tr>
@@ -928,7 +934,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>4つ目は、IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版が、委託先に渡した情報が漏れたときは委託元も管理責任を問われるとしている点に関わります。個人データの扱いを任せる場合、個人情報保護委員会のガイドラインは、委託先の選定、契約の締結、扱いの状況の把握の3つを委託元に求めています。見積書の確かめ方は <a href="./hiyo.html" style="color:#111111;text-decoration:underline;">セキュリティの見積もりで確かめる12項目</a> にまとめました。</p>
 
-<h2 data-en="QUESTIONS TO ASK">見積もりのときに聞く10の質問</h2>
+<h2 id="s23" data-en="QUESTIONS TO ASK">見積もりのときに聞く10の質問</h2>
 <p>比較表と公式ページだけでは分からないことを、見積もりを頼むときに聞きます。どの会社にも同じ質問を送ると、答えを横に並べて比べられます。</p>
 <ol>
 <li>見つかった穴は、誰が直しますか。報告書と直し方の説明で終わりますか、設定の変更や更新の作業までしますか。</li>
@@ -958,6 +964,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>見つけた穴を直すのは誰か、診断の頻度、対象の範囲（サイト・メールの設定・VPN機器・委託先）、事故のときの対応、取引先に出せる記録が残るかの5つです。</p>
 <h3>月額1万円以下で使えるセキュリティのサービスはありますか？</h3>
 <p>あります。Microsoft Defender for Business は1ユーザー月449円相当、大塚商会のらくらくEDRは1台月290円、GMOサイバーセキュリティ byイエラエのネットde診断Liteは1ドメイン月4,280円、NTT西日本のセキュリティおまかせプランのネットワーク監視は月9,000円です（いずれも税別・公式価格）。ただし、見つけた穴を直す作業は含まれません。</p>
+<details class="more-q"><summary>ほかの質問を見る（33件）</summary>
 <h3>中小企業はまず何からセキュリティ対策を入れればいいですか？</h3>
 <p>外から見える入口を知ることからです。無料の外部チェックで自社のサイト・メール・サブドメインを確かめ、VPN機器の更新、メールのDMARC、パソコンのEDR、ログインの多要素認証の順に塞ぎます。社内に担当者がいなければ、見つけた穴を直す作業まで請け負う会社を選びます。</p>
 <h3>無料でセキュリティをチェックできるサービスはありますか？</h3>
@@ -1031,9 +1038,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>IPAの紹介ページでは、商工会議所サイバーセキュリティお助け隊サービスやPFU PCセキュリティみまもりパックが最低1年です。クラウド型のWAFでは、攻撃遮断くんが最低1か月、Scutumが1か月単位と公式ページに書いています。途中でやめられるかと違約金は、見積もりの段階で書面で確かめます。</p>
 <h3>セキュリティ会社と契約をやめるときに、確かめることは何ですか？</h3>
 <p>渡した管理者のアカウントを消してもらうこと、預けたログや報告書を返すか消すか、借りていた機器を返す方法です。IPAのガイドラインは、委託先に渡した情報が漏れたときは委託元も管理責任を問われるとしており、契約の前に解約のときの扱いを決めておきます。</p>
+</details>
 
-<div class="sources">
-  <h3>出典（各社の公式サイト・公式発表。2026年11月24日・30日・2026年11月30日確認）</h3>
+<details class="sources"><summary>出典（各社の公式サイト・公式発表。2026年11月24日・30日・2026年11月30日確認）（79件）</summary>
   <ul>
     <li>株式会社ソフトクリエイト SCSmart プラットフォーム診断 <a href="https://www.softcreate.co.jp/solution/security/detail/scsmart-platform" target="_blank" rel="noopener">www.softcreate.co.jp/solution/security/detail/scsmart-platform</a></li>
     <li>株式会社PFU 脆弱性診断サービス Lite <a href="https://www.pfu.ricoh.com/infra/secure-infra/assessment/vulnerability-assessment-lite/" target="_blank" rel="noopener">www.pfu.ricoh.com/infra/secure-infra/assessment/vulnerability-assessment-lite/</a></li>
@@ -1115,7 +1122,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>IPA 中小企業の情報セキュリティ対策ガイドライン 第4.0版（PDF） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf</a></li>
     <li>個人情報保護委員会 個人情報の保護に関する法律についてのガイドライン（通則編） <a href="https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/" target="_blank" rel="noopener">www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>見つかった穴、<em>誰が塞ぎますか</em>？</h3>
@@ -1137,15 +1144,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./gaichu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">セキュリティ対策の外注費用の相場</div></a>
     <a href="./hitsuyo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業に脆弱性診断は必要か</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-daiko-hikaku-2026" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

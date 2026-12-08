@@ -628,6 +628,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -649,10 +660,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>ISMSとPマークは、守る対象と使われる場面が違います。Pマークは個人情報を正しく扱う仕組みを法人ごとに示す日本の制度で、消費者や個人情報を預ける取引先に見せる場面で使われます。ISMSは取引先の技術情報も含めた会社の情報すべてを守る仕組みを示す国際規格（ISO/IEC 27001）の認証で、部門単位でも取れ、システムの受託や入札の条件として求められる場面が多くあります。ISMSとPマークの費用は、Pマークが新規336,600円〜・更新244,200円〜（小規模、税込、JIPDECの2026年10月からの料金表）で、ISMSは認証機関ごとの見積もりです。料金表を公開している認証機関の例では、ISMSの審査料は工数1人日あたり12万円（税抜）に、申請料10万円と毎年の認証維持料金4万円が加わります。期間はPマークが申請から付与まで約6か月（指摘を直す月数は別）、ISMSが最短3〜4か月です。</div>
+<div class="answer"><b>結論</b>ISMSとPマークは、守る対象と使われる場面が違います。Pマークは個人情報を正しく扱う仕組みを法人ごとに示す日本の制度で、消費者や個人情報を預ける取引先に見せる場面で使われます。ISMSは取引先の技術情報も含めた会社の情報すべてを守る仕組みを示す国際規格（ISO/IEC 27001）の認証で、部門単位でも取れ、システムの受託や入札の条件として求められる場面が多くあります。ISMSとPマークの費用は、Pマークが新規336,600円〜・更新244,200円〜（小規模、税込、JIPDECの2026年10月からの料金表）で、ISMSは認証機関ごとの見積もりです。料金表を公開している認証機関の例では、ISMSの審査料は工数1人日あたり12万円（税抜）に、申請料10万円と毎年の認証維持料金4万円が加わります。期間はPマークが申請から付与まで約6か月（指摘を直す月数は別）、ISMSが最短3〜4か月です。</div><details class="toc"><summary>この記事の目次（24）</summary><ol><li><a href="#s1">ISMS と Pマークの違い（JIPDEC の説明）</a></li><li><a href="#s2">ISMSとPマークの違いを1行で</a></li><li><a href="#s3">取るまでに求められること（難しさの比べ方）</a></li><li><a href="#s4">取っている会社の業種の例</a></li><li><a href="#s5">良い点と負担</a></li><li><a href="#s6">ISMSの費用の幅：初回・維持・更新の3つの審査</a></li><li><a href="#s7">Pマークの費用（JIPDEC の料金表、2026年10月1日から、税込）</a></li><li><a href="#s8">ISMS の費用</a></li><li><a href="#s9">Pマークの取得方法と期間（JIPDECの手順）</a></li><li><a href="#s10">Pマークの更新：いつ申請し、いくらかかるか</a></li><li><a href="#s11">ISMSの取得方法と期間（ISMS-ACの説明）</a></li><li><a href="#s12">ISMSの審査費用の組み立て（料金表を公開している認証機関の例）</a></li><li><a href="#s13">取得費用の補助（JIPDECが紹介している自治体の例）</a></li><li><a href="#s14">どんな会社が取っているか（取得企業の数と検索）</a></li><li><a href="#s15">準備にかかる手間と、外に頼む費用</a></li><li><a href="#s16">どちらを取るか</a></li><li><a href="#s17">ISMSのリスクアセスメントの方法と事例（IPAの手順）</a></li><li><a href="#s18">ISMS・Pマークの取り消しと一時停止：仕組みと、公表された事例</a></li><li><a href="#s19">PマークからISMSに切り替えられるか：Pマークにしかない要求</a></li><li><a href="#s20">PマークとISMSの審査費用を6年で並べる</a></li><li><a href="#s21">ISMSの要求事項と管理策の違い：箇条4〜10は全部やり、附属書Aの93項目は選んで使う</a></li><li><a href="#s22">ISMSの最新規格と変更点：管理策は114から93へ、旧版の認証は2025年10月31日で終了</a></li><li><a href="#s23">ISMSの内部監査とマネジメントレビュー：やることと、報告書に書く項目</a></li><li><a href="#s24">この話題で当社に頼めること</a></li></ol></details>
 
 
-<h2 data-en="DIFFERENCE" class="blue">ISMS と Pマークの違い（JIPDEC の説明）</h2>
+<h2 id="s1" data-en="DIFFERENCE" class="blue">ISMS と Pマークの違い（JIPDEC の説明）</h2>
 <div class="tblwrap">
 <table class="cmp">
 <thead><tr><th></th><th>Pマーク</th><th>ISMS</th></tr></thead>
@@ -667,7 +678,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 
 <!-- round27 -->
-<h2 data-en="IN ONE LINE">ISMSとPマークの違いを1行で</h2>
+<h2 id="s2" data-en="IN ONE LINE">ISMSとPマークの違いを1行で</h2>
 <p>守る対象と、見せる相手が違います。Pマークは「個人情報を正しく扱っている」ことを、ISMSは「会社の情報すべてのリスクを管理している」ことを示します。JIPDECはPマーク制度の目的に、消費者の目に見えるマークで示すことと、事業者が社会的な信用を得ることを挙げています。ISMS-ACが2024年に取得組織に聞いた調査（回答1,704組織）では、ISMSを入れた目的に「顧客からの信頼を確保するため」が「該当する」と答えた組織が84.7%で最も多く、「同業他社との差別化、営業上の優位性の確保のため」は51.9%でした。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th></th><th>Pマーク</th><th>ISMS</th></tr></thead><tbody>
 <tr><td>示すこと</td><td>個人情報を正しく扱う仕組みがある</td><td>情報すべて（個人情報、取引先の図面や仕様、社内の財務情報など）のリスクを管理する仕組みがある</td></tr>
@@ -676,7 +687,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td>規格</td><td>JIS Q 15001（日本の規格）</td><td>ISO/IEC 27001（国際規格）</td></tr>
 </tbody></table></div>
 
-<h2 data-en="DIFFICULTY">取るまでに求められること（難しさの比べ方）</h2>
+<h2 id="s3" data-en="DIFFICULTY">取るまでに求められること（難しさの比べ方）</h2>
 <p>どちらが難しいかは会社によって変わるので、ここでは各制度の公式の資料に書かれている「申請や審査の前に済ませておくこと」と「審査の量」を並べます。どちらも、規程を作っただけでは取れず、作った仕組みを1回回した記録が要ります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>Pマーク（JIPDECの資料）</th><th>ISMS（ISMS-ACなどの資料）</th></tr></thead><tbody>
 <tr><td>人の条件</td><td>社会保険・労働保険に入った正社員か、登記上の役員（監査役を除く）が2名以上。個人情報保護管理者と個人情報保護監査責任者は別の人にする</td><td>人数の決まりは、ISMS-ACのパンフレットで確認できず（未確認）</td></tr>
@@ -688,7 +699,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>社員が社長1人だけの会社は、Pマークの人の条件を満たせません。ISMSは範囲を部門に絞れるので、取引先から求められた事業だけで先に取る形も選べます。ISMS-ACの調査では、認証範囲の従業員数は「20人超、50人以下」が26.5%、「5人超、20人以下」が23.8%で、5人以下の組織も63件ありました。</p>
 
-<h2 data-en="WHO TAKES WHICH">取っている会社の業種の例</h2>
+<h2 id="s4" data-en="WHO TAKES WHICH">取っている会社の業種の例</h2>
 <h3>Pマーク：情報サービス、事業サービス、印刷、専門サービス</h3>
 <p>JIPDECの集計（2026年9月30日時点、付与事業者17,749社）で、業種（中分類）ごとの数が多いのは次のとおりです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>業種（JIPDECの分類）</th><th>付与事業者数</th></tr></thead><tbody>
@@ -707,14 +718,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>ISMS：システムの受託開発とシステムインテグレーションが中心</h3>
 <p>ISMS-ACは業種別の登録件数を管理していないとしています。目安になるのは、ISMS-ACが2024年に取得組織に聞いた調査（調査対象6,790組織、回答1,704組織）で、回答組織の業種は「情報技術」が53.3%（909組織）、「その他サービス業」が19.3%、「卸売・小売業」が4.7%、「建設業（エンジニアリングを含む）」が3.8%でした。「情報技術」の内訳は、受注ソフトウェア業が34.2%、システムインテグレーション業が24.4%、ソフトウェアプロダクト業が19.8%です。取引先のシステムやデータを預かって作業する会社が多く取っています。</p>
 
-<h2 data-en="GOOD POINTS AND BURDEN">良い点と負担</h2>
+<h2 id="s5" data-en="GOOD POINTS AND BURDEN">良い点と負担</h2>
 <div class="tblwrap"><table class="cmp"><thead><tr><th></th><th>Pマーク</th><th>ISMS</th></tr></thead><tbody>
 <tr><td>良い点</td><td>消費者の目に見えるマークで、個人情報の扱いを示せる（JIPDECの制度の目的）。取引先や入札がPマークを条件にしている場合、ISMSでは代わりにならない</td><td>個人情報以外の情報も対象にでき、範囲を部門に絞れる。ISMS-ACの調査で、導入してよかったことに「該当する」の回答が多いのは、社員の意識向上・教育啓発（71.6%）、管理体制の強化（70.5%）、対策の強化（70.2%）</td></tr>
 <tr><td>負担</td><td>申請の前に全員の教育、内部監査、マネジメントレビューを済ませる。2年ごとの更新。本人からの開示の請求や苦情への対応の手順も審査される</td><td>毎年の審査と3年ごとの再認証。ISMS-ACの調査で、今後の課題に挙がったのは「人材の確保、育成」（54.2%）、「マンネリ化・形骸化」（50.8%）、「組織内の情報<a href="./kyoiku.html" style="color:#111111;text-decoration:underline;">セキュリティ教育</a>・意識向上」（46.7%）</td></tr>
 <tr><td>取っても分からないこと</td><td>個人情報の扱いの仕組みの審査で、VPN機器やサイトに外から入れる穴が今残っていないかを試す検査ではない</td><td>情報を守る仕組みの審査で、VPN機器やサイトに外から入れる穴が今残っていないかを試す検査ではない</td></tr>
 </tbody></table></div>
 
-<h2 data-en="ISMS COST RANGE">ISMSの費用の幅：初回・維持・更新の3つの審査</h2>
+<h2 id="s6" data-en="ISMS COST RANGE">ISMSの費用の幅：初回・維持・更新の3つの審査</h2>
 <p>ISMSの審査費用は、認証機関の「1人日あたりの審査料」と「審査の工数（人日）」の掛け算で決まります。公式の料金表を公開している認証機関の例として、この記事の「ISMSの審査費用の組み立て」の節で紹介するアームスタンダードの料金表（審査料1人日12万円、初回登録申請料10万円、再認証申請料4万円、登録証1万円、認証維持料金年4万円、いずれも税抜）に、工数の目安を当てはめると次のとおりです。工数の目安は、コンサルティング会社の株式会社一創が2026年11月14日に更新した記事の数字（JIS Q 27006の表からの抜粋と、維持審査は初回の約3分の1、更新審査は初回の少なくとも3分の2という目安）を使っています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>認証範囲の人数（初回の工数）</th><th>初回審査（申請料・審査料・登録証）</th><th>維持審査（毎年、初回の約3分の1）</th><th>更新審査（3年ごと、初回の約3分の2）</th></tr></thead><tbody>
 <tr><td>10名以下（5人日）</td><td>71万円</td><td>約20万円</td><td>約45万円</td></tr>
@@ -724,7 +735,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>金額は税抜で、維持審査と更新審査は工数を当社が3分の1、3分の2として計算し、1万円未満を四捨五入しました（更新審査には再認証申請料4万円と登録証1万円を足しています）。26〜45名の行は、一創の記事の試算（初回113万円、維持審査約34万円、更新審査約73万円）と同じです。このほかに、毎年の認証維持料金4万円と、審査員の交通費・宿泊費がかかります。JIS Q 27006は事業の中身によって工数を増やしたり減らしたりすることを認めているので、実際の工数は認証機関の見積もりで決まります。この記事の「PマークとISMSの審査費用を6年で並べる」の表は、初回3人日と仮に置いた少なめの計算です。</p>
 <p>準備をコンサルタントに頼む費用は、公的な基準がありません。一創の記事は、月額の料金を公式に出している例として、月50,000円から（税抜）と月40,000円から（30名未満・複数年契約・新規取得が条件）の2社を挙げています。</p>
 
-<h2 data-en="P-MARK COST" class="amber">Pマークの費用（JIPDEC の料金表、2026年10月1日から、税込）</h2>
+<h2 id="s7" data-en="P-MARK COST" class="amber">Pマークの費用（JIPDEC の料金表、2026年10月1日から、税込）</h2>
 <div class="tblwrap">
 <table class="cmp">
 <thead><tr><th></th><th>小規模</th><th>中規模</th><th>大規模</th></tr></thead>
@@ -740,11 +751,11 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>規模の区分は業種で違います。サービス業の場合、小規模は従業者2〜5人、中規模は資本金5千万円以下または従業者6〜100人です（製造業などは小規模が2〜20人、中規模が資本金3億円以下または21〜300人）。従業者には役員やパート・アルバイトも含みます。現地審査の交通費・宿泊費は別に請求されます。コンサルタントに準備を頼む場合は、その費用が別にかかります。</p>
 <p>IPA の実態調査（2024年度）では、取引先から求められて取った対策の費用の例として、Pマークの取得に約120万円かかったという回答が挙がっています。</p>
 
-<h2 data-en="ISMS COST" class="blue">ISMS の費用</h2>
+<h2 id="s8" data-en="ISMS COST" class="blue">ISMS の費用</h2>
 <p>ISMS-AC（情報マネジメントシステム認定センター）が認定した認証機関は28社で、審査費用は各社の見積もりです。料金表を公式サイトに出している認証機関もあります（例: アームスタンダードは審査料1人日12万円、税抜）。申請から認証の登録までは、ISMS-AC のパンフレットで「最短で3〜4か月程度」とされています。</p>
 
 <!-- round11 -->
-<h2 data-en="P-MARK STEPS">Pマークの取得方法と期間（JIPDECの手順）</h2>
+<h2 id="s9" data-en="P-MARK STEPS">Pマークの取得方法と期間（JIPDECの手順）</h2>
 <h3>申請できる会社の条件</h3>
 <p>JIPDEC（日本情報経済社会推進協会）の「申請資格」のページによると、Pマークを申請できるのは国内に活動拠点を持つ事業者で、付与は法人単位です。グループ会社でも1社ずつ申請します。条件は次の3つです。</p>
 <ul><li>JIS Q 15001にもとづく「構築・運用指針」に沿って、個人情報保護マネジメントシステム（PMS）を定めている</li><li>PMSにもとづいて、個人情報を実際に正しく扱っている</li><li>社会保険・労働保険に入っている正社員か、登記上の役員（監査役を除く）が2名以上いる（個人情報保護管理者と個人情報保護監査責任者を1名ずつ置くため）</li></ul>
@@ -758,31 +769,31 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>費用を払う時期</h3>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>費用</th><th>払う先</th><th>払う時期</th><th>2026年10月からの額（税込）</th></tr></thead><tbody><tr><td>申請料</td><td>審査機関（JIPDECを含む）</td><td>申請書類の受付後</td><td>57,200円（規模にかかわらず同じ）</td></tr><tr><td>審査料</td><td>審査機関（JIPDECを含む）</td><td>現地審査の終了後</td><td>小規模226,600円／中規模518,100円／大規模1,094,500円</td></tr><tr><td>付与登録料（2年分）</td><td>JIPDEC</td><td>付与適格決定の通知後</td><td>小規模52,800円／中規模115,500円／大規模231,000円</td></tr></tbody></table></div>
 <p>申請料と審査料は、審査の結果にかかわらず返ってきません。申請料は形式審査で受理されなかった場合も返却されません。現地審査の交通費と宿泊費は、審査した機関の規程で別に請求されます。申請料と審査料の払う時期は、審査機関によって違う場合があります。</p>
-<h2 data-en="P-MARK RENEWAL">Pマークの更新：いつ申請し、いくらかかるか</h2>
+<h2 id="s10" data-en="P-MARK RENEWAL">Pマークの更新：いつ申請し、いくらかかるか</h2>
 <p>Pマークの有効期間は2年です。JIPDECの「更新申請方法」のページによると、有効期間が満了する日の8か月前の日から4か月前の日までに、更新の申請をします。例えば満了日が2027年12月1日なら、受付期間はおよそ2027年4月から8月初めまでです。最終日が審査機関の休みの日に当たるときは、次の営業日まで受け付けます。申請先は、原則として前回審査を受けた審査機関です。形式審査から後の流れは新規と同じです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>更新の費用（税込）</th><th>小規模</th><th>中規模</th><th>大規模</th></tr></thead><tbody><tr><td>申請料</td><td>57,200円</td><td>57,200円</td><td>57,200円</td></tr><tr><td>審査料</td><td>134,200円</td><td>345,400円</td><td>749,100円</td></tr><tr><td>付与登録料（2年分）</td><td>52,800円</td><td>115,500円</td><td>231,000円</td></tr><tr><td>合計</td><td>244,200円</td><td>518,100円</td><td>1,037,300円</td></tr></tbody></table></div>
 <p>小規模の会社が取り続けると、JIPDECなどに払う額は、最初の2年が336,600円、その後は2年ごとに244,200円です。1年あたりにすると、更新後は122,100円です（交通費・宿泊費、社内の作業、コンサルタントへの依頼費は含みません）。2026年9月30日までの旧料金では小規模の新規が314,288円、更新が230,478円でしたので、今回の改定で新規は22,312円、更新は13,722円上がりました。</p>
-<h2 data-en="ISMS STEPS">ISMSの取得方法と期間（ISMS-ACの説明）</h2>
+<h2 id="s11" data-en="ISMS STEPS">ISMSの取得方法と期間（ISMS-ACの説明）</h2>
 <p>ISMS認証の制度を運営するISMS-AC（情報マネジメントシステム認定センター）のパンフレットによると、取得までの流れは次のとおりです。ISMS-ACは認証機関を認定する立場で、会社からの申請は受け付けていません。</p>
 <ol><li>認証機関を選ぶ（ISMS-ACが認定した認証機関は、2026年11月11日時点で28機関）</li><li>選んだ認証機関に申請する</li><li>初回の認証審査を受ける（原則として第一段階と第二段階の2回）</li><li>規格に合っていると確かめられれば認証・登録される（有効期限は3年）</li><li>認証機関からISMS-ACに報告され、ISMS-ACのサイトで公開される</li></ol>
 <p>申請から認証の取得までは、パンフレットの図で「最短で3～4か月程度」とされています。審査の日数と工数は、認証の範囲や会社の規模で変わります。認証の範囲は会社全体でなくてもよく、特定の部門や拠点だけで取ることもできます。取った後は、年に1回以上のサーベイランス審査と、3年ごとの再認証審査があります。</p>
-<h2 data-en="ISMS FEE">ISMSの審査費用の組み立て（料金表を公開している認証機関の例）</h2>
+<h2 id="s12" data-en="ISMS FEE">ISMSの審査費用の組み立て（料金表を公開している認証機関の例）</h2>
 <p>ISMS-ACは、認証の料金は認証の範囲や会社の規模のほか、認証機関によっても違うとしています。ISMS-ACの一覧に載っている認証機関のうち、アームスタンダード株式会社（認定番号ISR030）は、サイトに料金表を公開しています（ISO 9001などと共通の料金表、税抜）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>費用の種類</th><th>額（税抜）</th><th>かかるとき</th></tr></thead><tbody><tr><td>初回登録申請料</td><td>100,000円</td><td>初めて申請するとき</td></tr><tr><td>再認証申請料</td><td>40,000円</td><td>3年ごとの再認証のとき</td></tr><tr><td>審査料</td><td>審査工数（人・日）×120,000円</td><td>初回審査、毎年の定期審査、再認証審査</td></tr><tr><td>登録証の発行（日本語の正本）</td><td>10,000円</td><td>初回・再認証・登録事項の変更のとき</td></tr><tr><td>認証維持料金</td><td>年40,000円</td><td>毎年</td></tr><tr><td>交通費</td><td>実費（東京・名古屋・大阪・博多の駅から）</td><td>現地審査のとき</td></tr><tr><td>宿泊費</td><td>1人1泊8,000円</td><td>審査員の宿泊が要るとき</td></tr></tbody></table></div>
 <p>審査工数は、事業所の数や人数をもとに個別に見積もられます。仮に初回審査の工数が3人日だったとすると、申請料10万円、審査料36万円、登録証1万円で、合計47万円（税抜、交通費・宿泊費は別）になります。工数が1人日増えるごとに12万円増えます。この3人日は計算のための仮の数字で、実際の工数は見積もりで決まります。料金表を公開していない認証機関も多いため、他の機関と比べるときは、同じ範囲と人数を伝えて見積もりを取ります。</p>
 <h3>3年間で何回審査があるか</h3>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>時期</th><th>審査</th><th>アームスタンダードの料金表で発生する費用（税抜）</th></tr></thead><tbody><tr><td>取得の年</td><td>初回審査（第一段階・第二段階）</td><td>初回登録申請料、審査料、登録証</td></tr><tr><td>1年後</td><td>サーベイランス審査</td><td>審査料</td></tr><tr><td>2年後</td><td>サーベイランス審査</td><td>審査料</td></tr><tr><td>3年後</td><td>再認証審査</td><td>再認証申請料、審査料、登録証</td></tr><tr><td>毎年</td><td>（審査とは別に）</td><td>認証維持料金 年40,000円</td></tr></tbody></table></div>
-<h2 data-en="SUBSIDY">取得費用の補助（JIPDECが紹介している自治体の例）</h2>
+<h2 id="s13" data-en="SUBSIDY">取得費用の補助（JIPDECが紹介している自治体の例）</h2>
 <p>JIPDECの「新規申請をお考えの方へのご案内」には、中小企業のPマーク取得の費用を補助・助成する自治体の例が載っています。2026年11月30日に見た時点で載っていたのは、東京都の荒川区、江戸川区、江東区、品川区、世田谷区、台東区、練馬区、文京区、港区です。受付期間は自治体ごとに違い、品川区と世田谷区は2026年10月30日までで、台東区は2027年1月29日まで、港区は2027年2月26日まで（先着順）、荒川区・江戸川区・江東区・練馬区・文京区は令和8年度中の随時受付と書かれています。条件は各自治体の案内で確かめます。国の補助金との組み合わせは<a href="./hiyo.html" style="color:#111111;text-decoration:underline;">中小企業のサイバーセキュリティ対策の費用と補助金</a>にまとめています。</p>
-<h2 data-en="WHO HAS IT">どんな会社が取っているか（取得企業の数と検索）</h2>
+<h2 id="s14" data-en="WHO HAS IT">どんな会社が取っているか（取得企業の数と検索）</h2>
 <p>JIPDECの集計では、2026年9月30日時点のPマーク付与事業者は17,749社です。年度末の数で見ると、2024年度の17,793社が最も多く、その後は横ばいです。業種別では情報サービス・調査業が7,332社、その他の事業サービス業が3,982社で、この2つで全体の約64%です。都道府県別では東京都が9,793社で、全体の半分を超えています。</p>
 <p>ISMS認証の登録は、ISMS-ACの検索ページで2026年11月25日時点8,783件です。取引先がPマークを持っているかはJIPDECの「<a href="./pmark.html" style="color:#111111;text-decoration:underline;">プライバシーマーク</a>付与事業者検索」で、ISMSを持っているかはISMS-ACの「ISMS認証取得組織検索」で、社名から確かめられます。</p>
-<h2 data-en="BEFORE">準備にかかる手間と、外に頼む費用</h2>
+<h2 id="s15" data-en="BEFORE">準備にかかる手間と、外に頼む費用</h2>
 <p>JIPDECが案内する費用は、申請料、審査料、付与登録料の3つだけです。規程を作る、個人情報の一覧を作る、社員教育と内部監査を行う、といった準備の作業は自社で行うか、コンサルタントに頼みます。コンサルタントの費用には公的な基準や相場の公表がなく、確認できませんでした（未確認）。JIPDECは、取得や運用の相談を無料で受ける「取得・運用相談室」と、新規申請を目指す会社向けのセミナーを開いています。PMSの作り方の手引きとしては、日本規格協会の「個人情報保護マネジメントシステム導入・実践ガイドブック（JIS Q 15001:2023）」（4,950円）を挙げています。</p>
 <p>取引先から求められているのが認証そのものではなく、セキュリティ対策の状況の説明である場合は、<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">取引先から届くチェックシート</a>への回答や、経済産業省の<a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度</a>の段階で足りることもあります。規程の作り方は<a href="./kitei.html" style="color:#111111;text-decoration:underline;">情報セキュリティ規程の雛形</a>にまとめています。</p>
 <p>PマークもISMSも、個人情報や情報を扱う仕組みを審査する制度で、<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>やサイトに外から入れる穴が残っていないかを試す検査ではありません。株式会社AIdollargameの<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、社内にセキュリティの担当者がいない会社に代わって、サイト・メール・VPN機器の穴を見つけ、当社が直すセキュリティ担当の代行です。料金はスポット診断5万円から、ライト月3万円、直す作業まで含むスタンダード月15万円（いずれも税別）です。</p>
 
-<h2 data-en="WHICH" class="amber">どちらを取るか</h2>
+<h2 id="s16" data-en="WHICH" class="amber">どちらを取るか</h2>
 <ul>
   <li>取引先や入札で、どちらかを条件に指定されているなら、指定されたほうを取ります。</li>
   <li>個人情報を多く扱う会社（顧客の名簿、会員情報）で、会社全体で示したいなら Pマーク。</li>
@@ -794,18 +805,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">認証とは別に、外から入口を確かめる</div>
   <p>認証の準備と並行して、外から入れる穴が残っていないかは whitehack.jp で無料で確かめられます。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を当社が直し、その記録を毎月の稼働証明書として渡します。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-isms" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 
 <!-- round13 -->
-<h2 data-en="RISK ASSESSMENT">ISMSのリスクアセスメントの方法と事例（IPAの手順）</h2>
+<h2 id="s17" data-en="RISK ASSESSMENT">ISMSのリスクアセスメントの方法と事例（IPAの手順）</h2>
 <p>ISMS-AC（情報マネジメントシステム認定センター）は、ISMSを「自らのリスクアセスメントにより必要なセキュリティレベルを決め、プランを持ち、資源配分して、システムを運用するもの」と説明しています。審査の基準になる JIS Q 27001 の本文は日本規格協会が販売している有料の文書なので、ここでは無料で公開されているIPAの「中小企業の<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>対策ガイドライン」第4.0版の手順で、やり方を説明します。</p>
 <h3>4つのやり方</h3>
 <ul><li>ベースラインアプローチ: 既にある基準（例えばIPAの「5分でできる！情報セキュリティ自社診断」）に沿って対策を決める。簡単だが、基準によって対策が強すぎたり弱すぎたりする。</li><li>非形式的アプローチ: 担当者の経験や、機器の保守会社の助言で決める。短い時間でできるが、人によって判断が偏る。</li><li>資産ベースのリスク分析: 情報資産ごとに「価値」「脅威」「脆弱性」を評価して決める。資産ごとに合った対策を選べるが、手間がかかる。</li><li>組み合わせ: 上の方法を組み合わせる。IPAは、ベースラインと非形式的の組み合わせがよく使われるとしています。</li></ul>
@@ -813,7 +819,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <ol><li>情報資産を洗い出す: 毎日の業務でどんな電子データや書類を使っているかを書き出し、機密性・完全性・可用性をそれぞれ3〜1で評価します。重要度は3つのうち一番大きい値で、個人情報を含むもの、事故で会社の存続が危うくなるものは3にします。IPAは書き出し用の資産の一覧表（付録6、Excel）を配っています。</li><li>リスク値を出す: リスク値＝重要度×被害発生可能性です。被害発生可能性は、脅威の起こりやすさ（3: いつ起きてもおかしくない〜1: 通常は起きない）と、脆弱性のつけ込みやすさ（3: 対策をしていない〜1: 必要な対策を全てしている）から出します。リスク値は9〜6が大、4が中、3〜1が小です。</li><li>対策を決める: リスク値の大きいものから、低減する（対策を足す）、保有する（費用が損害を上回るので今のままにする）、回避する（業務のやり方を変えてリスクそのものをなくす）、移転する（保険や外部のサービスに任せる）の4つから選びます。</li></ol>
 <h3>IPAが挙げている事例</h3>
 <p>IPAのガイドラインは「回避する」の例として、発送が終わった後もパソコンに残していた発送先の住所や氏名を、使い終わったらすぐに消すようにした例を挙げています。もう1つは、インターネットバンキングに使うパソコンでメールやウェブを見ていたのをやめ、バンキング専用のパソコンを置いて、USBメモリや外付けハードディスクもつながないようにした例です。どちらも、新しい製品を買わずに、業務のやり方を変えてリスク値を下げています。</p>
-<h2 data-en="SUSPENSION AND REVOCATION">ISMS・Pマークの取り消しと一時停止：仕組みと、公表された事例</h2>
+<h2 id="s18" data-en="SUSPENSION AND REVOCATION">ISMS・Pマークの取り消しと一時停止：仕組みと、公表された事例</h2>
 <h3>Pマークの4つの措置（JIPDECの規約）</h3>
 <p>JIPDECの「プライバシーマーク付与に関する規約」（JIP-PMK500）は、個人情報の事故などがあったPマークの会社への措置を4つに分けています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>措置</th><th>中身（規約の別紙2）</th></tr></thead><tbody><tr><td>取消し</td><td>申請の虚偽、調査に応じない、一時停止に従わない、一時停止が1年を超えても終わらない、事故で仕組みを根本から作り直す必要がある、など。Pマークの使用を直ちにやめ、JIPDECのサイトで公表される</td></tr><tr><td>一時停止</td><td>是正を1か月〜12か月の間に終えるよう求められ、その間Pマークを使えない。JIPDECのサイトで公表される。一時停止中も有効期間は進む</td></tr><tr><td>勧告</td><td>是正を2か月以内に終えるよう求められる</td></tr><tr><td>注意</td><td>気を付けていても起こり得る事故として、同じ事故を防ぐよう注意される</td></tr></tbody></table></div>
@@ -825,7 +831,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ISMSの認証は、ISMS-ACが認定した認証機関が審査して出すものです。上のイセトーの例でも、一時停止は認証を出した認証機関（BSIグループジャパン）の特別審査の結果でした。ISMS-ACのサイトでは、取消しになった会社の一覧は確認できず（未確認）です。取引先の認証が今も有効かは、ISMS-ACの「ISMS認証取得組織検索」で確かめられます。Pマークの付与事業者は、JIPDECの「プライバシーマーク付与事業者検索」で確かめられます。</p>
 
 <!-- round14 -->
-<h2 data-en="SWITCHING">PマークからISMSに切り替えられるか：Pマークにしかない要求</h2>
+<h2 id="s19" data-en="SWITCHING">PマークからISMSに切り替えられるか：Pマークにしかない要求</h2>
 <p>Pマークの審査の物差しは、JIPDECが2023年12月25日に定めた「プライバシーマークにおける個人情報保護マネジメントシステム構築・運用指針」（JIS Q 15001:2023に準拠、2024年10月1日から適用）です。この指針は、J.1からJ.7で社内の仕組みの回し方（方針、リスクの洗い出し、教育、内部監査、見直し）を求めたうえで、J.8からJ.11で個人情報の扱い方そのものを細かく求めています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>指針の項</th><th>求めていること</th></tr></thead><tbody>
 <tr><td>J.2.3.2</td><td>個人情報保護管理者と個人情報保護監査責任者を置く</td></tr>
@@ -841,7 +847,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ISMS-AC（情報マネジメントシステム認定センター）は、ISO/IEC 27701に基づく個人情報の管理の仕組み（PIMS）の認証機関も認定しています。ISMS-ACの説明では、2019年版の規格によるISMS-PIMS認証は、ISMS認証に上乗せして取るものでした。2025年10月に改訂されたISO/IEC 27701:2025は、ISO/IEC 27001の拡張ではなく独立した規格になり、ISMS認証を前提としない単独のPIMS認証になりました。ただし、情報セキュリティの対策そのものは引き続き求められます。海外の取引先に個人情報の扱いを示したい会社は、1998年4月1日に運用が始まった日本の制度であるPマークとあわせて、この認証も選択肢になります。PIMS認証を出す認証機関は、ISMS-ACの「PIMS認証機関一覧」で確かめられます。</p>
 <h3>両方取る会社が分けて考えること</h3>
 <p>Pマークは法人全体で取り、ISMSは部門や拠点だけを範囲にして取れます。両方を取る場合、Pマークの範囲は会社全体、ISMSの範囲は例えば開発部門だけ、と範囲がずれることがあります。社員教育や内部監査を1回で済ませたいときは、どちらの審査でどの記録を見せるかを、範囲ごとに表にしておきます。審査は、Pマークは2年ごとにJIPDECの審査機関、ISMSは毎年ISMS-ACが認定した認証機関と、別々の機関が行います。</p>
-<h2 data-en="6-YEAR COST">PマークとISMSの審査費用を6年で並べる</h2>
+<h2 id="s20" data-en="6-YEAR COST">PマークとISMSの審査費用を6年で並べる</h2>
 <p>Pマークは2年ごと、ISMSは3年ごとに区切りが来るので、両方の区切りがそろう6年で並べます。Pマークは上のJIPDECの料金表の小規模と中規模（税込）、ISMSは料金表を公開しているアームスタンダードの例（税抜）です。ISMSの審査の工数は会社ごとの見積もりなので、ここでは初回3人日、毎年のサーベイランス審査1人日、再認証審査2人日と仮に置いて計算しています。実際の工数とは違います。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>時期</th><th>Pマーク 小規模（税込）</th><th>Pマーク 中規模（税込）</th><th>ISMS アームスタンダードの例（税抜、工数は仮）</th></tr></thead><tbody>
 <tr><td>取得の年</td><td>新規 336,600円</td><td>新規 690,800円</td><td>初回 470,000円（申請料10万円、審査料3人日36万円、登録証1万円）</td></tr>
@@ -857,7 +863,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>この仮の工数では、小規模の会社ならPマークの審査費用のほうが少なくなります。ISMSは工数が1人日増えるごとに12万円（税抜）増え、範囲を特定の部門に絞ると工数が減ることがあります。どちらも、審査員の交通費・宿泊費、準備にかかる社内の作業、コンサルタントへの依頼費は入っていません。比べるときは、同じ範囲と人数を伝えて認証機関から見積もりを取り、この表の右の列を置き換えます。</p>
 
 <!-- round16 -->
-<h2 data-en="CLAUSES AND CONTROLS">ISMSの要求事項と管理策の違い：箇条4〜10は全部やり、附属書Aの93項目は選んで使う</h2>
+<h2 id="s21" data-en="CLAUSES AND CONTROLS">ISMSの要求事項と管理策の違い：箇条4〜10は全部やり、附属書Aの93項目は選んで使う</h2>
 <p>ISMSの規格JIS Q 27001（ISO/IEC 27001）は、2つの部分でできています。本文の箇条4から箇条10は「要求事項」で、ISMS認証を取る会社は全部を実施します。JIPDEC（日本情報経済社会推進協会）のISMSユーザーズガイドは、ここには例外が認められないと説明しています。もう1つの附属書Aは「管理策」と呼ばれる対策の一覧で、93項目あります。会社はリスクアセスメントの結果から使う管理策を選び、使わない項目はその理由を適用宣言書に書きます。各管理策の詳しい手引は、別の規格JIS Q 27002:2024にあります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>箇条</th><th>主な項目の番号と名前</th><th>会社がやること</th></tr></thead><tbody>
 <tr><td class="n">4 組織の状況</td><td>4.1 組織及びその状況の理解／4.2 利害関係者のニーズ及び期待の理解／4.3 適用範囲の決定／4.4 ISMS</td><td>社内外の課題と、取引先などが求めることを洗い出し、ISMSの範囲を決める</td></tr>
@@ -895,7 +901,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">8.34</td><td>監査におけるテスト中の情報システムの保護</td><td>監査や検査で本番のシステムを止めないよう、事前に計画して合意する</td></tr>
 </tbody></table></div>
 <p>パスワードの決まり（5.17）、来客記録（7.2）、スクリーンロック（7.7）、ログの保管期間（8.15）は、下のよくある質問に書きました。リスクの洗い出しの手順は、このページの「ISMSのリスクアセスメントの方法と事例」の節にあります。</p>
-<h2 data-en="2022 REVISION">ISMSの最新規格と変更点：管理策は114から93へ、旧版の認証は2025年10月31日で終了</h2>
+<h2 id="s22" data-en="2022 REVISION">ISMSの最新規格と変更点：管理策は114から93へ、旧版の認証は2025年10月31日で終了</h2>
 <p>ISMS-AC（情報マネジメントシステム認定センター）によると、今の認証基準はISO/IEC 27001:2022と、その追補1（Amd 1:2024）です。日本語のJISでは、JIS Q 27001:2023と、追補だけを書いたJIS Q 27001:2025をあわせて使います。JIPDECの資料「ISO/IEC 27001関連規格について」（2026年12月1日更新）によると、2022年10月に出た第3版では、附属書Aを2022年版の管理策の規格（ISO/IEC 27002:2022）に合わせ、本文もISOのマネジメントシステム規格の共通の構造（附属書SL）の最新版に合わせました。</p>
 <h3>管理策の主な変更</h3>
 <p>JIPDECのISMSユーザーズガイドがまとめた変更は次のとおりです。</p>
@@ -910,7 +916,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ISMS-ACが2023年12月に日本ISMSユーザグループの会合（JNSA）で示した資料では、会社の認証を2022年版へ移す期限は2025年10月31日で、期限の後は2014年版（JIS Q 27001:2014）による認証は無効になるとしています。2024年5月以降に始まる初回認証と再認証は、2023年版で審査します。そのため、2026年12月の今、認証が続いている会社は全て2022年版（JIS Q 27001:2023）で審査を受けています。</p>
 <h3>2024年の気候変動の追補で加わったこと</h3>
 <p>2024年2月23日に、ISOのマネジメントシステム規格に共通の気候変動の追補が発行されました。JIPDECのガイドによると、ISMSでは、4.1で会社の外部と内部の課題を決めるときに気候変動との関わりも考え、4.2で利害関係者の要求事項に気候変動に関するものが含まれることがあります。ガイドが挙げる例は、二酸化炭素の排出や消費電力を減らすために、取引先がシステムの基盤にクラウドの利用を求める場合です。気候変動の対策そのものを新しく求める内容ではなく、自社のISMSに関係があるかを判断して記録しておく形です。</p>
-<h2 data-en="AUDIT AND REVIEW">ISMSの内部監査とマネジメントレビュー：やることと、報告書に書く項目</h2>
+<h2 id="s23" data-en="AUDIT AND REVIEW">ISMSの内部監査とマネジメントレビュー：やることと、報告書に書く項目</h2>
 <p>ISMSの審査では、会社が自分で点検した記録（内部監査）と、社長などが見直した記録（マネジメントレビュー）が見られます。どちらもJIS Q 27001の箇条9にある要求事項で、省略できません。経済産業省の情報セキュリティ管理基準とJIPDECのISMSユーザーズガイドから、やることを並べます。</p>
 <h3>内部監査（箇条9.2）</h3>
 <p>内部監査は、あらかじめ決めた間隔で行います。確かめるのは、会社が自分で決めた決まりと規格の要求事項に合っているか、ISMSが実際に回り続けているか、の2点です。経済産業省の管理基準は、計画と結果を「内部監査基本計画」「内部監査実施計画」「内部監査報告書」の3つの文書で管理する形を示しています。基本計画では範囲、目的、体制、期間を、実施計画では時期、場所、担当者、監査の方法を先に決めます。</p>
@@ -936,7 +942,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>内部監査や審査で決まりどおりでない点（不適合）が見つかったら、経済産業省の管理基準では次の順に進めます。その不適合を直し、起きた結果に対処する。同じことがほかで起きないよう原因を取り除く必要があるかを評価する。必要な処置をする。処置が狙いどおりだったかを見直す。不適合の中身と処置、その結果を記録に残す。</p>
 
 <!-- round19 -->
-<h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
+<h2 id="s24" data-en="ABOUT US">この話題で当社に頼めること</h2>
 <p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
 <h2>よくある質問</h2>
@@ -949,6 +955,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>Pマークの小規模・中規模の区分は？</h3>
 <p>サービス業の場合、小規模は従業者2〜5人、中規模は資本金5千万円以下または従業者6〜100人、大規模は資本金5千万円超かつ従業者101人以上です。製造業などは区分が違います。</p>
 
+<details class="more-q"><summary>ほかの質問を見る（46件）</summary>
 <h3>Pマークの更新費用はいくらですか？</h3>
 <p>JIPDECの料金表（2026年10月1日から、税込）では、更新の合計は小規模244,200円、中規模518,100円、大規模1,037,300円です。内訳は申請料57,200円、審査料、2年分の付与登録料で、現地審査の交通費・宿泊費は別に請求されます。</p>
 <h3>Pマークの更新申請はいつまでにしますか？</h3>
@@ -1046,9 +1053,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>認証機関の見積もりで決まります。アームスタンダードの料金表（1人日12万円、税抜）に、一創の記事の目安（維持審査は初回の約3分の1、更新審査は約3分の2）を当てると、26〜45名で初回113万円、維持審査は毎年約34万円、更新審査は約73万円です。別に認証維持料金が年4万円かかります。</p>
 <h3>社員10人の会社がISMSを取ると、審査費用はいくらですか？</h3>
 <p>一創の記事が引くJIS Q 27006の表では、10名以下の初回審査は5人日です。アームスタンダードの料金表（1人日12万円）で計算すると、申請料10万円と登録証1万円を足して初回71万円（税抜、交通費・宿泊費は別）です。事業の中身で工数は増減するので、同じ条件で複数の認証機関に見積もりを頼みます。</p>
+</details>
 
-<div class="sources">
-  <h3>出典（JIPDEC・ISMS-AC・IPA。2026年11月25日・2026年11月30日確認）</h3>
+<details class="sources"><summary>出典（JIPDEC・ISMS-AC・IPA。2026年11月25日・2026年11月30日確認）（56件）</summary>
   <ul>
     <li>JIPDEC プライバシーマーク 料金 <a href="https://privacymark.jp/p-application/cost/" target="_blank" rel="noopener">privacymark.jp/p-application/cost/</a></li>
     <li>JIPDEC 事業者規模の区分 <a href="https://privacymark.jp/p-application/cost/segment.html" target="_blank" rel="noopener">privacymark.jp/p-application/cost/segment.html</a></li>
@@ -1107,7 +1114,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
       <li>JIPDEC 新規申請書類の記入例（2024年10月版、PDF） <a href="https://privacymark.jp/p-application/download/p-document/g7ccig0000000uww-att/sample_new2024.pdf" target="_blank" rel="noopener">privacymark.jp/p-application/download/p-document/g7ccig0000000uww-att/sample_new2024.pdf</a></li>
     <li>株式会社一創 ISMS認証の取得・維持にかかる費用（2026年11月14日更新） <a href="https://www.issoh.co.jp/column/details/12660/" target="_blank" rel="noopener">www.issoh.co.jp/column/details/12660/</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>認証とは別に、<em>入口</em>を確かめませんか？</h3>
@@ -1124,15 +1131,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./kitei.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">情報セキュリティ規程の雛形</div></a>
     <a href="./hiyo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のサイバーセキュリティ対策の費用</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-isms" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

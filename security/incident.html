@@ -300,6 +300,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -321,14 +332,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>インシデント対応フローは、事故に気づいてから元に戻すまでに誰が何をどの順で行うかを決めた流れで、IPAの手引きは「検知・初動対応」「報告・公表」「復旧・再発防止」の3ステップと9つの作業に分けています。中小企業は、IPAの規程の雛形（付録5）にある事故レベル0〜3と連絡網、12項目の報告書の雛形を事故の前にそろえ、年1回の机上演習で動くかを確かめます。</div>
+<div class="answer"><b>結論</b>インシデント対応フローは、事故に気づいてから元に戻すまでに誰が何をどの順で行うかを決めた流れで、IPAの手引きは「検知・初動対応」「報告・公表」「復旧・再発防止」の3ステップと9つの作業に分けています。中小企業は、IPAの規程の雛形（付録5）にある事故レベル0〜3と連絡網、12項目の報告書の雛形を事故の前にそろえ、年1回の机上演習で動くかを確かめます。</div><details class="toc"><summary>この記事の目次（13）</summary><ol><li><a href="#s1">インシデント対応とは：事故の被害を小さくして、事業を止めないための一連の作業</a></li><li><a href="#s2">インシデント対応フロー：IPAの3つのステップと9つの作業</a></li><li><a href="#s3">インシデント対応のフェーズ：IPA・JPCERT/CC・NISTの分け方を並べる</a></li><li><a href="#s4">トリアージ：本当にインシデントかを、先に見分ける</a></li><li><a href="#s5">インシデント対応フローのサンプル：IPAの規程の雛形にある事故レベルと連絡網</a></li><li><a href="#s6">事故の種類ごとのフロー：ウイルス感染・情報漏えい・システム停止</a></li><li><a href="#s7">インシデント対応計画：書いておく8つの項目</a></li><li><a href="#s8">インシデント報告書のテンプレート：社内用の項目と書き方の例</a></li><li><a href="#s9">インシデント報告書のテンプレート（Excel・Word）：公的な様式は3種類</a></li><li><a href="#s10">公表と情報共有：分けて考える</a></li><li><a href="#s11">セキュリティ対応組織（SOC/CSIRT）とは：大企業の形を、小さな会社にどう当てはめるか</a></li><li><a href="#s12">インシデント対応訓練：IPAの無料の机上演習教材と、訓練サービスの選び方</a></li><li><a href="#s13">事故の前に、社内でそろえておく6つ</a></li></ol></details>
 
-<h2 data-en="WHAT IS INCIDENT RESPONSE" class="blue">インシデント対応とは：事故の被害を小さくして、事業を止めないための一連の作業</h2>
+<h2 id="s1" data-en="WHAT IS INCIDENT RESPONSE" class="blue">インシデント対応とは：事故の被害を小さくして、事業を止めないための一連の作業</h2>
 <p>IPAの「中小企業のためのセキュリティインシデント対応の手引き」（中小企業の<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>対策ガイドライン第4.0版の付録8）は、セキュリティインシデントを、情報の漏えいや<a href="./kaizan.html" style="color:#111111;text-decoration:underline;">改ざん</a>、破壊・消失、情報システムの機能停止、またはこれらにつながるおそれのある出来事と説明しています。単に「インシデント」とも呼びます。</p>
 <p>同じ手引きは、インシデント対応の目的を、被害とその広がりを最小限に抑え、早く復旧し、同じ事故を繰り返さないことで、会社の事業を続けることだとしています。被害には、犯人による不正送金や金銭の要求、対応する社員の人件費、調査や復旧を外に頼む費用、取引先や顧客へのお詫びの費用、弁護士費用といったお金の被害と、信用の低下や事業が止まることによる機会の損失があります。</p>
 <p>インシデント対応は、起きてから考えると間に合いません。誰に最初に知らせるか、誰が止める判断をするか、どこに届け出るかを、事故の前に紙に書いておく作業までを含めて「インシデント対応」と呼びます。このページでは、その流れ（フロー）、段階（フェーズ）、計画の書き方、報告書の雛形、訓練までを、IPA・JPCERT/CC・個人情報保護委員会などの公的な資料だけで整理します。起きた直後の1時間の動き方は<a href="./sareta.html" style="color:#111111;text-decoration:underline;">サイバー攻撃されたら最初にやること</a>に、今まさに起きている場合の手順は<a href="./emergency.html" style="color:#111111;text-decoration:underline;">緊急対応</a>のページにまとめています。</p>
 
-<h2 data-en="RESPONSE FLOW" class="amber">インシデント対応フロー：IPAの3つのステップと9つの作業</h2>
+<h2 id="s2" data-en="RESPONSE FLOW" class="amber">インシデント対応フロー：IPAの3つのステップと9つの作業</h2>
 <p>IPAの手引きは、インシデントが起きたときの対応を「検知・初動対応」「報告・公表」「復旧・再発防止」の3つのステップに分け、その中に9つの作業を置いています。中小企業がフロー図を作るときの骨組みは、この表のとおりで足ります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>ステップ</th><th>作業</th><th>誰が</th><th>何をするか（IPAの手引きの内容）</th></tr></thead><tbody>
 <tr><td class="n">1 検知・初動対応</td><td>検知と連絡受付</td><td>見つけた社員</td><td>おかしな兆候や実際の被害に気づいたら、情報セキュリティ責任者に報告する。外から知らせを受けたときは、知らせてきた人の連絡先を控える。</td></tr>
@@ -343,7 +354,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>このフローで大事なのは、2つ目の「対応体制の立ち上げ」で経営者が出てくることです。IPAの手引きでは、止めるか、公表するか、補償するかを決めるのは経営者です。社員が自分の判断で黙って直してしまうと、届け出の期限を過ぎたり、記録が消えたりします。フォレンジック調査の費用の目安は<a href="./forensic.html" style="color:#111111;text-decoration:underline;">フォレンジック調査の費用相場</a>に書いています。</p>
 
-<h2 data-en="PHASES" class="blue">インシデント対応のフェーズ：IPA・JPCERT/CC・NISTの分け方を並べる</h2>
+<h2 id="s3" data-en="PHASES" class="blue">インシデント対応のフェーズ：IPA・JPCERT/CC・NISTの分け方を並べる</h2>
 <p>「インシデント対応のフェーズ」は、資料によって数も名前も違います。どれが正しいということはなく、同じ作業を何段に区切るかの違いです。主な3つの公的な資料を並べます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>資料</th><th>段階の数</th><th>段階の名前</th><th>向いている会社</th></tr></thead><tbody>
 <tr><td class="n">IPA 中小企業のためのセキュリティインシデント対応の手引き（付録8）</td><td>3</td><td>検知・初動対応／報告・公表／復旧・再発防止</td><td>社内に専任の担当者がいない中小企業</td></tr>
@@ -354,7 +365,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>NISTは2025年4月にRev.3を出し、2012年のRev.2を置き換えました。Rev.3は題が「CSF 2.0 コミュニティプロファイル」となっており、インシデント対応を会社全体のリスク管理（NIST CSF 2.0）の中に組み込む形で書き直されています。海外の記事で「準備・検知と分析・封じ込め・事後対応の4フェーズ」と書かれているのはRev.2の分け方です。</p>
 <p>中小企業が自社のフローを作るなら、IPAの3ステップを使い、その前に「準備」を足した4段で考えると、連絡網や雛形を作る作業も漏れません。JPCERT/CCの「トリアージ」は、IPAのステップ1の「対応すべきインシデントかを判断する」部分と同じ作業です。</p>
 
-<h2 data-en="TRIAGE" class="amber">トリアージ：本当にインシデントかを、先に見分ける</h2>
+<h2 id="s4" data-en="TRIAGE" class="amber">トリアージ：本当にインシデントかを、先に見分ける</h2>
 <p>JPCERT/CCのインシデントハンドリングマニュアルは、知らせを受けたすべてが対応すべきインシデントとは限らないとしています。検知の仕組みの誤作動、通報した人の勘違い、自社に関係のない事故の通報、さらには悪意のある虚偽の通報もあり得ます。見分けを誤ると、関係のない相手に社内の情報を渡したり、本当に急ぐ事故を見落としたりします。</p>
 <h3>見分けるときに最初に整理する4つ</h3>
 <ul>
@@ -367,7 +378,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>外からの知らせを受ける窓口を決めておく</h3>
 <p>JPCERT/CCのマニュアルは、取引先や善意の第三者が「そちらの会社から不審な通信が来ている」と知らせてくる場合に備え、知らせを受けるメールアドレスや電話番号を決めてサイトに載せておくよう勧めています。security@やabuse@のような名前のアドレスに知らせが届くこともあるため、そうしたアドレスに届いたメールを担当者へ回す手順を決めておきます。IPAの手引きも、外から知らせを受けたら知らせてきた人の連絡先を控えるよう書いています。</p>
 
-<h2 data-en="FLOW SAMPLE" class="blue">インシデント対応フローのサンプル：IPAの規程の雛形にある事故レベルと連絡網</h2>
+<h2 id="s5" data-en="FLOW SAMPLE" class="blue">インシデント対応フローのサンプル：IPAの規程の雛形にある事故レベルと連絡網</h2>
 <p>「インシデント対応フロー サンプル」を探しているなら、IPAのガイドライン付録5「情報セキュリティ関連規程（サンプル）」（Word）の第9章「情報セキュリティインシデント対応及び事業継続管理」がそのまま使えます。雛形全体の章立てと作り方は<a href="./kitei.html" style="color:#111111;text-decoration:underline;">情報セキュリティ規程の雛形</a>のページに書いたので、ここでは事故対応の章だけを取り出します。</p>
 <h3>役割は3人で足りる</h3>
 <p>付録5は、対応の体制を「最高責任者＝代表取締役」「対応責任者＝インシデント対応責任者」「一次対応者＝発見者又はシステム管理者」の3段で書いています。社員が10人ほどの会社なら、代表、総務か経理でパソコンに詳しい人、外の保守会社の担当者の3人を当てはめるだけで体制が書けます。</p>
@@ -389,7 +400,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>連絡網には、代表取締役、インシデント対応責任者、システム管理者それぞれの携帯電話番号とメールアドレスを書く欄があります。会社のメールが使えなくなる事故もあるので、携帯電話の番号まで紙に書いておくのが付録5の形です。</p>
 
-<h2 data-en="BY INCIDENT TYPE" class="amber">事故の種類ごとのフロー：ウイルス感染・情報漏えい・システム停止</h2>
+<h2 id="s6" data-en="BY INCIDENT TYPE" class="amber">事故の種類ごとのフロー：ウイルス感染・情報漏えい・システム停止</h2>
 <p>IPAの手引きは、よくある3つの事故について、気づき方と最初の動きを分けて書いています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>事故の種類</th><th>よくある気づき方</th><th>最初にすること</th><th>届け出・報告先</th></tr></thead><tbody>
 <tr><td class="n">ウイルス感染</td><td>パソコンの動作がおかしい、ウイルス対策ソフトの警告、外への不審な通信、取引先から「ウイルス付きのメールが届いた」と連絡</td><td>そのパソコンやサーバーを使うのをやめ、ネットワークから切り離す</td><td>IPA、取引先、業法で決まっていれば所管の省庁</td></tr>
@@ -401,7 +412,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>ランサムウェアの細かい初動と身代金の扱いは<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策</a>に、どの漏えいが報告の義務になるかは<a href="./roei.html" style="color:#111111;text-decoration:underline;">個人情報の漏えい、報告は義務か</a>に書いています。システム停止について、IPAの手引きは、異常に気づいた時点では原因が分からないことが多いので、セキュリティの問題かもしれない前提で動くよう書いています。</p>
 
-<h2 data-en="RESPONSE PLAN" class="blue">インシデント対応計画：書いておく8つの項目</h2>
+<h2 id="s7" data-en="RESPONSE PLAN" class="blue">インシデント対応計画：書いておく8つの項目</h2>
 <p>インシデント対応計画は、事故が起きる前に「誰が、何を、どの順で、どこへ」を決めて書いた文書です。IPAの付録5の第9章は8つの節でできていて、これを埋めればそのまま中小企業のインシデント対応計画になります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>書く内容</th><th>付録5の節</th></tr></thead><tbody>
 <tr><td class="n">1 対応体制</td><td>最高責任者、対応責任者、一次対応者の名前</td><td>9.1</td></tr>
@@ -416,7 +427,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>8つ目の事業の継続について、IPAの手引きは、システムが止まると経営に大きな影響が出るため、経営者は事業継続計画（BCP）を作って備えるよう書いています。付録5の例では、販売から請求までを1つのシステムに頼っている会社が、そのシステムの停止を想定して復旧の責任者を決める形になっています。</p>
 <p>計画は書いて終わりではありません。付録5の自己点検の項目には「インシデントへの対応手順、対応体制等を定めていますか」と並んで「インシデント発生時の対応に関する教育・訓練を行っていますか」があります。訓練は後の節で扱います。</p>
 
-<h2 data-en="REPORT TEMPLATE" class="amber">インシデント報告書のテンプレート：社内用の項目と書き方の例</h2>
+<h2 id="s8" data-en="REPORT TEMPLATE" class="amber">インシデント報告書のテンプレート：社内用の項目と書き方の例</h2>
 <p>IPAの手引きは「インシデント対応時に整理しておくべき事項」として10の項目を挙げ、付録5の9.5は報告書に「原因発生の背景」と「再発防止策」も入れるよう書いています。これを合わせると、社内のインシデント報告書の雛形は次の12項目になります。書き方の例は架空の事故（経理のパソコンでの不審なメールの添付ファイルの実行）です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目名</th><th>書く内容</th><th>書き方の例</th></tr></thead><tbody>
 <tr><td class="n">報告の版</td><td>第何報か、前回の報告日</td><td>第2報（前回：11月10日 18時）</td></tr>
@@ -441,7 +452,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>経済産業省の<a href="./keiei.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ経営ガイドライン</a>の付録C「インシデント発生時に組織内で整理しておくべき事項」は、基本の項目、情報漏えい、ウイルス感染、不正アクセス、（D）DoSの5つの表に分けて項目を挙げています（IPAの手引きの紹介による）。事故の種類ごとに項目を足したいときは、この付録Cを参照します。</p>
 
-<h2 data-en="EXCEL FORMS" class="blue">インシデント報告書のテンプレート（Excel・Word）：公的な様式は3種類</h2>
+<h2 id="s9" data-en="EXCEL FORMS" class="blue">インシデント報告書のテンプレート（Excel・Word）：公的な様式は3種類</h2>
 <p>報告書の雛形をExcelやWordで探しているなら、民間の雛形より先に、届け出先がそのまま受け取る公的な様式を手元に置いておきます。社内の報告書を同じ項目で作っておけば、届け出のときに書き直す手間が減ります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>様式</th><th>形式</th><th>出しているところ</th><th>何に使うか</th></tr></thead><tbody>
 <tr><td class="n">漏えい等の報告書（記入様式・民間事業者用）</td><td>Word</td><td>個人情報保護委員会</td><td>社内での報告の参考用。委員会への報告そのものはWebの入力フォームで行う</td></tr>
@@ -468,7 +479,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>個人情報保護委員会のページによると、ランサムウェアとその他のサイバー攻撃で個人データが漏れた場合は、2026年10月1日以降、この共通様式で委員会に報告することもできます（ランサムウェアの共通様式は、権限を委任された省庁への報告には2025年10月1日から使えます）。共通様式の手引きは、知っている範囲で書けばよく、分からない欄は空けてよいとしています。</p>
 <p>IPAの届け出のページは、様式に合わない内容ならフリーフォーマットでもよく、既に他の機関に出した様式のままでもよいと書いています。被害が出なかった未遂の事案でも届け出への協力を求めています。</p>
 
-<h2 data-en="DISCLOSURE" class="amber">公表と情報共有：分けて考える</h2>
+<h2 id="s10" data-en="DISCLOSURE" class="amber">公表と情報共有：分けて考える</h2>
 <p>IPAの手引きは、公表で被害が広がらないよう、時期、内容、相手を考えるよう書いています。2023年3月8日に総務省、内閣<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>センター（当時）、警察庁、経済産業省が公表した「サイバー攻撃被害に係る情報の共有・公表ガイダンス」は、専門機関と技術的な情報を共有することと、世の中に被害を公表することを分けて考え、共有は早く行うよう示しています。</p>
 <ul>
 <li>共有：侵入経路、使われた不正なファイル、通信先などの技術的な情報を、JPCERT/CCやIPA、警察と早めに共有する。どの会社が被害にあったかは伏せた形で使われる。</li>
@@ -476,7 +487,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>共通様式にも、報告した内容が内閣官房国家サイバー統括室に共有され、被害者が分からない形にして注意喚起に使われることがあると書かれています。共有を望まない内容があれば、その旨を様式に書けます。</p>
 
-<h2 data-en="SOC AND CSIRT" class="blue">セキュリティ対応組織（SOC/CSIRT）とは：大企業の形を、小さな会社にどう当てはめるか</h2>
+<h2 id="s11" data-en="SOC AND CSIRT" class="blue">セキュリティ対応組織（SOC/CSIRT）とは：大企業の形を、小さな会社にどう当てはめるか</h2>
 <p>「セキュリティ対応組織」は、日本セキュリティオペレーション事業者協議会（ISOG-J）とJNSAが出している「セキュリティ対応組織（SOC/CSIRT）の教科書」で使われている呼び名です。最新の第3.2.2版（2026年9月1日）は、国際標準のITU-T X.1060に沿って、セキュリティ対応組織が担う仕事を9つのカテゴリーと64のサービスに分けています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>カテゴリー</th><th>主な中身</th></tr></thead><tbody>
 <tr><td class="n">A 戦略マネジメント</td><td>リスク評価、ポリシー、事業継続、トリアージの基準</td></tr>
@@ -492,7 +503,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>同じ教科書は、日本では、インシデント対応の中心をCSIRTとし、そのための監視や深い分析を行う組織をSOCと呼ぶことが多いと説明しています。ただし、その境目は会社やサービス事業者によってさまざまで、外の会社に頼むときは契約でどこまでを頼むかの線を引く必要があるとしています。SOCの監視サービスの中身と料金は<a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR・SIEMとは</a>のページで扱っています。</p>
 <p>社員が数十人までの会社が64のサービスを全部持つことはありません。現実には、Dのインシデント対応のうち「報告の受付」と「判断」を社内の人（付録5の対応責任者）が持ち、Bの監視、Cの分析、Eの診断を外の会社に頼む分け方になります。どれを社内で持ち、どれを外に頼むかを1枚の表にしておくと、事故のときに誰に電話するかで迷いません。</p>
 
-<h2 data-en="TRAINING" class="amber">インシデント対応訓練：IPAの無料の机上演習教材と、訓練サービスの選び方</h2>
+<h2 id="s12" data-en="TRAINING" class="amber">インシデント対応訓練：IPAの無料の机上演習教材と、訓練サービスの選び方</h2>
 <p>IPAは2025年4月15日に「セキュリティインシデント対応机上演習教材（ランサムウェア感染シナリオ）」を公開しています。一般企業向けと医療機関向けの2種類があり、パワーポイントの教材と実施マニュアルを無料でダウンロードできます。</p>
 <h3>机上演習（TTX）とは</h3>
 <p>実施マニュアルは、机上演習（Table Top Exercise）を、参加者が机を囲んで決められたシナリオについて話し合い、判断の流れを体験する演習と説明しています。パソコンの操作やログの分析の技術を身につける訓練ではなく、誰が何を決めるかを確かめるための訓練です。そのため、実際に判断する経営層が参加することを強く勧めています。</p>
@@ -514,7 +525,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>終わった後に、計画と連絡網の直すべき箇所を文書で出すか</li>
 </ul>
 
-<h2 data-en="BEFORE IT HAPPENS" class="blue">事故の前に、社内でそろえておく6つ</h2>
+<h2 id="s13" data-en="BEFORE IT HAPPENS" class="blue">事故の前に、社内でそろえておく6つ</h2>
 <ol>
 <li>連絡網：代表、対応責任者、システム管理者、保守会社の携帯番号を紙に書く（付録5の連絡網）。</li>
 <li>事故レベルの表：レベル0〜3と、それぞれ誰が判断するか（付録5の事故レベル）。</li>
@@ -528,11 +539,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=incident" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
@@ -550,6 +556,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>資料によって違います。IPAは3ステップ（検知・初動対応／報告・公表／復旧・再発防止）、JPCERT/CCのインシデントハンドリングマニュアルは4つ（検知／連絡受付、トリアージ、インシデントレスポンス、報告／情報公開）、NIST SP 800-61 Rev.2は4つ（準備、検知と分析、封じ込め・根絶・復旧、事件後の対応）です。NISTは2025年4月のRev.3で、CSF 2.0の6つの機能に合わせる形に書き直しています。</p>
 <h3>インシデント報告書のテンプレートには何を書けばいいですか？</h3>
 <p>IPAの手引きが挙げる10項目（分類、事業者、責任者・担当者、発覚日時、発生日時、発生事象、対応経過、想定される原因、被害を受けたシステムの状況、システムの構成と運用状況）に、IPAの規程の雛形（付録5）が求める原因発生の背景と再発防止策を足した12項目が基本です。分からない項目は空けずに「調査中」と書き、2回目以降は前回から変えた箇所が分かるようにします。</p>
+<details class="more-q"><summary>ほかの質問を見る（4件）</summary>
 <h3>インシデント報告書のExcelのテンプレートはありますか？</h3>
 <p>公的なものでは、政府関係機関の申し合わせによる「ランサムウェア事案共通様式」と「その他サイバー攻撃等事案共通様式」（どちらもExcel）が個人情報保護委員会のページで配られています。個人情報保護委員会によると、サイバー攻撃で個人データが漏れた場合は2026年10月1日以降、この共通様式で委員会に報告することもできます。社内向けには委員会のWordの記入様式も参考にできますが、委員会への報告そのものはWebの入力フォームで行います。</p>
 <h3>インシデント対応計画には何を書きますか？</h3>
@@ -558,10 +565,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>IPAが2025年4月15日に公開した「セキュリティインシデント対応机上演習教材（ランサムウェア感染シナリオ）」を使えば無料でできます。実施マニュアルでは所要時間は3時間程度、1グループ4〜6名で、経営層の参加を強く勧めています。営利目的での利用はできませんが、社内向けに手を加えることはできます。</p>
 <h3>セキュリティ対応組織（SOC/CSIRT）とは何ですか？</h3>
 <p>SOCやCSIRTなど、会社のセキュリティの監視や事故対応を担う組織をまとめた呼び名で、ISOG-JとJNSAの「セキュリティ対応組織（SOC/CSIRT）の教科書」で使われています。第3.2.2版（2026年9月1日）は国際標準ITU-T X.1060に沿って、その仕事を9つのカテゴリーと64のサービスに分けています。日本では、事故対応の中心をCSIRT、監視や分析を行う組織をSOCと呼ぶことが多いと説明されています。</p>
+</details>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年11月30日確認）（14件）</summary>
   <ul>
     <li>IPA 中小企業の情報セキュリティ対策ガイドライン（第4.0版、2026年3月27日公表。付録一覧） <a href="https://www.ipa.go.jp/security/guide/sme/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/about.html</a></li>
     <li>IPA 付録8 中小企業のためのセキュリティインシデント対応の手引き（PDF、Version 1.2） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0_app_8.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0_app_8.pdf</a></li>
@@ -578,7 +585,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>NIST SP 800-61 Rev.2 Computer Security Incident Handling Guide（2012年8月） <a href="https://csrc.nist.gov/pubs/sp/800/61/r2/final" target="_blank" rel="noopener">csrc.nist.gov/pubs/sp/800/61/r2/final</a></li>
     <li>ISOG-J・JNSA セキュリティ対応組織（SOC/CSIRT）の教科書 第3.2.2版（2026年9月1日） <a href="https://isog-j.org/output/2023/Textbook_soc-csirt_v3.html" target="_blank" rel="noopener">isog-j.org/output/2023/Textbook_soc-csirt_v3.html</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -595,15 +602,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./bcp.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーBCPの作り方（中小企業が決める12項目）</div></a>
     <a href="./soudan.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバー攻撃の相談窓口一覧</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=incident" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

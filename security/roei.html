@@ -331,6 +331,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 .cta p,.cta p a{color:#D6D9DE !important}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -354,7 +365,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <p>個人情報が漏れた、または漏れたおそれがあるとき、会社には個人情報保護委員会への報告と、本人への通知が義務になる場合があります（個人情報保護法 第26条）。報告には期限があり、速報は知った時点から概ね3〜5日以内、確報は30日以内（<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>など不正の目的によるものは60日以内）です。この記事では、個人情報保護委員会のガイドライン（通則編）に書いてあることだけで、報告が要る場合と手順をまとめます。</p>
 
-<h2 data-en="WHEN" class="blue">報告が義務になる4つの場合（規則 第7条）</h2>
+<details class="toc"><summary>この記事の目次（10）</summary><ol><li><a href="#s1">報告が義務になる4つの場合（規則 第7条）</a></li><li><a href="#s2">期限</a></li><li><a href="#s3">報告と通知の手順</a></li><li><a href="#s4">委託先（業者）で漏れた場合</a></li><li><a href="#s5">警察と IPA</a></li><li><a href="#s6">起きる前にやっておくこと</a></li><li><a href="#s7">ランサムウェアの報告義務：報告先ごとの期限と、義務かどうかの早見表</a></li><li><a href="#s8">サイバー対処能力強化法の報告：2026年10月1日から、誰が何を報告するか</a></li><li><a href="#s9">報告の様式を1つにまとめる：共通様式の使い方</a></li><li><a href="#s10">この話題で当社に頼めること</a></li></ol></details><h2 id="s1" data-en="WHEN" class="blue">報告が義務になる4つの場合（規則 第7条）</h2>
 <ol>
   <li>要配慮個人情報（病歴・診療情報など）を含む個人データの漏えい等</li>
   <li>不正に使われると財産的な被害が出るおそれがある漏えい等（クレジットカード番号、ネットバンキングのID・<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>など）</li>
@@ -363,7 +374,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>4つとも、漏えいが「発生したおそれがある」段階で対象になります。漏れたと確定するまで待つ必要はありません。ガイドラインは、病院が診療情報の入った USB メモリーをなくした例を1つ目に当たるとしています。ランサムウェアや不正アクセスは、1,000人以下でも3つ目に当たります。</p>
 
-<h2 data-en="DEADLINE" class="amber">期限</h2>
+<h2 id="s2" data-en="DEADLINE" class="amber">期限</h2>
 <div class="tblwrap">
 <table class="cmp">
 <thead><tr><th>報告</th><th>期限</th><th>中身</th></tr></thead>
@@ -375,24 +386,24 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 <p>期限には土日祝日も含みます。30日目・60日目が休日や年末年始（12月29日〜1月3日）に当たるときは、翌日が期限です。速報の時点で全部報告できるなら、1回で速報と確報を兼ねられます。</p>
 
-<h2 data-en="HOW" class="blue">報告と通知の手順</h2>
+<h2 id="s3" data-en="HOW" class="blue">報告と通知の手順</h2>
 <ol>
   <li>個人情報保護委員会のサイトの報告フォームから報告する（マイナンバーを含む、または含むか分からない場合は専用のフォーム）。ランサムウェアなどの<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>には共通の様式（Excel）があり、メールで出します。</li>
   <li>本人に、状況に応じて速やかに通知する。通知が難しい場合は、事案の公表や問い合わせ窓口の設置などで代えられます。</li>
   <li>金融・電気通信・宅地建物取引などの業種は、個人情報保護委員会でなく、権限が委任された省庁（金融庁・総合通信局など）に報告します。期限は同じです。業種ごとの報告先は、委員会の「権限の委任」の一覧で確かめてください。</li>
 </ol>
 
-<h2 data-en="VENDOR" class="amber">委託先（業者）で漏れた場合</h2>
+<h2 id="s4" data-en="VENDOR" class="amber">委託先（業者）で漏れた場合</h2>
 <p>サイトの制作会社、システムの保守会社など、委託先で漏れた場合は、委託先が委託元（貴社）に速やかに通知すれば、委託先の報告義務は免除されます。その場合、報告するのは貴社です。貴社は、遅くとも通知を受けた時点で「知った」ことになり、そこから期限が始まります。委託元と委託先が連名で報告することもできます。</p>
 
-<h2 data-en="POLICE / IPA" class="blue">警察と IPA</h2>
+<h2 id="s5" data-en="POLICE / IPA" class="blue">警察と IPA</h2>
 <ul>
   <li>警察：都道府県警察のサイバー犯罪相談窓口に相談できます。被害届は最寄りの警察署に出します。全国共通のオンライン窓口もあります。</li>
   <li>IPA：不正アクセスとウイルスの届出を受け付けています。IPA は「届出にご協力をお願いします」と書いており、義務ではありません。会社の技術的な相談は IPA の不正アクセス特別相談窓口（事業者向け、03-6759-5760）です。</li>
 </ul>
 <p>個人情報保護委員会への報告は法律上の義務で、警察への相談や IPA への届出とは別のものです。どれかを出したから他が要らなくなる、とはどのページにも書かれていません。</p>
 
-<h2 data-en="BEFORE" class="amber">起きる前にやっておくこと</h2>
+<h2 id="s6" data-en="BEFORE" class="amber">起きる前にやっておくこと</h2>
 <ul>
   <li>誰が「知った」と判断し、誰が報告するかを決めておく。法人は、どこかの部署が知った時点から期限が始まります。</li>
   <li>委託先との契約に、漏えいを知ったら何日以内に通知するかを書いておく。</li>
@@ -403,11 +414,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">漏れる前に、入口を外から無料で確かめる</div>
   <p>外から入れる穴が残っていないかは、whitehack.jp にドメインを入れると無料で確かめられます。公開されている記録だけを見るので、貴社のサーバーには接続しません。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-roei" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
@@ -415,7 +421,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <!-- round19 -->
 <!-- round22 -->
-<h2 data-en="WHERE TO REPORT">ランサムウェアの報告義務：報告先ごとの期限と、義務かどうかの早見表</h2>
+<h2 id="s7" data-en="WHERE TO REPORT">ランサムウェアの報告義務：報告先ごとの期限と、義務かどうかの早見表</h2>
 <p>ランサムウェアの被害を受けた会社が出す報告は、1か所ではありません。法律で決まった報告、契約で決まった報告、義務ではないが出すよう求められている届出が混ざっています。下の表は、個人情報保護委員会、内閣府・関係省庁の公表資料と、国家サイバー統括室の「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>関係法令Q&Aハンドブック」に書いてあることだけで、報告先ごとに並べたものです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>報告先</th><th>義務か</th><th>期限</th><th>当てはまる会社・根拠</th></tr></thead><tbody>
 <tr><td>個人情報保護委員会（業種によっては権限が委任された省庁）</td><td>義務</td><td>速報: 知った時点から概ね3〜5日以内。確報: 30日以内、不正アクセスやランサムウェアなど不正の目的のおそれがあれば60日以内</td><td>個人データの漏えい等（おそれを含む）が4つの場合のどれかに当たる会社。ランサムウェアは人数にかかわらず当たる（個人情報保護法 第26条）</td></tr>
@@ -433,7 +439,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>中小企業でよくある組み合わせは、個人情報保護委員会への報告と本人への通知、警察への相談、取引先への連絡の4つです。Pマークを持っていれば審査機関への報告、サイバー保険に入っていれば保険会社への連絡が加わります。どれか1つを出しても、他が不要になるとはどの資料にも書かれていません。</p>
 
-<h2 data-en="CYBER RESPONSE ACT">サイバー対処能力強化法の報告：2026年10月1日から、誰が何を報告するか</h2>
+<h2 id="s8" data-en="CYBER RESPONSE ACT">サイバー対処能力強化法の報告：2026年10月1日から、誰が何を報告するか</h2>
 <p>「重要電子計算機に対する不正な行為による被害の防止に関する法律」（令和7年法律第42号、通称サイバー対処能力強化法）は、2026年10月1日に施行されました。内閣府と関係省庁が同じ日に出した「特別社会基盤事業者による特定侵害事象等の報告等に関する制度の解説」によると、報告の仕組みは次のとおりです。</p>
 <h3>報告する会社</h3>
 <p>報告するのは「特別社会基盤事業者」です。経済安全保障推進法で国から指定を受けた基幹インフラの事業者（特定社会基盤事業者）のうち、法律が決めた重要な電子計算機（特定重要電子計算機）を使う会社を指します。指定を受けた事業者の一覧は、内閣府の「基幹インフラ役務の安定的な提供の確保に関する制度」のページに載っています。指定を受けていない一般の中小企業には、この法律の報告の義務はありません。中小企業のランサムウェアの報告は、上の表の個人情報保護委員会への報告が中心です。</p>
@@ -447,7 +453,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>基幹インフラ事業者の委託先になっている会社</h3>
 <p>解説は、クラウドの事業者や、システムの運用・監視を引き受けている委託先が最初に被害に気づく場合があるとして、基幹インフラ事業者に、委託先からどんな場面でどんな通知が来るかをSLAや契約書で確かめておくよう求めています。法律の報告の義務は基幹インフラ事業者にありますが、そこからシステムの仕事を受けている会社は、契約で通知の期限を決められることがあります。受けている契約の通知の条項を確かめておきます。</p>
 
-<h2 data-en="COMMON FORM">報告の様式を1つにまとめる：共通様式の使い方</h2>
+<h2 id="s9" data-en="COMMON FORM">報告の様式を1つにまとめる：共通様式の使い方</h2>
 <p>報告先が多いと、同じ中身を様式を変えて何回も書くことになります。これを減らすため、関係省庁の申合せで、DDoS攻撃、ランサムウェア、その他のサイバー攻撃の報告の様式がそろえられました。個人情報保護委員会の資料「サイバー攻撃時の報告様式の統一について」では、被害を受けた会社は、共通の様式で所管省庁、個人情報保護委員会、警察、国家サイバー統括室（NCO）に報告できます。報告した会社が同意すれば、内容はNCOにも共有されます。</p>
 <ol>
 <li>個人情報保護委員会の「漏えい等の対応とお役立ち資料」のページから、ランサムウェア事案の共通様式（Excel）を取り出す。記載例は国家サイバー統括室のページにある</li>
@@ -458,7 +464,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>共通様式は、マイナンバーを含む漏えいにも、個人データの漏えいにも使えます。様式は1つでも、送る先はそれぞれです。1通送れば全ての機関に届く仕組みではありません。報告の中身のうち、侵入の入口（古いVPN機器、外に出ている管理画面など）は、早く分かるほど速報と確報が書きやすくなります。入口の調べ方は <a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェアの対策</a> と <a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN脆弱性診断</a> のページにまとめています。</p>
 
-<h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
+<h2 id="s10" data-en="ABOUT US">この話題で当社に頼めること</h2>
 <p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
 <h2>よくある質問</h2>
@@ -470,6 +476,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>不正アクセスやランサムウェアなど不正の目的によるおそれがある場合、病歴などの要配慮個人情報を含む場合、カード番号など財産的被害のおそれがある場合は、人数にかかわらず報告が必要です。</p>
 <h3>委託先で個人情報が漏れたら誰が報告しますか？</h3>
 <p>委託先が委託元に速やかに通知すれば、委託先の報告義務は免除され、委託元が報告します。委託元は、遅くとも通知を受けた時点で事態を知ったことになります。連名で報告することもできます。</p>
+<details class="more-q"><summary>ほかの質問を見る（9件）</summary>
 <h3>どこに報告すればいいですか？</h3>
 <p>原則として個人情報保護委員会のサイトの報告フォームです。金融・電気通信・宅地建物取引など権限が委任された業種は、委任先の省庁に報告します。</p>
 
@@ -490,9 +497,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>投資の判断に大きな影響がある場合は、証券取引所の規程（有価証券上場規程 第402条など）にもとづく適時開示が必要になることがあります。国家サイバー統括室のハンドブックQ7が、金融商品取引法の臨時報告書とあわせて挙げています。</p>
 <h3>EUの顧客の情報が漏れたら、何時間以内に報告しますか？</h3>
 <p>GDPRが当てはまる場合、管理者は個人データの侵害を知ってから72時間以内に監督機関へ通知します（GDPR 第33条）。日本の個人情報保護委員会への報告とは別に必要です。</p>
+</details>
 
-<div class="sources">
-  <h3>出典（個人情報保護委員会のガイドライン（通則編）ほか。2026年11月25日確認）</h3>
+<details class="sources"><summary>出典（個人情報保護委員会のガイドライン（通則編）ほか。2026年11月25日確認）（13件）</summary>
   <ul>
     <li>個人情報保護委員会 ガイドライン（通則編） <a href="https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/" target="_blank" rel="noopener">www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/</a></li>
     <li>個人情報保護委員会 漏えい等の対応とお役立ち資料 <a href="https://www.ppc.go.jp/personalinfo/legal/leakAction/" target="_blank" rel="noopener">www.ppc.go.jp/personalinfo/legal/leakAction/</a></li>
@@ -508,7 +515,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>JIPDEC 事故等の報告 <a href="https://privacymark.jp/system/accident/index.html" target="_blank" rel="noopener">privacymark.jp/system/accident/index.html</a></li>
     <li>EU 一般データ保護規則（GDPR） <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener">eur-lex.europa.eu/eli/reg/2016/679/oj</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>漏れる前に、<em>入口</em>を確かめませんか？</h3>
@@ -528,15 +535,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./forensic.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">フォレンジック調査の費用相場</div></a>
     <a href="./genai.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ChatGPT・生成AIの情報漏えい対策</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-roei" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

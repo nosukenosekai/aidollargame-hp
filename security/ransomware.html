@@ -517,6 +517,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -538,8 +549,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>中小企業のランサムウェア対策の相談先は、無料なら経済産業省が2026年10月27日に設けたサイバーセキュリティ特別相談窓口（よろず支援拠点・中小機構）とIPA、有料なら監視サービスや事故対応の専門会社です。警察庁によると2025年の被害226件のうち143件が中小企業で、バックアップを取っていても元に戻せたのは99件中20件でした。株式会社AIdollargameのホワイトハックは、侵入口になるVPN機器・サイト・メールの穴を外から見つけて当社が直す、予防のサービスです。</div>
-<h2 data-en="IPA DESKS">IPAの相談・届出の窓口へのリンク</h2>
+<div class="answer"><b>結論</b>中小企業のランサムウェア対策の相談先は、無料なら経済産業省が2026年10月27日に設けたサイバーセキュリティ特別相談窓口（よろず支援拠点・中小機構）とIPA、有料なら監視サービスや事故対応の専門会社です。警察庁によると2025年の被害226件のうち143件が中小企業で、バックアップを取っていても元に戻せたのは99件中20件でした。株式会社AIdollargameのホワイトハックは、侵入口になるVPN機器・サイト・メールの穴を外から見つけて当社が直す、予防のサービスです。</div><details class="toc"><summary>この記事の目次（14）</summary><ol><li><a href="#s1">IPAの相談・届出の窓口へのリンク</a></li><li><a href="#s2">相談・依頼できる先（公式サイトで確認できる事実のみ）</a></li><li><a href="#s3">被害に遭うと、どのくらいかかるか</a></li><li><a href="#s4">被害に遭ったら、最初に連絡する先</a></li><li><a href="#s5">中小企業のランサムウェア被害の割合と被害額（警察庁の5年分）</a></li><li><a href="#s6">バックアップを取っていても、8割は戻せていない</a></li><li><a href="#s7">ランサムウェア対策のバックアップの方法・世代・期間（IPAの資料から）</a></li><li><a href="#s8">中小企業のランサムウェア対策の方法を、入口から順に</a></li><li><a href="#s9">ランサムウェアの相談先ごとの、してくれること・しないこと</a></li><li><a href="#s10">状況ごとに、IPAのどの窓口に連絡するか</a></li><li><a href="#s11">東京都の中小企業が使えた、事故に備える無料の支援（2026年度）</a></li><li><a href="#s12">当社に頼む場合：被害の前に何をして、いくらで、何を受け取るか</a></li><li><a href="#s13">2026年に公表されたランサムウェアの被害：止まった業務と再開まで</a></li><li><a href="#s14">公表文に書かれた入られ方と、被害を受けた会社がしたこと</a></li></ol></details>
+<h2 id="s1" data-en="IPA DESKS">IPAの相談・届出の窓口へのリンク</h2>
 <p>IPA（情報処理推進機構）は、相談と届出の窓口を目的ごとに分けています。会社の被害の相談、国家の支援を受けた犯人による標的型の攻撃（APT）、製品やサイトの脆弱性の届出、個人のパソコンの相談で、送り先が違います。2026年12月7日に各ページを開いて確かめた内容です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>窓口</th><th>使う場面</th><th>連絡の方法</th></tr></thead><tbody>
 <tr><td><a href="https://www.ipa.go.jp/security/support/incident-support.html" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">不正アクセス特別相談窓口（事業者向け）</a></td><td>会社のサーバーやパソコンが暗号化された、不正アクセスを受けた可能性がある</td><td>電話 03-6759-5760（平日9時30分〜17時30分、12時〜13時を除く）、メール</td></tr>
@@ -559,7 +570,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <div class="kadai"><p class="q">こんな困りごとはありませんか？</p><div class="qe">ランサムウェアについて、中小企業が止まるところ</div><div class="g"><div class="c"><div class="t">どこから入られるか分からない</div><div class="e">ENTRY</div><ul><li>VPN機器やリモートデスクトップが外に出ているか知らない</li><li>更新していない機器がある</li></ul></div><div class="c"><div class="t">やられた時に誰を呼ぶか決まっていない</div><div class="e">RESPONSE</div><ul><li>相談先の電話番号を誰も知らない</li><li>警察・保険会社・取引先への連絡の順番がない</li></ul></div><div class="c"><div class="t">費用が読めない</div><div class="e">COST</div><ul><li>復旧にいくらかかるか分からない</li><li>保険に入っているかも分からない</li></ul></div></div></div>
 
-<h2 data-en="COMPARISON">相談・依頼できる先（公式サイトで確認できる事実のみ）</h2>
+<h2 id="s2" data-en="COMPARISON">相談・依頼できる先（公式サイトで確認できる事実のみ）</h2>
 <p class="note" style="margin-top:0;">2026年11月24日時点で確認して作成。料金は各社の表記のままです。「記載なし」は公式ページに見当たらなかったという意味です。</p>
 <div class="tblwrap">
 <table class="cmp">
@@ -579,7 +590,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </div>
 <p class="note">当社の行だけ背景色を変えています。事故が起きたときの駆け付けと調査は、ご相談に応じて個別にお見積りします。</p>
 
-<h2 data-en="NUMBERS" class="blue">被害に遭うと、どのくらいかかるか</h2>
+<h2 id="s3" data-en="NUMBERS" class="blue">被害に遭うと、どのくらいかかるか</h2>
 <ul>
   <li>費用: 2025年は、調査と復旧に総額1,000万円以上かかった組織が5割を超えました。2026年上半期は6割です。</li>
   <li>期間: 2025年に1か月未満で復旧した組織は5割強にとどまり、2026年上半期は5割弱でした。</li>
@@ -587,7 +598,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>出典はいずれも警察庁の「サイバー空間をめぐる脅威の情勢等について」です。VPN機器の診断は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性を診断してくれる会社の比較</a>にまとめました。</p>
 
-<h2 data-en="FIRST STEPS" class="amber">被害に遭ったら、最初に連絡する先</h2>
+<h2 id="s4" data-en="FIRST STEPS" class="amber">被害に遭ったら、最初に連絡する先</h2>
 <ol>
   <li>社内: 感染した端末をネットワークから外す（電源は切らない）。</li>
   <li>警察: 最寄りの警察署かサイバー犯罪相談窓口。警察庁は、初動対応の支援や復号ツールの案内ができる場合があるとしています。</li>
@@ -601,17 +612,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、入口になりそうな所を無料で確かめる</div>
   <p>ランサムウェアの入口になる VPN 機器の名前や、外から見えている管理画面の手がかりは、whitehack.jp で無料で確かめられます。公開されている記録だけを見るので、貴社のサーバーには接続しません。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-ransomware" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 <!-- round11 -->
-<h2 data-en="SME DATA">中小企業のランサムウェア被害の割合と被害額（警察庁の5年分）</h2>
+<h2 id="s5" data-en="SME DATA">中小企業のランサムウェア被害の割合と被害額（警察庁の5年分）</h2>
 <p>警察庁に報告されたランサムウェアの被害を、組織の規模別に並べました。</p>
 <div class="tblwrap"><table class="cmp">
 <thead><tr><th>年</th><th>中小企業</th><th>大企業</th><th>団体等</th><th>合計</th><th>中小企業の割合</th></tr></thead>
@@ -640,7 +646,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>中小企業の事例：従業員80名の製造業で4,600万円（IPAのモデルケース）</h3>
 <p>IPAの事例集は、経済産業省の事業に参加した中小企業をもとに、リモートワーク用のVPN装置の更新漏れからランサムウェアに感染し、業務データが暗号化された製造業の例を載せています。従業員80名、端末80台、情報システム担当は兼任の2名、<a href="./antivirus.html" style="color:#111111;text-decoration:underline;">ウイルス対策ソフト</a>とオンラインの<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>を入れ、年間100万円ほどのセキュリティ予算を使っていた会社です。想定の被害額は4,600万円（初期対応約3,050万円、復旧約350万円、報告・公表約300万円、弁護士約150万円、再発防止約750万円）。事例集は「ウイルス対策ソフトの監視が及ばない経路で攻撃を受けた」と書いています。シナリオと金額には一部想定を含むモデルケースです。</p>
 
-<h2 data-en="BACKUP">バックアップを取っていても、8割は戻せていない</h2>
+<h2 id="s6" data-en="BACKUP">バックアップを取っていても、8割は戻せていない</h2>
 <p>警察庁のアンケートでは、2025年に被害に遭った組織の多くはバックアップを取っていました。それでも、バックアップから元に戻せたのは少数です。</p>
 <div class="tblwrap"><table class="cmp">
 <thead><tr><th>警察庁のアンケート（2025年）</th><th>結果</th></tr></thead>
@@ -652,7 +658,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>出典：警察庁 統計編128〜130頁、令和8年上半期の統計編。理由の最多は「バックアップも暗号化・消去された」です。警察庁は、犯人が社内を探索して重要なデータとバックアップを探し、復旧を妨げるためにバックアップも一緒に暗号化することが多いと説明しています。同じネットワークにつながったままのバックアップは、本体と一緒に暗号化されます。</p>
 
-<h2 data-en="HOW TO BACKUP">ランサムウェア対策のバックアップの方法・世代・期間（IPAの資料から）</h2>
+<h2 id="s7" data-en="HOW TO BACKUP">ランサムウェア対策のバックアップの方法・世代・期間（IPAの資料から）</h2>
 <p>IPAは「情報セキュリティ10大脅威 2026」解説書［組織編］と「中小企業の情報セキュリティ対策ガイドライン 第4.0版」で、バックアップの取り方を次のように示しています。</p>
 <div class="tblwrap"><table class="cmp">
 <thead><tr><th>やること</th><th>IPAの資料に書かれている中身</th><th>何から守るか</th></tr></thead>
@@ -670,7 +676,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>決めるときは、「何日前の状態に戻せれば業務を続けられるか」と「侵入から気付くまでに何日かかりそうか」の2つから逆算します。警察庁の説明のとおり、犯人は暗号化の前に社内を探索するので、侵入から暗号化まで日数が空くことがあります。</p>
 <p>警察庁も、バックアップはこまめに取り、ネットワークから切り離してオフラインで保存するなど、暗号化されないように備えることを勧めています。あわせて、ネットワーク機器や端末のログを日頃から取ることを勧めています。2025年のアンケートでは、ログを全て保全できていた組織は102件のうち25件でした（統計編137頁）。</p>
 
-<h2 data-en="MEASURES">中小企業のランサムウェア対策の方法を、入口から順に</h2>
+<h2 id="s8" data-en="MEASURES">中小企業のランサムウェア対策の方法を、入口から順に</h2>
 <p>警察庁の「ランサムウェア被害防止対策」と、IPAの事例集に書かれた対策を、犯人が入ってくる順に並べました。</p>
 <ol>
 <li>VPN機器などの更新：警察庁は、主要な侵入経路であるVPN機器は速やかな対応が必要だとしています。2025年のアンケートでは、侵入経路の有効回答92件のうち61件がVPN機器、19件がリモートデスクトップでした。詳しくは<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性を診断してくれる会社の比較</a>にまとめました。</li>
@@ -696,10 +702,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>デジタル化・AI導入補助金2026の「セキュリティ対策推進枠」は、IPAの「サイバーセキュリティお助け隊サービスリスト」に載っているサービスのうち、IT導入支援事業者が提供し事務局に登録されたものの利用料（最大2年分）を補助します。補助額は5万円〜150万円、補助率は中小企業が2分の1以内、小規模事業者が3分の2以内です（中小企業基盤整備機構の事務局サイト）。お助け隊サービスは、中小企業がサイバー攻撃に対処するために必要なサービスをひとまとめにした民間のサービスで、IPAが2021年春から認定のマークを付けています。</p>
 
 <!-- round15 -->
-<h2 data-en="WHO DOES WHAT">ランサムウェアの相談先ごとの、してくれること・しないこと</h2><p>公的な窓口は無料ですが、窓口ごとに引き受ける範囲が違います。被害の調査やデータの復旧は、公的な窓口では引き受けていないことが多く、民間の会社に頼みます。下の表は各窓口の公式ページの記載だけで作りました（2026年12月2日確認）。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>窓口</th><th>受け付ける相手・方法</th><th>してくれること</th><th>しないこと・注意</th></tr></thead><tbody><tr><td>警察 法人専用相談・通報窓口「サイバー被害110番」</td><td>事業者。都道府県警察本部ごとの電話</td><td>不正アクセスやランサムウェアの相談・通報を、都道府県警察本部のサイバー部門の職員が受ける</td><td>番号は都道府県ごとに違う。警察庁のページの一覧で確かめる</td></tr><tr><td>警察 オンライン受付窓口（e-Gov電子申請）</td><td>個人・事業者。オンライン</td><td>通報・相談・情報提供を受け付け、選んだ警察本部か警察署へ通知する。ファイルを添付できる</td><td>添付ファイルのマクロは受付時に除去される</td></tr><tr><td>IPA 不正アクセス特別相談窓口（事業者向け）</td><td>全国の企業・組織。電話 03-6759-5760（平日9時30分〜17時30分、12時〜13時を除く）、メール</td><td>起きている事象を聞いて被害の可能性を助言、応急処置案の助言、<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応</a>を行う専門業者一覧の紹介、他の相談先の紹介</td><td>メールの返信は翌営業日以降になる場合がある</td></tr><tr><td>IPA 企業組織向けサイバーセキュリティ相談窓口</td><td>企業・組織。メール</td><td>初動対応の助言、専門業者一覧の紹介、ガイドラインや支援策の案内</td><td>相談された事案の調査や解析はしない。法的解釈や契約、端末やログの調査など、受けられない相談もある</td></tr><tr><td>IPA コンピュータウイルス届出（ランサムウェア被害）</td><td>企業・組織・個人。専用の様式に書いてメールで送る</td><td>被害の実態をつかみ、同じ被害を防ぐ注意喚起に使う</td><td>相談窓口ではない。判明している範囲で書いて送ればよい</td></tr><tr><td>IPA 標的型サイバー攻撃特別相談窓口（J-CRAT）</td><td>企業・組織。メール</td><td>国家の支援を受けたとみられる標的型の攻撃（APT）の被害や未遂の相談と情報提供を、専門の相談員が受ける。2014年7月に発足したサイバーレスキュー隊（J-CRAT）が、標的型の攻撃を受けている組織の対応を支援する</td><td>ばらまき型のメール、<a href="./phishing.html" style="color:#111111;text-decoration:underline;">フィッシング</a>のメール、ビジネスの詐欺メールと判断できるものは、原則として情報提供は要らない。一般的なウイルスや不正アクセスの相談は別の窓口</td></tr>
+<h2 id="s9" data-en="WHO DOES WHAT">ランサムウェアの相談先ごとの、してくれること・しないこと</h2><p>公的な窓口は無料ですが、窓口ごとに引き受ける範囲が違います。被害の調査やデータの復旧は、公的な窓口では引き受けていないことが多く、民間の会社に頼みます。下の表は各窓口の公式ページの記載だけで作りました（2026年12月2日確認）。</p><div class="tblwrap"><table class="cmp"><thead><tr><th>窓口</th><th>受け付ける相手・方法</th><th>してくれること</th><th>しないこと・注意</th></tr></thead><tbody><tr><td>警察 法人専用相談・通報窓口「サイバー被害110番」</td><td>事業者。都道府県警察本部ごとの電話</td><td>不正アクセスやランサムウェアの相談・通報を、都道府県警察本部のサイバー部門の職員が受ける</td><td>番号は都道府県ごとに違う。警察庁のページの一覧で確かめる</td></tr><tr><td>警察 オンライン受付窓口（e-Gov電子申請）</td><td>個人・事業者。オンライン</td><td>通報・相談・情報提供を受け付け、選んだ警察本部か警察署へ通知する。ファイルを添付できる</td><td>添付ファイルのマクロは受付時に除去される</td></tr><tr><td>IPA 不正アクセス特別相談窓口（事業者向け）</td><td>全国の企業・組織。電話 03-6759-5760（平日9時30分〜17時30分、12時〜13時を除く）、メール</td><td>起きている事象を聞いて被害の可能性を助言、応急処置案の助言、<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応</a>を行う専門業者一覧の紹介、他の相談先の紹介</td><td>メールの返信は翌営業日以降になる場合がある</td></tr><tr><td>IPA 企業組織向けサイバーセキュリティ相談窓口</td><td>企業・組織。メール</td><td>初動対応の助言、専門業者一覧の紹介、ガイドラインや支援策の案内</td><td>相談された事案の調査や解析はしない。法的解釈や契約、端末やログの調査など、受けられない相談もある</td></tr><tr><td>IPA コンピュータウイルス届出（ランサムウェア被害）</td><td>企業・組織・個人。専用の様式に書いてメールで送る</td><td>被害の実態をつかみ、同じ被害を防ぐ注意喚起に使う</td><td>相談窓口ではない。判明している範囲で書いて送ればよい</td></tr><tr><td>IPA 標的型サイバー攻撃特別相談窓口（J-CRAT）</td><td>企業・組織。メール</td><td>国家の支援を受けたとみられる標的型の攻撃（APT）の被害や未遂の相談と情報提供を、専門の相談員が受ける。2014年7月に発足したサイバーレスキュー隊（J-CRAT）が、標的型の攻撃を受けている組織の対応を支援する</td><td>ばらまき型のメール、<a href="./phishing.html" style="color:#111111;text-decoration:underline;">フィッシング</a>のメール、ビジネスの詐欺メールと判断できるものは、原則として情報提供は要らない。一般的なウイルスや不正アクセスの相談は別の窓口</td></tr>
 <tr><td>IPA 脆弱性関連情報の届出</td><td>脆弱性を見つけた人。メールかWebの届出フォーム</td><td>ソフトウェア製品と、日本国内からのアクセスを想定したWebサイトの脆弱性の届出を受け付ける。製品の開発者への連絡と公表の調整はJPCERT/CCが受け持つ</td><td>IPAはWebサイトの運営者に修正を強制しないので、届け出ても直るとは限らない。被害の相談窓口ではない</td></tr>
 <tr><td>IPA 情報セキュリティ安心相談窓口</td><td>個人。電話 03-5978-7509（10時〜17時、土日祝日・年末年始を除く、1回30分以内）、メール、チャットボット</td><td>個人で使うパソコンやスマートフォンのウイルス・不正アクセスについて、技術的な助言をする</td><td>企業・組織は企業組織向けの窓口を使う。端末やログの調査、犯人の検挙の要望、他の組織への連絡の仲介は受けない</td></tr><tr><td>東京都 サイバーセキュリティ相談窓口</td><td>都内の中小企業など。電話 03-5320-4773、専用フォーム、都庁第一本庁舎20階北側の窓口（開庁日の9時〜12時、13時〜17時）</td><td>情報セキュリティ対策や情報流出の相談。内容によりTcyssの参加団体などと連携</td><td>都外の会社は、各地の窓口を使う</td></tr><tr><td>民間の事故対応・調査の会社</td><td>各社の受付</td><td>封じ込め、被害範囲の調査（フォレンジック）、復旧、再発防止</td><td>有料。多くは公式に料金を出しておらず、見積もりになる</td></tr></tbody></table></div><p>どの窓口に最初に連絡するかの順番は、上の「被害に遭ったら、最初に連絡する先」に書きました。公的な窓口の全体の一覧は <a href="./soudan.html" style="color:#111111;text-decoration:underline;">セキュリティの相談先</a> にあります。</p><h3>IPAへの届出は、相談とは別に出せる</h3><p>IPAは、ランサムウェアの被害をウイルス届出として受け付け、複雑な攻撃の場合があるため専用の様式（コンピュータウイルス届出（ランサムウェア被害））を用意しています。被害の状況や対応した内容を、判明している範囲で書いてメールで送ります。IPAの相談窓口に相談した場合でも、届出は別の手続きです。</p><h3>被害の前に読んでおける公的な手引き</h3><p>IPAは「中小企業のためのセキュリティインシデント対応の手引き」（中小企業の情報セキュリティ対策ガイドライン 付録8）で、ランサムウェア感染を含む事故の初動対応、連絡体制、復旧への備えを説明しています。経営者向けには「ランサムウェア被害から学ぶ教訓集 経営者のためのランサムウェア対策ハンドブック」を公開しています。</p><!-- round27 -->
-<h2 data-en="WHICH IPA DESK">状況ごとに、IPAのどの窓口に連絡するか</h2>
+<h2 id="s10" data-en="WHICH IPA DESK">状況ごとに、IPAのどの窓口に連絡するか</h2>
 <p>IPAの窓口は、同じ「サイバー攻撃の相談」でも、誰が困っているか（会社か個人か）と、何が起きたか（被害か、標的型の攻撃か、脆弱性の発見か）で分かれています。間違った窓口に送ると、別の窓口を案内されて返事を待つ時間が延びます。中小企業でよくある状況を、IPAの各窓口の説明に当てはめました（2026年12月7日確認）。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>状況</th><th>最初の連絡先（IPA）</th><th>あわせてすること</th></tr></thead><tbody>
 <tr><td>社内のファイルサーバーのファイルが開けず、身代金を求める文が出ている</td><td>不正アクセス特別相談窓口（電話）</td><td>警察への通報。被害が分かった範囲でウイルス届出（ランサムウェア被害）の様式を出す。個人情報が漏れた可能性があれば個人情報保護委員会へ報告</td></tr>
@@ -716,10 +722,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>中小企業がこの手続きで関わるのは、多くの場合、自社のサイトの脆弱性を知らされる立場です。IPAの定義では、個人情報が正しいアクセス制御なしに置かれているなど、運営のしかたで安全が保てない状態も脆弱性に入ります。サイトを制作会社やレンタルサーバーの会社に任せている場合は、連絡が来たときに誰が直すかを、契約の段階で決めておきます。</p>
 <p>株式会社AIdollargameのホワイトハックは、届出や事故を待たずに、サイト・メール・VPN機器の穴を外から調べるサービスです。スポット診断は5万円から、毎日の診断と報告のライトは月3万円、見つけた穴を当社が直すスタンダードは月15万円（いずれも税別）です。外から見える所は <a href="https://whitehack.jp/" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料で確かめられます。</p>
 
-<h2 data-en="TOKYO">東京都の中小企業が使えた、事故に備える無料の支援（2026年度）</h2><p>東京都は2026年6月8日に、サイバー攻撃の事故が起きたときの検知・対応・復旧の体制を整える「中小企業サイバーセキュリティ社内体制整備事業 インシデント対応強化」を発表しました。</p><ul><li>対象: 東京都内に主たる事務所がある中小企業で、UTMやEDRなどの対策機器・ソフトを入れ、社内のセキュリティポリシーを作っている会社。</li><li>中身: 6回の専門家派遣で、<a href="./csirt.html" style="color:#111111;text-decoration:underline;">CSIRT</a>（事故対応の社内チーム）の構築か、IT-BCP（システムが止まったときの事業継続の計画）の策定を支える。</li><li>定員: 60社程度（CSIRT構築コースとIT-BCP策定コースが各30社程度）。応募が多ければ抽選。</li><li>2026年度の募集期間: 2026年6月8日〜7月16日（終了）。</li></ul><p>この事業に申し込む条件になっているUTMとEDRは、同じ日に発表された「中小企業サイバーセキュリティ基本対策事業」で、3か月程度の試用（各50社）が用意されていました（募集は2026年10月30日まで、定員になり次第締切）。次の年度の募集は、東京都の発表を確かめてください。</p><h2 data-en="HOW TO ORDER">当社に頼む場合：被害の前に何をして、いくらで、何を受け取るか</h2><p>警察庁の2025年のアンケートでは、侵入経路の有効回答92件のうち61件がVPN機器、19件がリモートデスクトップでした（上の「対策の方法」の節と同じ数字）。株式会社AIdollargameのホワイトハックは、この入口を被害の前に塞ぐサービスです。</p><ol><li>whitehack.jp に会社のドメインを入れ、外から見えるVPN機器や管理画面の手がかりを無料で確かめる。</li><li>1回だけ確かめるならスポット診断（5万円〜・税別）。毎月続けるならライト（月3万円・税別）で毎日の診断と報告、スタンダード（月15万円・税別）では見つけた穴を当社が直す。外から実際に入れるかを試すのは、貴社の承諾をいただいた範囲だけです。</li><li>月額のプランでは、毎月の診断と対応の記録を「稼働証明書」として受け取る。サイバー保険の申込みや取引先への説明に、対策を続けている記録として使えます。</li></ol><p>パソコンの監視（EDR）とWAFは引き受けていません。被害に遭った後の駆け付け、フォレンジック調査、データの復旧は、ご相談に応じて個別にお見積りします。</p>
+<h2 id="s11" data-en="TOKYO">東京都の中小企業が使えた、事故に備える無料の支援（2026年度）</h2><p>東京都は2026年6月8日に、サイバー攻撃の事故が起きたときの検知・対応・復旧の体制を整える「中小企業サイバーセキュリティ社内体制整備事業 インシデント対応強化」を発表しました。</p><ul><li>対象: 東京都内に主たる事務所がある中小企業で、UTMやEDRなどの対策機器・ソフトを入れ、社内のセキュリティポリシーを作っている会社。</li><li>中身: 6回の専門家派遣で、<a href="./csirt.html" style="color:#111111;text-decoration:underline;">CSIRT</a>（事故対応の社内チーム）の構築か、IT-BCP（システムが止まったときの事業継続の計画）の策定を支える。</li><li>定員: 60社程度（CSIRT構築コースとIT-BCP策定コースが各30社程度）。応募が多ければ抽選。</li><li>2026年度の募集期間: 2026年6月8日〜7月16日（終了）。</li></ul><p>この事業に申し込む条件になっているUTMとEDRは、同じ日に発表された「中小企業サイバーセキュリティ基本対策事業」で、3か月程度の試用（各50社）が用意されていました（募集は2026年10月30日まで、定員になり次第締切）。次の年度の募集は、東京都の発表を確かめてください。</p><h2 id="s12" data-en="HOW TO ORDER">当社に頼む場合：被害の前に何をして、いくらで、何を受け取るか</h2><p>警察庁の2025年のアンケートでは、侵入経路の有効回答92件のうち61件がVPN機器、19件がリモートデスクトップでした（上の「対策の方法」の節と同じ数字）。株式会社AIdollargameのホワイトハックは、この入口を被害の前に塞ぐサービスです。</p><ol><li>whitehack.jp に会社のドメインを入れ、外から見えるVPN機器や管理画面の手がかりを無料で確かめる。</li><li>1回だけ確かめるならスポット診断（5万円〜・税別）。毎月続けるならライト（月3万円・税別）で毎日の診断と報告、スタンダード（月15万円・税別）では見つけた穴を当社が直す。外から実際に入れるかを試すのは、貴社の承諾をいただいた範囲だけです。</li><li>月額のプランでは、毎月の診断と対応の記録を「稼働証明書」として受け取る。サイバー保険の申込みや取引先への説明に、対策を続けている記録として使えます。</li></ol><p>パソコンの監視（EDR）とWAFは引き受けていません。被害に遭った後の駆け付け、フォレンジック調査、データの復旧は、ご相談に応じて個別にお見積りします。</p>
 
 <!-- round23 -->
-<h2 data-en="2026 CASES">2026年に公表されたランサムウェアの被害：止まった業務と再開まで</h2>
+<h2 id="s13" data-en="2026 CASES">2026年に公表されたランサムウェアの被害：止まった業務と再開まで</h2>
 <p>警察庁に報告されたランサムウェアの被害は、2026年上半期に123件で、半期の件数として最多でした（<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェアとは</a>）。下の表は、2026年に公表された被害のうち、被害を受けた会社自身の公表文か報道で、止まった業務まで確かめられた7件です。公表文と記事は2026年12月6日に開いて確かめました。会社の発表を開けなかったものは、公表元の欄に報道と書いています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>公表日</th><th>会社（業種）</th><th>何が起きたか</th><th>止まった業務</th><th>再開・その後</th><th>公表元</th></tr></thead><tbody>
 <tr><td>2026年1月20日</td><td>トンボ飲料（飲料の製造）</td><td>1月15日、管理する一部のサーバーがランサムウェアの攻撃を受けた。会計システムのデータが暗号化された</td><td>記載なし</td><td>取引先に関する情報の一部が外部に流出した可能性。侵入の手口はリモートデスクトップのソフトと報じられた</td><td>報道（ScanNetSecurity 2026年2月6日・3月17日、@IT 2026年11月2日）</td></tr>
@@ -739,7 +745,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>システムを預かる会社が被害を受けると、止まるのは預けた会社の業務です。ビジネスエンジニアリングの例では、クラウドの会計・販売管理を使う顧客3社が、サービスを使えない状態になりました。取引先に業務のシステムを預けている会社は、預け先が止まったときにどう業務を回すかも決めておきます（<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>）。</li>
 </ul>
 
-<h2 data-en="FROM THE ANNOUNCEMENTS">公表文に書かれた入られ方と、被害を受けた会社がしたこと</h2>
+<h2 id="s14" data-en="FROM THE ANNOUNCEMENTS">公表文に書かれた入られ方と、被害を受けた会社がしたこと</h2>
 <p>大崎電気工業の第二報（2026年11月20日）は、入られ方を具体的に書いています。社外から社内のネットワークにつなぐためのVPN機器の認証が突破され、そこから社内に入られました。多要素認証を付けていないアカウントが一部残っていて、パスワードを試されて認証を突破された可能性が高いとしています。同社によると、外から社内に直接つなげる入口は、このVPN機器の1か所だけでした。入口が1か所でも、そこにパスワードだけで入れるアカウントが残っていれば入られる、という例です。VPN機器の確かめ方は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性</a>に、多要素認証の入れ方は<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>に書いています。</p>
 <p>大崎電気工業・京王電鉄・ビジネスエンジニアリングの公表文から、被害の後に会社がしたことを並べます。右の列は、被害の前に自社で決めておけることです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>したこと</th><th>公表文に書かれた例</th><th>前もって決めておくこと</th></tr></thead><tbody>
@@ -766,6 +772,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>ランサムウェアの被害に遭ったら、最初にどこへ連絡しますか？</h3>
 <p>感染した端末をネットワークから外したうえで、最寄りの警察署かサイバー犯罪相談窓口、IPAの企業組織向けサイバーセキュリティ相談窓口、加入していればサイバー保険の緊急ホットラインに連絡します。個人情報が漏れた可能性があれば個人情報保護委員会への報告も必要です。</p>
 
+<details class="more-q"><summary>ほかの質問を見る（24件）</summary>
 <h3>ランサムウェアの被害のうち、中小企業はどのくらいの割合ですか？</h3>
 <p>警察庁によると、2025年の被害報告226件のうち中小企業は143件で約63%、2026年上半期は123件のうち79件で約64%でした。2021年から2025年の5年間では1,021件のうち583件が中小企業です。</p>
 <h3>ランサムウェア対策のバックアップは何世代・どのくらいの期間残せばいいですか？</h3>
@@ -819,9 +826,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>IPAの「脆弱性関連情報の届出受付」に、メールかWebの届出フォームで届け出ます。対象はソフトウェア製品と、主に日本国内からのアクセスを想定したWebサイトの脆弱性です。製品の場合は、JPCERT/CCが開発者への連絡と公表の時期を調整します。</p>
 <h3>IPAの情報セキュリティ安心相談窓口は、会社でも使えますか？</h3>
 <p>安心相談窓口は個人向けで、IPAは企業・組織には企業組織向けサイバーセキュリティ相談窓口を案内しています。安心相談窓口の電話は03-5978-7509（10時〜17時、土日祝日・年末年始を除く、1回30分以内）です。端末やログの調査、他の組織への連絡の仲介は、どちらの窓口でも受けていません。</p>
+</details>
 
-<div class="sources">
-  <h3>出典（各社の公式サイト・警察庁・IPAの公表資料。2026年11月24日・2026年11月30日確認）</h3>
+<details class="sources"><summary>出典（各社の公式サイト・警察庁・IPAの公表資料。2026年11月24日・2026年11月30日確認）（45件）</summary>
   <ul>
     <li>IPA 情報セキュリティ10大脅威 2026 <a href="https://www.ipa.go.jp/security/10threats/10threats2026.html" target="_blank" rel="noopener">www.ipa.go.jp/security/10threats/10threats2026.html</a></li>
     <li>警察庁 令和7年におけるサイバー空間をめぐる脅威の情勢等について（PDF） <a href="https://www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf" target="_blank" rel="noopener">www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf</a></li>
@@ -869,7 +876,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>IPA 脆弱性関連情報の届出受付 <a href="https://www.ipa.go.jp/security/todokede/vuln/uketsuke.html" target="_blank" rel="noopener">www.ipa.go.jp/security/todokede/vuln/uketsuke.html</a></li>
     <li>IPA 情報セキュリティ安心相談窓口（2026年10月28日更新） <a href="https://www.ipa.go.jp/security/anshin/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/anshin/about.html</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>入口になる穴、<em>先に塞いで</em>おきませんか？</h3>
@@ -889,15 +896,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./forensic.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">フォレンジック調査の費用相場</div></a>
     <a href="./higai.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のサイバー攻撃被害の実態</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-ransomware" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

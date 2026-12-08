@@ -365,6 +365,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
 <style>.words{border:1px solid #e5e5e5;border-radius:6px;padding:14px 20px;margin:0 0 28px;line-height:1.8}.words p{margin:0 0 6px;font-weight:700}.words dl{margin:0}.words dt{font-weight:700;margin-top:8px}.words dd{margin:0}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -386,11 +397,11 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>多要素認証（MFA）は、パスワードなどの知識情報、スマートフォンなどの所持情報、指紋や顔などの生体情報のうち2つ以上を組み合わせてログインの本人確認をする仕組みで、パスワードが盗まれてもそれだけでは入られなくなります。二段階認証は確認の回数、二要素認証・多要素認証は確認に使う情報の種類を見た呼び名です。偽サイトにコードまで入力させる手口があるため、金融庁は2025年10月に証券会社へパスキーなどフィッシングに耐性のある多要素認証の必須化を求めました。</div>
+<div class="answer"><b>結論</b>多要素認証（MFA）は、パスワードなどの知識情報、スマートフォンなどの所持情報、指紋や顔などの生体情報のうち2つ以上を組み合わせてログインの本人確認をする仕組みで、パスワードが盗まれてもそれだけでは入られなくなります。二段階認証は確認の回数、二要素認証・多要素認証は確認に使う情報の種類を見た呼び名です。偽サイトにコードまで入力させる手口があるため、金融庁は2025年10月に証券会社へパスキーなどフィッシングに耐性のある多要素認証の必須化を求めました。</div><details class="toc"><summary>この記事の目次（14）</summary><ol><li><a href="#s1">多要素認証（MFA）とは。3つの要素のうち2つ以上を組み合わせる本人確認</a></li><li><a href="#s2">二段階認証・二要素認証・多要素認証の違い</a></li><li><a href="#s3">アカウント乗っ取りの手口。警察庁の統計で見る、パスワードが盗まれる道筋</a></li><li><a href="#s4">MFAで防げる割合。Microsoft・Googleが公表している数字</a></li><li><a href="#s5">MFAの方式の違い。SMS・認証アプリ・プッシュ通知・パスキー</a></li><li><a href="#s6">MFAを入れても乗っ取られる4つの手口</a></li><li><a href="#s7">MFA疲労攻撃の対策。通知を連打して「承認」を押させる手口</a></li><li><a href="#s8">パスキーとは。会社で使うときに決めること</a></li><li><a href="#s9">多要素認証の義務化。2025年の金融庁・日本証券業協会と、クラウド各社</a></li><li><a href="#s10">会社での多要素認証の導入手順（8段階）</a></li><li><a href="#s11">会社のパスワード管理。MFAと一緒に変える3つのこと</a></li><li><a href="#s12">アカウントが乗っ取られたときの最初の手順</a></li><li><a href="#s13">多要素認証の設定方法：Microsoft 365・Google・AWS・Salesforce</a></li><li><a href="#s14">パスキーを会社のパソコンで使うとき：仕組みとデメリット</a></li></ol></details>
 
 <div class="words"><p>このページに出てくる言葉</p><dl><dt>多要素認証（MFA）</dt><dd>パスワードに加えて、スマートフォンに届く番号や指紋など、別の種類の確認を重ねてログインさせる仕組み。</dd><dt>二段階認証</dt><dd>確認を2回すること。2回とも同じ種類（例えばパスワードと秘密の質問）なら、多要素認証にはならない。</dd><dt>ワンタイムパスワード</dt><dd>ログインのたびに変わる、使い捨ての数字。</dd><dt>パスキー</dt><dd>パスワードの代わりに、スマートフォンやパソコンの指紋・顔の認証でログインする方式。偽サイトでは使えない作りになっている。</dd><dt>MFA疲労攻撃</dt><dd>ログインの承認の通知を何度も送りつけ、うっかり「承認」を押させる手口。</dd></dl></div>
 
-<h2 data-en="WHAT IS MFA" class="blue">多要素認証（MFA）とは。3つの要素のうち2つ以上を組み合わせる本人確認</h2>
+<h2 id="s1" data-en="WHAT IS MFA" class="blue">多要素認証（MFA）とは。3つの要素のうち2つ以上を組み合わせる本人確認</h2>
 <p>多要素認証（MFA：Multi-Factor Authentication）は、ログインのときに本人かどうかを、性質の違う2つ以上の情報で確かめる仕組みです。総務省の「国民のための<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>サイト」は、認証に使う情報を次の3つに分け、そのうち2つ以上を組み合わせて認証することを多要素認証、2つの要素を使うものを2要素認証と呼ぶと説明しています。</p>
 <div class="tblwrap"><table class="cmp">
 <thead><tr><th>要素</th><th>中身</th><th>会社で使われる例</th></tr></thead>
@@ -403,7 +414,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ポイントは、パスワードが盗まれても、それだけではログインできなくなることです。IPA（情報処理推進機構）は、多要素認証を設定していれば、仮にIDとパスワードを不正に使われても、それだけではログインできないと説明しています。偽サイトでパスワードを入力してしまった社員がいても、犯人の手元にスマートフォンや指紋が無ければ、ログインの手前で止まります。</p>
 
 <p class="rel-link">社員の私物のスマホやパソコンを仕事に使わせるなら、<a href="./byod.html" style="color:#111111;text-decoration:underline;">BYODのガイドラインと規程の雛形</a>に、規程に書く13の条と総務省の<a href="./checklist.html" style="color:#111111;text-decoration:underline;">チェックリスト</a>の該当部分をまとめています。</p>
-<h2 data-en="2FA VS MFA" class="amber">二段階認証・二要素認証・多要素認証の違い</h2>
+<h2 id="s2" data-en="2FA VS MFA" class="amber">二段階認証・二要素認証・多要素認証の違い</h2>
 <p>3つの言葉は混ぜて使われがちですが、見ているところが違います。二段階認証は「確認の回数」、二要素認証と多要素認証は「確認に使う情報の種類」を見ています。</p>
 <div class="tblwrap"><table class="cmp">
 <thead><tr><th>呼び名</th><th>何を数えているか</th><th>例</th><th>パスワードが漏れたとき</th></tr></thead>
@@ -415,7 +426,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>つまり、パスワードを2回聞くだけの仕組みは「二段階」ではあっても「二要素」ではありません。一方で、パスワードの後にスマートフォンへ届くコードを入れる仕組みは、二段階認証でもあり二要素認証でもあります。</p>
 <p>サービスごとに呼び名が違う点にも注意が要ります。IPAも、個別のサービスで使われている名称は異なるとした上で、本質的に複数の要素で認証している方式をまとめて「多要素認証」と書いています。例えばGoogleの画面では「2段階認証プロセス」、Microsoftの画面では「多要素認証」と表示されます。会社のルールを作るときは、呼び名ではなく「パスワードのほかに何を確かめているか」で判断します。</p>
 
-<h2 data-en="ACCOUNT TAKEOVER" class="blue">アカウント乗っ取りの手口。警察庁の統計で見る、パスワードが盗まれる道筋</h2>
+<h2 id="s3" data-en="ACCOUNT TAKEOVER" class="blue">アカウント乗っ取りの手口。警察庁の統計で見る、パスワードが盗まれる道筋</h2>
 <p>2025年に検挙された不正アクセス禁止法違反のうち、他人のIDとパスワードを入力して入る型（識別符号窃用型）は399件で、不正アクセス行為の90%以上を占めました。手口の内訳は次のとおりです（警察庁・総務省・経済産業省、2026年3月12日公表）。</p>
 <div class="tblwrap"><table class="cmp">
 <thead><tr><th>IDとパスワードの入手のしかた</th><th>2025年</th><th>2024年</th></tr></thead>
@@ -427,7 +438,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>推測しやすいパスワードや使い回しにつけ込む手口は減った一方、偽サイトでIDとパスワードを入力させる手口は前年の41件から77件へ増えました。不正に使われたサービスで最も多かったのは「社員・会員用等の専用サイト」（122件）でした。会社の業務システムや会員サイトは、狙われる入口の1つ目です。</p>
 <p>同じ資料の参考欄には、IPAに届いた2025年の届出として「インターネットサービス（Microsoft 365 等）アカウントを乗っ取られたことによる不正メールの送信被害等が見られた」と書かれています。会社のメールアカウントが乗っ取られると、取引先に偽の請求書や振込先変更の連絡が送られます。この流れは<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺（BEC）のページ</a>で詳しく扱っています。元従業員のIDが残っていた例と止め方は<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者のアカウント削除のページ</a>にまとめました。</p>
 
-<h2 data-en="HOW MUCH IT STOPS" class="amber">MFAで防げる割合。Microsoft・Googleが公表している数字</h2>
+<h2 id="s4" data-en="HOW MUCH IT STOPS" class="amber">MFAで防げる割合。Microsoft・Googleが公表している数字</h2>
 <p>MFAでどれだけ乗っ取りを止められるかについて、Microsoft と Google は自社のサービスのデータから数字を出しています。どれも各社のサービスの中での測定で、調べた時期も古いものがあるため、条件と一緒に並べます。</p>
 <div class="tblwrap"><table class="cmp">
 <thead><tr><th>出した会社・年</th><th>調べたもの</th><th>結果</th></tr></thead>
@@ -438,7 +449,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>3つの数字から読み取れることは2つあります。1つ目は、パスワードだけのアカウントとMFAを入れたアカウントでは、乗っ取られる危険の大きさが桁違いだということです。2つ目は、MFAの方式によって止められる割合が違うことです。Googleの数字では、SMSのコードは狙い撃ちの攻撃の4件に1件ほどを止められていません。次の章で方式ごとの違いを並べます。</p>
 
-<h2 data-en="METHODS" class="blue">MFAの方式の違い。SMS・認証アプリ・プッシュ通知・パスキー</h2>
+<h2 id="s5" data-en="METHODS" class="blue">MFAの方式の違い。SMS・認証アプリ・プッシュ通知・パスキー</h2>
 <p>米国のCISA（サイバーセキュリティ・インフラストラクチャセキュリティ庁）は2022年10月、MFAの方式を強さで並べたファクトシートを2本出しました。フィッシングに耐えられる方式として挙げているのは、FIDO/WebAuthn（パスキーやセキュリティキー）と、PKI（公開鍵基盤）をベースにした証明書の認証の2つです。</p>
 <div class="tblwrap"><table class="cmp">
 <thead><tr><th>方式</th><th>仕組み</th><th>偽サイトに入力させる手口に対して</th><th>会社で入れるときの注意</th></tr></thead>
@@ -452,7 +463,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>警察庁の資料も、サイトを運営する会社（アクセス管理者）に向けて、ワンタイムパスワード等の二要素認証や二経路認証に加え、フィッシングに耐性のある認証技術（例としてパスキー）を積極的に導入するよう書いています。コードを入力させる方式は、パスワードだけの状態よりは大きく強くなりますが、偽サイトにコードまで入力させる手口までは止められない、というのが公的機関の共通の見方です。</p>
 
-<h2 data-en="LIMITS" class="amber">MFAを入れても乗っ取られる4つの手口</h2>
+<h2 id="s6" data-en="LIMITS" class="amber">MFAを入れても乗っ取られる4つの手口</h2>
 <p>MFAは入れれば終わりではありません。公的機関と各社の公式の資料から、MFAを入れた後にも残る手口を4つ挙げます。</p>
 <h3>1. 偽サイトでコードまで入力させる</h3>
 <p>偽のログイン画面でIDとパスワードを入力させ、続けて表示した入力欄にSMSや認証アプリのコードも入力させます。犯人は受け取ったコードを、有効なうちに本物のサイトへ入力します。証券口座の乗っ取りを受けて、金融庁が証券会社に「フィッシングに耐性のある」多要素認証を求めたのは、この手口があるためです。</p>
@@ -463,7 +474,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>4. MFAを通らない古い入口が残っている</h3>
 <p>Microsoftは2019年のブログで、SMTPのような古いプロトコルはMFAを扱うように作られていないため、MFAを求めていても、犯人は古いメールソフトを使ってMFAの無い入口を探すと書いています。Microsoft 365でのレガシー認証の止め方は<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceの設定のページ</a>にあります。社外から入れるVPN機器のログインにMFAが掛かっているかは、<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPNの脆弱性のページ</a>で確かめ方をまとめています。</p>
 
-<h2 data-en="MFA FATIGUE" class="blue">MFA疲労攻撃の対策。通知を連打して「承認」を押させる手口</h2>
+<h2 id="s7" data-en="MFA FATIGUE" class="blue">MFA疲労攻撃の対策。通知を連打して「承認」を押させる手口</h2>
 <p>MFA疲労攻撃（CISAの資料ではpush bombing、push fatigueと呼ばれます）は、盗んだIDとパスワードでログインを繰り返し、社員のスマートフォンに承認の通知を何十回も送りつける手口です。夜中や会議中に通知が鳴り続け、止めたい一心で、または「システムの不具合だろう」と思って「承認」を押すと、犯人のログインが通ります。CISAはこの手口を、MFAを回り込む手口の1つとして挙げています。</p>
 <p>この手口が成り立つ前提は、パスワードが既に盗まれていることです。通知が届いたということは、自分以外の誰かが正しいパスワードを入力したということです。</p>
 <h3>会社で決めておく5つのこと</h3>
@@ -475,7 +486,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>フィッシングに耐える方式へ移る：CISAは、番号照合をパスキー（FIDO）などへ移るまでのつなぎと位置づけています。管理者アカウントから順にパスキーやセキュリティキーへ切り替えます。</li>
 </ol>
 
-<h2 data-en="PASSKEY" class="amber">パスキーとは。会社で使うときに決めること</h2>
+<h2 id="s8" data-en="PASSKEY" class="amber">パスキーとは。会社で使うときに決めること</h2>
 <p>パスキーは、FIDOアライアンスが定めた規格（FIDO2）をもとにした、パスワードを使わないログインの方式です。FIDOアライアンスの説明では、パスキーはスマートフォンやパソコン、またはハードウェアのセキュリティキーに保存され、利用者は端末のロックを解くときと同じ操作（指紋や顔などの生体認証、PIN、パターン）でログインします。ユーザー名とパスワードや、追加の確認コードを入力する必要がありません。</p>
 <p>警察庁の資料は、パスキーをFIDO AllianceとWorld Wide Web Consortium（W3C）が規格化したパスワード不要の認証技術とし、本物のサイト以外では認証が働かないため、認証情報が漏れる危険を下げられると説明しています。IPAも、パスワードに代わるログインの方法としてパスキーの利用を勧めています。偽サイトに誘導されても、パスキーは偽サイトの住所に対しては応答しないので、社員が見分けられなくてもログイン情報が渡りません。</p>
 <p>FIDOアライアンスが2024年に依頼した調査では、少なくとも1つのアカウントでパスキーを有効にしたと答えた人は53%でした。会社の業務用のサービスでも、Microsoft Entra ID（Microsoft 365のアカウント）ではパスキー（FIDO2）をMFAの方法として登録できます。</p>
@@ -487,7 +498,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>共有アカウント：複数の人で1つのIDを使っていると、パスキーもMFAも1人の端末に縛られます。共有アカウントを個人のアカウントに分けるのが先です。</li>
 </ul>
 
-<h2 data-en="MANDATORY" class="blue">多要素認証の義務化。2025年の金融庁・日本証券業協会と、クラウド各社</h2>
+<h2 id="s9" data-en="MANDATORY" class="blue">多要素認証の義務化。2025年の金融庁・日本証券業協会と、クラウド各社</h2>
 <h3>証券会社：フィッシングに耐性のある多要素認証の必須化</h3>
 <p>2025年、証券会社を装った偽サイトで盗まれたIDとパスワードによる、証券口座の不正アクセスと不正取引が相次ぎました。金融庁が各社から報告を受けた数字（発生日ベースの暫定値）では、不正アクセスは2025年4月だけで5,490件、2025年1月から2026年10月までの合計で19,427件、不正取引は10,782件、不正取引による売却金額は約4,419億円でした。金融庁は、この売買金額は顧客の損失額と一致しないと注記しています。</p>
 <p>これを受けて、金融庁は2025年10月15日に「金融商品取引業者等向けの総合的な監督指針」を改正し、同日から適用しました。ログイン、出金、出金先銀行口座の変更など重要な操作のときに、フィッシングに耐性のある多要素認証（例：パスキーによる認証、PKIをベースとした認証）を実装し、必須化（デフォルトとして設定）することを求めています。日本証券業協会も同じ日に「インターネット取引における不正アクセス等防止に向けたガイドライン」を改正しました。金融庁は2026年1月20日の日本証券業協会との意見交換会で、フィッシングに耐性のある多要素認証の必須化について2026年6月末までの対応を求めていると述べています。</p>
@@ -497,7 +508,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>一般の会社に一律の義務はあるか</h3>
 <p>証券会社のような業種ごとの監督指針はありますが、すべての会社に多要素認証を一律に義務づける法律は確認できず（未確認）でした。一方で、警察庁の資料は、サイトを運営する会社（アクセス管理者）が講ずべき措置として、二要素認証に加えてフィッシングに耐性のある認証技術の導入を挙げています。取引先から求められるセキュリティの確認項目に多要素認証が入っている場合もあるので、自社が受けている要求を一度並べてみます。</p>
 
-<h2 data-en="HOW TO START" class="amber">会社での多要素認証の導入手順（8段階）</h2>
+<h2 id="s10" data-en="HOW TO START" class="amber">会社での多要素認証の導入手順（8段階）</h2>
 <p>ここでは、社員数十人規模の会社が、情報システムの専任者がいない状態でMFAを入れる順番を書きます。Microsoft 365 と Google Workspace の画面での設定は<a href="./m365.html" style="color:#111111;text-decoration:underline;">設定のページ</a>に分けて載せています。</p>
 <ol>
 <li>ログインする場所を全部書き出す：メール（Microsoft 365・Google Workspace）、ファイル共有、会計・給与・銀行、VPN、サイトの管理画面（<a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPress</a>等）、ドメインとDNSの管理画面、SNSの会社アカウント。誰のIDで入っているかも横に書きます。</li>
@@ -510,7 +521,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>入社・退職と毎月の確認に組み込む：入社の日にMFAを登録し、退職の日にIDと登録した端末を止めます（<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者のアカウントの手順</a>）。毎月、MFAを登録していないアカウントと、管理者の権限を持つ人の数を確かめます。</li>
 </ol>
 
-<h2 data-en="PASSWORD MANAGEMENT" class="blue">会社のパスワード管理。MFAと一緒に変える3つのこと</h2>
+<h2 id="s11" data-en="PASSWORD MANAGEMENT" class="blue">会社のパスワード管理。MFAと一緒に変える3つのこと</h2>
 <p>MFAを入れても、パスワードが最初の鍵であることは変わりません。総務省の「国民のためのサイバーセキュリティサイト」と警察庁の資料から、会社のルールに入れることを3つ挙げます。</p>
 <h3>1. 使い回しをやめる。定期的な変更はしなくてよい</h3>
 <p>総務省は、パスワードを複数のサービスで使い回さないことを求め、漏れた事実がないのに定期的に変えると、作り方がパターン化したり使い回しにつながったりする方が問題だと書いています。米国国立標準技術研究所（NIST）が2017年のガイドラインで、サービスの運営者は定期的な変更を求めるべきではないとし、日本でもNISC（内閣サイバーセキュリティセンター）が、定期的に変える必要はなく漏れたときに速やかに変えるよう示しています。Microsoftの2019年のブログも、パスワードの最大73%が重複しているとしています。</p>
@@ -519,7 +530,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>3. パスワード管理ツールを会社として決める</h3>
 <p>総務省は、パスワードを保存するツールやサービスを使うときは、マスターパスワードや端末のロック（生体認証など）で守る必要があるとし、会社ごとに決まりがある場合は情報システムの担当者に確かめるよう書いています。警察庁は、インターネット上に保存するメモアプリが不正アクセスされ、保存していたパスワードが盗まれたと思われるケースがあるとして、保存場所にも注意を求めています。会社としては、使ってよい管理ツールを1つ決め、そのツール自体にMFAを掛け、パスワードをメールやチャットで送らないことをルールにします。</p>
 
-<h2 data-en="IF TAKEN OVER" class="amber">アカウントが乗っ取られたときの最初の手順</h2>
+<h2 id="s12" data-en="IF TAKEN OVER" class="amber">アカウントが乗っ取られたときの最初の手順</h2>
 <p>IPAは、不正ログインされたときに、すぐにパスワードを変え、登録しているメールアドレスや電話番号に自分のものでない情報があれば消し、多要素認証を設定していなければ設定するよう勧めています。会社のアカウントでは、これに加えて次のことを確かめます。</p>
 <ul>
 <li>MFAの登録に、知らない端末や電話番号が足されていないか</li>
@@ -533,17 +544,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=mfa" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 <!-- round13 -->
-<h2 data-en="SETUP BY SERVICE">多要素認証の設定方法：Microsoft 365・Google・AWS・Salesforce</h2>
+<h2 id="s13" data-en="SETUP BY SERVICE">多要素認証の設定方法：Microsoft 365・Google・AWS・Salesforce</h2>
 <p>中小企業で使う主なクラウドのサービスについて、各社の公式ヘルプに書かれた設定の場所をまとめます（2026年11月30日確認）。どのサービスも、社員が自分で登録する作業と、管理者が全員に使わせる設定の2つがあります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>サービス</th><th>管理者が入れる設定</th><th>使える確認の手段</th><th>公式に書かれている注意</th></tr></thead><tbody>
 <tr><td>Microsoft 365</td><td>Microsoft Entra 管理センターの「Entra ID」→「概要」→「プロパティ」→「セキュリティの既定値群の管理」を「有効」</td><td>Microsoft Authenticator（通知）、他社の認証アプリのコード</td><td>有効にすると、IMAP・SMTP・POP3 などの古い方式のログインが止まる。複合機やソフトからのメール送信を先に確かめる</td></tr>
@@ -552,7 +558,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td>Salesforce</td><td>「設定」→「ID検証」→「Salesforce 組織へのすべての直接 UI ログインに多要素認証 (MFA) が必要」</td><td>Salesforce Authenticator、認証アプリ、セキュリティキー、端末の生体認証</td><td>利用規約で、画面からのログインにMFAが求められている</td></tr>
 </tbody></table></div>
 <p>Microsoft 365 で有料の Microsoft Entra ID P1 以上を持っている会社は、セキュリティの既定値群の代わりに「条件付きアクセス」で、人や場所ごとに細かく決められます（Microsoft Learn）。設定を入れた後は、管理者のアカウントで全員の登録の状況を確かめ、登録していない人を残さないようにします。</p>
-<h2 data-en="PASSKEY AT WORK">パスキーを会社のパソコンで使うとき：仕組みとデメリット</h2>
+<h2 id="s14" data-en="PASSKEY AT WORK">パスキーを会社のパソコンで使うとき：仕組みとデメリット</h2>
 <p>パスキーを分かりやすく言うと、パスワードの代わりに、スマートフォンやパソコンの画面ロック（指紋、顔、PIN）でログインする方法です。FIDOアライアンスは、パスキーを「パスワードの代わりになる技術」で、技術としてはパスワードを使わない認証のためのFIDOの資格情報だと説明しています。ログイン先の本物のサイトと結び付いているため、偽サイトに入力させる手口が通らない、とされています。</p>
 <h3>同期されるパスキーと、1台の端末に閉じたパスキー</h3>
 <p>パスキーには、利用者の複数の端末の間で同期されるものと、1台の端末から出ないものがあります（FIDOアライアンス）。会社で使う場合、Microsoft Entra ID では管理者が「パスキープロファイル」で種類を「デバイスバインド」に限ったり、使える製品を Microsoft Authenticator だけに絞ったりできます（Microsoft Learn）。社員の個人のアカウントに会社のパスキーが同期されないようにしたい会社は、この設定を先に決めます。</p>
@@ -577,6 +583,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>Microsoftは2019年に、MFAでアカウントの乗っ取りの試みの99.9%超を止められると公表し、2023年の Microsoft Research の論文では、MFAで乗っ取られる危険が99.22%下がったとしています。Googleの2019年の調査では、SMSのコードで狙い撃ちの攻撃の76%、スマートフォンへの確認通知で90%を止めました。方式によって止められる割合は違います。</p>
 <h3>MFA疲労攻撃の対策は何ですか？</h3>
 <p>承認の通知を連打して押させる手口なので、ログイン画面の数字をアプリに入力しないと承認できない番号照合を入れ、身に覚えのない通知は拒否して報告するよう社員に伝えます。通知が届いた時点でパスワードは漏れているので、すぐにパスワードを変えます。CISAは番号照合を、パスキーなどフィッシングに耐える方式へ移るまでのつなぎとしています。</p>
+<details class="more-q"><summary>ほかの質問を見る（12件）</summary>
 <h3>パスキーとは何ですか？会社でも使えますか？</h3>
 <p>FIDOアライアンスの規格をもとにした、パスワードを使わないログインの方式で、端末のロック解除と同じ指紋・顔・PINでログインします。警察庁は、本物のサイト以外では認証が働かないため認証情報が漏れる危険を下げられると説明しています。Microsoft 365のアカウント（Microsoft Entra ID）でもMFAの方法として登録できます。</p>
 <h3>多要素認証は義務化されていますか？</h3>
@@ -602,10 +609,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>パスキーは端末やそのメーカーのアカウントに保存されるので、端末を失くしたときや別のメーカーの端末に移るときに、取り戻す手順が要ります。FIDOアライアンスは、同期された端末を失った場合にはセキュリティキーを取り戻しの手段に使えること、別のメーカーの端末に移る場合は通常のアカウント回復として扱うことを書いています。会社で使う場合は、Microsoft Authenticator のパスキーなら Android 14 以降か iOS 17 以降が要り、別の端末からのログインにはBluetoothとインターネットの接続が要ります（Microsoft Learn）。詳しくはこのページの「パスキーを会社のパソコンで使うとき」の章に書きました。</p>
 <h3>パスキーが突破された事例はありますか？対策は？</h3>
 <p>パスキーの仕組みそのものが破られた事例は、公的機関とFIDOアライアンスの公表では確認できず（未確認）です。一方で、ログインが終わった後の「通行証」（トークンやクッキー）を盗まれると、パスキーでもMFAでも、もう一度確かめずに入られます。Microsoftは2022年11月の公式ブログで、偽サイトを間にはさんで通行証を盗む手口と、ウイルスでブラウザのクッキーを抜き出す手口を挙げ、対策として、フィッシングに強いMFA、会社が管理する端末だけを通す設定、ログインの有効期間を短くすることを勧めています。</p>
+</details>
 
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年11月30日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年11月30日確認）（25件）</summary>
   <ul>
     <li>警察庁・総務省・経済産業省 不正アクセス行為の発生状況及びアクセス制御機能に関する技術の研究開発の状況（2026年3月12日） <a href="https://www.soumu.go.jp/main_content/001059979.pdf" target="_blank" rel="noopener">www.soumu.go.jp/main_content/001059979.pdf</a></li>
     <li>総務省 国民のためのサイバーセキュリティサイト 安全なパスワードの設定・管理 <a href="https://www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/security/business/staff/06/" target="_blank" rel="noopener">www.soumu.go.jp/main_sosiki/cybersecurity/kokumin/security/business/staff/06/</a></li>
@@ -633,7 +640,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Salesforce Trailhead「ユーザーの ID を保護する」 <a href="https://trailhead.salesforce.com/ja/content/learn/modules/identity_login/identity_login_2fa" target="_blank" rel="noopener">trailhead.salesforce.com/ja/content/learn/modules/identity_login/identity_login_2fa</a></li>
     <li>Microsoft Security Blog「Token tactics: How to prevent, detect, and respond to cloud token theft」（2022年11月16日） <a href="https://www.microsoft.com/en-us/security/blog/2022/11/16/token-tactics-how-to-prevent-detect-and-respond-to-cloud-token-theft/" target="_blank" rel="noopener">www.microsoft.com/en-us/security/blog/2022/11/16/token-tactics-how-to-prevent-detect-and-respond-to-cloud-token-theft/</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -650,15 +657,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./bec.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ビジネスメール詐欺（BEC）とフィッシングの対策</div></a>
     <a href="./vpn.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">VPN脆弱性診断はどこに頼むか</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=mfa" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

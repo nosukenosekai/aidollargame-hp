@@ -399,6 +399,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 .cta p,.cta p a{color:#D6D9DE !important}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -425,7 +436,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="kadai"><p class="q">こんな困りごとはありませんか？</p><div class="qe">ECサイトの事業者が止まるところ</div><div class="g"><div class="c"><div class="t">何をすれば足りるのか分からない</div><div class="e">WHAT</div><ul><li>「脆弱性診断の義務化」と聞いたが、頻度や範囲が分からない</li><li>申告書に何と書けばいいか分からない</li></ul></div><div class="c"><div class="t">制作会社に任せている</div><div class="e">VENDOR</div><ul><li>ECサイトの構築・保守を外に出している</li><li>プラグインやEC-CUBEの更新を誰がしているか知らない</li></ul></div><div class="c"><div class="t">守らないとどうなるか不安</div><div class="e">RISK</div><ul><li>罰則があるのか</li><li>カード会社との契約はどうなるのか</li></ul></div></div></div>
 
 <p class="rel-link">脆弱性診断の全体（種類・流れ・費用・頼む前に用意する物）は、<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断とは</a>に1ページでまとめています。</p>
-<h2 data-en="REQUIREMENTS" class="blue">EC加盟店に求められる脆弱性対策（6.1版 5-2-2-1）</h2>
+<details class="toc"><summary>この記事の目次（9）</summary><ol><li><a href="#s1">EC加盟店に求められる脆弱性対策（6.1版 5-2-2-1）</a></li><li><a href="#s2">「義務化」と罰則の関係</a></li><li><a href="#s3">EC-CUBEを使っている場合</a></li><li><a href="#s4">どこまでが法律の義務で、どこからがガイドラインか</a></li><li><a href="#s5">自社は対象か：決済代行・ASPカート・メールリンク決済・レンタルサーバー</a></li><li><a href="#s6">いつ、何を診断するか。費用はいくらか</a></li><li><a href="#s7">ECサイトのセキュリティ対策チェックリスト：5つの分類を、運営者が1項目ずつやることに直した表</a></li><li><a href="#s8">カード情報の非保持化：自社の決済が「通過型」か「非通過型」かを確かめる</a></li><li><a href="#s9">不正ログイン対策：会員登録・ログイン・登録情報の変更の3つの場面で選ぶ</a></li></ol></details><h2 id="s1" data-en="REQUIREMENTS" class="blue">EC加盟店に求められる脆弱性対策（6.1版 5-2-2-1）</h2>
 <p>ガイドラインは「下記のすべての対策を講じる」としています。</p>
 <ol>
   <li>管理画面のアクセス制限とID/<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>の管理: 管理画面に入れるIPアドレスを制限する（できなければベーシック認証など）、2段階認証か<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>を使う、10回以下のログイン失敗でアカウントをロックする。</li>
@@ -437,7 +448,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>診断の頻度は「定期的に」とだけ書かれ、回数の決まりはありません。構築・運用を外部に任せている場合は、委託先にこの対策を理解したうえで構築・運用するよう求めることとされています。導入ガイドは、オープンソースのソフトを使う場合、導入後のパッチ更新は「EC加盟店の責任」としています。</p>
 
 <p class="rel-link">証明書の期限がいつから何日に縮むかは、<a href="./ssl.html" style="color:#111111;text-decoration:underline;">SSL証明書の有効期限：短縮の日程と、期限切れを防ぐためにやること</a>にまとめています。</p>
-<h2 data-en="LEGAL" class="amber">「義務化」と罰則の関係</h2>
+<h2 id="s2" data-en="LEGAL" class="amber">「義務化」と罰則の関係</h2>
 <ul>
   <li>根拠は割賦販売法です。加盟店はクレジットカード番号等の適切な管理（第35条の16）と不正利用の防止（第35条の17の15）のために必要な措置を講じなければなりません。ガイドラインは、その「実務上の指針」と位置づけられています。</li>
   <li>ガイドラインのFAQは、対策をとらないこと自体に「罰金等の罰則規定はありません」と答えています。一方、行政への報告をしない・偽る、立入検査を拒むと、50万円以下の罰金です（第53条）。</li>
@@ -445,7 +456,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <li>新規に申し込む加盟店は、「ECサイトのセキュリティ対策実施状況申告書（例）」で、必要な対策がすべてできていることを確かめて提出します。既存の加盟店も完了の報告をします。</li>
 </ul>
 
-<h2 data-en="EC-CUBE" class="blue">EC-CUBEを使っている場合</h2>
+<h2 id="s3" data-en="EC-CUBE" class="blue">EC-CUBEを使っている場合</h2>
 <ul>
   <li>2026年3月: EC-CUBE本体に、管理者のIDとパスワードを手に入れた第三者が二要素認証を回避できる脆弱性（JVN#63765888）。4.1.2-p5・4.2.3-p2・4.3.1-p1より前が対象です。</li>
   <li>2026年10月: EC-CUBE 4系の公式AmazonPayプラグインの脆弱性（JVN#43511918）。開発者によると、悪用した攻撃が既に確認されています。</li>
@@ -456,17 +467,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、ECサイトのドメインを外から無料で確かめる</div>
   <p>ECサイトのドメインで、外から何が見えているかは whitehack.jp で無料で確かめられます。管理画面のサブドメインやメールの設定を、公開されている記録だけで確かめます。サイトには接続しません。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-ec" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 <!-- round21 -->
-<h2 data-en="LAW AND GUIDELINES">どこまでが法律の義務で、どこからがガイドラインか</h2>
+<h2 id="s4" data-en="LAW AND GUIDELINES">どこまでが法律の義務で、どこからがガイドラインか</h2>
 <p>「脆弱性診断の義務化」という言葉は、4つの文書をまとめて指して使われています。法律で決まっていること、カード会社との契約で求められること、公的機関が勧めていることを分けると、次のとおりです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>文書</th><th>どういう文書か</th><th>ECサイトに求めること</th><th>脆弱性診断の扱い</th></tr></thead><tbody>
 <tr><td>割賦販売法（第35条の16ほか）</td><td>法律</td><td>カード番号などを適切に管理する措置と、不正利用を防ぐ措置を講じる</td><td>条文は具体的な対策の中身を決めておらず、中身はガイドラインが示す</td></tr>
@@ -494,7 +500,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>同じ文書は、カード情報を持たない加盟店でも、サイトの脆弱性対策が続けられていないために、サイトを書き換えられてカード情報を盗まれる漏えいが主流になりつつあると書いています。非保持化だけでは足りない、というのが2025年4月の変更の理由です。</p>
 
-<h2 data-en="ARE YOU COVERED">自社は対象か：決済代行・ASPカート・メールリンク決済・レンタルサーバー</h2>
+<h2 id="s5" data-en="ARE YOU COVERED">自社は対象か：決済代行・ASPカート・メールリンク決済・レンタルサーバー</h2>
 <p>カード会社に出す「ECサイトのセキュリティ対策実施状況申告書（例）」には、クレジット取引セキュリティ対策協議会のFAQ（2026年3月）が付いています。そこに書かれた答えを、ECサイトの形ごとに並べました。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>ECサイトの形</th><th>脆弱性対策は要るか</th><th>確かめる相手</th></tr></thead><tbody>
 <tr><td>カード情報を持たない（非保持化した）サイト</td><td>要る</td><td>カード会社・決済代行会社</td></tr>
@@ -508,7 +514,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>IPAのガイドラインが引用する個人情報保護委員会の調査では、<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>で被害を受けたECサイトの約97%が、パッケージやスクラッチ開発で作った自社構築のサイトでした。IPAの調査では、被害を受けた20サイトの75%が、オープンソースのEC構築パッケージやCMSの脆弱性を使われていました。同じ調査で、運用や保守を外部に任せていた会社の44%は、委託先との契約書や仕様書にセキュリティ対策を書いていませんでした。</p>
 <p>WAFは、脆弱性対策と不正ログイン対策の一部の代わりになることはありますが、代わりとして認めるかを決めるのは提出先のカード会社か決済代行会社です（申告書のFAQ）。代わりの対策を書く場合は、ガイドラインの5つの観点のどれの代わりかを具体的に書きます（<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAFとは</a>）。</p>
 
-<h2 data-en="WHEN AND HOW MUCH">いつ、何を診断するか。費用はいくらか</h2>
+<h2 id="s6" data-en="WHEN AND HOW MUCH">いつ、何を診断するか。費用はいくらか</h2>
 <p>クレジットカード・セキュリティガイドラインは「定期的に」としか書いていません。回数の目安は、IPAのECサイト向けガイドラインに書かれています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>タイミング</th><th>何を診断するか</th><th>IPAの区分</th></tr></thead><tbody>
 <tr><td>サイトを公開する前</td><td>脆弱性診断（見つかった穴を直してから公開）</td><td>必須（構築時の要件3）</td></tr>
@@ -536,7 +542,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 
 <!-- round25 -->
-<h2 data-en="CHECKLIST">ECサイトのセキュリティ対策チェックリスト：5つの分類を、運営者が1項目ずつやることに直した表</h2>
+<h2 id="s7" data-en="CHECKLIST">ECサイトのセキュリティ対策チェックリスト：5つの分類を、運営者が1項目ずつやることに直した表</h2>
 <p>クレジット取引セキュリティ対策協議会（事務局は日本クレジット協会）は、以前「セキュリティ・チェックリスト」（附属文書21、第1版から第3版）を出していました。今その中身は、「EC加盟店におけるセキュリティ対策 導入ガイド【附属文書20】」（2.1版）と、その別紙c「ECサイトのセキュリティ対策実施状況申告書（例）」（1.1版、2026年3月）に引き継がれています。申告書（例）の旧版の欄には、「旧附属文書21_セキュリティ・チェックリスト第3版の内容を踏まえた2023年10月以降の試行運用における申告書」という記載が残っています。</p>
 <p>申告書（例）は、カード会社（アクワイアラー）や決済代行会社（PSP）がこの様式での申告を求めたときに使う書類です。新しく加盟店契約を申し込むときは加盟の申込書類と一緒に出し、既存の加盟店は対策が終わったことを報告します。下の表は、申告書（例）の項目と、クレジットカード・セキュリティガイドライン6.1版のカード情報を守る指針対策（5-2-2-1）を、カード情報の非保持化、管理画面のアクセス制限、脆弱性対策、ウイルス対策、不正ログイン対策の5つに分け、ECサイトの運営者がやることと、確かめる相手を並べたものです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>分類</th><th>運営者がやること</th><th>確かめる相手</th><th>出典の項目</th></tr></thead><tbody>
@@ -557,7 +563,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>表の3つ目の分類（脆弱性対策）は、ガイドラインでは5つの観点（管理画面、データディレクトリ、Webアプリケーション、ウイルス対策、クレジットマスター）を「すべて」講じるものとしてまとめられています。ここでは、管理画面とウイルス対策を別の分類として出しました。申告書（例）の「上記以外の対策」の欄に代わりの対策を書く場合は、どの項目の代わりかを具体的に書く必要があります（申告書（例）のFAQ No.12）。</p>
 <p>申告書（例）には、対策を委託先が行っている場合に、その委託先の情報を書く欄があります。ECサイトの構築や保守を外に任せている会社は、上の表の「確かめる相手」に、項目ごとに「やっているか」「最後にいつやったか」を聞き、答えを書面で残しておくと、申告のたびに同じことを聞き直さずに済みます。申告書（例）のFAQ No.7も、自社のECサイトの対策状況は、社内のシステム担当者か、ECサイトを構築・管理しているシステム会社に確かめるよう書いています。</p>
-<h2 data-en="NON-RETENTION">カード情報の非保持化：自社の決済が「通過型」か「非通過型」かを確かめる</h2>
+<h2 id="s8" data-en="NON-RETENTION">カード情報の非保持化：自社の決済が「通過型」か「非通過型」かを確かめる</h2>
 <p>クレジットカード・セキュリティガイドライン6.1版は、加盟店の「非保持化」を、自社で持っている機器とネットワークで、カード情報の「保存」「処理」「通過」のどれもしないことと決めています。カード情報に含まれる「機密認証データ」も持ってはいけません。決済代行会社を使うECサイトの決済の仕組みは、カード番号が自社の機器を通る「通過型」と、通らない「非通過型」の2つに分かれます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>方式</th><th>カード番号の通り道</th><th>非保持化になるか</th></tr></thead><tbody>
 <tr><td>通過型</td><td>購入者が入れたカード番号が、自社のサーバーを通って決済代行会社に送られる</td><td>ならない。自社のサーバーで番号を「通過」「処理」しているため。意図せずに番号が「保存」されていることもある</td></tr>
@@ -568,7 +574,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ガイドラインは、過去に起きたカード情報の漏えいの多くが通過型のEC加盟店で起きたこと、そして自社の決済が通過型だと知らないまま、漏えいが起きた後で気付く例があることを書いています。決済代行会社との契約書や、決済代行会社の管理画面にある接続方式の名前（「リンク型」「トークン決済」など）を見れば、どちらの方式かが分かります。分からなければ、決済代行会社に「当社の接続方式は通過型か、非通過型か」と聞くのが早道です。</p>
 <p>紙のクレジット取引伝票、カード番号を書いたFAXや申込書、それをスキャンした画像、電話の通話記録で番号を残している場合は、ガイドライン上は「保持」には当たりません。ただし、ほかの部分で非保持化ができていることが前提で、PCI DSSへの準拠を目指す会社では、これらもPCI DSSの対象になります。</p>
 <p>非保持化した加盟店でも、ECサイトのシステムやWebサイトの脆弱性対策が続けられていないと、サイトを書き換えられて、購入者が入れた情報を盗まれる漏えいが起きています（導入ガイド）。JavaScript型でも、カード番号を入れる画面は自社のサイトの上にあるので、上の表の脆弱性対策は必要です。</p>
-<h2 data-en="ACCOUNT TAKEOVER">不正ログイン対策：会員登録・ログイン・登録情報の変更の3つの場面で選ぶ</h2>
+<h2 id="s9" data-en="ACCOUNT TAKEOVER">不正ログイン対策：会員登録・ログイン・登録情報の変更の3つの場面で選ぶ</h2>
 <p>ガイドライン6.1版は、会員登録してからログインして買う「会員登録型」のECサイトで、IDとパスワードを悪用したカードの不正利用が増えているとしています。手口は2つです。盗んだ個人情報やカード情報で偽のアカウントを作る「不正アカウント作成」と、盗んだログイン情報で本物の会員になりすます「アカウント乗っ取り」です。ガイドラインは、会員登録、ログイン、登録情報（住所やカード番号など）の変更の3つの場面を考えて、対策を1つ以上入れることを求め、次の①〜⑦を優先して入れるのが望ましいとしています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>対策</th><th>会員登録</th><th>ログイン</th><th>登録情報の変更</th><th>運営者がやること</th></tr></thead><tbody>
 <tr><td>①不審なIPアドレスからのアクセス制限</td><td>○</td><td>○</td><td>○</td><td>海外から買われることが無い店なら、海外からのアクセスを止める</td></tr>
@@ -602,6 +608,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>当社に頼む場合の範囲・流れ・料金は <a href="./webappservice.html" style="color:#111111;text-decoration:underline;">ホワイトハックのWebサイトの診断</a> にまとめています。</p>
 <p>当社に頼む場合は <a href="./ecservice.html" style="color:#111111;text-decoration:underline;">ECサイトのセキュリティ診断（ホワイトハック）</a> にまとめています。</p>
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
+<details class="more-q"><summary>ほかの質問を見る（17件）</summary>
 <h3>小規模なECサイトや個人事業主も、脆弱性対策の対象ですか？</h3>
 <p>クレジットカード・セキュリティガイドラインの指針対策は、カードを扱うEC加盟店が対象で、6.1版と申告書のFAQに、規模で対象から外す定めは見当たりません。附属文書20は、対策が行き届いていない小規模なEC加盟店でも多くの<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>が起きていると書いています。</p>
 <h3>決済代行会社を使っていれば、脆弱性対策は決済代行会社がやってくれますか？</h3>
@@ -637,9 +644,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>申告書（例）は、IPアドレスを制限できない場合は、管理画面にベーシック認証などのアクセス制限を設けるとしています。それに加えて、2段階認証か多要素認証と、10回以下のログイン失敗でのアカウントのロックも求められています。カートの提供会社に、どの設定ができるかを聞いてください。</p>
 <h3>ECサイトからカード情報が漏えいすると、どんな費用を請求されますか？</h3>
 <p>導入ガイド【附属文書20】は、漏えいが起きるとカード取引が止まり、<a href="./forensic.html" style="color:#111111;text-decoration:underline;">フォレンジック</a>調査から決済の再開の審査までに時間がかかること、そしてフォレンジック調査費用、不正利用の被害の補償額、被害にあったカードの差し替え費用などがEC加盟店に請求されることを書いています。金額の目安は、このページの上の「費用の試算」の節にまとめています。</p>
+</details>
 
-<div class="sources">
-  <h3>出典（日本クレジット協会・経済産業省・e-Gov・JVN・JPCERT/CCの公表資料。2026年11月24日確認）</h3>
+<details class="sources"><summary>出典（日本クレジット協会・経済産業省・e-Gov・JVN・JPCERT/CCの公表資料。2026年11月24日確認）（19件）</summary>
   <ul>
     <li>クレジットカード・セキュリティガイドライン 6.1版（PDF） <a href="https://www.j-credit.or.jp/security/pdf/Creditcardsecurityguidelines_6.1_published.pdf" target="_blank" rel="noopener">www.j-credit.or.jp/security/pdf/Creditcardsecurityguidelines_6.1_published.pdf</a></li>
     <li>6.1版 改訂について（PDF） <a href="https://www.j-credit.or.jp/security/pdf/Creditcardsecurityguidelines_6.1_revisionpoint.pdf" target="_blank" rel="noopener">www.j-credit.or.jp/security/pdf/Creditcardsecurityguidelines_6.1_revisionpoint.pdf</a></li>
@@ -661,7 +668,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
       <li>同「【附属文書20 別紙c】ECサイトのセキュリティ対策実施状況申告書（例）」1.1版 <a href="https://www.j-credit.or.jp/security/download/supporting_document_c.xlsx" target="_blank" rel="noopener">www.j-credit.or.jp/security/download/supporting_document_c.xlsx</a></li>
     <li>日本クレジット協会「関連資料」（2026年12月7日確認） <a href="https://www.j-credit.or.jp/security/document/index.html" target="_blank" rel="noopener">www.j-credit.or.jp/security/document/index.html</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>そのECサイト、<em>最後に診断</em>したのはいつですか？</h3>
@@ -678,15 +685,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./pentest.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ペネトレーションテストの費用相場と依頼先の比較</div></a>
     <a href="./wordpress.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">WordPressの脆弱性診断・保守を頼める会社</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-ec" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

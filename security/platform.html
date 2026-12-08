@@ -300,6 +300,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -321,9 +332,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>プラットフォーム診断は、サーバーとVPN機器・ルーターなどのネットワーク機器のOS・ソフトに、既知の脆弱性や危ない設定が残っていないかを調べる診断で、多くの会社が「ネットワーク診断」と呼ぶ物と同じです。インターネットから調べる外部診断と、社内ネットワークの中から調べる内部診断があり、NIST SP 800-115は両方行うなら外部を先にするとしています。中小企業は、2025年のランサムウェアの侵入経路の約66%（警察庁、92件中61件）を占めたVPN機器を含む、外から見える機器の外部診断から始めます。</div>
+<div class="answer"><b>結論</b>プラットフォーム診断は、サーバーとVPN機器・ルーターなどのネットワーク機器のOS・ソフトに、既知の脆弱性や危ない設定が残っていないかを調べる診断で、多くの会社が「ネットワーク診断」と呼ぶ物と同じです。インターネットから調べる外部診断と、社内ネットワークの中から調べる内部診断があり、NIST SP 800-115は両方行うなら外部を先にするとしています。中小企業は、2025年のランサムウェアの侵入経路の約66%（警察庁、92件中61件）を占めたVPN機器を含む、外から見える機器の外部診断から始めます。</div><details class="toc"><summary>この記事の目次（10）</summary><ol><li><a href="#s1">プラットフォーム診断とは：サーバーとネットワーク機器のOS・ソフトの穴を調べる診断</a></li><li><a href="#s2">プラットフォーム診断とネットワーク診断の違い：呼び方の違いで、調べる物はほぼ同じ</a></li><li><a href="#s3">プラットフォーム診断、アプリケーション診断、ペネトレーションテストの違い</a></li><li><a href="#s4">脆弱性診断の外部診断と内部診断の違い</a></li><li><a href="#s5">中小企業がまず外部診断から始める理由：警察庁とIPAの数字</a></li><li><a href="#s6">プラットフォーム診断で調べる項目</a></li><li><a href="#s7">プラットフォーム診断のツール</a></li><li><a href="#s8">プラットフォーム診断をAWSで行うとき</a></li><li><a href="#s9">プラットフォーム診断を頼むときの流れと準備</a></li><li><a href="#s10">診断会社の選び方：IPAの「情報セキュリティサービス基準適合サービスリスト」</a></li></ol></details>
 
-<h2 data-en="WHAT IS PLATFORM ASSESSMENT" class="blue">プラットフォーム診断とは：サーバーとネットワーク機器のOS・ソフトの穴を調べる診断</h2>
+<h2 id="s1" data-en="WHAT IS PLATFORM ASSESSMENT" class="blue">プラットフォーム診断とは：サーバーとネットワーク機器のOS・ソフトの穴を調べる診断</h2>
 <p>プラットフォーム診断は、会社のサーバーやネットワーク機器に入っているOS、ミドルウェア（WebサーバーやメールサーバーのソフトなどOSの上で動く土台のソフト）、機器のファームウェアに、既知の脆弱性や危ない設定が残っていないかを調べる診断です。サイトの画面や入力欄の作りを調べるWebアプリケーション診断とは、調べる物が違います。</p>
 <p>経済産業省の「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>サービス基準 第4版」（2024年4月4日）は、<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>サービスを「システムやソフトウェア等の脆弱性に関する一定の知見を有する者」が行う診断と定め、次の3つに分けています。プラットフォーム診断は、この2つ目の「プラットフォーム脆弱性診断」のことです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>基準の区分</th><th>調べる物</th><th>例</th></tr></thead><tbody>
@@ -332,7 +343,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">スマートフォン／タブレット端末アプリケーション脆弱性診断</td><td>スマートフォンのアプリと、アプリが話すサーバー</td><td>自社の会員アプリ</td></tr>
 </tbody></table></div>
 <p>三菱電機デジタルイノベーションの公式ページは、プラットフォーム診断の対象を「サーバのOS、ミドルウェア、ネットワーク機器」とし、診断の中身として、TCP・UDPのポートスキャンで開いている入口を調べること、OSと動いているサービスの版を集めること、既知の脆弱性の有無、悪用につながる設定の不備、バックドア（犯人が仕込んだ裏口）の検出を挙げています。中小企業で言えば、インターネットにつながったVPN機器、ルーター、レンタルサーバーやクラウドで動かしているサーバー、社内のファイルサーバーや<a href="./nas.html" style="color:#111111;text-decoration:underline;">NAS</a>が、プラットフォーム診断の対象になります。</p><p class="rel-link">クラウドのサービスを選ぶときの確かめ方は、<a href="./saas.html" style="color:#111111;text-decoration:underline;">SaaSのセキュリティ：選ぶときと使うときの確認とリスク</a>にまとめています。</p>
-<h2 data-en="PLATFORM VS NETWORK" class="amber">プラットフォーム診断とネットワーク診断の違い：呼び方の違いで、調べる物はほぼ同じ</h2>
+<h2 id="s2" data-en="PLATFORM VS NETWORK" class="amber">プラットフォーム診断とネットワーク診断の違い：呼び方の違いで、調べる物はほぼ同じ</h2>
 <p>プラットフォーム診断とネットワーク診断は、多くの診断会社で同じ物を指しています。経済産業省の基準とIPAのリストは「プラットフォーム脆弱性診断」という名前を使い、診断会社の商品名は「ネットワーク診断」「ネットワーク脆弱性診断」「インフラ診断」「サーバー診断」などに分かれています。</p>
 <ul>
 <li>IPAが2026年10月9日に掲載した「情報セキュリティサービス基準適合サービスリスト（脆弱性診断サービス）」には、「ネットワーク脆弱性診断」という商品名のサービスが、プラットフォーム診断を含む脆弱性診断サービスとして載っています。</li>
@@ -345,7 +356,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>インターネットから調べる外部診断か、社内ネットワークの中から調べる内部診断か、その両方か</li>
 <li>ツールの自動の結果だけか、診断員が手で確かめるか</li>
 </ol>
-<p>なお、「ネットワーク診断」と検索すると、Windowsの「ネットワーク診断」（インターネットにつながらないときに原因を探す機能）も出てきます。このページで扱うのはセキュリティの診断で、つながらない原因を探す機能の話ではありません。</p><h2 data-en="THREE TYPES" class="blue">プラットフォーム診断、アプリケーション診断、ペネトレーションテストの違い</h2>
+<p>なお、「ネットワーク診断」と検索すると、Windowsの「ネットワーク診断」（インターネットにつながらないときに原因を探す機能）も出てきます。このページで扱うのはセキュリティの診断で、つながらない原因を探す機能の話ではありません。</p><h2 id="s3" data-en="THREE TYPES" class="blue">プラットフォーム診断、アプリケーション診断、ペネトレーションテストの違い</h2>
 <p>3つの違いは、何を調べるかと、何を答えるかです。プラットフォーム診断とアプリケーション診断は、調べる物が違う「穴の洗い出し」です。ペネトレーションテストは、見つかった穴や設定の不備を実際に使って、目的のところまで入れるかを試す試験です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>プラットフォーム診断</th><th>アプリケーション診断（Web）</th><th>ペネトレーションテスト</th></tr></thead><tbody>
 <tr><td class="n">調べる物</td><td>サーバーのOS・ミドルウェア、VPN機器・ルーター・ファイアウォール</td><td>サイトの画面、入力欄、ログイン、API</td><td>会社のシステム全体の中で、決めた目的（例: 顧客データの持ち出し）</td></tr>
@@ -355,7 +366,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>経済産業省の基準は、ペネトレーションテストを、脆弱性診断の定義を満たすサービスのうち、侵入に使われる手法と同じ手法で「セキュリティ機能を回避して攻撃の目的を達成できるか」の観点から試験し、結果をもとに助言するものと定めています。費用と報告書の違いは<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>にまとめています。</p>
 <p>米国立標準技術研究所（NIST）の「SP 800-115 情報セキュリティのテストと評価の技術ガイド」は、脆弱性スキャンで見つかるのは、ほかの穴と切り離して1つずつ見た「表面の脆弱性」だと書いています。リスクの低い穴がいくつも重なって大きな穴になる場合、スキャナーは1つずつに低いリスクを付けてしまい、担当者が安心しきってしまうおそれがあります。重なりを含めて確かめる手段としてペネトレーションテストを挙げています。</p>
-<p>インターネットから見える会社の機器やドメインを洗い出す「ASM（アタックサーフェスマネジメント）」は、診断の前に「何を診断するか」を決める作業です。経済産業省のガイダンスにそった手順は<a href="./asm.html" style="color:#111111;text-decoration:underline;">ASM診断とは</a>にあります。</p><h2 data-en="EXTERNAL VS INTERNAL" class="amber">脆弱性診断の外部診断と内部診断の違い</h2>
+<p>インターネットから見える会社の機器やドメインを洗い出す「ASM（アタックサーフェスマネジメント）」は、診断の前に「何を診断するか」を決める作業です。経済産業省のガイダンスにそった手順は<a href="./asm.html" style="color:#111111;text-decoration:underline;">ASM診断とは</a>にあります。</p><h2 id="s4" data-en="EXTERNAL VS INTERNAL" class="amber">脆弱性診断の外部診断と内部診断の違い</h2>
 <p>外部診断はインターネットから会社の機器を調べ、内部診断は社内ネットワークの中から社内の機器を調べます。どちらも同じプラットフォーム診断ですが、診断員が立つ場所と、想定する犯人が違います。</p>
 <p>NIST SP 800-115の2.4.1節は、外部のテストを、会社の守りの境目（ファイアウォールなど）の外から、たいていはインターネットから見える姿で行うものと説明しています。公開の登録情報やDNSの情報など誰でも見られる情報から機器の名前やIPアドレスを集め、次に外から届く機器と、通信を待ち受けているサービスを数えていく順番です。内部のテストは、社内ネットワークの中から、信頼された社内の人か、守りの境目を既に越えた犯人の立場で行い、設定、認証、アクセス権、機器の堅さ（不要な機能を止めてあるか）まで見ます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>外部診断（リモート診断）</th><th>内部診断（オンサイト診断）</th></tr></thead><tbody>
@@ -370,7 +381,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>NIST SP 800-115は、外部と内部の両方を行うときは、ふつう外部を先にすると書いています。同じ診断員が両方を担当する場合、先に社内の構成を知ってしまうと、外の犯人が持っていない情報で外部診断をすることになり、結果の確からしさが下がるからです。</p>
 <p>同じガイドの4.4節は、認証情報を持たずにネットワーク越しに調べるスキャンは、外からでも中からでもでき、ふつうは中からのほうが多くの脆弱性が見つかるが、両方の視点が大事だとしています。外からのスキャンは、ファイアウォールが通す入口しか調べられないためです。</p>
 <h3>認証付きの診断（設定診断）</h3>
-<p>同じ4.4節は、スキャナーにサーバーの管理者の認証情報を渡して調べる方法と、サーバーに入れたスキャナーで調べる方法も挙げ、管理者の権限で調べるほうが、ネットワーク越しのスキャンより細かく設定の不備を見つけられるとしています。国内の診断会社では「設定診断」「認証付き診断」などの名前で、パッチの当て漏れ、動いているサービス、<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>やログの設定を調べるメニューとして出ていることが多い方法です。</p><h2 data-en="WHY OUTSIDE FIRST" class="blue">中小企業がまず外部診断から始める理由：警察庁とIPAの数字</h2>
+<p>同じ4.4節は、スキャナーにサーバーの管理者の認証情報を渡して調べる方法と、サーバーに入れたスキャナーで調べる方法も挙げ、管理者の権限で調べるほうが、ネットワーク越しのスキャンより細かく設定の不備を見つけられるとしています。国内の診断会社では「設定診断」「認証付き診断」などの名前で、パッチの当て漏れ、動いているサービス、<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>やログの設定を調べるメニューとして出ていることが多い方法です。</p><h2 id="s5" data-en="WHY OUTSIDE FIRST" class="blue">中小企業がまず外部診断から始める理由：警察庁とIPAの数字</h2>
 <p><a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>の侵入口として最も多いのは、インターネットに出ているVPN機器とリモートデスクトップです。外部のプラットフォーム診断は、この入口を外から調べます。</p>
 <ul>
 <li>警察庁「令和7年におけるサイバー空間をめぐる脅威の情勢等について」によると、2025年にランサムウェアの被害に遭った企業・団体へのアンケートで、侵入経路は有効回答92件のうち61件（約66%）がVPN機器、19件がリモートデスクトップでした。</li>
@@ -379,7 +390,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>IPAの「中小企業のための 実例で学ぶ<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>リスク事例集」によると、経済産業省が令和7年度に中小企業126社へインターネットからの診断を行った結果、VPN装置の存在が外から確認できる会社が10社、FortiGateの管理用の通信（FGFM）がインターネットに公開されていた会社が8社、ログイン用のIDとパスワードがインターネット上に流出していた会社が101社ありました。</p>
 <p>パッチを当てていた機器からも入られている以上、外部診断で版の古さだけを見ても足りません。管理画面がインターネットに出ていないか、使っていないアカウントやVPNの設定が残っていないか、流出したパスワードが使われていないかもあわせて確かめます。VPN機器に絞った調べ方と、メーカーごとの注意喚起は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN脆弱性診断はどこに頼むか</a>にまとめています。</p>
-<p>一方で、入口を越えられた後に被害を広げるのは社内の機器です。大阪急性期・総合医療センターの事案（2022年）では、委託先のVPN機器から入った犯人が、リモートデスクトップで病院内のサーバーに広がりました（経緯は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">同じページ</a>の事例の項）。外部診断で入口を固めたあと、社内に管理者のパスワードを使い回したサーバーや古いOSが残っていないかを見るのが内部診断の役目です。</p><h2 data-en="CHECK ITEMS" class="amber">プラットフォーム診断で調べる項目</h2>
+<p>一方で、入口を越えられた後に被害を広げるのは社内の機器です。大阪急性期・総合医療センターの事案（2022年）では、委託先のVPN機器から入った犯人が、リモートデスクトップで病院内のサーバーに広がりました（経緯は<a href="./vpn.html" style="color:#111111;text-decoration:underline;">同じページ</a>の事例の項）。外部診断で入口を固めたあと、社内に管理者のパスワードを使い回したサーバーや古いOSが残っていないかを見るのが内部診断の役目です。</p><h2 id="s6" data-en="CHECK ITEMS" class="amber">プラットフォーム診断で調べる項目</h2>
 <p>診断会社によって名前は違いますが、NIST SP 800-115の第4章と、診断会社の公式ページに出ている項目を合わせると、プラットフォーム診断はおおむね次の順で進みます。</p>
 <ol>
 <li>機器の発見：対象のIPアドレスの範囲に、応答する機器がいくつあるかを調べる。</li>
@@ -390,7 +401,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>裏口の検出：犯人が仕込んだバックドアや、想定していないサービスが動いていないかを調べる。</li>
 <li>手での確認：ツールが出した結果のうち、本当に穴なのかを診断員が確かめ、危険度を付け直す。</li>
 </ol>
-<p>NIST SP 800-115は、スキャナーごとに危険度の付け方が違い（3段階の製品もあれば5段階の製品もある）、付けられた危険度がその会社の実際の危険と合わない場合があるとしています。例えば、パスワードを平文で送るFTPサーバーは中くらいの危険と出ますが、パスワードを使わない公開用のサーバーとしてだけ使っているなら、実際の危険はずっと低い、という例です。危険度は、スキャナーの表示をそのまま受け取らず、使い方を知っている人が付け直す必要があります。</p><h2 data-en="TOOLS" class="blue">プラットフォーム診断のツール</h2>
+<p>NIST SP 800-115は、スキャナーごとに危険度の付け方が違い（3段階の製品もあれば5段階の製品もある）、付けられた危険度がその会社の実際の危険と合わない場合があるとしています。例えば、パスワードを平文で送るFTPサーバーは中くらいの危険と出ますが、パスワードを使わない公開用のサーバーとしてだけ使っているなら、実際の危険はずっと低い、という例です。危険度は、スキャナーの表示をそのまま受け取らず、使い方を知っている人が付け直す必要があります。</p><h2 id="s7" data-en="TOOLS" class="blue">プラットフォーム診断のツール</h2>
 <p>プラットフォーム診断のツールは、開いている入口を数えるポートスキャナーと、版を集めて既知の脆弱性と照らす脆弱性スキャナーの2種類に分かれます。代表的なものを、公式ページで確かめられる事実だけで並べます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>ツール</th><th>何をするか</th><th>使える条件（公式ページの記載）</th></tr></thead><tbody>
 <tr><td class="n">Nmap</td><td>機器の発見、ポートとサービスの特定、版の推定</td><td>無料のオープンソース。公式の解説書は、スキャンの前に対象のネットワークの担当者から必ず書面で許可を取るよう勧めている</td></tr>
@@ -398,7 +409,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">Amazon Inspector（<a href="./aws.html" style="color:#111111;text-decoration:underline;">AWS</a>）</td><td>EC2、ECRのコンテナイメージ、Lambda関数の脆弱性と、意図しないネットワークの露出を自動で調べ続ける</td><td>AWSの中のリソースだけが対象</td></tr>
 </tbody></table></div>
 <p>ツールで分かるのは、公表済みの脆弱性と、決まった型の設定の不備です。前の項で書いたとおり、穴が重なったときの危険や、その会社にとっての本当の危険度は、ツールだけでは決まりません。ユービーセキュアは自動診断だけのサービスについて、過検知（実際には穴ではないもの）の精査はしないと公式に書いています（料金とあわせて<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>に載せています）。</p>
-<p>自社の機器でも、借りているサーバーやクラウド、保守会社が置いたVPN機器をツールで調べるときは、持ち主や契約の条件を先に確かめます。許可のない検査が<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>禁止法の問題になり得ることは<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>の最初の項に書いています。</p><h2 data-en="AWS" class="amber">プラットフォーム診断をAWSで行うとき</h2>
+<p>自社の機器でも、借りているサーバーやクラウド、保守会社が置いたVPN機器をツールで調べるときは、持ち主や契約の条件を先に確かめます。許可のない検査が<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>禁止法の問題になり得ることは<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>の最初の項に書いています。</p><h2 id="s8" data-en="AWS" class="amber">プラットフォーム診断をAWSで行うとき</h2>
 <p>AWSで動かしているサーバーは、AWSの「侵入テスト」のポリシーの範囲なら、事前の承認なしで診断できます。AWSの公式ページ（日本語）が、事前の承認なしにセキュリティ評価や侵入テストをしてよいとしているのは、次のサービスです。</p>
 <ul>
 <li>Amazon EC2 インスタンス、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>、NAT ゲートウェイ、Elastic Load Balancer</li>
@@ -414,7 +425,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>S3バケットの乗っ取り、サブドメインの乗っ取り</li>
 </ul>
 <p>AWSのインフラやAWSのサービスそのものを評価することは認めていません。<a href="./phishing.html" style="color:#111111;text-decoration:underline;">フィッシング</a>の訓練や<a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェア</a>のテストなどの「シミュレートされたイベント」は、AWSサポートコンソールのフォームから、開始日の遅くとも2週間前までに申請し、AWSは受け取ってから2営業日以内に連絡すると書かれています。</p>
-<p>AWSの上では、外部のプラットフォーム診断に加えて、AWS自身の仕組みも使えます。Amazon Inspectorは、EC2などを自動で見つけて調べ続け、パッケージの追加やパッチの適用、新しいCVEの公表のたびに調べ直します。インターネットへの経路が開いていないEC2では、ネットワーク越しに使われる脆弱性の危険度を下げて表示します。セキュリティグループやS3の公開設定など、AWSの設定そのものの誤りを調べるのはクラウドの設定診断で、<a href="./cloud.html" style="color:#111111;text-decoration:underline;">クラウドのセキュリティ</a>で扱っています。</p><h2 data-en="HOW TO ORDER" class="blue">プラットフォーム診断を頼むときの流れと準備</h2>
+<p>AWSの上では、外部のプラットフォーム診断に加えて、AWS自身の仕組みも使えます。Amazon Inspectorは、EC2などを自動で見つけて調べ続け、パッケージの追加やパッチの適用、新しいCVEの公表のたびに調べ直します。インターネットへの経路が開いていないEC2では、ネットワーク越しに使われる脆弱性の危険度を下げて表示します。セキュリティグループやS3の公開設定など、AWSの設定そのものの誤りを調べるのはクラウドの設定診断で、<a href="./cloud.html" style="color:#111111;text-decoration:underline;">クラウドのセキュリティ</a>で扱っています。</p><h2 id="s9" data-en="HOW TO ORDER" class="blue">プラットフォーム診断を頼むときの流れと準備</h2>
 <p>診断会社に頼むときは、次の6つを先に決めておくと、見積もりを同じ条件で比べられ、当日の止まりも減ります。</p>
 <ol>
 <li>対象の一覧：インターネットに出しているIPアドレスとFQDN、社内の診断する機器を一覧にする。一覧の作り方は<a href="./asm.html" style="color:#111111;text-decoration:underline;">ASM診断</a>の手順が使える。</li>
@@ -424,7 +435,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>持ち主の了解：レンタルサーバー、クラウド、保守会社が管理するVPN機器は、持ち主や管理者の規約・了解を確かめる。AWSは前の項のポリシーに従う。</li>
 <li>報告と再診断：報告書の項目、危険度の付け方、直したあとの再診断が料金に入っているかを確かめる。報告書に入る項目は<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストのページ</a>の「報告書に入る項目」と共通する部分が多い。</li>
 </ol>
-<p>料金は、PFUが1 IPあたり6万円（税別）、サイバーセキュリティクラウドが5 IP分で35万円から（税別）などで、会社ごとの比較と、どのくらいの頻度で診断するかは<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>にまとめています。どの料金にも、見つかった穴を直す作業は含まれていない会社が多く、直す作業を誰がするかも先に決めておきます。</p><h2 data-en="CHOOSING A VENDOR" class="amber">診断会社の選び方：IPAの「情報セキュリティサービス基準適合サービスリスト」</h2>
+<p>料金は、PFUが1 IPあたり6万円（税別）、サイバーセキュリティクラウドが5 IP分で35万円から（税別）などで、会社ごとの比較と、どのくらいの頻度で診断するかは<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>にまとめています。どの料金にも、見つかった穴を直す作業は含まれていない会社が多く、直す作業を誰がするかも先に決めておきます。</p><h2 id="s10" data-en="CHOOSING A VENDOR" class="amber">診断会社の選び方：IPAの「情報セキュリティサービス基準適合サービスリスト」</h2>
 <p>診断会社を選ぶときの公的な目安は、IPAが公開している「情報セキュリティサービス基準適合サービスリスト」です。経済産業省の「情報セキュリティサービス基準」に適合すると審査登録機関（日本セキュリティ監査協会、JASA）が認めたサービスが載っていて、脆弱性診断サービスのリストは2026年10月9日に最新版が掲載されました。</p>
 <ul>
 <li>リストには、サービス名、サービスのURL、事業者名と所在地、サービスの概要、主な顧客の業種、対象の地域、登録日と有効期限が載っている。</li>
@@ -444,11 +455,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=platform" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
@@ -466,6 +472,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>プラットフォーム診断はサーバーと機器、アプリケーション診断はサイトの画面や入力欄の作りの穴を洗い出します。ペネトレーションテストは、見つかった穴や設定の不備を実際に使い、決めた目的まで入れるかを試す試験で、経済産業省の基準第4版では脆弱性診断サービスのオプションとして加えられました。</p>
 <h3>脆弱性診断の外部診断と内部診断はどう違いますか？</h3>
 <p>外部診断はインターネットから、内部診断は社内ネットワークの中から機器を調べます。NIST SP 800-115は、中からのスキャンのほうがふつう多くの脆弱性が見つかるが両方の視点が大事で、両方行うなら外部を先にすると書いています。ソフトクリエイトの例では、リモート診断が13万円から、オンサイト診断が25万円からです（税の表記なし）。</p>
+<details class="more-q"><summary>ほかの質問を見る（4件）</summary>
 <h3>プラットフォーム診断のツールにはどんなものがありますか？</h3>
 <p>開いている入口を数えるNmap、脆弱性スキャナーのNessus、AWSの中を調べるAmazon Inspectorなどがあります。Nessus Essentialsは無料ですが5 IPまでで、非商用の利用に限るとTenableは書いています。ツールは公表済みの脆弱性との照合が中心で、本当に穴か、その会社にとっての危険度はどれくらいかは人が確かめます。</p>
 <h3>AWSでプラットフォーム診断をするのに申請は要りますか？</h3>
@@ -474,12 +481,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>インターネットに出ているVPN機器、ルーター、リモートデスクトップ、公開しているサーバーの外部診断からです。警察庁によると、2025年のランサムウェアの侵入経路は有効回答92件のうち61件がVPN機器、19件がリモートデスクトップでした。社内の機器を調べる内部診断は、外の入口を固めたあとに行います。</p>
 <h3>Windowsの「ネットワーク診断」とセキュリティのネットワーク診断は同じですか？</h3>
 <p>別の物です。Windowsの「ネットワーク診断」は、インターネットにつながらないときに原因を探して直す機能です。セキュリティのネットワーク診断は、診断会社やツールがサーバーやネットワーク機器の脆弱性と設定の不備を調べるもので、プラットフォーム診断とも呼ばれます。</p>
+</details>
 
 <p>当社に頼む場合の範囲・流れ・料金は <a href="./pentestservice.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストサービス（ホワイトハック）</a> にまとめています。</p>
 <p>当社に頼む場合の範囲・流れ・料金は <a href="./asmservice.html" style="color:#111111;text-decoration:underline;">ホワイトハックのASM</a> にまとめています。</p>
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年12月1日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年12月1日確認）（14件）</summary>
   <ul>
     <li>経済産業省 情報セキュリティサービス基準 第4版（2024年4月4日、PDF） <a href="https://www.meti.go.jp/policy/netsecurity/shinsatouroku/zyouhoukizyun4.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/shinsatouroku/zyouhoukizyun4.pdf</a></li>
     <li>IPA 情報セキュリティサービス基準適合サービスリスト <a href="https://www.ipa.go.jp/security/it-service/service_list.html" target="_blank" rel="noopener">www.ipa.go.jp/security/it-service/service_list.html</a></li>
@@ -496,7 +503,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>Tenable Nessus Essentials <a href="https://www.tenable.com/products/nessus/nessus-essentials" target="_blank" rel="noopener">www.tenable.com/products/nessus/nessus-essentials</a></li>
     <li>Nmap Network Scanning: Legal Issues <a href="https://nmap.org/book/legal-issues.html" target="_blank" rel="noopener">nmap.org/book/legal-issues.html</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -513,15 +520,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./pentest.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ペネトレーションテストを頼める会社の比較</div></a>
     <a href="./ryokin.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">脆弱性診断の料金の比較</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=platform" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

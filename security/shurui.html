@@ -300,6 +300,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -321,10 +332,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>脆弱性診断の種類は、経済産業省の情報セキュリティサービス基準とIPAの適合サービスリストでは、Webアプリケーション、プラットフォーム、スマートフォンアプリケーションの3区分です。診断会社はこれに、クラウド設定診断、ソースコード診断、IoT・機器の診断、ペネトレーションテスト、ASMを別のメニューとして加えています。中小企業は、外に出しているサイト・VPN機器・クラウド・アプリのどれがあるかで、要る種類を選びます。</div>
+<div class="answer"><b>結論</b>脆弱性診断の種類は、経済産業省の情報セキュリティサービス基準とIPAの適合サービスリストでは、Webアプリケーション、プラットフォーム、スマートフォンアプリケーションの3区分です。診断会社はこれに、クラウド設定診断、ソースコード診断、IoT・機器の診断、ペネトレーションテスト、ASMを別のメニューとして加えています。中小企業は、外に出しているサイト・VPN機器・クラウド・アプリのどれがあるかで、要る種類を選びます。</div><details class="toc"><summary>この記事の目次（8）</summary><ol><li><a href="#s1">脆弱性診断の種類は8つ：何を調べるか・向く会社・費用の目安の一覧</a></li><li><a href="#s2">公的な分け方：経済産業省の基準とIPAのリストは3区分、デジタル庁も同じ3種類</a></li><li><a href="#s3">種類ごとの中身：何が見つかり、どんな会社が頼むか</a></li><li><a href="#s4">やり方による分け方：ツールの自動診断と、人の手の診断</a></li><li><a href="#s5">脆弱性診断ツール：無料・オープンソースのものと、使ってよい範囲</a></li><li><a href="#s6">脆弱性診断の頻度：ガイドラインが書いている間隔</a></li><li><a href="#s7">脆弱性診断の報告書：公的な文書が求めている項目</a></li><li><a href="#s8">どの種類から始めるか：会社の形ごとの組み合わせ</a></li></ol></details>
 
 <p class="rel-link">脆弱性診断の全体（種類・流れ・費用・頼む前に用意する物）は、<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断とは</a>に1ページでまとめています。</p>
-<h2 data-en="TYPES AT A GLANCE" class="blue">脆弱性診断の種類は8つ：何を調べるか・向く会社・費用の目安の一覧</h2>
+<h2 id="s1" data-en="TYPES AT A GLANCE" class="blue">脆弱性診断の種類は8つ：何を調べるか・向く会社・費用の目安の一覧</h2>
 <p>脆弱性診断は、何を調べるかで種類が分かれます。下の表は、診断会社がメニューとして出している8つの種類を、調べる物、向いている会社、公式に出ている料金の例で並べたものです。料金は、当社が各社の公式ページで確かめた金額で、<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>と<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>、<a href="./asm.html" style="color:#111111;text-decoration:underline;">ASM診断</a>のページと同じ数字です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>種類</th><th>何を調べるか</th><th>向いている会社</th><th>費用の目安（公式の料金の例）</th></tr></thead><tbody>
 <tr><td class="n">Webアプリケーション診断</td><td>ログイン・問い合わせ・会員登録・決済など、サイトのプログラムに外から悪用できる穴がないか</td><td>会員ページ、予約、ECなど、入力欄やログインのあるサイトを持つ会社</td><td>アイレット 1機能15万円／PFU 1アプリ24万円（30画面遷移まで）／<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>クラウド 40ページ135万円〜（いずれも税別）</td></tr>
@@ -337,7 +348,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <tr><td class="n">ASM（外から見える資産の洗い出し）</td><td>インターネットから見える自社のドメイン・サーバー・機器を探し出し、穴の候補を続けて調べる</td><td>昔のキャンペーンサイトや制作会社に任せたサブドメインがあり、何が外に出ているか分からない会社</td><td>GMOサイバーセキュリティ byイエラエ ネットde診断 Lite 1ドメイン月4,280円（税抜）／NTTドコモビジネス WideAngle ASMプラン 1ドメイン月49,500円（税込、最低12か月）</td></tr>
 </tbody></table></div>
 <p>表の料金に、見つかった穴を直す作業は入っていません。料金の数え方（1 IP、1機能、1アプリなど）と、ケース別の試算は<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>にまとめています。そもそも自社に診断が要るかどうかは<a href="./hitsuyo.html" style="color:#111111;text-decoration:underline;">中小企業に脆弱性診断は必要か</a>で扱っています。</p>
-<h2 data-en="PUBLIC CLASSIFICATION" class="amber">公的な分け方：経済産業省の基準とIPAのリストは3区分、デジタル庁も同じ3種類</h2>
+<h2 id="s2" data-en="PUBLIC CLASSIFICATION" class="amber">公的な分け方：経済産業省の基準とIPAのリストは3区分、デジタル庁も同じ3種類</h2>
 <p>「脆弱性診断 種類 ipa」と調べる人が探しているのは、この公的な分け方です。経済産業省の「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>サービス基準 第4版」（2024年4月4日）は、脆弱性診断サービスを「システムやソフトウェア等の脆弱性に関する一定の知見を有する者」が行う、次の3つのいずれか又は全てのサービスと定めています。</p>
 <ol>
 <li>Webアプリケーション脆弱性診断</li>
@@ -352,7 +363,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>デジタル庁の「政府情報システムにおける脆弱性診断導入ガイドライン」（DS-221、2024年2月6日）も、プラットフォーム診断、Webアプリ診断、スマートフォンアプリ診断の3種類を対象とし、システムの部位に応じて組み合わせて行う必要があると書いています。プラットフォーム診断の対象には、<a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>、ロードバランサ、サーバーのOSとミドルウェア、VPNが挙がり、VPN機器や外部ネットワークにつながる<a href="./fukugoki.html" style="color:#111111;text-decoration:underline;">複合機</a>も攻撃の起点として狙われているので診断の対象にする必要がある、としています。制御システムやIoT機器を対象とする診断、物理環境や従業員を対象とする診断は「その他の脆弱性診断」として、ガイドラインの範囲の外に置いています。</p>
 <p>クラウド設定診断、ソースコード診断、ASMは、この3区分の外にある、診断会社が別のメニューとして出しているものです。公的な区分に入っていないから不要という意味ではなく、調べる物が違うため別のサービスとして見積もりが出ます。</p>
-<h2 data-en="EACH TYPE" class="blue">種類ごとの中身：何が見つかり、どんな会社が頼むか</h2>
+<h2 id="s3" data-en="EACH TYPE" class="blue">種類ごとの中身：何が見つかり、どんな会社が頼むか</h2>
 <h3>Webアプリケーション診断</h3>
 <p>サイトを外から実際に操作して、SQLインジェクション、クロスサイト・スクリプティング、他人の注文履歴が見えてしまう誤りなどがないかを調べます。デジタル庁のDS-221は、ツールによる自動診断では「他人のデータを読み書きできる」といった仕様に起因する穴の検出が難しく、専門家の手による診断で補う必要があるとしています。調べる13項目、ツール、選び方は<a href="./webapp.html" style="color:#111111;text-decoration:underline;">Webアプリケーション診断とは</a>にまとめました。</p>
 <h3>プラットフォーム（ネットワーク）診断</h3>
@@ -377,7 +388,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>脆弱性診断が「既に知られている穴が残っていないか」を一覧で確かめるのに対し、ペネトレーションテストは「その穴を使って本当に中まで入れるか」を確かめます。経済産業省の基準第4版で、脆弱性診断サービスのオプションとして加えられました。種類別の料金と依頼先は<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>にまとめました。</p>
 <h3>ASM（外から見える資産の洗い出し）</h3>
 <p>経済産業省の「ASM導入ガイダンス」（2023年5月29日）は、ASMを、組織の外部（インターネット）からアクセスできるIT資産を発見し、そこにある脆弱性などのリスクを継続的に検出・評価する一連のプロセスと定義しています。他の診断が「決めた対象を調べる」のに対し、ASMは「調べる対象を探す」ところから始まります。DS-221も、診断の対象の一覧（インベントリ）の見直しにASMを使うことが望ましいとしています。手順とサブドメイン乗っ取りは<a href="./asm.html" style="color:#111111;text-decoration:underline;">ASM診断とは</a>にまとめました。</p>
-<h2 data-en="BY METHOD" class="amber">やり方による分け方：ツールの自動診断と、人の手の診断</h2>
+<h2 id="s4" data-en="BY METHOD" class="amber">やり方による分け方：ツールの自動診断と、人の手の診断</h2>
 <p>種類とは別に、同じ種類の診断でも、ツールだけで調べるか、専門家が手で調べるかで、分かることと料金が変わります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>やり方</th><th>分かること</th><th>分からないこと</th><th>料金の例</th></tr></thead><tbody>
 <tr><td class="n">ツールの自動診断</td><td>既に公表されている穴、決まった型の穴、古い版のソフト</td><td>他人のデータが見えるなど、業務の仕様に起因する穴。誤検出（本当は穴ではない物）の判定</td><td>お名前.com ネットde診断 月330円〜／ネットde診断 Lite 月4,280円（税抜）／Securify 月5万円〜</td></tr>
@@ -385,7 +396,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>DS-221は、政府のシステムの診断では、ツールによる自動的な診断だけでは不十分で、専門家の手動による診断との併用が不可欠だとしています。プラットフォーム診断では、ツールの結果に誤検出や実際には攻撃が難しい指摘が含まれうるので、現実の攻撃の起こりやすさで対応の要否を決める必要がある、とも書いています。</p>
 <p>もう1つの分け方が、外部診断と内部診断です。外部診断はインターネットから、内部診断は社内のネットワークの中から調べます。違いと順番は<a href="./platform.html" style="color:#111111;text-decoration:underline;">プラットフォーム診断とは</a>にまとめました。</p>
-<h2 data-en="FREE AND OSS TOOLS" class="blue">脆弱性診断ツール：無料・オープンソースのものと、使ってよい範囲</h2>
+<h2 id="s5" data-en="FREE AND OSS TOOLS" class="blue">脆弱性診断ツール：無料・オープンソースのものと、使ってよい範囲</h2>
 <p>「脆弱性診断 ツール oss」「脆弱性診断 ツール 無料」と調べる人向けに、種類ごとに、公式ページで無料と確かめたツールを並べます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>ツール</th><th>種類</th><th>公式ページの表記</th><th>何をするか</th></tr></thead><tbody>
 <tr><td class="n">ZAP</td><td>Webアプリケーション診断</td><td>Free and open source（ZAP公式）</td><td>サイトに検査の通信を送り、決まった型の穴を探す。経済産業省の例示に、Webアプリケーション脆弱性診断で使うツールとして名前がある</td></tr>
@@ -401,7 +412,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <li>結果は穴の候補の一覧です。DS-221は政府のプラットフォーム診断について、フリーツールや自社製ツールだけによる診断は行わないことを要件にしています。会員や決済のあるサイトは、ツールの結果を人が確かめます。</li>
 </ol>
 <p>公開されている記録だけを見る型や、お試し期間のある有料ツールを含めた無料の診断は、<a href="./muryo.html" style="color:#111111;text-decoration:underline;">無料のセキュリティ診断ツール10選</a>にまとめました。</p>
-<h2 data-en="HOW OFTEN" class="amber">脆弱性診断の頻度：ガイドラインが書いている間隔</h2>
+<h2 id="s6" data-en="HOW OFTEN" class="amber">脆弱性診断の頻度：ガイドラインが書いている間隔</h2>
 <p>「脆弱性診断 頻度 ガイドライン」で探すと、公的な文書の書き方は次のとおりです。全ての会社に一律の間隔を義務付ける法律はありません。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>文書</th><th>対象</th><th>書かれている頻度</th></tr></thead><tbody>
 <tr><td class="n">クレジットカード・セキュリティガイドライン（6.1版、2026年3月）</td><td>EC加盟店</td><td>「脆弱性診断又はペネトレーションテストを定期的に実施し、必要な修正対応を行う」。具体的な間隔は書かれていない</td></tr>
@@ -419,7 +430,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>同じガイドラインは、同じ条件で診断を繰り返すと2回目以降は穴が見つからない可能性があるとして、定期診断では対象の範囲、診断する会社や担当者、ツールや手法を変えることが望ましいとしています。</p>
 <p>新しい脆弱性は毎日公表されます。中小企業では、年1回の専門家の診断に加えて、ツールで毎日か毎月調べる組み合わせを選ぶ会社もあります。PCI DSSとカードのガイドラインの書き方は、<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>と<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストの費用相場</a>のページと同じです。</p>
-<h2 data-en="REPORT ITEMS" class="blue">脆弱性診断の報告書：公的な文書が求めている項目</h2>
+<h2 id="s7" data-en="REPORT ITEMS" class="blue">脆弱性診断の報告書：公的な文書が求めている項目</h2>
 <p>「脆弱性診断 報告書 サンプル」を探す人向けに、公的な文書が報告書に求めている項目を並べます。公的機関が記入例つきの報告書の見本そのものを公開している例は、確認できませんでした（未確認）。</p>
 <h3>デジタル庁 DS-221：診断結果の報告書に書く6項目</h3>
 <p>DS-221は、政府のシステムの診断結果の報告書に、次の項目を書くことを必須の要件にしています。形式は、機関の指定がない限りPDFです。</p>
@@ -435,7 +446,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>経済産業省の例示：報告書と報告会</h3>
 <p>経済産業省の例示（第3版）は、脆弱性診断サービスの結果の扱いとして、ツールの出力の分析を含んだ診断を行うこと、診断結果報告書としてまとめること、診断結果の報告会を開くことを挙げています。機器検証サービスでは、見つかった脆弱性の情報と悪用されたときに想定される影響、攻撃の再現手順、結果の分析や考察、機器に求められる管理策の提案を検証結果報告書に入れるとしています。基準本体は、脆弱性診断を行った案件の検査実施報告書を、その案件に従事していない者がレビューすることを、基準に合う会社の品質管理の要件にしています。</p>
 <p>見積もりのときに、診断会社に報告書の見本を見せてもらい、上の6項目と再診断が入っているかを確かめると、受け取った後に直す人が何をすればよいかが分かる報告書かどうかを事前に比べられます。</p>
-<h2 data-en="WHERE TO START" class="amber">どの種類から始めるか：会社の形ごとの組み合わせ</h2>
+<h2 id="s8" data-en="WHERE TO START" class="amber">どの種類から始めるか：会社の形ごとの組み合わせ</h2>
 <p>種類が多くても、中小企業が最初に頼む組み合わせは、会社が外に何を出しているかでほぼ決まります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>会社の形</th><th>先に頼む種類</th><th>次に足す種類</th></tr></thead><tbody>
 <tr><td class="n">会社案内のサイトと問い合わせフォームだけ</td><td>プラットフォーム診断（サイトのサーバー）</td><td>Webアプリケーション診断（問い合わせフォーム）</td></tr>
@@ -451,11 +462,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=shurui" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
@@ -473,6 +479,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>Webアプリ向けのZAP、ネットワーク向けのNmapは、公式ページで無料のオープンソースと書かれています。スマホアプリ向けのMobSFはGPL-3.0のオープンソース、ソースコード向けのSonarQube Community Buildは無料のオープンソース版です。使ってよいのは自社が管理する対象だけで、結果は穴の候補の一覧なので、本当に危ないかは人が確かめます。</p>
 <h3>脆弱性診断はどのくらいの頻度で行えばいいですか？</h3>
 <p>PCI DSS v4.0は、外部からの脆弱性スキャンを3か月に1回以上（要件11.3.2）、外部からのペネトレーションテストを12か月に1回以上と大きな変更の後（要件11.4.3）に求めています。クレジットカード・セキュリティガイドラインは「定期的に」としていて、具体的な間隔は書いていません。デジタル庁のDS-221は、新規構築や機能追加のときの診断と、計画に沿った定期診断の2つに分けています。</p>
+<details class="more-q"><summary>ほかの質問を見る（4件）</summary>
 <h3>脆弱性診断の報告書には何が書かれますか？</h3>
 <p>デジタル庁のDS-221は、見つかった脆弱性の概要、深刻度、影響、対策方法、見つけた全てのパラメータ、見つけたときの入力文字列の6項目を、報告書に書くことを必須にしています。深刻度はCVSSの5段階で根拠も書くこと、直した後の再診断を納品から1か月以内に1回以上できるようにすることも求めています。</p>
 <h3>ソースコード診断とは何ですか？</h3>
@@ -481,12 +488,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>デジタル庁のDS-221は、アプリ本体、アプリとサーバーの間の通信路、アプリが使う外部サービスの3つを診断の対象にしています。アプリの中に書き込まれた認証情報、サーバー証明書の検証の不備、暗号化しないままの機密情報のやり取りなどが見つかります。公式の料金の例では、ユービーセキュアがAndroid 10画面程度で60万円〜（税別）です。</p>
 <h3>脆弱性診断サービスはどうやって選べばいいですか？</h3>
 <p>まず、自社が外に出している物（サイト、VPN機器、クラウド、アプリ）から、要る種類を決めます。次に、IPAの適合サービスリストに載っているか、ツールの結果を人が精査するか、報告書に対策方法と再診断が入っているか、見つかった穴を誰が直すかを確かめます。</p>
+</details>
 
 <p>当社に頼む場合の範囲・流れ・料金は <a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断サービス（ホワイトハック）</a> にまとめています。</p>
 <p>当社に頼む場合の範囲・流れ・料金は <a href="./pentestservice.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストサービス（ホワイトハック）</a> にまとめています。</p>
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年12月1日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年12月1日確認）（22件）</summary>
   <ul>
     <li>経済産業省 情報セキュリティサービス基準 第4版（2024年4月4日、PDF） <a href="https://www.meti.go.jp/policy/netsecurity/shinsatouroku/zyouhoukizyun4.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/shinsatouroku/zyouhoukizyun4.pdf</a></li>
     <li>経済産業省 情報セキュリティサービスにおける技術及び品質の確保に資する取組の例示 第3版（PDF） <a href="https://www.meti.go.jp/policy/netsecurity/shinsatouroku/reiji3.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/shinsatouroku/reiji3.pdf</a></li>
@@ -511,7 +518,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>アイレット AWS アカウント診断サービス <a href="https://cloudpack.jp/service/cloud-service/account-assessment.html" target="_blank" rel="noopener">cloudpack.jp/service/cloud-service/account-assessment.html</a></li>
     <li>サイバーセキュリティクラウド 脆弱性診断の料金 <a href="https://www.cscloud.co.jp/vulnerability-audit/price/" target="_blank" rel="noopener">www.cscloud.co.jp/vulnerability-audit/price/</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -528,15 +535,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./hitsuyo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業に脆弱性診断は必要か</div></a>
     <a href="./muryo.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">無料のセキュリティ診断の比較</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=shurui" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

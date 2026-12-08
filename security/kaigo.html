@@ -251,6 +251,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 .cta p,.cta p a{color:#D6D9DE !important}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -276,7 +287,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <div class="kadai"><p class="q">こんな困りごとはありませんか？</p><div class="qe">介護事業所が止まるところ</div><div class="g"><div class="c"><div class="t">職員の私物の端末で記録している</div><div class="e">DEVICE</div><ul><li>個人のスマホで利用者の写真や記録を扱っている</li><li>公衆無線LANにつないでいる</li></ul></div><div class="c"><div class="t">ログインを共有している</div><div class="e">LOGIN</div><ul><li>介護ソフトのIDを複数人で使っている</li><li><a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を貼り紙にしている</li></ul></div><div class="c"><div class="t">補助の条件が分からない</div><div class="e">SUBSIDY</div><ul><li>SECURITY ACTION の宣言が要ると知らなかった</li><li>ケアプランデータ連携の準備が進んでいない</li></ul></div></div></div>
 
-<h2 data-en="CHECKLIST" class="blue">厚生労働省の手引き（2026年4月）のチェック項目</h2>
+<h2 id="s1" data-en="CHECKLIST" class="blue">厚生労働省の手引き（2026年4月）のチェック項目</h2>
 <ol>
   <li>安全な使用環境: 職員個人のスマホ・PCで個人情報を扱わない、許可なく持ち出さない、公衆無線LANを使わない、無人になるときは施錠する。</li>
   <li>ログイン: 自分専用のIDとパスワード（または生体認証）を使う、パスワードのメモを置かない、離席時は画面をロックする。</li>
@@ -285,14 +296,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <li>管理者向け: セキュリティソフト、OSの更新、入退室の管理、研修、事故対応の訓練、介護ソフト会社の対策の確認、委託先の監督。</li>
 </ol>
 
-<h2 data-en="SUBSIDY" class="amber">補助とセキュリティの関係</h2>
+<h2 id="s2" data-en="SUBSIDY" class="amber">補助とセキュリティの関係</h2>
 <ul>
   <li>介護テクノロジー導入支援事業（地域医療介護総合確保基金）: 介護ソフト、タブレット、<a href="./wifi.html" style="color:#111111;text-decoration:underline;">Wi-Fi</a>環境などが補助の対象です。セキュリティ対策の費用そのものを対象とする記述は国の資料にありません。</li>
   <li>申請の条件: SECURITY ACTION の一つ星か二つ星の宣言。あわせて「十分なセキュリティ対策を講じること」、最新の「医療情報システムの安全管理に関するガイドライン」を参考にすることが求められています。</li>
   <li>介護情報基盤: 介護WEBサービスを使うには端末ごとにクライアント証明書が要り、カードリーダーの購入費などの助成を介護情報基盤ポータルで受け付けています。</li>
 </ul>
 
-<h2 data-en="CASES">公表された被害</h2>
+<h2 id="s3" data-en="CASES">公表された被害</h2>
 <ul>
   <li>白梅豊岡病院・白梅豊岡ケアホーム（2026年3月）: 電子カルテを含む院内システムが<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>に感染し、対象に介護施設も含まれると発表しました。</li>
   <li>障害福祉の事業を行うNPO法人（2025年7月）: 職員用の<a href="./nas.html" style="color:#111111;text-decoration:underline;">NAS</a>が<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>を受け、全データが暗号化されたと報じられています（NASの対策は<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策</a>）。</li>
@@ -302,11 +313,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、事業所のドメインを外から無料で確かめる</div>
   <p>事業所のドメインで、外から何が見えているかは whitehack.jp で無料で確かめられます。なりすましメールの対策・証明書・外に出ているサブドメインを、公開されている記録だけで確かめます。事業所のサーバーや介護ソフトには接続しません。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-kaigo" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
@@ -325,8 +331,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <p>当社に頼む場合は <a href="./kaigoservice.html" style="color:#111111;text-decoration:underline;">介護事業所のセキュリティ診断（ホワイトハック）</a> にまとめています。</p>
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（厚生労働省・IPA・当事者の公式発表。2026年11月24日確認）</h3>
+<details class="sources"><summary>出典（厚生労働省・IPA・当事者の公式発表。2026年11月24日確認）（7件）</summary>
   <ul>
     <li>厚生労働省 介護事業所における情報安全管理の手引き（PDF） <a href="https://www.mhlw.go.jp/content/12306000/001719620.pdf" target="_blank" rel="noopener">www.mhlw.go.jp/content/12306000/001719620.pdf</a></li>
     <li>厚生労働省 医療・介護関係事業者における個人情報の適切な取扱いのためのガイダンス <a href="https://www.mhlw.go.jp/topics/bukyoku/seisaku/kojin" target="_blank" rel="noopener">www.mhlw.go.jp/topics/bukyoku/seisaku/kojin</a></li>
@@ -336,7 +341,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>白梅豊岡病院 第3報 <a href="https://www.shiraume.or.jp/news/%E7%99%BD%E6%A2%85%E8%B1%8A%E5%B2%A1%E7%97%85%E9%99%A2%E3%81%B8%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E6%94%BB%E6%92%83%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F-3/" target="_blank" rel="noopener">www.shiraume.or.jp/news/%E7%99%BD%E6%A2%85%E8%B1%8A%E5%B2%A1%E7%97%85%E9%99%A2%E3%81%B8%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E6%94%BB%E6%92%83%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F-3/</a></li>
     <li>ScanNetSecurity NPO法人のNAS被害（2025年8月5日） <a href="https://scan.netsecurity.ne.jp/article/2025/08/05/53369.html" target="_blank" rel="noopener">scan.netsecurity.ne.jp/article/2025/08/05/53369.html</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>事業所の<em>外から見える所</em>、確かめたことはありますか？</h3>
@@ -355,15 +360,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./gyoshu.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">建設業・工場・学校のセキュリティ対策</div></a>
     <a href="./checklist.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーセキュリティ対策チェックリスト（25項目）</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-kaigo" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

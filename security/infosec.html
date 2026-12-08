@@ -476,6 +476,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -497,14 +508,14 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>情報セキュリティとは、情報の機密性（見てはいけない人に見せない）、完全性（勝手に書き換えさせない）、可用性（必要なときに使える）の3つを保つことで、日本産業規格JIS Q 27000がこう定義しています。同じ規格の注記にある真正性・責任追跡性・否認防止・信頼性を足したものが7要素です。会社がまずやることは、IPAの「情報セキュリティ6か条」の実行と、25項目の自社診断で弱みを知ることです。</div>
+<div class="answer"><b>結論</b>情報セキュリティとは、情報の機密性（見てはいけない人に見せない）、完全性（勝手に書き換えさせない）、可用性（必要なときに使える）の3つを保つことで、日本産業規格JIS Q 27000がこう定義しています。同じ規格の注記にある真正性・責任追跡性・否認防止・信頼性を足したものが7要素です。会社がまずやることは、IPAの「情報セキュリティ6か条」の実行と、25項目の自社診断で弱みを知ることです。</div><details class="toc"><summary>この記事の目次（16）</summary><ol><li><a href="#s1">情報セキュリティとは：日本の規格の定義</a></li><li><a href="#s2">情報セキュリティの3要素：機密性・完全性・可用性</a></li><li><a href="#s3">情報セキュリティの7要素：JIS Q 27000の注記にある4つ</a></li><li><a href="#s4">リスクの考え方：情報資産・脅威・脆弱性</a></li><li><a href="#s5">情報セキュリティの脅威の分類</a></li><li><a href="#s6">情報セキュリティ対策：技術・物理・人の3つ</a></li><li><a href="#s7">情報セキュリティポリシーとは</a></li><li><a href="#s8">ISMS（情報セキュリティマネジメントシステム）とは</a></li><li><a href="#s9">情報セキュリティは経営の責任：IPAの3原則と重要7項目</a></li><li><a href="#s10">取引先・委託先と情報セキュリティ</a></li><li><a href="#s11">情報セキュリティに関係する主な法律</a></li><li><a href="#s12">情報セキュリティ事故が起きたとき</a></li><li><a href="#s13">生成AIと情報セキュリティ</a></li><li><a href="#s14">サイバー保険という選び方</a></li><li><a href="#s15">企業がまずやること：IPAの4つのSTEP</a></li><li><a href="#s16">情報セキュリティの星と認証：一つ星・二つ星、星3〜星5、ISMSとPマーク</a></li></ol></details>
 
-<h2 data-en="WHAT IS INFORMATION SECURITY" class="blue">情報セキュリティとは：日本の規格の定義</h2>
+<h2 id="s1" data-en="WHAT IS INFORMATION SECURITY" class="blue">情報セキュリティとは：日本の規格の定義</h2>
 <p>情報セキュリティとは、会社や個人が持っている情報を、見てはいけない人に見られず、勝手に書き換えられず、使いたいときに使える状態に保つことです。日本産業規格のJIS Q 27000（ISMSの用語の規格。国際規格ISO/IEC 27000を基に作られた）は、情報セキュリティを「情報の機密性、完全性及び可用性の維持」と定義しています（JIPDECのISMS制度の資料に引用）。この3つを情報セキュリティの3要素と呼びます。</p>
 <p>守る対象の「情報」には、パソコンやサーバーの中のデータだけでなく、紙の書類、USBメモリ、社員の頭の中にある知識も入ります。IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版（2026年3月）は、中小企業にとって重要な情報を、漏えい、<a href="./kaizan.html" style="color:#111111;text-decoration:underline;">改ざん</a>、消失などの脅威から守り、事業が続けられなくなる事態を未然に防ぐことを、ガイドラインの目的に挙げています。</p>
 <p>似た言葉の「サイバーセキュリティ」は、サイバーセキュリティ基本法が電子的な方式で記録・送受信される情報と、情報システム・ネットワークの安全に絞って定義しています。紙の書類の紛失はサイバーセキュリティの問題ではありませんが、情報セキュリティの問題です。2つの言葉の違いと法律の定義は、<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティとは</a>にまとめました。</p>
 
-<h2 data-en="CIA TRIAD" class="amber">情報セキュリティの3要素：機密性・完全性・可用性</h2>
+<h2 id="s2" data-en="CIA TRIAD" class="amber">情報セキュリティの3要素：機密性・完全性・可用性</h2>
 <p>3要素は英語の頭文字を取って「CIA」とも呼ばれます。JIS Q 27000の定義と、会社の中での例を並べました。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>要素</th><th>JIS Q 27000の定義（JIPDECの資料から）</th><th>会社での例</th><th>損なわれたときに起きること</th></tr></thead><tbody>
 <tr><td class="n">機密性（Confidentiality）</td><td>認可されていない個人、エンティティ又はプロセスに対して、情報を使用させず、また、開示しない特性</td><td>顧客名簿や見積書を、担当者と上司だけが開けるようにしておく</td><td>名簿が外に漏れる。退職した社員が持ち出す。メールの誤送信で他社に届く</td></tr>
@@ -515,7 +526,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>3つは引っ張り合う</h3>
 <p>3要素は、どれか1つだけを強めると、他が弱くなることがあります。例えば、パスワードを10か所に掛ければ機密性は上がりますが、急ぎのときに開けなくなり、可用性が下がります。<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>を3か所に置けば可用性は上がりますが、漏れる場所が3か所に増えるので、機密性の管理は難しくなります。JIPDECの資料も、ISMSの目的を、3要素を「バランス良く維持・改善」することと書いています。どの情報でどの要素を重く見るかを決める方法は、下の「リスクの考え方」で説明します。</p>
 
-<h2 data-en="SEVEN ELEMENTS" class="blue">情報セキュリティの7要素：JIS Q 27000の注記にある4つ</h2>
+<h2 id="s3" data-en="SEVEN ELEMENTS" class="blue">情報セキュリティの7要素：JIS Q 27000の注記にある4つ</h2>
 <p>「情報セキュリティの7要素」は、3要素に、真正性、責任追跡性、否認防止、信頼性の4つを足したものです。JIS Q 27000（2014年版）は、情報セキュリティの定義の注記で「真正性、責任追跡性、否認防止、信頼性などの特性を含めることもある」と書いています（JIPDECの資料に引用）。つまり4つは「含めることもある」もので、規格が必ず守るよう求めている7項目の一覧ではありません。それでも、取引先のチェックシートや資格試験でよく聞かれるので、中身を知っておくと答えやすくなります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>要素</th><th>分かりやすく言うと</th><th>会社での例</th><th>守るための仕組みの例</th></tr></thead><tbody>
 <tr><td class="n">真正性（Authenticity）</td><td>相手や情報が、名乗っているとおりの本物であること</td><td>「社長」から届いた振込指示のメールが、本当に社長が送ったものか</td><td>多要素認証、送信ドメイン認証（SPF・DKIM・<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC</a>）、電子署名</td></tr>
@@ -525,7 +536,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>4つのうち、中小企業で最も目に見える被害につながりやすいのは真正性です。取引先や社長になりすましたメールで振込先を変えさせるビジネスメール詐欺は、IPAの「情報セキュリティ10大脅威 2026」組織編で10位に入っています（<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺の手口と対策</a>）。責任追跡性は、事故が起きたときの調査で問われます。共有のIDで操作していると、誰がやったかが分からず、原因も範囲も決められません。</p>
 
-<h2 data-en="RISK" class="amber">リスクの考え方：情報資産・脅威・脆弱性</h2>
+<h2 id="s4" data-en="RISK" class="amber">リスクの考え方：情報資産・脅威・脆弱性</h2>
 <p>情報セキュリティで言うリスクは、守りたい情報（情報資産）に、脅威が脆弱性を突いて被害を出す可能性のことです。脅威は被害を起こすきっかけ（<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>、誤送信、火災など）、脆弱性はそれを許してしまう弱み（古いソフト、決まりが無い、施錠していないなど）です。脅威があっても弱みがなければ被害は起きにくく、弱みがあっても脅威が来なければ被害は出ません。</p>
 <p>IPAのガイドライン第4.0版は、中小企業が自分でリスクを数える方法として、次の3つの手順を示しています。</p>
 <ol>
@@ -540,7 +551,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>対策の決め方は4つに分けられています。リスクを低減する（対策を入れて弱みを減らす）、保有する（費用が損害を上回るなら何もしない）、回避する（例えば発送後に住所データを消し、持ち続けない）、移転する（決済を外部の決済代行に任せる、<a href="./hoken.html" style="color:#111111;text-decoration:underline;">サイバー保険</a>に入る）。全部を自社の対策で減らそうとせず、持たない・任せるという選び方もある、という整理です。ISMSのリスクアセスメントの事例は<a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMSとPマークの違いと費用</a>にも書いています。</p>
 
-<h2 data-en="THREATS" class="blue">情報セキュリティの脅威の分類</h2>
+<h2 id="s5" data-en="THREATS" class="blue">情報セキュリティの脅威の分類</h2>
 <p>脅威は、起こり方で3つに分けると整理しやすくなります。下の分け方は説明のために当社がまとめたもので、例はいずれもIPAのガイドラインと自社診断の設問に出てくるものです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>分類</th><th>中身</th><th>例</th><th>主に損なわれる要素</th></tr></thead><tbody>
 <tr><td class="n">人が狙って起こすもの（意図的な脅威）</td><td>外の犯人や内部の人が、わざと情報を盗む・壊す・止める</td><td>不正アクセス、ランサムウェア、偽メールによるパスワードの盗み取り、<a href="./taishoku.html" style="color:#111111;text-decoration:underline;">退職者</a>による持ち出し</td><td>機密性・完全性・可用性のすべて</td></tr>
@@ -553,7 +564,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>IPAの「2024年度 中小企業における情報セキュリティ対策に関する実態調査」（2025年5月公表、回答4,191社）では、2023年度に被害に遭った（可能性が高い）会社は約2割でした。種類別では、コンピュータウイルスの感染14.8%、不正アクセス10.0%、ランサムウェアの感染8.3%、内部者の不正による<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>2.4%です。過去3期の被害額の総額は平均約73万円、最大1億円でした。被害に遭った会社の約7割は、取引先にも影響があったと答えています（数字の詳細は<a href="./higai.html" style="color:#111111;text-decoration:underline;">中小企業のサイバー攻撃被害の実態</a>）。</p>
 <p>個人情報が漏れた、または漏れたおそれがあるときは、個人情報保護委員会への報告が必要な場合があります。同委員会の令和7年度年次報告（2026年7月公表）によると、会社などの事業者からの漏えい等の報告の処理は1年間で17,139件（令和6年度は19,056件）でした。報告の期限と手順は<a href="./sareta.html" style="color:#111111;text-decoration:underline;">サイバー攻撃されたら最初にやること</a>にまとめています。</p>
 
-<h2 data-en="MEASURES" class="amber">情報セキュリティ対策：技術・物理・人の3つ</h2>
+<h2 id="s6" data-en="MEASURES" class="amber">情報セキュリティ対策：技術・物理・人の3つ</h2>
 <p>情報セキュリティ対策は、何で守るかによって、技術的対策（ソフトや機器の設定で守る）、物理的対策（鍵や部屋で守る）、人的・組織的対策（決まりと教育で守る）の3つに分けられます。IPAの「5分でできる！情報セキュリティ自社診断」（ガイドラインの付録3）の25項目を、当社がこの3つに振り分けると次のようになります。番号は自社診断の設問の番号です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>分類</th><th>自社診断の項目（番号）</th><th>やることの例</th></tr></thead><tbody>
 <tr><td class="n">技術的対策</td><td>1 OS・ソフトを最新に／2 <a href="./antivirus.html" style="color:#111111;text-decoration:underline;">ウイルス対策ソフト</a>／3 長く複雑なパスワード／4 共有設定を必要な人に限る／5 定期的なバックアップ／9 重要情報の受け渡しを暗号化／10 無線LANの暗号化／18 社内ネットワークの不正アクセス対策／19 公開すべきでない情報をサイトに出さない</td><td>Windows Updateを自動にする。VPNや重要なシステムには多要素認証を付ける。外付けHDDのバックアップを毎週取る</td></tr>
@@ -568,7 +579,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <h3>人的・組織的対策：決まりと教育</h3>
 <p>決まりは、作った後に社員へ届いて初めて意味を持ちます。IPAのガイドラインは、決めた対策を「情報セキュリティハンドブック」（付録4のひな形）に書いて全員に配ることを勧めています。教育の方法と教材は<a href="./kyoiku.html" style="color:#111111;text-decoration:underline;">社員のセキュリティ教育</a>にまとめています。</p>
 
-<h2 data-en="POLICY" class="blue">情報セキュリティポリシーとは</h2>
+<h2 id="s7" data-en="POLICY" class="blue">情報セキュリティポリシーとは</h2>
 <p>情報セキュリティポリシーは、会社が情報をどう守るかを決めた文書です。総務省の「地方公共団体における情報セキュリティポリシーに関するガイドライン」の説明資料は、文書を「基本方針」「対策基準」「実施手順」の3層に分け、基本方針と対策基準の2つを合わせて情報セキュリティポリシーと呼んでいます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>層</th><th>中身</th><th>中小企業での例</th></tr></thead><tbody>
 <tr><td class="n">基本方針</td><td>会社全体の取り組みの方針。社長の名前で出す</td><td>1枚の宣言。社員と取引先に見せ、サイトにも載せる</td></tr>
@@ -577,12 +588,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>IPAのガイドラインは、基本方針に書く項目の例として、管理体制の整備、法令・ガイドライン等の順守、セキュリティ対策の実施、継続的改善を挙げ、「情報セキュリティ基本方針（サンプル）」（付録2）と「情報セキュリティ関連規程（サンプル）」（付録5）を無料で配っています。基本方針の実例として、当社の<a href="./policy.html" style="color:#111111;text-decoration:underline;">情報セキュリティ基本方針</a>も公開しています。付録を使った作り方、章立て、見直しの頻度は<a href="./kitei.html" style="color:#111111;text-decoration:underline;">情報セキュリティ規程の雛形</a>で詳しく説明しています。</p>
 
-<h2 data-en="ISMS" class="amber">ISMS（情報セキュリティマネジメントシステム）とは</h2>
+<h2 id="s8" data-en="ISMS" class="amber">ISMS（情報セキュリティマネジメントシステム）とは</h2>
 <p>ISMSは、情報セキュリティを1回の対策で終わらせず、会社の仕組みとして回し続けるための考え方です。リスクを評価して必要な水準を決め、計画を立て、人と予算を割り当て、運用し、点検して直す、というPDCAの繰り返しで3要素を保ちます。要求事項を定めた規格がJIS Q 27001（ISO/IEC 27001）で、この規格に合っているかを第三者の認証機関が審査して登録する仕組みが「ISMS適合性評価制度」です。</p>
 <p>ISMS認証は、会社全体でなく、決めた事業部門などの範囲で取ることもできます。認証の期間は3年で、その間も毎年1回以上の審査（サーベイランス審査）があります。ISMS-ACの検索ページで確かめた登録件数は、2026年11月25日時点で8,783件です。取得の手順、期間、審査費用の組み立て、Pマークとの違いは<a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMSとPマークの違いと費用</a>にまとめています。</p>
 <p>認証を取らなくても、ISMSの考え方は使えます。IPAのガイドラインのSTEP4（資産ベースのリスク分析）は、ISMSのリスクアセスメントと同じ流れを、中小企業向けに簡単にしたものです。</p>
 
-<h2 data-en="MANAGEMENT" class="blue">情報セキュリティは経営の責任：IPAの3原則と重要7項目</h2>
+<h2 id="s9" data-en="MANAGEMENT" class="blue">情報セキュリティは経営の責任：IPAの3原則と重要7項目</h2>
 <p>IPAのガイドラインは、対策を怠った会社が受ける不利益を、金銭の損失、顧客の喪失、事業の停止、従業員への影響の4つにまとめています。事業の停止の例として載っているのは、北陸の建設業の会社（従業員20〜999名）です。<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>から侵入されてランサムウェアに感染し、バックアップから基幹システムを5日後に動かせたものの、社内システムの再開に41日、リモートアクセスの再開に4か月かかり、社内のファイルの2割強を失い、対応に約2.5億円以上と45人月を使いました（JNSAの調査をIPAが引用）。</p>
 <p>法律の責任もあります。IPAのガイドラインは、取締役が対策でベストを尽くさず、<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>で会社や第三者に損害が出た場合、善管注意義務違反や任務懈怠（けたい）による損害賠償責任を問われると書いています。</p>
 <p>そのうえでIPAは、経営者が認識すべき3原則と、担当者に指示すべき重要7項目を示しています。</p>
@@ -600,12 +611,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </tbody></table></div>
 <p>大企業向けには、経済産業省とIPAの「サイバーセキュリティ経営ガイドライン Ver3.0」があり、3原則と重要10項目を示しています（<a href="./keiei.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ経営ガイドラインの要点</a>）。取組2の人材を社内で確保できない会社は、外の会社に担当を任せる方法があります（<a href="./gaichu.html" style="color:#111111;text-decoration:underline;">セキュリティ担当を外に任せる</a>）。</p>
 
-<h2 data-en="SUPPLY CHAIN" class="blue">取引先・委託先と情報セキュリティ</h2>
+<h2 id="s10" data-en="SUPPLY CHAIN" class="blue">取引先・委託先と情報セキュリティ</h2>
 <p>IPAの3原則の2つ目は「委託先の情報セキュリティ対策まで考慮する」です。ガイドラインは、委託先に渡した情報が漏れたり書き換えられたりしたとき、原因が委託先の不備でも、委託した会社が管理責任を問われると書いています。反対に、仕事を受けている会社は、委託元の求める対策に応じる必要があります。</p>
 <p>実際に、取引先から対策を聞かれる場面は増えています。IPAの2024年度の調査では、被害に遭った中小企業の約7割が取引先にも影響があったと答えました。経済産業省と国家サイバー統括室は、取引先に示せる対策の水準として「サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）」の準備を進めており、IPAのガイドライン第4.0版もこの制度を踏まえて書き直されています（<a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度とは</a>）。取引先からチェックシートが届いたときの答え方は<a href="./checksheet.html" style="color:#111111;text-decoration:underline;">セキュリティチェックシートの書き方</a>にあります。</p>
 <p>自社が委託する立場のときにやることは、ガイドラインの取組6のとおり、契約書に委託先の責任と実施すべき対策を書いて合意すること、クラウドなどの外部サービスは利用規約と対策を確かめてから選ぶことです。契約が終わるときに、渡した情報とアクセス権を回収・破棄することも、ガイドラインの対策の例に入っています。</p>
 
-<h2 data-en="LAW" class="amber">情報セキュリティに関係する主な法律</h2>
+<h2 id="s11" data-en="LAW" class="amber">情報セキュリティに関係する主な法律</h2>
 <p>総務省の「国民のためのサイバーセキュリティサイト」は、サイバーセキュリティに関係する法律として、刑法、サイバーセキュリティ基本法、著作権法、電気通信事業法、電子署名法、電波法、特定電子メール法、不正アクセス禁止法、有線電気通信法を挙げています。会社の情報セキュリティで日常的に関係が深いのは、次の2つです。</p>
 <ul>
 <li>個人情報保護法：個人データを安全に管理する措置（安全管理措置）を取る義務があります。漏えい、または漏えいのおそれがあり、決められた場合（不正アクセスによるもの、要配慮個人情報、財産的な被害のおそれがあるもの、1,000人を超えるもの）に当たるときは、個人情報保護委員会への報告と本人への通知が必要です。報告は、速報を速やかに（目安3〜5日）、確報を30日以内（不正の目的によるものは60日以内）に出します。</li>
@@ -613,11 +624,11 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ul>
 <p>IPAのガイドラインは、法令上の事項を確かめる資料として、国家サイバー統括室の「サイバーセキュリティ関係法令Q&Aハンドブック」を案内しています。</p>
 
-<h2 data-en="INCIDENT" class="blue">情報セキュリティ事故が起きたとき</h2>
+<h2 id="s12" data-en="INCIDENT" class="blue">情報セキュリティ事故が起きたとき</h2>
 <p>情報セキュリティの事故（インシデント）は、どれだけ対策をしても0にはできません。IPAのガイドラインの取組5は、被害の拡大を防ぐ体制と、復旧の手順を前もって作り、模擬訓練で確かめることを求めています。手順の雛形として「中小企業のためのセキュリティ<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応</a>の手引き」（付録8）が配られています。</p>
 <p>事故の種類によって、最初にやることは変わります。ランサムウェアならパソコンをネットワークから外す（電源は切らない）、パソコンの紛失なら端末のロックとパスワードの変更、メールの誤送信なら相手に削除を頼む、という具合です。種類別の初動と、警察・IPA・個人情報保護委員会への連絡の順番は<a href="./sareta.html" style="color:#111111;text-decoration:underline;">サイバー攻撃されたら最初にやること</a>に、社内の対応チームの作り方は<a href="./csirt.html" style="color:#111111;text-decoration:underline;">CSIRTの作り方</a>にまとめています。</p>
 
-<h2 data-en="GENERATIVE AI" class="amber">生成AIと情報セキュリティ</h2>
+<h2 id="s13" data-en="GENERATIVE AI" class="amber">生成AIと情報セキュリティ</h2>
 <p>IPAの「情報セキュリティ10大脅威 2026」組織編では、「AIの利用をめぐるサイバーリスク」が3位に初めて入りました。IPAのガイドライン第4.0版も、生成AIに社内の機密や個人情報を入力すると外に流れる可能性がある、として、次の4点を挙げています。</p>
 <ol>
 <li>利用規約とプライバシーポリシーを先に確かめ、データの扱いを知る</li>
@@ -627,9 +638,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>社員が会社の許可なく個人のアカウントでAIを使うと、どの情報がどこへ入力されたか、会社が把握できなくなります。使ってよいサービスと、入力してはいけない情報を決まりに書いておくことが、3要素のうち機密性を守る作業になります（<a href="./genai.html" style="color:#111111;text-decoration:underline;">生成AIの社内ルール</a>）。</p>
 
-<h2 data-en="INSURANCE" class="blue">サイバー保険という選び方</h2>
+<h2 id="s14" data-en="INSURANCE" class="blue">サイバー保険という選び方</h2>
 <p>リスクへの対応の4つのうち「移転」の代表がサイバー保険です。IPAのガイドラインは、個人情報や取引先の重要情報の漏えいに伴う損害賠償金、法律相談、事故対応の費用などを支払う保険が、損害保険各社から「サイバーセキュリティ対策保険」として出ていると説明しています。中小企業が入りやすい団体型として、日本商工会議所の会員向け「サイバー保険制度」、全国商工会連合会の「商工会の情報セキュリティサポート保険」も挙げています。SECURITY ACTIONの宣言やISMS・Pマークの取得で保険料が割引になる商品もあり、対策を進めることが保険料の面でも得になる、というのがガイドラインの説明です。保険は被害の後の費用を補うもので、侵入そのものは防ぎません。</p>
-<h2 data-en="FIRST STEPS" class="amber">企業がまずやること：IPAの4つのSTEP</h2>
+<h2 id="s15" data-en="FIRST STEPS" class="amber">企業がまずやること：IPAの4つのSTEP</h2>
 <p>IPAのガイドライン第4.0版は、会社が目指す水準に応じて4つのSTEPを決めています。どの会社もSTEP1から始められます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>STEP</th><th>やること</th><th>使う資料</th></tr></thead><tbody>
 <tr><td class="n">STEP1 できるところから始める</td><td>規模に関わらず必ずやる6つの対策（情報セキュリティ6か条）を実行する</td><td>6か条。SECURITY ACTION 一つ星の宣言</td></tr>
@@ -654,17 +665,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外から見える穴を無料で数える</div>
   <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=infosec" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 <!-- round16 -->
-<h2 data-en="STARS AND CERTIFICATION">情報セキュリティの星と認証：一つ星・二つ星、星3〜星5、ISMSとPマーク</h2>
+<h2 id="s16" data-en="STARS AND CERTIFICATION">情報セキュリティの星と認証：一つ星・二つ星、星3〜星5、ISMSとPマーク</h2>
 <p>「情報セキュリティの2つ星」「3つ星」「5つ星」で調べる人が探しているのは、会社の対策の水準を外に示す国の制度です。星を使う制度は2つあり、数え方が違います。IPAのSECURITY ACTIONは一つ星と二つ星の自己宣言、経済産業省と国家サイバー統括室が作るSCS評価制度は星3・星4・星5です。これとは別に、ISMS認証と<a href="./pmark.html" style="color:#111111;text-decoration:underline;">プライバシーマーク</a>（Pマーク）という第三者の審査を受ける認証があります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>名前</th><th>誰が確かめるか</th><th>中身</th><th>費用・時期</th></tr></thead><tbody>
 <tr><td>SECURITY ACTION 一つ星</td><td>自社で宣言</td><td>IPAの「情報セキュリティ6か条」に取り組むことを宣言する</td><td>無料</td></tr>
@@ -691,6 +697,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>守る範囲が違います。情報セキュリティは紙の書類や人の知識を含む全ての情報が対象です。サイバーセキュリティは、サイバーセキュリティ基本法第2条が、電子的な方式で記録・送受信される情報と、情報システム・ネットワークの安全を確保することと定義しています。紙の紛失は情報セキュリティの問題ですが、サイバーセキュリティの問題ではありません。</p>
 <h3>情報セキュリティ対策には何がありますか？</h3>
 <p>技術的対策（ソフトの更新、ウイルス対策ソフト、多要素認証、バックアップ）、物理的対策（施錠、持ち出しの管理、確実な廃棄）、人的・組織的対策（規程、教育、取引先との契約、事故への備え）の3つに分けられます。IPAの自社診断25項目を見ると、どの分類に抜けがあるかが分かります。</p>
+<details class="more-q"><summary>ほかの質問を見る（26件）</summary>
 <h3>情報セキュリティポリシーには何を書けばよいですか？</h3>
 <p>IPAのガイドラインは、基本方針の記載項目の例として、管理体制の整備、法令・ガイドライン等の順守、セキュリティ対策の実施、継続的改善を挙げています。基本方針の下に、具体的な決まり（対策基準）と手順書（実施手順）を作ります。IPAはサンプル（付録2・付録5）を無料で配っています。</p>
 <h3>ISMSとは何ですか？取らないといけませんか？</h3>
@@ -747,9 +754,9 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <p>ITセキュリティは、パソコン、サーバー、ネットワーク、クラウドなどのITの仕組みと、その中のデータを守ることを指す言い方です。法律や規格で決まった定義は確認できず（未確認）、紙の書類や人の口からの漏えいまで含む「情報セキュリティ」のうち、ITの部分を指して使われることが多い語です。守る中身は情報セキュリティの3要素（機密性・完全性・可用性）と同じです。</p>
 <h3>ITセキュリティマネジメントとは何をすることですか？</h3>
 <p>会社の情報とITの仕組みについて、守る物を洗い出し、リスクを見積もり、対策を決めて実行し、見直すことを繰り返す仕事です。この進め方を規格にしたものがISMS（JIS Q 27001）で、IPAの「中小企業の情報セキュリティ対策ガイドライン」も同じ順番で進めるよう書いています。IPAの国家試験「情報セキュリティマネジメント試験」は、この仕事を担う人の知識を問う試験です。</p>
+</details>
 
-<div class="sources">
-  <h3>出典（公的機関・各社の公式サイト。2026年12月2日確認）</h3>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年12月2日確認）（19件）</summary>
   <ul>
     <li>JIPDEC 情報セキュリティマネジメントシステム適合性評価制度の概要（PDF。JIS Q 27000:2014の定義と注記の引用） <a href="https://www.jipdec.or.jp/archives/publications/ismspamph.pdf" target="_blank" rel="noopener">www.jipdec.or.jp/archives/publications/ismspamph.pdf</a></li>
     <li>IPA 中小企業の情報セキュリティ対策ガイドライン 第4.0版（PDF） <a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf</a></li>
@@ -771,7 +778,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>サイバーセキュリティに関する関係閣僚会議「サイバーセキュリティ緊急対策パッケージ」（2026年11月6日） <a href="https://www.cas.go.jp/jp/seisaku/cybersecurity_kakuryokaigi/pdf/countermeasure.pdf" target="_blank" rel="noopener">www.cas.go.jp/jp/seisaku/cybersecurity_kakuryokaigi/pdf/countermeasure.pdf</a></li>
       <li>IPA 情報セキュリティマネジメント試験 <a href="https://www.ipa.go.jp/shiken/kubun/sg.html" target="_blank" rel="noopener">www.ipa.go.jp/shiken/kubun/sg.html</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
@@ -788,15 +795,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./10dai.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">情報セキュリティ10大脅威 2026（組織編）</div></a>
     <a href="./checklist.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーセキュリティ対策チェックリスト</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=infosec" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

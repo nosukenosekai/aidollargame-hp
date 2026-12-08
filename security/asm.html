@@ -305,6 +305,17 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
 <style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
 </head>
 <body>
 <nav>
@@ -334,7 +345,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 <div class="kadai"><p class="q">こんな困りごとはありませんか？</p><div class="qe">ASMについて、中小企業が止まるところ</div><div class="g"><div class="c"><div class="t">何が外に出ているか分からない</div><div class="e">ASSETS</div><ul><li>昔のキャンペーンサイトや試験用のサーバーが残っている</li><li>制作会社に任せたサブドメインを把握していない</li></ul></div><div class="c"><div class="t">解約した後の設定が残っている</div><div class="e">DANGLING</div><ul><li>レンタルサーバーやCDNを解約したのにDNSの設定が残っている</li><li>第三者に乗っ取られる余地がある</li></ul></div><div class="c"><div class="t">ASMのツールが大げさ</div><div class="e">SIZE</div><ul><li>大企業向けの月数万円〜のツールしか見当たらない</li><li>中小企業にはまず何をすればいいか分からない</li></ul></div></div></div>
 
 <p class="sitecheck-link">自社のドメインで外から見える名前を今すぐ確かめるには、<a href="./sitecheck.html" style="color:#111111;text-decoration:underline;">サイトの無料セキュリティチェック</a>が使えます。証明書の公開記録に載った名前と、今も名前が引けるかを表示します。</p>
-<h2 data-en="STEPS" class="blue">ASMの3つの手順（経済産業省のガイダンス）</h2>
+<h2 id="s1" data-en="STEPS" class="blue">ASMの3つの手順（経済産業省のガイダンス）</h2>
 <ol>
   <li>攻撃面の発見: 組織名からドメインを特定し、DNSの検索などでIPアドレスとホスト名の一覧を得る。</li>
   <li>攻撃面の情報収集: OS、ソフトとそのバージョン、開いているポートを調べる。</li>
@@ -342,10 +353,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 </ol>
 <p>ガイダンスは、外から見える情報だけで判断するため「脆弱性が存在する可能性の検知にとどまる」こと、対象に通信する型で他社のシステムを調べるときは事前に承認を得るべきことも書いています。</p>
 
-<h2 data-en="TAKEOVER" class="amber">サブドメイン乗っ取り（ダングリングレコード）</h2>
+<h2 id="s2" data-en="TAKEOVER" class="amber">サブドメイン乗っ取り（ダングリングレコード）</h2>
 <p>JPRS（日本レジストリサービス）は2025年1月21日、「サービス終了後に残っているDNS設定を利用したサブドメインの乗っ取り」について注意を呼びかけました。レンタルサーバーやCDNを解約した後も CNAME や NS のレコードが残っていると、第三者が参照先の事業者に登録し直して、そのサブドメインを使えてしまいます。<a href="./phishing.html" style="color:#111111;text-decoration:underline;">フィッシング</a>や個人情報の窃取に使われるおそれがあり、期間限定のキャンペーンサイトが狙われやすい例として挙がっています。デジタル庁のドメイン管理ガイドライン（2025年5月27日）も、サイトを廃止するときは外部サービス用のレコードも含めて削除し、残っていないか定期的に確かめるよう求めています。</p>
 
-<h2 data-en="COMPARISON">ASMのサービス（公式サイトで確認できる事実のみ）</h2>
+<h2 id="s3" data-en="COMPARISON">ASMのサービス（公式サイトで確認できる事実のみ）</h2>
 <p class="note" style="margin-top:0;">2026年11月24日時点で確認して作成。</p>
 <div class="tblwrap">
 <table class="cmp">
@@ -365,18 +376,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   <div class="k">FREE CHECK — 無料の外部チェック</div>
   <div class="h">まず、外に出ているサブドメインを無料で洗い出す</div>
   <p>whitehack.jp にドメインを入れると、証明書の透明性ログに残っているサブドメインを一覧にします。昔のキャンペーンサイトや試験用の名前が残っていないかの手がかりになります。公開されている記録だけを見るので、貴社のサーバーには接続しません。</p>
-  <ol class="steps">
-    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
-    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
-    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
-  </ol>
   <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-asm" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 
 <!-- round19 -->
-<h2 data-en="ABOUT US">この話題で当社に頼めること</h2>
+<h2 id="s4" data-en="ABOUT US">この話題で当社に頼めること</h2>
 <p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円です（いずれも税別）。外から見える設定の確認は <a href="https://whitehack.jp/" style="color:#111111;text-decoration:underline;">whitehack.jp</a> で無料です。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）と<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
 <h2>よくある質問</h2>
@@ -391,8 +397,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 
 <p>当社に頼む場合の範囲・流れ・料金は <a href="./asmservice.html" style="color:#111111;text-decoration:underline;">ホワイトハックのASM</a> にまとめています。</p>
 <p style="font-size:14px;color:#555;">このページは <a href="./editorial.html" style="color:#111111;text-decoration:underline;">編集方針</a>（出典は公的機関と各社公式の一次資料だけ、確かめられないことは書かない）に沿って書いています。誤りのお知らせは info@aidollargame.com へ。</p>
-<div class="sources">
-  <h3>出典（経済産業省・総務省・IPA・JPRS・デジタル庁・各社の公式ページ。2026年11月24日確認）</h3>
+<details class="sources"><summary>出典（経済産業省・総務省・IPA・JPRS・デジタル庁・各社の公式ページ。2026年11月24日確認）（10件）</summary>
   <ul>
     <li>経済産業省 ASM導入ガイダンス 公表（2023年5月29日） <a href="https://www.meti.go.jp/press/2023/05/20230529001/20230529001.html" target="_blank" rel="noopener">www.meti.go.jp/press/2023/05/20230529001/20230529001.html</a></li>
     <li>経済産業省 ASM導入ガイダンス（PDF） <a href="https://www.meti.go.jp/policy/netsecurity/wg1/ASMguidance.pdf" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/wg1/ASMguidance.pdf</a></li>
@@ -405,7 +410,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <li>GMOインターネットグループ ネットde診断 Lite 発表（PDF） <a href="https://group.gmo/pdf/news/gmo_news_9875.pdf" target="_blank" rel="noopener">group.gmo/pdf/news/gmo_news_9875.pdf</a></li>
     <li>NTT東日本 BizDrive ASM <a href="https://business.ntt-east.co.jp/content/bizdrive-asm/" target="_blank" rel="noopener">business.ntt-east.co.jp/content/bizdrive-asm/</a></li>
   </ul>
-</div>
+</details>
 
 <div class="cta">
   <h3>解約したサイトの<em>名前</em>、残っていませんか？</h3>
@@ -422,15 +427,6 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
     <a href="./ryokin.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">脆弱性診断・ペネトレーションテストの料金の比較</div></a>
     <a href="./hikaku.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">中小企業のセキュリティを任せられる会社はどこか</div></a>
   </div>
-</div>
-<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
-  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
-  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
-    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-asm" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
-    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
-    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
-    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
-  </p>
 </div>
 <footer>
   <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>

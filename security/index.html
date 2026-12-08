@@ -323,7 +323,7 @@ h1,h2,h3,p,li,div,span{word-break:normal;line-break:strict;overflow-wrap:normal}
 .bar i{display:block;height:100%;width:0;background:#c81e1e;transition:width 1.1s cubic-bezier(.22,.61,.36,1)}
 .in .bar i{width:var(--w)}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.sweep::after,.dot,.term-body .caret{animation:none}.bar i{transition:none}.term-body .tl{opacity:1;transform:none;transition:none}}
-@media (max-width:980px){.hero,.anno,.g2,.four,.inc{grid-template-columns:minmax(0,1fr)}.g3,.steps{grid-template-columns:minmax(0,1fr)}.wrap{padding:0 18px}.navlinks{display:none !important}.h1{font-size:34px !important}.stack{height:430px !important}}
+@media (max-width:980px){.hero,.anno,.g2,.four,.inc{grid-template-columns:minmax(0,1fr)}.g3,.steps{grid-template-columns:minmax(0,1fr)}.wrap{padding:0 18px}.navlinks{display:none !important}.h1{font-size:34px !important}.stack{height:auto !important}}
 @media (max-width:640px){.hd-long,.hd-label{display:none}}
 </style>
 
@@ -362,12 +362,10 @@ h1,h2,h3,p,li,div,span{word-break:normal;line-break:strict;overflow-wrap:normal}
       </div>
     </div>
 
-    <div class="stack rv" style="position:relative;height:482px">
-      <div style="position:absolute;right:0;top:44px;width:80%;height:400px;background:#18223a;border:1px solid #23314f;border-radius:10px;transform:rotate(5deg)"></div>
-      <div style="position:absolute;right:24px;top:24px;width:82%;height:410px;background:#dde3ee;border-radius:10px;transform:rotate(2deg)"></div>
-      <figure style="position:absolute;right:50px;top:0;width:85%;margin:0;background:#ffffff;color:#0b1220;border-radius:10px;box-shadow:0 28px 56px rgba(0,0,0,0.5);padding:18px 18px 16px;box-sizing:border-box">
-        <img src="../images/whitehack/screen-fix.png" alt="ホワイトハックの修正の画面。入れる値、直すと止まるもの、戻し方を並べている" style="display:block;width:100%;height:auto;border:1px solid #e2e5ea;border-radius:6px">
-        <figcaption style="margin-top:14px;font-size:14px;line-height:1.75;color:#4a5365"><b style="display:block;color:#0b1220;font-size:15px;margin-bottom:2px">修正の画面（当社のドメインで実行）</b>入れる値、直すと止まるもの、戻し方を確かめてから、当社が直します。</figcaption>
+    <div class="stack rv" style="align-self:center">
+      <figure style="margin:0;background:#ffffff;color:#0b1220;border-radius:10px;overflow:hidden;box-shadow:0 24px 48px rgba(0,0,0,0.45)">
+        <img src="../images/whitehack/screen-fix.png" alt="ホワイトハックの修正の画面。入れる値、直すと止まるもの、戻し方を並べている" style="display:block;width:100%;height:auto">
+        <figcaption style="padding:14px 18px;border-top:1px solid #e2e5ea;font-size:14px;line-height:1.7;color:#4a5365"><b style="display:block;color:#0b1220;margin-bottom:2px">修正の画面（当社のドメインで実行）</b>入れる値、直すと止まるもの、戻し方を確かめてから、当社が直します。</figcaption>
       </figure>
     </div>
   </div>

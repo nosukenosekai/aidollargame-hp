@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>サイバーBCPの作り方：サイバー攻撃を想定したBCP（事業継続計画）で中小企業が決める12項目と、無料の確認表・ひな形 | AIdollargame</title>
+<meta name="description" content="サイバー攻撃を想定したBCP（サイバーBCP）の作り方。ランサムウェアの被害に遭った会社でサイバー攻撃を想定したBCPがあったのは約18%（警察庁）。厚生労働省の確認表、IPAガイドライン第4.0版、中小企業庁の事業継続力強化計画をもとに、中小企業が決める12項目、RTO・RPO、バックアップ、使えるひな形。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/bcp.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="サイバーBCPの作り方：サイバー攻撃を想定したBCP（事業継続計画）で中小企業が決める12項目と、無料の確認表・ひな形">
+<meta property="og:description" content="サイバー攻撃を想定したBCP（サイバーBCP）の作り方。ランサムウェアの被害に遭った会社でサイバー攻撃を想定したBCPがあったのは約18%（警察庁）。厚生労働省の確認表、IPAガイドライン第4.0版、中小企業庁の事業継続力強化計画をもとに、中小企業が決める12項目、RTO・RPO、バックアップ、使えるひな形。">
+<meta property="og:url" content="https://aidollargame.com/security/bcp.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-12-08">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="サイバーBCPの作り方">
+<meta name="twitter:description" content="サイバー攻撃を想定したBCP（サイバーBCP）の作り方。ランサムウェアの被害に遭った会社でサイバー攻撃を想定したBCPがあったのは約18%（警察庁）。厚生労働省の確認表、IPAガイドライン第4.0版、中小企業庁の事業継続力強化計画をもとに、中小企業が決める12項目、RTO・RPO、バックアップ、使えるひな形。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "サイバーBCPの作り方",
+   "item": "https://aidollargame.com/security/bcp.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "サイバーBCPの作り方：サイバー攻撃を想定したBCP（事業継続計画）で中小企業が決める12項目と、無料の確認表・ひな形",
+ "description": "サイバー攻撃を想定したBCP（サイバーBCP）の作り方。ランサムウェアの被害に遭った会社でサイバー攻撃を想定したBCPがあったのは約18%（警察庁）。厚生労働省の確認表、IPAガイドライン第4.0版、中小企業庁の事業継続力強化計画をもとに、中小企業が決める12項目、RTO・RPO、バックアップ、使えるひな形。",
+ "datePublished": "2026-12-08",
+ "dateModified": "2026-12-08",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部",
+  "url": "https://aidollargame.com/security/editorial.html"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  },
+  "url": "https://aidollargame.com/company.html",
+  "sameAs": [
+   "https://whitehack.jp/"
+  ]
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/bcp.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "サイバーBCP"
+  },
+  {
+   "@type": "Thing",
+   "name": "BCP サイバー攻撃"
+  },
+  {
+   "@type": "Thing",
+   "name": "IT-BCP 中小企業"
+  },
+  {
+   "@type": "Thing",
+   "name": "サイバー攻撃 事業継続計画"
+  },
+  {
+   "@type": "Thing",
+   "name": "事業継続力強化計画 サイバー攻撃"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "サイバーBCPとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "サイバー攻撃で会社のシステムが止まったときに、どの業務をどの順番で、いつまでに戻すかを先に決めておく計画です。警察庁は、調査と復旧の作業や外への説明のしかたが物理的な災害と違うため、サイバー攻撃を想定したBCPが要るとしています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "サイバー攻撃を想定したBCPを作っている会社はどのくらいありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "警察庁の2025年の統計では、ランサムウェアの被害に遭った111件のうち、サイバー攻撃を想定に含むBCPを作っていたのは20件（約18%）でした。44件はBCPがあってもサイバー攻撃を想定しておらず、47件はBCPがありませんでした。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "サイバーBCPのひな形はありますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "厚生労働省が、サイバー攻撃を想定したBCPの確認表・手引き・ひな形（Word）を公開しています。医療機関向けですが、項目の多くは業種に関係ありません。IPAの中小企業の情報セキュリティ対策ガイドライン第4.0版の付録5にも、事業継続計画の規程のサンプルがあります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "RTOとRPOは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "RTO（目標復旧時間）は何時間で戻すか、RPO（目標復旧時点）はどの時点のデータまで戻すかです。IPAの付録5には、業務システムはRPO 1時間以内・RTO 2時間以内、ファイルサーバーはRPO 24時間以内・RTO 4時間以内という例があります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "事業継続力強化計画にサイバー攻撃を入れられますか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "入れられます。中小企業庁の策定の手引き（2026年10月22日版）は、自然災害に加えてサイバー攻撃への対策を追加した計画の策定を求めていて、ランサムウェアを想定した記載例を載せています。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">CYBER BCP</div>
+  <h1>サイバーBCPの作り方：サイバー攻撃を想定したBCP（事業継続計画）で中小企業が決める12項目と、無料の確認表・ひな形</h1>
+  <div class="meta"><span>2026 / 12 / 08</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/php-kinkyu-shusei-2026-hero.jpg" width="1024" height="683" fetchpriority="high" decoding="async" alt="事務所のスイッチングハブに、青と灰色のLANケーブルが何十本も挿さってからまっている写真" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b>サイバーBCPは、サイバー攻撃でシステムが止まったときに、どの業務をどの順番で、いつまでに戻すかを先に決めておく計画です。警察庁の2025年の統計では、ランサムウェアの被害に遭った111件のうち、サイバー攻撃を想定したBCPがあったのは20件（約18%）で、バックアップから戻せたのは99件のうち20件でした。中小企業は、守る対象の一覧、止まると困る業務、復旧の目標（RTO・RPO）、つながっていないバックアップ、連絡先、最初の手順など12項目を決めます。厚生労働省の確認表・ひな形と、中小企業庁の事業継続力強化計画の手引きが無料で使えます。</div>
+
+<h2 data-en="WHY" class="blue">ランサムウェアの被害に遭った会社で、サイバー攻撃を想定したBCPがあったのは約18%</h2>
+<p>サイバーBCPは、サイバー攻撃で会社のシステムが止まったときに、どの業務をどの順番で、いつまでに戻すかを先に決めておく計画です。地震や水害のBCPと形は同じですが、警察庁は、調査と復旧の作業、外への説明のしかたが物理的な災害と違うため、サイバー攻撃を想定したBCPが要るとしています。</p>
+<div style="overflow-x:auto;"><table class="cmp"><thead><tr><th>警察庁の調査（ランサムウェアの被害、2025年）</th><th>件数</th><th>割合</th></tr></thead><tbody><tr><td>サイバー攻撃を想定に含むBCPを作っていた</td><td>111件のうち20件</td><td>約18%</td></tr><tr><td>BCPはあったが、サイバー攻撃を想定していなかった</td><td>111件のうち44件</td><td>約40%</td></tr><tr><td>BCPを作っていなかった</td><td>111件のうち47件</td><td>約42%</td></tr><tr><td>1週間未満で復旧した</td><td>107件のうち29件</td><td>約27%</td></tr><tr><td>調査と復旧に1,000万円以上かかった</td><td>89件のうち46件</td><td>約52%</td></tr><tr><td>バックアップから元に戻せた</td><td>99件のうち20件</td><td>約20%</td></tr><tr><td>戻せなかった理由が「バックアップも暗号化された」</td><td>72件のうち48件</td><td>約67%</td></tr></tbody></table></div>
+<p>警察庁「令和7年におけるサイバー空間をめぐる脅威の情勢等について」（2026年3月）の統計から株式会社AIdollargame（ホワイトハック）が割合を計算しました。BCPがある会社でも、6割以上はサイバー攻撃を想定に入れていませんでした。</p>
+
+<h2 data-en="DIFFERENCE" class="amber">ふつうのBCPと、サイバーBCPの違い</h2>
+<p>中小企業庁の「中小企業BCP策定運用指針」（第2版、2012年4月）は地震などの災害を中心に書かれていて、当社がWeb版を検索した範囲では「サイバー攻撃」という語は出てきません。一方、同じ中小企業庁の「事業継続力強化計画」の策定の手引き（2026年10月22日版）は、自然災害に加えて「感染症やサイバー攻撃への対策を追加した計画の策定」を求めていて、ランサムウェアを例にした記載例を載せています。</p>
+<ul>
+<li>建物は無事でも、データとシステムだけが使えなくなる。</li>
+<li>止まった原因を調べ、証拠を残しながら戻すので、電源を入れ直してすぐ再開とはいかない。</li>
+<li>バックアップがつながったままだと、バックアップも一緒に暗号化される（警察庁の調査で、戻せなかった理由の約3分の2）。</li>
+<li>個人情報が漏れた可能性があれば、個人情報保護委員会への報告と、取引先・お客様への説明が同時に始まる（<a href="./roei.html" style="color:#111111;text-decoration:underline;">報告の義務と期限</a>）。</li>
+</ul>
+
+<h2 data-en="12 ITEMS" class="blue">中小企業がサイバーBCPで決める12項目</h2>
+<p>厚生労働省の確認表、IPAの「中小企業の情報セキュリティ対策ガイドライン 第4.0版」、国家サイバー統括室のガイドライン、経済産業省の経営ガイドライン、中小企業庁の手引きに共通して書かれている項目を、12にまとめました。右の列は、その項目を書いている資料です。</p>
+<div style="overflow-x:auto;"><table class="cmp"><thead><tr><th>決めること</th><th>中身</th><th>公的な資料の記載</th></tr></thead><tbody><tr><td>1. 守る対象の一覧と構成図</td><td>パソコン・サーバー・ネットワーク機器・クラウドの一覧と、どこで外とつながっているかの図</td><td>厚生労働省の確認表 1-1、東京都（守る情報を絞る）</td></tr><tr><td>2. 止まると困る業務</td><td>どのシステムが止まると、どの業務が続けられないか</td><td>厚生労働省の手引き 1-1、事業継続力強化計画の手引き（影響の想定）</td></tr><tr><td>3. 復旧の目標と順番</td><td>いつまでに（RTO）、どの時点のデータまで（RPO）、どの順番で戻すか</td><td>IPAガイドライン第4.0版 本編、国家サイバー統括室のガイドライン、経営ガイドライン 指示8</td></tr><tr><td>4. 止まっている間の代わりのやり方</td><td>紙・電話・FAXなどで業務を続ける手順</td><td>厚生労働省の手引き 3-4、IPA付録8</td></tr><tr><td>5. バックアップと戻し方</td><td>何を・どの頻度で・どこに（つながっていない場所に）取り、誰がどう戻すか</td><td>厚生労働省の手引き、東京都、IPAガイドライン本編、国家サイバー統括室のガイドライン</td></tr><tr><td>6. 起きたときの体制</td><td>責任者、対策本部、経営者まで報告が届く道筋</td><td>厚生労働省の確認表 2-3・3-4、経営ガイドライン 指示7</td></tr><tr><td>7. 連絡先の一覧</td><td>保守会社・セキュリティ会社・警察・IPA・個人情報保護委員会・取引先</td><td>厚生労働省の確認表 1-2、警察庁、IPA付録8</td></tr><tr><td>8. 最初の手順</td><td>ネットワークから切り離す、電源は慌てて切らない、記録を残す</td><td>警察庁、厚生労働省の確認表 3-3・3-5、IPA付録8</td></tr><tr><td>9. 委託先との取り決め</td><td>非常時にどこまで対応してもらえるか（責任の分かれ目、SLA）</td><td>厚生労働省の手引き 1-2、国家サイバー統括室のガイドライン</td></tr><tr><td>10. 公表と取引先への報告</td><td>誰に、いつ、何を知らせるか</td><td>厚生労働省の確認表 5-6、経営ガイドライン 指示7</td></tr><tr><td>11. 訓練と見直し</td><td>バックアップから戻す訓練、計画の見直し（年1回以上）</td><td>国家サイバー統括室のガイドライン、事業継続力強化計画の手引き、IPA付録5</td></tr><tr><td>12. お金の備え</td><td>サイバー保険など、復旧の費用をどこから出すか</td><td>事業継続力強化計画の手引き</td></tr></tbody></table></div>
+
+<h2 data-en="RTO AND RPO" class="amber">復旧の目標の決め方：RTOとRPO</h2>
+<p>IPAのガイドライン第4.0版は、事業上重要なシステムについて、目標復旧時間（RTO）と目標復旧時点（RPO）に合わせてバックアップと手順を整え、訓練で確かめるよう書いています。RTOは「何時間で戻すか」、RPOは「どの時点のデータまで戻すか（失ってよいのは何時間分か）」です。</p>
+<p>国家サイバー統括室の「政府機関等における情報システム運用継続計画ガイドライン」（2025年7月）は、システムごとに復旧の優先度を決める例を載せています。</p>
+<div style="overflow-x:auto;"><table class="cmp"><thead><tr><th>復旧の優先度</th><th>止まってよい時間</th></tr></thead><tbody><tr><td>S</td><td>0〜3時間以内</td></tr><tr><td>A</td><td>3時間〜1日以内</td></tr><tr><td>B</td><td>1日〜3日以内</td></tr><tr><td>C</td><td>3日〜1週間以内</td></tr><tr><td>D</td><td>1週間〜2週間以内</td></tr><tr><td>E</td><td>2週間を超えて止まってもよい</td></tr></tbody></table></div>
+<p>同じガイドラインは、RTOを短くするほど対策の費用が高くなること、1つのシステムを複数の業務で使う場合は一番短い業務に合わせること、ログインやDNSのような土台のシステムは業務のシステムより先に戻すことを書いています。IPAの付録5（情報セキュリティ関連規程のサンプル）には、業務システムはRPO 1時間以内・RTO 2時間以内、ファイルサーバーはRPO 24時間以内・RTO 4時間以内という例があります。</p>
+
+<h2 data-en="BACKUP" class="blue">バックアップは「つながっていない場所」に置き、戻す訓練をする</h2>
+<p>警察庁の調査では、被害に遭った会社の大半（116件のうち105件）がバックアップを取っていましたが、戻せたのは99件のうち20件でした。東京都は、オンラインのバックアップも暗号化される可能性があるため、外付けHDDなどのオフラインに定期的に保存するよう書いています。国家サイバー統括室のガイドラインは、バックアップから実際に戻せるかを確かめていない例が多いとして、復旧の訓練を定期的に計画するよう求めています。取り方の詳細は<a href="./backup.html" style="color:#111111;text-decoration:underline;">会社のバックアップの取り方</a>にまとめています。</p>
+
+<h2 data-en="FIRST HOUR" class="amber">起きた直後の手順</h2>
+<ul>
+<li>感染が疑われる機器をネットワークから切り離す。電源は慌てて切らない（記録が消える。警察庁）。</li>
+<li>BCPに書いた責任者と経営者に報告し、使用を止める範囲を決める（厚生労働省の確認表 3-4）。</li>
+<li>保守会社・セキュリティ会社に連絡し、記録を残したまま原因を調べる（<a href="./forensic.html" style="color:#111111;text-decoration:underline;">フォレンジック調査の費用</a>）。</li>
+<li>警察・IPA・個人情報保護委員会への連絡と報告を始める（<a href="./soudan.html" style="color:#111111;text-decoration:underline;">サイバー攻撃の相談窓口</a>）。</li>
+</ul>
+<p>手順の全体は<a href="./sareta.html" style="color:#111111;text-decoration:underline;">サイバー攻撃を受けたら最初にやること</a>と<a href="./incident.html" style="color:#111111;text-decoration:underline;">インシデント対応の流れ</a>にあります。</p>
+
+<h2 data-en="TEMPLATES" class="blue">無料で使える確認表・ひな形</h2>
+<div style="overflow-x:auto;"><table class="cmp"><thead><tr><th>資料</th><th>発行元</th><th>中身</th></tr></thead><tbody><tr><td><a href="https://www.mhlw.go.jp/stf/shingi/0000516275_00006.html" style="color:#111111;text-decoration:underline;" target="_blank" rel="noopener">サイバー攻撃を想定した事業継続計画（BCP）策定の確認表・手引き・ひな形</a></td><td>厚生労働省（2024年6月）</td><td>平時・検知・初動対応・復旧・事後対応の5区分の確認表と、BCPのひな形（Word）。医療機関向けですが、項目の多くは機器の一覧・連絡体制・バックアップなど業種に関係のないものです</td></tr><tr><td><a href="https://www.ipa.go.jp/security/guide/sme/about.html" style="color:#111111;text-decoration:underline;" target="_blank" rel="noopener">中小企業の情報セキュリティ対策ガイドライン 第4.0版</a></td><td>IPA（2026年3月）</td><td>付録5の規程サンプルに「事業中断と事業継続管理」「事業継続計画」とリストア手順書の項。付録8はインシデント対応の手引き</td></tr><tr><td><a href="https://www.chusho.meti.go.jp/keiei/antei/bousai/keizokuryoku.html" style="color:#111111;text-decoration:underline;" target="_blank" rel="noopener">事業継続力強化計画 策定の手引き</a></td><td>中小企業庁（2026年10月）</td><td>サイバー攻撃（ランサムウェア）を想定した記載例つき。認定を受けると低利融資・税制・補助金の加点などの支援がある</td></tr><tr><td><a href="https://www.cyber.go.jp/pdf/policy/general/itbcp1-1_r7.pdf" style="color:#111111;text-decoration:underline;" target="_blank" rel="noopener">政府機関等における情報システム運用継続計画ガイドライン</a></td><td>内閣官房 国家サイバー統括室（2025年7月）</td><td>政府機関向け。復旧の優先度の決め方、委託先との取り決め、訓練の考え方</td></tr></tbody></table></div>
+
+<h2 data-en="CERTIFICATION" class="amber">事業継続力強化計画に、サイバー攻撃を入れて認定を受ける</h2>
+<p>事業継続力強化計画は、中小企業庁が「中小企業のための取り組みやすいBCP」と位置づける認定制度です。策定の手引きには、主なリスクをランサムウェアとした記載例があり、回線を切る手順、対策本部の立ち上げ、発生後24時間以内の被害の把握と第一報、お助け隊サービス・多要素認証・サイバー保険・バックアップの記載まで例が載っています。</p>
+<ul>
+<li>申請は「事業継続力強化計画電子申請システム」から。GビズID（プライムかメンバー）が要ります。</li>
+<li>審査の標準処理期間は45日、計画期間は3年まで。認定を受けると事業者名が中小企業庁のサイトで公表されます。</li>
+<li>認定制度の概要（2026年7月17日版）には、日本政策金融公庫の低利融資（設備資金は基準利率から0.9%引き下げ）、信用保証の別枠、防災・減災設備の税制、補助金の加点などが挙げられています。サイバー対策の機器が税制の対象設備になるかは、概要と手引きの記載からは確かめられませんでした（未確認）。</li>
+</ul>
+<p>IPAのガイドライン第4.0版も、情報セキュリティを考えたBCPを作ればこの制度を使えると紹介しています。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
+  <ol class="steps">
+    <li><div class="s">STEP 1</div><b>ドメインを入れる</b><span>whitehack.jp に会社のドメインを入れる。公開されている記録だけを見る</span></li>
+    <li><div class="s">STEP 2</div><b>見つかった穴を見る</b><span>重大度ごとの件数と、直し方、直すと何が止まるかが出る</span></li>
+    <li><div class="s">STEP 3</div><b>直すかを決める</b><span>自社で直すか、当社に任せるかを無料で相談できる</span></li>
+  </ol>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=bcp" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameのホワイトハックは、BCPの文書を作るサービスではありません。サイバーBCPの1項目めにあたる「外から見える機器とサイトの一覧」を作り、ホームページ・メール・VPN機器など外から入れる穴を見つけて直すところまで引き受けます。警察庁の調査で入口として多いVPN機器やリモートデスクトップも、外から確かめます。スポット診断は5万円から、毎日の診断と毎月の報告のライトは月3万円、穴を当社が直すスタンダードは月15万円です（いずれも税別）。</p>
+
+
+<h2>よくある質問</h2>
+<h3>サイバーBCPとは何ですか？</h3>
+<p>サイバー攻撃で会社のシステムが止まったときに、どの業務をどの順番で、いつまでに戻すかを先に決めておく計画です。警察庁は、調査と復旧の作業や外への説明のしかたが物理的な災害と違うため、サイバー攻撃を想定したBCPが要るとしています。</p>
+<h3>サイバー攻撃を想定したBCPを作っている会社はどのくらいありますか？</h3>
+<p>警察庁の2025年の統計では、ランサムウェアの被害に遭った111件のうち、サイバー攻撃を想定に含むBCPを作っていたのは20件（約18%）でした。44件はBCPがあってもサイバー攻撃を想定しておらず、47件はBCPがありませんでした。</p>
+<h3>サイバーBCPのひな形はありますか？</h3>
+<p>厚生労働省が、サイバー攻撃を想定したBCPの確認表・手引き・ひな形（Word）を公開しています。医療機関向けですが、項目の多くは業種に関係ありません。IPAの中小企業の情報セキュリティ対策ガイドライン第4.0版の付録5にも、事業継続計画の規程のサンプルがあります。</p>
+<h3>RTOとRPOは何ですか？</h3>
+<p>RTO（目標復旧時間）は何時間で戻すか、RPO（目標復旧時点）はどの時点のデータまで戻すかです。IPAの付録5には、業務システムはRPO 1時間以内・RTO 2時間以内、ファイルサーバーはRPO 24時間以内・RTO 4時間以内という例があります。</p>
+<h3>事業継続力強化計画にサイバー攻撃を入れられますか？</h3>
+<p>入れられます。中小企業庁の策定の手引き（2026年10月22日版）は、自然災害に加えてサイバー攻撃への対策を追加した計画の策定を求めていて、ランサムウェアを想定した記載例を載せています。</p>
+
+<div class="sources">
+  <h3>出典（公的機関・各社の公式サイト。2026年12月8日確認）</h3>
+  <ul>
+    <li>警察庁 令和7年におけるサイバー空間をめぐる脅威の情勢等について（2026年3月） <a href="https://www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf" target="_blank" rel="noopener">www.npa.go.jp/publications/statistics/cybersecurity/data/R7/R07_cyber_jousei.pdf</a></li>
+    <li>厚生労働省 医療情報システムの安全管理に関するガイドライン 第7.0版（サイバー攻撃を想定したBCP策定の確認表・手引き・ひな形） <a href="https://www.mhlw.go.jp/stf/shingi/0000516275_00006.html" target="_blank" rel="noopener">www.mhlw.go.jp/stf/shingi/0000516275_00006.html</a></li>
+    <li>IPA 中小企業の情報セキュリティ対策ガイドライン 第4.0版 <a href="https://www.ipa.go.jp/security/guide/sme/about.html" target="_blank" rel="noopener">www.ipa.go.jp/security/guide/sme/about.html</a></li>
+    <li>中小企業庁 事業継続力強化計画 <a href="https://www.chusho.meti.go.jp/keiei/antei/bousai/keizokuryoku.html" target="_blank" rel="noopener">www.chusho.meti.go.jp/keiei/antei/bousai/keizokuryoku.html</a></li>
+    <li>中小企業庁 中小企業BCP策定運用指針 <a href="https://www.chusho.meti.go.jp/bcp/" target="_blank" rel="noopener">www.chusho.meti.go.jp/bcp/</a></li>
+    <li>内閣官房 国家サイバー統括室 政府機関等における情報システム運用継続計画ガイドライン（2025年7月） <a href="https://www.cyber.go.jp/pdf/policy/general/itbcp1-1_r7.pdf" target="_blank" rel="noopener">www.cyber.go.jp/pdf/policy/general/itbcp1-1_r7.pdf</a></li>
+    <li>経済産業省・IPA サイバーセキュリティ経営ガイドライン Ver3.0 <a href="https://www.meti.go.jp/policy/netsecurity/mng_guide.html" target="_blank" rel="noopener">www.meti.go.jp/policy/netsecurity/mng_guide.html</a></li>
+    <li>東京都 中小企業サイバーセキュリティ対策 BCP（事業継続計画） <a href="https://cybersecurity-taisaku.metro.tokyo.lg.jp/glossary/yogokaisetu18/" target="_blank" rel="noopener">cybersecurity-taisaku.metro.tokyo.lg.jp/glossary/yogokaisetu18/</a></li>
+  </ul>
+</div>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=bcp" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./backup.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">会社のバックアップのやり方と費用</div></a>
+    <a href="./incident.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">インシデント対応フローと報告書</div></a>
+    <a href="./sareta.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバー攻撃を受けたら最初にやること</div></a>
+    <a href="./keiei.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバーセキュリティ経営ガイドラインの要点【2026年版】</div></a>
+  </div>
+</div>
+<div class="svc-links" style="max-width:820px;margin:0 auto 3rem;padding:1.5rem 1.6rem;background:#fafbfc;border:1px solid #e5e7eb;border-radius:12px;">
+  <div style="font-size:0.74rem;letter-spacing:0.18em;font-weight:700;color:#555;margin-bottom:0.6rem;">SECURITY &mdash; AIdollargameのセキュリティ</div>
+  <p style="margin:0;font-size:0.92rem;color:#333 !important;line-height:2;">
+    <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=bcp" target="_blank" rel="noopener" style="color:#111111 !important;text-decoration:underline;">whitehack.jp（無料の外部チェック）</a> ／
+    <a href="./" style="color:#111111 !important;text-decoration:underline;">ホワイトハック（セキュリティ担当の代行）</a> ／
+    <a href="./#start" style="color:#111111 !important;text-decoration:underline;">料金と始め方</a> ／
+    <a href="./emergency.html" style="color:#111111 !important;text-decoration:underline;">被害に遭ったときの初動</a>
+  </p>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

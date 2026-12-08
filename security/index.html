@@ -319,6 +319,7 @@ h1,h2,h3,p,li,div,span{word-break:normal;line-break:strict;overflow-wrap:normal}
 .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .faq summary:hover{color:#c81e1e}
 .faq details>div{padding:0 40px 20px 0;color:#4a5365}
+.faq details.more-q{border-bottom:0}.faq details.more-q>summary{color:#c81e1e;font-size:16px;font-weight:700}.faq details.more-q>div{padding:0!important;color:inherit}
 .bar i{display:block;height:100%;width:0;background:#c81e1e;transition:width 1.1s cubic-bezier(.22,.61,.36,1)}
 .in .bar i{width:var(--w)}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.sweep::after,.dot,.term-body .caret{animation:none}.bar i{transition:none}.term-body .tl{opacity:1;transform:none;transition:none}}
@@ -374,7 +375,7 @@ h1,h2,h3,p,li,div,span{word-break:normal;line-break:strict;overflow-wrap:normal}
   <div style="border-top:1px solid #23314f">
     <div class="wrap" style="padding-top:22px;padding-bottom:6px;display:flex;align-items:center;gap:12px">
       <span class="dot"></span>
-      <span class="eyebrow" style="color:#c81e1e">先週、日本で実際に起きたこと</span>
+      <span class="eyebrow" style="color:#c81e1e">2026年10月、日本で実際に起きたこと</span>
     </div>
     <div class="wrap" style="padding-bottom:30px">
       <div class="inc rv" style="border:1px solid #23314f">
@@ -570,24 +571,7 @@ h1,h2,h3,p,li,div,span{word-break:normal;line-break:strict;overflow-wrap:normal}
       <h2 style="margin:0 0 32px;font-size:40px;line-height:1.4;font-weight:900">よくある質問</h2>
     </div>
     <div class="rv faq" style="max-width:900px;border-top:1px solid #e2e5ea">
-      <details><summary>ホワイトハックとは何ですか</summary><div>ホワイトハック（WHITEHACK）は、株式会社AIdollargameが提供するセキュリティ担当の代行サービスです。社内に情シスやセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の脆弱性診断とペネトレーションテストを行い、見つけた穴を当社が直します。無料の外部チェックは whitehack.jp で使えます。</div></details>
-      <details><summary>ホワイトハックは、ペネトレーションテストだけのサービスですか</summary><div>いいえ。ホワイトハックは当社のサービスの名前で、許可をいただいた範囲で攻撃と同じ手順で弱点を探す検査（ペネトレーションテスト）に加えて、見つけた穴を当社が直し、その記録を毎月お渡しするところまでを含みます。</div></details>
-      <details><summary>情シスがいない会社でも頼めますか</summary><div>頼めます。社内に情シスやセキュリティ担当がいない会社が対象です。サイト・メール・VPN機器の脆弱性診断とペネトレーションテストを当社が行い、見つけた穴を当社が直します。セキュリティを任せる社員を1人雇うより安く始められます。</div></details>
-      <details><summary>脆弱性診断とペネトレーションテストは何が違いますか</summary><div>脆弱性診断は、サイトや機器に既に知られている弱点が残っていないかを一覧で確かめる検査です。ペネトレーションテストは、外から実際に入れるかを試す検査です。ホワイトハックは、承諾をいただいた範囲で両方を行い、データの書き換えや削除はしません。</div></details>
-      <details><summary>料金はいくらですか</summary><div>無料の外部チェックは0円です（whitehack.jp にドメインを入れるとその場で結果が出ます）。スポット診断は5万円から、ライトは月3万円、スタンダードは月15万円です。いずれも税別です。サーバーの中の修正や移行は個別にお見積りします。</div></details>
-      <details><summary>どのくらいの規模の会社が対象ですか</summary><div>社内にセキュリティ担当がいない会社です。サイトやITの面倒を見る人がいない会社、取引先からセキュリティの質問票が届く会社、問い合わせフォームや会員ページがある会社、法律事務所や会計事務所のように依頼人の秘密を預かっている会社などです。</div></details>
-      <details><summary>見つけた穴は、誰が直すのですか</summary><div>当社が直します（スタンダード）。直すとメールが届かなくなる、といった影響を先に洗い出し、登録を済ませてから直します。サーバーの中の修正や移行は、内容を見てお見積りします。</div></details>
-      <details><summary>ライトとスタンダードの違いは何ですか</summary><div>ライト（月3万円）は、毎日の診断、変化があった日のお知らせ、毎月の報告までです。スタンダード（月15万円）は、それに加えて見つかった穴を当社が直し、毎月の稼働証明書を発行します。いずれも税別です。</div></details>
-      <details><summary>診断で自社のサイトが止まることはありませんか</summary><div>はじめに見るのは、誰でも見られる記録（証明書の透明性ログ・公開DNS・WHOIS）だけで、貴社のサーバーには接続しません。ペネトレーションテストに進むのは、ドメインの所有確認と書面の承諾が揃ってからです。データの書き換えや削除はしません。</div></details>
-      <details><summary>24時間の監視や、事故が起きたときの対応も頼めますか</summary><div>ご相談に応じます。月額のプランに入っているのは、毎日の診断と、見つけた穴を直すこと、その記録を毎月お渡しすることです。24時間の監視や、事故が起きたときの駆けつけ・調査が必要な場合は、内容を伺って個別にお見積りします。</div></details>
-      <details><summary>サイバー攻撃を全部止めてもらえますか</summary><div>できません。攻撃をゼロにする方法はありません。当社がやるのは、外から入れる穴を見つけて塞ぐことと、やったことを記録に残すことです。</div></details>
-      <details><summary>社員のパソコンにソフトを入れますか</summary><div>入れません。検査はインターネット側から行います。</div></details>
-      <details><summary>他社のサイトを調べてもらえますか</summary><div>できません。調べるのは、お客様ご自身が管理しているサイトとサービスだけです。許可のない検査は不正アクセス禁止法に当たります。</div></details>
-      <details><summary>どのくらいで始められますか</summary><div>無料の外部チェックは、ドメインを入れればその場で結果が出ます。スポット診断と月額のプランは、申込書と承諾書、ドメインの所有確認が揃ってから始めます。</div></details>
-      <details><summary>当社自身のセキュリティ対策は？</summary><div>当社は2026年11月に、IPA（情報処理推進機構）の SECURITY ACTION で二つ星（★★）を自己宣言しました。「5分でできる！情報セキュリティ自社診断」を実施し、情報セキュリティ基本方針（<a href="./policy.html" style="color:#0b1220;text-decoration:underline">aidollargame.com/security/policy.html</a>）を公開しています。社内のメールのドメインには、なりすましメールを受け取り拒否させる DMARC（p=reject）を入れています。</div></details>
-      <details><summary>株式会社AIdollargameはセキュリティ会社ですか？</summary><div>はい。株式会社AIdollargameは、社内にセキュリティ担当がいない中小企業向けのサイバーセキュリティ会社です。セキュリティ担当の代行サービス「ホワイトハック」で、脆弱性診断・ペネトレーションテストと、見つけた穴の修正を月額で引き受けています。あわせて、AIの導入支援と自社開発のAIの提供も行っています。</div></details>
-      <details><summary>ホワイトハックとホワイトハッカーは同じですか？</summary><div>違います。ホワイトハッカーは、守る目的で攻撃の技術を使う人を指す言葉です。ホワイトハック（WHITEHACK）は人や技術者の集団の呼び名ではなく、社内にセキュリティ担当がいない中小企業に代わって、サイト・メール・VPN機器の穴を見つけ、当社が直すところまで引き受ける株式会社AIdollargameのサービスの名前です。</div></details>
-      <details><summary>途中でやめられますか</summary><div>やめられます。それまでにお渡しした診断書と稼働証明書は、そのままお使いいただけます。</div></details>
+      <details><summary>ホワイトハックとは何ですか</summary><div>ホワイトハック（WHITEHACK）は、株式会社AIdollargameが提供するセキュリティ担当の代行サービスです。社内に情シスやセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の脆弱性診断とペネトレーションテストを行い、見つけた穴を当社が直します。無料の外部チェックは whitehack.jp で使えます。</div></details><details><summary>料金はいくらですか</summary><div>無料の外部チェックは0円です（whitehack.jp にドメインを入れるとその場で結果が出ます）。スポット診断は5万円から、ライトは月3万円、スタンダードは月15万円です。いずれも税別です。サーバーの中の修正や移行は個別にお見積りします。</div></details><details><summary>見つけた穴は、誰が直すのですか</summary><div>当社が直します（スタンダード）。直すとメールが届かなくなる、といった影響を先に洗い出し、登録を済ませてから直します。サーバーの中の修正や移行は、内容を見てお見積りします。</div></details><details><summary>診断で自社のサイトが止まることはありませんか</summary><div>はじめに見るのは、誰でも見られる記録（証明書の透明性ログ・公開DNS・WHOIS）だけで、貴社のサーバーには接続しません。ペネトレーションテストに進むのは、ドメインの所有確認と書面の承諾が揃ってからです。データの書き換えや削除はしません。</div></details><details><summary>24時間の監視や、事故が起きたときの対応も頼めますか</summary><div>ご相談に応じます。月額のプランに入っているのは、毎日の診断と、見つけた穴を直すこと、その記録を毎月お渡しすることです。24時間の監視や、事故が起きたときの駆けつけ・調査が必要な場合は、内容を伺って個別にお見積りします。</div></details><details><summary>途中でやめられますか</summary><div>やめられます。それまでにお渡しした診断書と稼働証明書は、そのままお使いいただけます。</div></details><details class="more-q"><summary>ほかの質問を見る（12件）</summary><div class="faq" style="border-top:0;padding:0"><details><summary>ホワイトハックは、ペネトレーションテストだけのサービスですか</summary><div>いいえ。ホワイトハックは当社のサービスの名前で、許可をいただいた範囲で攻撃と同じ手順で弱点を探す検査（ペネトレーションテスト）に加えて、見つけた穴を当社が直し、その記録を毎月お渡しするところまでを含みます。</div></details><details><summary>情シスがいない会社でも頼めますか</summary><div>頼めます。社内に情シスやセキュリティ担当がいない会社が対象です。サイト・メール・VPN機器の脆弱性診断とペネトレーションテストを当社が行い、見つけた穴を当社が直します。セキュリティを任せる社員を1人雇うより安く始められます。</div></details><details><summary>脆弱性診断とペネトレーションテストは何が違いますか</summary><div>脆弱性診断は、サイトや機器に既に知られている弱点が残っていないかを一覧で確かめる検査です。ペネトレーションテストは、外から実際に入れるかを試す検査です。ホワイトハックは、承諾をいただいた範囲で両方を行い、データの書き換えや削除はしません。</div></details><details><summary>どのくらいの規模の会社が対象ですか</summary><div>社内にセキュリティ担当がいない会社です。サイトやITの面倒を見る人がいない会社、取引先からセキュリティの質問票が届く会社、問い合わせフォームや会員ページがある会社、法律事務所や会計事務所のように依頼人の秘密を預かっている会社などです。</div></details><details><summary>ライトとスタンダードの違いは何ですか</summary><div>ライト（月3万円）は、毎日の診断、変化があった日のお知らせ、毎月の報告までです。スタンダード（月15万円）は、それに加えて見つかった穴を当社が直し、毎月の稼働証明書を発行します。いずれも税別です。</div></details><details><summary>サイバー攻撃を全部止めてもらえますか</summary><div>できません。攻撃をゼロにする方法はありません。当社がやるのは、外から入れる穴を見つけて塞ぐことと、やったことを記録に残すことです。</div></details><details><summary>社員のパソコンにソフトを入れますか</summary><div>入れません。検査はインターネット側から行います。</div></details><details><summary>他社のサイトを調べてもらえますか</summary><div>できません。調べるのは、お客様ご自身が管理しているサイトとサービスだけです。許可のない検査は不正アクセス禁止法に当たります。</div></details><details><summary>どのくらいで始められますか</summary><div>無料の外部チェックは、ドメインを入れればその場で結果が出ます。スポット診断と月額のプランは、申込書と承諾書、ドメインの所有確認が揃ってから始めます。</div></details><details><summary>当社自身のセキュリティ対策は？</summary><div>当社は2026年11月に、IPA（情報処理推進機構）の SECURITY ACTION で二つ星（★★）を自己宣言しました。「5分でできる！情報セキュリティ自社診断」を実施し、情報セキュリティ基本方針（<a href="./policy.html" style="color:#0b1220;text-decoration:underline">aidollargame.com/security/policy.html</a>）を公開しています。社内のメールのドメインには、なりすましメールを受け取り拒否させる DMARC（p=reject）を入れています。</div></details><details><summary>株式会社AIdollargameはセキュリティ会社ですか？</summary><div>はい。株式会社AIdollargameは、社内にセキュリティ担当がいない中小企業向けのサイバーセキュリティ会社です。セキュリティ担当の代行サービス「ホワイトハック」で、脆弱性診断・ペネトレーションテストと、見つけた穴の修正を月額で引き受けています。あわせて、AIの導入支援と自社開発のAIの提供も行っています。</div></details><details><summary>ホワイトハックとホワイトハッカーは同じですか？</summary><div>違います。ホワイトハッカーは、守る目的で攻撃の技術を使う人を指す言葉です。ホワイトハック（WHITEHACK）は人や技術者の集団の呼び名ではなく、社内にセキュリティ担当がいない中小企業に代わって、サイト・メール・VPN機器の穴を見つけ、当社が直すところまで引き受ける株式会社AIdollargameのサービスの名前です。</div></details></div></details>
     </div>
   </div>
 </section>

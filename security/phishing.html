@@ -642,7 +642,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h3>Google Workspace</h3>
 <ul><li>管理コンソールの［アプリ］→［Google Workspace］→［Gmail］→［安全］に、添付ファイル、リンクと外部画像、なりすましと認証の3つの保護があります。なりすましと認証には、自社のドメインに似たドメイン、社員の名前をかたる社外からのメール、SPFやDKIMで認証されないメールへの保護があり、既定の動作は「受信トレイに残して警告を表示」です。「迷惑メールに移動」「検疫」に変えられ、「今後のおすすめ設定の自動適用」をオンにすると新しい保護も自動で入ります。</li><li>［迷惑メール、フィッシング、不正なソフトウェア］では、「積極的に迷惑メールに分類する」や管理者の検疫を選べます。承認済み送信者のリストに入れた相手のメールは迷惑メールのフィルターを通らずに受信トレイに届くため、Google は信頼できる送信者だけを入れるよう注意しています。「すべての受信メールにフィルタを適用しない」設定は推奨されていません。</li><li>社員は Gmail でメールを開き、返信アイコンの横のメニューから［フィッシングを報告］を選びます。間違えた場合は［フィッシングではないことを報告］で戻せます。</li></ul>
 <h2 id="s8" data-en="SPF DKIM CHECK" class="amber">自社のドメインのSPF・DKIMを無料で確かめる方法</h2>
-<p>ここまでは届いたメールへの対策でした。もう1つ確かめておくのが、自社の名前で偽メールを出されない状態か、です。警察庁は事業者に、送信ドメイン認証（SPF・DKIM・DMARC）の導入を求めています。DMARCの設定と頼み先は<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC設定代行の料金比較</a>に、中小企業の導入率は<a href="./dmarc-chosa.html" style="color:#111111;text-decoration:underline;">1,571ドメインの調査</a>に書いたので、ここではSPFとDKIMが入っているかを自分で確かめる手順を書きます。</p>
+<p>ここまでは届いたメールへの対策でした。もう1つ確かめておくのが、自社の名前で偽メールを出されない状態か、です。警察庁は事業者に、送信ドメイン認証（SPF・DKIM・DMARC）の導入を求めています。DMARCの設定と頼み先は<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARCの設定代行・運用代行の料金比較</a>に、中小企業の導入率は<a href="./dmarc-chosa.html" style="color:#111111;text-decoration:underline;">1,571ドメインの調査</a>に書いたので、ここではSPFとDKIMが入っているかを自分で確かめる手順を書きます。</p>
 <h3>SPFとDKIMとは（分かりやすく）</h3>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>仕組み</th><th>何を確かめるか</th><th>どこに書いてあるか</th></tr></thead><tbody><tr><td class="n">SPF</td><td>そのドメインの名前でメールを送ってよいサーバーかを、送ってきたサーバーのIPアドレスで確かめる</td><td>ドメインのDNSに「v=spf1」で始まるTXTの記録を1つ置く</td></tr><tr><td class="n">DKIM</td><td>メールに付けた電子署名で、送った会社が本物か、途中で書き換えられていないかを確かめる</td><td>「セレクタ名._domainkey.ドメイン」に公開鍵を置く。Microsoft 365 はCNAME、Google Workspace はTXT</td></tr><tr><td class="n">DMARC</td><td>SPFかDKIMが差出人のドメインと一致して合格したかを見て、不合格のメールをどう扱うかを送る会社が指定する</td><td>「_dmarc.ドメイン」にTXTの記録を置く</td></tr></tbody></table></div>
 <h3>方法1：Google管理者ツールボックス（ブラウザだけで使える）</h3>
@@ -711,7 +711,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h3>迷惑メールが対策しても来ます。会社として次に何をしますか？</h3>
 <p>サイトに載せている代表アドレスは問い合わせフォームに置き換えるか、載せるならアドレスの近くに広告メールの送信を拒否する旨を書きます（迷惑メール相談センター）。Microsoft 365は事前設定されたセキュリティポリシーのStandardかStrict、Google Workspaceは管理コンソールのGmailの［安全］の保護をオンにします。すり抜けたメールは社員が［フィッシング詐欺の報告］や［フィッシングを報告］のボタンで報告し、判定の材料にします。</p>
 <h3>メールセキュリティとは？製品にはどんな種類がありますか？</h3>
-<p>メールセキュリティは、届くメールから偽メールやウイルス付きのメールを止める対策と、自社の名前で偽メールを出させない対策の2つに分かれます。前者は、Microsoft 365に含まれるExchange Online Protectionと追加のDefender for Office 365（Plan 1は1ユーザー月2ドル、年払い）、Google WorkspaceのGmailの保護設定などで、社員の報告ボタンや訓練も入ります。後者は製品を買うものではなく、自社のドメインのDNSにSPF・DKIM・DMARCを設定するもので、設定の頼み先は<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC設定代行の料金比較</a>にまとめました。</p>
+<p>メールセキュリティは、届くメールから偽メールやウイルス付きのメールを止める対策と、自社の名前で偽メールを出させない対策の2つに分かれます。前者は、Microsoft 365に含まれるExchange Online Protectionと追加のDefender for Office 365（Plan 1は1ユーザー月2ドル、年払い）、Google WorkspaceのGmailの保護設定などで、社員の報告ボタンや訓練も入ります。後者は製品を買うものではなく、自社のドメインのDNSにSPF・DKIM・DMARCを設定するもので、設定の頼み先は<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARCの設定代行・運用代行の料金比較</a>にまとめました。</p>
 
 <h3>フィッシング詐欺のリンクをクリックしてしまったら？クリックしただけで被害はありますか？</h3>
 <p>リンクを押してページを開いただけで、何も入力せず、何もダウンロードしていなければ、IDやカード番号を渡したことにはなりません。フィッシングサイトは、入力させた情報を盗む仕組みだからです（フィッシング対策協議会の定義）。ただし、ファイルを保存して開いた、アプリを入れた、画面の指示どおりにキーを操作した場合は、マルウェアの感染を疑い、パソコンをネットワークから外します。会社のパソコンなら、開いたメールを社内の報告窓口に知らせます。</p>

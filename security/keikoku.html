@@ -57,7 +57,7 @@
  "headline": "「なりすましメールの可能性があります」と出る理由と、送った会社が直すこと（Gmail・Yahoo!メール・Outlook・ドコモ・au）",
  "description": "ドコモメール（2025年1月〜）やauメール（2026年3月〜）、Yahoo!メール、Gmail、Outlookは、送信ドメイン認証に成功しないメールに警告を出す。各社の公式ヘルプにある条件と表示、DMARC failの意味、警告を出さないために送る側（自社）がSPF・DKIM・DMARCでやることを、公式の事実だけでまとめた。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-11-24",
+ "dateModified": "2026-12-09",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -295,6 +295,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   <img src="../articles/ipa-soudan-access-kyoka-2026-hero.webp" width="768" height="1024" fetchpriority="high" decoding="async" alt="鍵と錠前の図（1930年代の水彩画）" style="width:100%;height:auto;border-radius:14px;display:block;">
 </figure>
 
+<div class="answer"><b>結論</b>「なりすましメールの可能性があります」は、メールの送り主のドメインが本物かを確かめる仕組み（送信ドメイン認証。ドコモはDMARCを使う）で確認できなかったときに、ドコモ・au・Yahoo!メール・Gmailなどが出す警告です。本当に他人がなりすましている場合と、正規の会社がSPF・DKIM・DMARCを設定していない場合の、両方で出ます。受け取った人は、リンクと添付を開かずに、送り主に別の連絡先で確かめます。送った会社は、自社のドメインにSPF・DKIM・DMARCを設定します。</div>
 <div class="disclosure">
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
@@ -303,6 +304,14 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <div class="kadai"><p class="q">こんな困りごとはありませんか？</p><div class="qe">自社のメールに警告が出た会社が止まるところ</div><div class="g"><div class="c"><div class="t">取引先に警告が出る</div><div class="e">WARNING</div><ul><li>自社のメールに「なりすまし」の警告が出ると言われた</li><li>迷惑メールに入って読まれていない</li></ul></div><div class="c"><div class="t">どこを直せばいいか分からない</div><div class="e">DNS</div><ul><li>SPF・DKIM・DMARC が何か分からない</li><li>ドメインの管理画面に入れる人がいない</li></ul></div><div class="c"><div class="t">直すと止まるのが怖い</div><div class="e">RISK</div><ul><li>設定を変えると、請求書メールが届かなくなりそう</li><li>メール配信サービスや予約システムも自社の名前で送っている</li></ul></div></div></div>
 
+<h2 id="s0" data-en="IF YOU RECEIVED" class="amber">受け取ったメールに警告が出たとき：開く前に確かめること</h2>
+<p>ドコモの公式ページ（2026年12月9日確認）は、警告を2種類に分けています。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>ドコモメールの表示</th><th>意味（ドコモの説明）</th><th>受け取った人がすること</th></tr></thead><tbody>
+<tr><td class="n">なりすましメールの可能性がある場合：「送信ドメイン認証に失敗しているメールです。」</td><td>無関係の企業などのドメインになりすまして送られた可能性がある。フィッシング詐欺の可能性がある</td><td>リンクを押さない、添付を開かない、IDやカード番号を入れない。本物か確かめたいときは、メールに書かれていない連絡先（公式サイトや、以前から知っている電話番号）で送り主に聞く</td></tr>
+<tr><td class="n">メールの送信元の正当性が確認できない場合：「送信ドメイン認証が導入されていないメールです。」</td><td>送り主が送信ドメイン認証を入れていない。送信元で導入が必要</td><td>同じく注意して扱う。取引先からのメールなら、相手に「送信ドメイン認証（SPF・DKIM・DMARC）を設定してほしい」と伝える</td></tr>
+</tbody></table></div>
+<p>警告は、送り主のドメインの設定で決まります。メールの中身が安全かどうかを、携帯会社が調べた結果ではありません（ドコモの注意事項）。正規の会社からのメールでも、その会社が設定をしていなければ警告が出ます。ドコモの説明は<a href="https://www.docomo.ne.jp/info/spam_mail/spoofing_warning/" target="_blank" rel="noopener">なりすましメール警告表示（NTTドコモ）</a>にあります。</p>
+<p>自社のメールに警告が出ると言われた会社は、下の「送る側（自社）がやること」と「取引先やお客様から「警告が出た」と言われたときの確かめ方」を見てください。自社のドメインの設定は、<a href="./mailcheck.html">DMARC・SPFのチェック</a>で無料で確かめられます。</p>
 <h2 id="s1" data-en="WHO WARNS" class="blue">どのメールサービスが、どんな時に警告を出すか</h2>
 <div class="tblwrap">
 <table class="cmp">

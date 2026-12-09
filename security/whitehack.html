@@ -419,6 +419,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </style>
 <style id="h1-wrap">h1{word-break:keep-all;overflow-wrap:anywhere}</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="answer-list">.answer ul{margin:.5rem 0 .3rem;padding-left:1.2rem}.answer li{margin:.25rem 0}.answer p{margin:.4rem 0 0}</style>
 </head>
 <body>
 <nav>
@@ -442,6 +444,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <p>ホワイトハック（WHITEHACK）は、株式会社AIdollargameが2026年11月に始めたセキュリティのサービスの名前です。人を指す「ホワイトハッカー」（会社の許可を得て、悪用する人と同じ手口で穴を探す技術者）とは別の言葉で、このページはその当社のサービスの説明です。社内に情シスやセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>とペネトレーションテストを行い、見つけた穴を当社が直します。</p>
 
+<div class="answer"><b>結論</b><ul><li>ホワイトハックは、株式会社AIdollargameが2026年11月に始めた、情シスやセキュリティ担当がいない中小企業向けのセキュリティ担当の代行サービスです。</li><li>サイト・メール・VPN機器を外から試し（脆弱性診断・ペネトレーションテスト）、見つけた穴を当社が直し、直ったかを確かめ直すところまで月額で引き受けます。</li><li>料金は、スポット診断5万円〜、ライト月3万円（毎日の診断と毎月の報告）、スタンダード月15万円（当社が直すところまで）。いずれも税別です。</li><li>公開されている記録だけを見る外部チェックは、whitehack.jp で無料で使えます。</li></ul></div>
 <details class="toc"><summary>この記事の目次（7）</summary><ol><li><a href="#s1">ホワイトハックがやること</a></li><li><a href="#s2">ホワイトハック診断とは</a></li><li><a href="#s3">診断の流れと、受け取る物</a></li><li><a href="#s4">料金</a></li><li><a href="#s5">ご相談に応じて引き受けること</a></li><li><a href="#s6">当社自身のセキュリティ対策</a></li><li><a href="#s7">似た言葉との違い</a></li></ol></details><h2 id="s1" data-en="WHAT IT DOES" class="blue">ホワイトハックがやること</h2>
 <ol>
   <li>無料の外部チェック（whitehack.jp）: ドメインを入れると、公開されている記録（証明書の透明性ログ・公開DNS・WHOIS）だけを見て、なりすましメールの対策、証明書、ドメインの期限、外に出ているサブドメインを確かめます。この段階では相手のサーバーに接続しません。</li>

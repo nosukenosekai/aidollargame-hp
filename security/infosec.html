@@ -530,7 +530,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h2 id="s3" data-en="SEVEN ELEMENTS" class="blue">情報セキュリティの7要素：JIS Q 27000の注記にある4つ</h2>
 <p>「情報セキュリティの7要素」は、3要素に、真正性、責任追跡性、否認防止、信頼性の4つを足したものです。JIS Q 27000（2014年版）は、情報セキュリティの定義の注記で「真正性、責任追跡性、否認防止、信頼性などの特性を含めることもある」と書いています（JIPDECの資料に引用）。つまり4つは「含めることもある」もので、規格が必ず守るよう求めている7項目の一覧ではありません。それでも、取引先のチェックシートや資格試験でよく聞かれるので、中身を知っておくと答えやすくなります。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>要素</th><th>分かりやすく言うと</th><th>会社での例</th><th>守るための仕組みの例</th></tr></thead><tbody>
-<tr><td class="n">真正性（Authenticity）</td><td>相手や情報が、名乗っているとおりの本物であること</td><td>「社長」から届いた振込指示のメールが、本当に社長が送ったものか</td><td>多要素認証、送信ドメイン認証（SPF・DKIM・<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC</a>）、電子署名</td></tr>
+<tr><td class="n">真正性（Authenticity）</td><td>相手や情報が、名乗っているとおりの本物であること</td><td>「社長」から届いた振込指示のメールが、本当に社長が送ったものか</td><td>多要素認証、送信ドメイン認証（SPF・DKIM・<a href="./dmarctoha.html" style="color:#111111;text-decoration:underline;">DMARC</a>）、電子署名</td></tr>
 <tr><td class="n">責任追跡性（Accountability）</td><td>誰がいつ何をしたかを、後から追えること</td><td>顧客データを書き出したのは誰か、退職前に何をダウンロードしたか</td><td>1人1つのID（共有IDを使わない）、操作やアクセスの記録（ログ）を残す</td></tr>
 <tr><td class="n">否認防止（Non-repudiation）</td><td>やったことを「やっていない」と言い逃れできないこと</td><td>取引先が「その注文は出していない」と言ったときに、注文の事実を示せる</td><td>電子署名、タイムスタンプ、送受信の記録</td></tr>
 <tr><td class="n">信頼性（Reliability）</td><td>システムが決められたとおりに、いつも同じ結果を出すこと</td><td>会計ソフトが同じ入力に毎回同じ計算結果を返す。夜間のバックアップが毎日きちんと終わる</td><td>テスト、更新の管理、障害の監視、バックアップが戻せるかの定期確認</td></tr>

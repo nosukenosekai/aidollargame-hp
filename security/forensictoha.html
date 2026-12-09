@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>フォレンジック（デジタルフォレンジック）とは？意味と調査の流れ、会社が頼む場面と費用 | AIdollargame</title>
+<meta name="description" content="フォレンジック（デジタルフォレンジック、フォレンジックス）の意味を、IPAの情報セキュリティサービス基準適合サービスリストの区分とNISTのSP 800-86から説明。会社が頼む3つの場面、相談・保全・解析・報告の流れ、自社で触ってはいけない理由、記録が消える期間、費用の目安（機器1台49,800円〜、事故全体で300万〜400万円のイメージ）まで。">
+<meta name="author" content="AIdollargame 編集部">
+<meta name="theme-color" content="#0a1238">
+<link rel="canonical" href="https://aidollargame.com/security/forensictoha.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社AIdollargame">
+<meta property="og:title" content="フォレンジック（デジタルフォレンジック）とは？意味と調査の流れ、会社が頼む場面と費用">
+<meta property="og:description" content="フォレンジック（デジタルフォレンジック、フォレンジックス）の意味を、IPAの情報セキュリティサービス基準適合サービスリストの区分とNISTのSP 800-86から説明。会社が頼む3つの場面、相談・保全・解析・報告の流れ、自社で触ってはいけない理由、記録が消える期間、費用の目安（機器1台49,800円〜、事故全体で300万〜400万円のイメージ）まで。">
+<meta property="og:url" content="https://aidollargame.com/security/forensictoha.html">
+<meta property="og:image" content="https://aidollargame.com/og-default.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="article:published_time" content="2026-12-09">
+<meta property="article:author" content="AIdollargame 編集部">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="フォレンジックとは">
+<meta name="twitter:description" content="フォレンジック（デジタルフォレンジック、フォレンジックス）の意味を、IPAの情報セキュリティサービス基準適合サービスリストの区分とNISTのSP 800-86から説明。会社が頼む3つの場面、相談・保全・解析・報告の流れ、自社で触ってはいけない理由、記録が消える期間、費用の目安（機器1台49,800円〜、事故全体で300万〜400万円のイメージ）まで。">
+<meta name="twitter:image" content="https://aidollargame.com/og-default.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ホーム",
+   "item": "https://aidollargame.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "ホワイトハック",
+   "item": "https://aidollargame.com/security/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "フォレンジックとは",
+   "item": "https://aidollargame.com/security/forensictoha.html"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "フォレンジック（デジタルフォレンジック）とは？意味と調査の流れ、会社が頼む場面と費用",
+ "description": "フォレンジック（デジタルフォレンジック、フォレンジックス）の意味を、IPAの情報セキュリティサービス基準適合サービスリストの区分とNISTのSP 800-86から説明。会社が頼む3つの場面、相談・保全・解析・報告の流れ、自社で触ってはいけない理由、記録が消える期間、費用の目安（機器1台49,800円〜、事故全体で300万〜400万円のイメージ）まで。",
+ "datePublished": "2026-12-09",
+ "dateModified": "2026-12-09",
+ "author": {
+  "@type": "Organization",
+  "name": "AIdollargame 編集部",
+  "url": "https://aidollargame.com/security/editorial.html"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AIdollargame",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://aidollargame.com/og-default.png"
+  },
+  "url": "https://aidollargame.com/company.html",
+  "sameAs": [
+   "https://whitehack.jp/"
+  ]
+ },
+ "mainEntityOfPage": "https://aidollargame.com/security/forensictoha.html",
+ "image": "https://aidollargame.com/og-default.png",
+ "inLanguage": "ja",
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "フォレンジック"
+  },
+  {
+   "@type": "Thing",
+   "name": "フォレンジックとは"
+  },
+  {
+   "@type": "Thing",
+   "name": "デジタルフォレンジック"
+  },
+  {
+   "@type": "Thing",
+   "name": "フォレンジック調査"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "フォレンジックとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "パソコンやサーバー、スマートフォンに残った記録を、証拠として使える形で保全して調べ、いつ何が起きたかを明らかにする調査です。デジタルフォレンジックとも呼びます。NISTのSP 800-86は、手順を収集・検査・分析・報告の4段階に分けています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "フォレンジックとフォレンジックスは違うものですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "同じものです。英語のforensics（法廷で使える証拠を扱う）をカタカナにしたときの書き方の違いで、会社のセキュリティの話ではデジタルフォレンジックを指します。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "フォレンジック調査の費用はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "公式に料金を出している株式会社リプラスでは、機器1台の初期調査が49,800円から、総合調査が249,800円（税別）です。IPAの調査が引くJNSAの資料では、事故原因・被害範囲の調査費用のイメージは300万〜400万円です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "フォレンジック調査はどこに頼めばいいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "IPAが、経済産業省の情報セキュリティサービス基準に合うデジタルフォレンジックサービスの一覧を公開しています。サイバー保険に入っていれば、保険会社が紹介する調査会社も選べます。"
+   }
+  }
+ ]
+}
+</script>
+
+<style>
+html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
+h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-phrase;text-wrap:pretty}
+  :root{--cyan:#00d8ff;--blue:#000;--accent:#ff5757;--dark:#0a1238;--text:#eef3ff;--muted:#9aa8d0;--grad:linear-gradient(135deg,#00d8ff,#000);}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;background:#0a1238;}
+  body{background:linear-gradient(180deg,#0a1238 0%,#0c1542 50%,#0a1340 100%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;overflow-x:hidden;line-height:1.8;}
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 3rem;background:rgba(6,9,26,0.88);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,245,255,0.1);}
+  .logo{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:1.4rem;font-weight:700;color:white;text-decoration:none;}
+  .logo .ai{color:var(--cyan);text-shadow:0 0 20px rgba(0,245,255,0.6);} .logo .heart-i{position:relative;display:inline-block;line-height:1;color:#ff5757 !important;} .logo .heart-i::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:0.42em;line-height:1;color:#ff5757 !important;pointer-events:none;}
+  .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
+  .nav-back:hover{color:var(--cyan);}
+  .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
+  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
+  .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
+  .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
+  .body h3{font-size:1.12rem;font-weight:800;margin:2.2rem 0 0.8rem;line-height:1.5;}
+  .body p{font-size:1.06rem;color:rgba(238,243,255,0.85);line-height:1.9;margin-bottom:1.4rem;}
+  .body strong{color:#fff;font-weight:700;}
+  .body ul,.body ol{padding-left:1.5rem;margin-bottom:1.4rem;}
+  .body li{font-size:1.02rem;color:rgba(238,243,255,0.85);line-height:1.8;margin-bottom:0.4rem;}
+  .body blockquote{border-left:3px solid var(--accent);padding:1.2rem 1.5rem;margin:2rem 0;background:rgba(255,87,87,0.06);border-radius:0 6px 6px 0;}
+  .body blockquote p{margin-bottom:0;font-style:italic;color:var(--text);font-size:1.05rem;}
+  .tblwrap{overflow-x:auto;margin:1.5rem 0 2rem;-webkit-overflow-scrolling:touch;}
+  table.cmp{border-collapse:collapse;width:100%;min-width:720px;font-size:0.92rem;line-height:1.6;}
+  table.cmp th,table.cmp td{border:1px solid #e5e7eb;padding:0.7rem 0.8rem;text-align:left;vertical-align:top;}
+  table.cmp th{background:#f3f4f6;font-weight:700;white-space:nowrap;}
+  table.cmp td.n{white-space:nowrap;font-weight:700;}
+  table.cmp tr.self td{background:#f4f4f4;}
+  .note{font-size:0.86rem;color:#555 !important;margin-top:-1rem;margin-bottom:2rem;}
+  .disclosure{border:1px solid #e5e7eb;background:#fafbfc;border-radius:10px;padding:1.2rem 1.4rem;margin:0 0 2.4rem;font-size:0.95rem;line-height:1.8;}
+  .sources{margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08);}
+  .sources h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.7rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:1rem;}
+  .sources li{font-size:0.82rem;line-height:1.7;margin-bottom:0.5rem;}
+  .sources a{color:var(--muted);text-decoration:underline;}
+  .cta{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(0,216,255,0.2);border-radius:10px;padding:3rem;margin:4rem 0 0;text-align:center;}
+  .cta h3{font-size:1.3rem;font-weight:900;margin-bottom:0.8rem;}
+  .cta p{color:var(--muted);font-size:0.9rem;margin-bottom:2rem;}
+  .btn{display:inline-flex;align-items:center;gap:0.6rem;padding:0.9rem 2rem;color:#001428;font-weight:700;font-size:0.9rem;border-radius:8px;background:linear-gradient(110deg,#00d8ff 0%,#000 50%,#00d8ff 100%);background-size:220% 100%;text-decoration:none;transition:transform 0.25s,box-shadow 0.4s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px -8px rgba(0,216,255,0.6);}
+  .related{max-width:800px;margin:0 auto;padding:0 2rem 6rem;}
+  .related h3{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;letter-spacing:0.3em;color:var(--muted);margin-bottom:1.5rem;}
+  .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;}
+  .rcard{background:linear-gradient(180deg,rgba(28,38,80,0.9),rgba(16,24,60,0.95));border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:1.4rem;text-decoration:none;color:inherit;transition:all 0.3s;display:block;}
+  .rcard:hover{border-color:rgba(0,216,255,0.35);transform:translateY(-4px);}
+  .rcard .rt{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.65rem;color:var(--cyan);margin-bottom:0.5rem;}
+  .rcard .rttl{font-size:0.88rem;font-weight:700;line-height:1.5;}
+  footer{border-top:1px solid rgba(255,255,255,0.08);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:rgba(6,9,26,0.6);}
+  .fc{font-size:0.75rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;}
+  @media(max-width:768px){nav{padding:1rem 1.2rem;}.hero,.body,.related{padding-left:1.2rem;padding-right:1.2rem;}footer{padding:2rem 1.5rem;}}
+
+/* ============ LIGHT THEME OVERRIDE ============ */
+html { background:#ffffff !important; }
+body { background:#ffffff !important; color:#000 !important; }
+body::before { display:none !important; }
+nav { background:rgba(255,255,255,0.92) !important; border-bottom:1px solid #e5e7eb !important; }
+.logo { color:#000 !important; }
+.logo .ai { color:#000 !important; text-shadow:none !important; }
+.nav-back { color:#000 !important; }
+.hero h1, h1, h2, h3 { color:#000 !important; }
+.hero p, p { color:#000 !important; }
+.body li { color:#000 !important; }
+.body strong { color:#000 !important; }
+.body h2 { border-left-color:#000 !important; }
+blockquote { background:#fafbfc !important; border-left-color:#000 !important; color:#000 !important; }
+blockquote p { color:#000 !important; }
+.meta { color:#000 !important; border-bottom-color:#e5e7eb !important; }
+.sources { border-top-color:#e5e7eb !important; }
+.sources h3, .sources a { color:#444 !important; }
+.cta { background:#fafbfc !important; border:1px solid #e5e7eb !important; }
+.cta p { color:#333 !important; }
+.btn { background:#000 !important; color:#fff !important; }
+.related h3 { color:#000 !important; }
+.rcard { background:#ffffff !important; border:1px solid #e5e7eb !important; color:#000 !important; }
+.rcard .rt { color:#111111 !important; }
+.rcard .rttl { color:#000 !important; }
+footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
+footer a { color:#000 !important; }
+.fc { color:#000 !important; }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* ホワイトハック系の記事。/security/ と同じ配色(白・文字#333・赤#EE3524・山吹#C87409・青#157CA5) */
+:root{--wh-ink:#333;--wh-sub:#6B7280;--wh-line:#E3E5E9;--wh-soft:#F5F6F8;--wh-red:#EE3524;--wh-amber:#C87409;--wh-blue:#157CA5;--wh-grad:linear-gradient(90deg,#F20045 0%,#FF6F00 100%)}
+body{font-family:Montserrat,"Noto Sans JP","Hiragino Sans","ヒラギノ角ゴシック",system-ui,sans-serif !important;color:var(--wh-ink) !important}
+.hero h1, h1{color:var(--wh-ink) !important;font-weight:800;letter-spacing:0.01em}
+.hero .en{font-family:Montserrat,sans-serif;font-weight:700;font-size:0.8rem;letter-spacing:0.16em;color:var(--wh-blue);margin-bottom:0.9rem}
+.body p,.body li,p{color:var(--wh-ink) !important}
+.body h2{border-left:none !important;padding-left:0;margin-top:4rem;color:var(--wh-ink) !important;font-weight:800}
+.body h2[data-en]::before{content:attr(data-en);display:block;font-family:Montserrat,sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:0.16em;color:var(--wh-red);margin-bottom:0.35rem}
+.body h2[data-en].blue::before{color:var(--wh-blue)} .body h2[data-en].amber::before{color:var(--wh-amber)}
+table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
+.disclosure{background:var(--wh-soft) !important;border-color:var(--wh-line) !important}
+.btn{background:var(--wh-grad) !important;color:#fff !important;border-radius:4px !important;font-weight:700}
+.kadai{background:var(--wh-soft);border-radius:6px;padding:2rem 1.6rem;margin:2.6rem 0}
+.kadai .q{font-size:1.4rem;font-weight:800;text-align:center;margin:0 0 0.2rem}
+.kadai .qe{font-family:Montserrat,sans-serif;font-size:0.76rem;font-weight:700;letter-spacing:0.14em;color:var(--wh-blue);text-align:center;margin-bottom:1.6rem}
+.kadai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.kadai .c{background:#fff;border:1px solid var(--wh-line);border-radius:6px;padding:1.1rem 1.1rem 0.6rem;min-width:0}
+.kadai .c .t{font-weight:800;font-size:1.02rem;margin-bottom:0.1rem}
+.kadai .c .e{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:700;letter-spacing:0.12em;color:var(--wh-red);margin-bottom:0.6rem}
+.kadai .c ul{padding-left:1.1rem;margin-bottom:0.4rem} .kadai .c li{font-size:0.94rem;line-height:1.7}
+.wh-box{border:1px solid var(--wh-line);border-top:4px solid var(--wh-red);border-radius:6px;padding:1.8rem 1.6rem 1.6rem;margin:2.8rem 0;background:#fff}
+.wh-box .k{font-family:Montserrat,sans-serif;font-size:0.76rem;letter-spacing:0.16em;font-weight:700;color:var(--wh-red) !important;margin-bottom:0.3rem}
+.wh-box .h{font-size:1.25rem;font-weight:800;margin-bottom:0.8rem}
+.wh-box p{margin-bottom:1rem}
+.sources a{word-break:break-all}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0.8rem;margin:0.4rem 0 1.4rem;padding:0;list-style:none}
+.steps li{border:1px solid var(--wh-line);border-radius:6px;padding:0.9rem 1rem;margin:0;min-width:0}
+.steps .s{font-family:Montserrat,sans-serif;font-size:0.72rem;font-weight:800;letter-spacing:0.14em;color:var(--wh-blue)}
+.steps b{display:block;font-size:1rem;margin:0.1rem 0 0.2rem}
+.steps span{font-size:0.88rem;color:var(--wh-sub)}
+.cta{background:#2A2D33 !important;border:none !important;border-radius:6px !important;color:#fff}
+.cta h3{color:#fff !important;font-size:1.5rem !important}
+.cta h3 em{font-style:normal;color:#FF5A47}
+.cta p,.cta p a{color:#D6D9DE !important}
+@media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
+</style>
+<style>.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}</style>
+<style id="simple-parts">
+.toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
+.toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}
+.toc>summary::-webkit-details-marker,.more-q>summary::-webkit-details-marker,details.sources>summary::-webkit-details-marker{display:none}
+.toc>summary::after,.more-q>summary::after,details.sources>summary::after{content:" ＋";color:#c81e1e}
+.toc[open]>summary::after,.more-q[open]>summary::after,details.sources[open]>summary::after{content:" −"}
+.toc ol{margin:0 0 1rem;padding-left:1.4rem;line-height:1.9}
+.toc a{color:#111;text-decoration:none}.toc a:hover{color:#c81e1e;text-decoration:underline}
+.more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
+details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
+</style>
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
+  <a href="./" class="nav-back">← WHITEHACK</a>
+</nav>
+<div class="hero">
+  <div class="en">WHAT IS FORENSICS</div>
+  <h1>フォレンジック（デジタルフォレンジック）とは？意味と調査の流れ、会社が頼む場面と費用</h1>
+  <div class="meta"><span>2026 / 12 / 09</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+</div>
+<article class="body">
+
+<figure style="margin:0 0 2.6rem;">
+  <img src="../articles/cloud-shogai-1007-2026-hero.webp" width="1024" height="576" fetchpriority="high" decoding="async" alt="青い照明のデータセンターに並ぶサーバーのラック" style="width:100%;height:auto;border-radius:14px;display:block;">
+</figure>
+
+<div class="disclosure">
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+</div>
+
+<div class="answer"><b>結論</b><ul><li>フォレンジック（デジタルフォレンジック）は、パソコンやサーバー、スマートフォンに残った記録を、証拠として使える形で保全して調べ、いつ何が起きたかを明らかにする調査です。</li><li>会社が頼むのは、不正アクセスやランサムウェアの被害、社員による情報の持ち出し、個人情報の漏えいの報告のときです。</li><li>IPAは、経済産業省の基準に合う「デジタルフォレンジックサービス」の一覧を公開しています。</li><li>事故に気づいたら、電源を切らずにネットワークから外し、自社で触る前に調査会社に連絡します。</li></ul></div>
+
+<h2 id="s0" data-en="MEANING" class="blue">フォレンジックの意味</h2>
+<p>フォレンジック（forensics）は、もともと「法廷で使える証拠を扱う」という意味の英語で、犯罪捜査の鑑識を指す言葉です。コンピューターの記録を対象にしたものをデジタルフォレンジックと呼び、会社のセキュリティの話で「フォレンジック」「フォレンジックス」と言うときは、ほとんどがこれを指します。</p>
+<p>米国の国立標準技術研究所（NIST）のガイド SP 800-86 は、手順を「収集・検査・分析・報告」の4段階に分けています。IPAが公開している、経済産業省の情報セキュリティサービス基準に合うサービスの一覧（2026年10月9日更新）でも、「デジタルフォレンジックサービス」は脆弱性診断やセキュリティ監視と並ぶ区分の1つです。</p>
+
+<h2 id="s1" data-en="WHEN" class="blue">会社がフォレンジックを頼む3つの場面</h2>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>場面</th><th>調べること</th><th>結果を使う先</th></tr></thead><tbody>
+<tr><td class="n">不正アクセス・ランサムウェアの被害</td><td>いつ、どこから入られたか。何が暗号化・持ち出されたか。今も入れる状態か</td><td>警察への相談、取引先への説明、保険金の請求</td></tr>
+<tr><td class="n">社員・退職者による情報の持ち出し</td><td>どのファイルを、いつ、どの機器やクラウドに移したか。消されたファイルの復元</td><td>社内の処分、損害賠償の請求、弁護士との相談</td></tr>
+<tr><td class="n">個人情報の漏えい（おそれを含む）</td><td>漏れた範囲と人数、原因、再発を防ぐ対策</td><td>個人情報保護委員会への報告、本人への通知</td></tr>
+</tbody></table></div>
+
+<h2 id="s2" data-en="FLOW" class="blue">フォレンジック調査の流れ</h2>
+<ol>
+<li>相談：いつ何に気づいたか、どの機器が関わるかを伝えます。サイバー保険に入っている場合は、調査会社より先に保険会社の窓口に連絡します。</li>
+<li>保全：調査会社が、パソコンやサーバーの中身をそのまま複製します。複製を調べるので、元の記録は書き換わりません。</li>
+<li>解析：いつ、どこから入られたか、何が持ち出されたか、今も入れる状態かを調べます。</li>
+<li>報告書：警察への相談、個人情報保護委員会への報告、保険金の請求に使える形でまとめます。</li>
+</ol>
+<p>個人情報保護委員会への報告は、速報が気づいた日から3〜5日以内、確報が30日以内（不正の目的のおそれがある場合は60日以内）です。調査の結果を待たずに速報を出せます。</p>
+
+<h2 id="s3" data-en="DO NOT TOUCH" class="amber">自社で触ると、調べられる記録が減る</h2>
+<p>事故に気づいたら、電源を切らず、端末をネットワークから外した状態で連絡します。自分で再起動したり、ウイルス対策ソフトで駆除したり、ファイルを開いて確かめたりすると、調査に使う記録が書き換わります。記録は、何もしなくても日がたつと消えます。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>記録</th><th>何もしない場合に残る期間</th></tr></thead><tbody>
+<tr><td class="n">AWS CloudTrail のイベント履歴</td><td>過去90日</td></tr>
+<tr><td class="n">Microsoft 365 の監査ログ（監査 Standard）</td><td>180日</td></tr>
+<tr><td class="n">Windows のイベントログ</td><td>決めた容量を超えると古い順に消える</td></tr>
+</tbody></table></div>
+
+<h2 id="s4" data-en="COST" class="blue">フォレンジックの費用の目安</h2>
+<p>公式に料金を出している株式会社リプラス（デジタルフォレンジック24）では、機器1台の初期調査・データの保全が512GBまで49,800円、総合調査が249,800円（税別）です。IPAの「2024年度 中小企業における情報セキュリティ対策に関する実態調査」は、JNSAの資料を引いて、事故原因・被害範囲の調査費用のイメージを300万〜400万円としています。IPAは、多くのサイバー保険がフォレンジックなどの調査費用を補償の対象にしていると説明しています。料金を公開している8社の比較は<a href="./forensic.html">フォレンジック調査の費用相場</a>に並べています。</p>
+
+<div class="wh-box">
+  <div class="k">FREE CHECK — 無料の外部チェック</div>
+  <div class="h">まず、外から見える穴を無料で数える</div>
+  <p>調査が要る事故を起こさないために、外から入れる穴が残っていないかは whitehack.jp で無料で確かめられます。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、事故の前に外からの入口を見つけて塞ぐところまで月額で引き受けます。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=forensictoha" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+  <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
+</div>
+
+<h2 data-en="ABOUT US">当社について、正直に書きます</h2>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の外から見える穴を見つけ、当社が直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円（税別、スタンダードは直す作業まで）。事故の前に外からの入口を塞ぐサービスで、事故の後の駆けつけや調査は、ご相談に応じて個別にお見積りします。大きな事故の調査は、IPAの一覧に載っている調査会社か、保険会社が紹介する会社も当たってください。</p>
+
+
+<h2>よくある質問</h2>
+<h3>フォレンジックとは何ですか？</h3>
+<p>パソコンやサーバー、スマートフォンに残った記録を、証拠として使える形で保全して調べ、いつ何が起きたかを明らかにする調査です。デジタルフォレンジックとも呼びます。NISTのSP 800-86は、手順を収集・検査・分析・報告の4段階に分けています。</p>
+<h3>フォレンジックとフォレンジックスは違うものですか？</h3>
+<p>同じものです。英語のforensics（法廷で使える証拠を扱う）をカタカナにしたときの書き方の違いで、会社のセキュリティの話ではデジタルフォレンジックを指します。</p>
+<h3>フォレンジック調査の費用はいくらですか？</h3>
+<p>公式に料金を出している株式会社リプラスでは、機器1台の初期調査が49,800円から、総合調査が249,800円（税別）です。IPAの調査が引くJNSAの資料では、事故原因・被害範囲の調査費用のイメージは300万〜400万円です。</p>
+<h3>フォレンジック調査はどこに頼めばいいですか？</h3>
+<p>IPAが、経済産業省の情報セキュリティサービス基準に合うデジタルフォレンジックサービスの一覧を公開しています。サイバー保険に入っていれば、保険会社が紹介する調査会社も選べます。</p>
+
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年12月9日確認）（9件）</summary>
+  <ul>
+    <li>IPA 情報セキュリティサービス基準適合サービスリスト <a href="https://www.ipa.go.jp/security/service_list.html" target="_blank" rel="noopener">www.ipa.go.jp/security/service_list.html</a></li>
+    <li>IPA デジタルフォレンジックサービスの一覧（2026年10月9日） <a href="https://www.ipa.go.jp/security/ug65p90000019fc0-att/20261009_3.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/ug65p90000019fc0-att/20261009_3.pdf</a></li>
+    <li>NIST SP 800-86 Guide to Integrating Forensic Techniques into Incident Response <a href="https://csrc.nist.gov/pubs/sp/800/86/final" target="_blank" rel="noopener">csrc.nist.gov/pubs/sp/800/86/final</a></li>
+    <li>IPA 2024年度 中小企業における情報セキュリティ対策に関する実態調査 報告書 <a href="https://www.ipa.go.jp/security/reports/sme/nl10bi000000fbvc-att/sme-chousa-report2024r1.pdf" target="_blank" rel="noopener">www.ipa.go.jp/security/reports/sme/nl10bi000000fbvc-att/sme-chousa-report2024r1.pdf</a></li>
+    <li>IPA セキュリティ対策の実践事例（サイバー保険） <a href="https://www.ipa.go.jp/security/economics/practices_navi/practice315.html" target="_blank" rel="noopener">www.ipa.go.jp/security/economics/practices_navi/practice315.html</a></li>
+    <li>個人情報保護委員会 漏えい等の対応とお役立ち資料 <a href="https://www.ppc.go.jp/personalinfo/legal/leakAction/" target="_blank" rel="noopener">www.ppc.go.jp/personalinfo/legal/leakAction/</a></li>
+    <li>デジタルフォレンジック24 料金 <a href="https://www.forensic24.com/price/" target="_blank" rel="noopener">www.forensic24.com/price/</a></li>
+    <li>AWS CloudTrail ユーザーガイド イベント履歴の表示 <a href="https://docs.aws.amazon.com/ja_jp/awscloudtrail/latest/userguide/view-cloudtrail-events.html" target="_blank" rel="noopener">docs.aws.amazon.com/ja_jp/awscloudtrail/latest/userguide/view-cloudtrail-events.html</a></li>
+    <li>Microsoft Learn 監査ログの保持ポリシー <a href="https://learn.microsoft.com/ja-jp/purview/audit-log-retention-policies" target="_blank" rel="noopener">learn.microsoft.com/ja-jp/purview/audit-log-retention-policies</a></li>
+  </ul>
+</details>
+
+<div class="cta">
+  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <p>whitehack.jp は公開されている記録だけを見る無料の外部チェックです。貴社のサーバーには接続しません。</p>
+  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=forensictoha" class="btn" target="_blank" rel="noopener">whitehack.jp で無料で調べる →</a>
+  <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="../index.html#contact" style="color:#111111;text-decoration:underline;">先に相談したい場合はこちら（無料）</a></p>
+</div>
+</article>
+<div class="related">
+  <h3>RELATED ARTICLES</h3>
+  <div class="rgrid">
+    <a href="./forensic.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">フォレンジック調査の費用相場【2026年版】</div></a>
+    <a href="./sareta.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">サイバー攻撃を受けたら最初にやること</div></a>
+    <a href="./ransomware.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">ランサムウェア対策の相談窓口と相談先：中小企業が被害の前と後に連絡する先（警察・</div></a>
+    <a href="./soudan.html" class="rcard"><div class="rt">GUIDE</div><div class="rttl">セキュリティの相談窓口：サイバー攻撃・不正アクセス・DDoS攻撃・なりすましメー</div></a>
+  </div>
+</div>
+<footer>
+  <a href="../index.html" class="logo">A<span class="heart-i">ı</span>dollargame</a>
+  <div class="fc">© <span class="cpy-y" data-since="2025">2025</span> 株式会社AIdollargame. ALL RIGHTS RESERVED.</div>
+</footer>
+<script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
+<script defer src="../scripts/ga-events.js?v=20260824"></script>
+</body>
+</html>

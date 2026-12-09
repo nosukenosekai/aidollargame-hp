@@ -577,7 +577,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td class="n">ネットワークの境目</td><td><a href="./firewall.html" style="color:#111111;text-decoration:underline;">ファイアウォール</a>、IDS・IPS、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTM</a>、VPN機器の更新</td><td>社外からの不正な通信、社内への侵入</td></tr>
 <tr><td class="n">端末（パソコン・サーバー）</td><td>OSの更新、ウイルス対策ソフト、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a></td><td>ウイルスの実行、入られた後の不審な動き</td></tr>
 <tr><td class="n">ID・認証</td><td>長く使い回さないパスワード、多要素認証、管理者権限を絞る</td><td>盗まれたパスワードでのログイン</td></tr>
-<tr><td class="n">メール・ウェブ閲覧</td><td>メールフィルタリング、URLフィルタリング、送信ドメイン認証（SPF・DKIM・<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC</a>）</td><td>ウイルス付きメール、偽サイト、なりすましメール</td></tr>
+<tr><td class="n">メール・ウェブ閲覧</td><td>メールフィルタリング、URLフィルタリング、送信ドメイン認証（SPF・DKIM・<a href="./dmarctoha.html" style="color:#111111;text-decoration:underline;">DMARC</a>）</td><td>ウイルス付きメール、偽サイト、なりすましメール</td></tr>
 <tr><td class="n">自社のサイト・ウェブアプリ</td><td>CMSとプラグインの更新、<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a></td><td>サイトの改ざん、入力欄を使った攻撃</td></tr>
 <tr><td class="n">クラウド</td><td>共有設定の見直し、管理者アカウントの多要素認証、ログの確認</td><td>設定の誤りによる公開、アカウントの乗っ取り</td></tr>
 <tr><td class="n">データ</td><td>暗号化、ネットワークから切り離したバックアップ</td><td>漏えい、暗号化されて戻せないこと</td></tr>
@@ -652,7 +652,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h2 id="s15" data-en="EMERGENCY PACKAGE">サイバーセキュリティ緊急対策パッケージ（2026年11月6日）：4つの柱と中小企業に関わること</h2>
 <p>サイバーセキュリティ緊急対策パッケージは、サイバーセキュリティに関する関係閣僚会議が2026年11月6日に決めた、政府の当面の施策のまとめです。決定文は、最近の<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>の多くで、既知の脆弱性の放置、サイトの設定の不備、開発時の対策の不足など、自社や委託先の基本的な対策が足りていなかったと書いています。そのうえで、AIの進展によってこうした隙が短い時間で大規模に突かれるようになった、と位置づけています。</p>
 <p>パッケージは4つの柱でできています。</p>
-<ol><li>AIも活用した基本的な対策の徹底：既知の脆弱性への対応、正しい設定、委託先の管理を「当たり前」にし、保有する個人情報を必要な範囲に絞る。IPAに、高性能のAIを使い、模擬的な攻撃テスト（<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテスト</a>）を行う「トップガン人材」などのチームを11月中に立ち上げる。</li><li>情報収集・集約、捜査・分析体制の強化：攻撃の情報を国家サイバー統括室を中心に集めて分析し、社会に共有する。</li><li>サイバー攻撃への対処の戦略的な実施：政府主導の脅威ハンティング（攻撃の痕跡を能動的に探すこと）などを進める。</li><li>被害者支援・被害拡大防止策の強化：警察の相談窓口や無料の相談窓口を整える。</li></ol>
+<ol><li>AIも活用した基本的な対策の徹底：既知の脆弱性への対応、正しい設定、委託先の管理を「当たり前」にし、保有する個人情報を必要な範囲に絞る。IPAに、高性能のAIを使い、模擬的な攻撃テスト（<a href="./pentesttoha.html" style="color:#111111;text-decoration:underline;">ペネトレーションテスト</a>）を行う「トップガン人材」などのチームを11月中に立ち上げる。</li><li>情報収集・集約、捜査・分析体制の強化：攻撃の情報を国家サイバー統括室を中心に集めて分析し、社会に共有する。</li><li>サイバー攻撃への対処の戦略的な実施：政府主導の脅威ハンティング（攻撃の痕跡を能動的に探すこと）などを進める。</li><li>被害者支援・被害拡大防止策の強化：警察の相談窓口や無料の相談窓口を整える。</li></ol>
 <h3>中小企業に関わる施策</h3>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>施策</th><th>中身</th><th>時期（決定文の記載）</th></tr></thead><tbody>
 <tr><td>サイバーセキュリティお助け隊サービスの拡充</td><td>異常の監視、被害時の初動対応、保険に、被害発生時の診断、定期バックアップと復旧支援、定期脆弱性診断を加える（経済産業省）</td><td>速やかに</td></tr>

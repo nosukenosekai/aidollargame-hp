@@ -7,14 +7,14 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>「なりすましメールの可能性があります」と出る理由と、送った会社が直すこと（Gmail・Yahoo!メール・Outlook・ドコモ・au） | AIdollargame</title>
-<meta name="description" content="ドコモメール（2025年1月〜）やauメール（2026年3月〜）、Yahoo!メール、Gmail、Outlookは、送信ドメイン認証に成功しないメールに警告を出す。各社の公式ヘルプにある条件と表示、DMARC failの意味、警告を出さないために送る側（自社）がSPF・DKIM・DMARCでやることを、公式の事実だけでまとめた。">
+<meta name="description" content="「なりすましメールの可能性があります」は、送り主のドメインの確認（DMARC）に失敗したメールに出る警告です。受け取った人が開く前に確かめること、ドコモ・au・Gmail・Yahoo!メール・Outlookの表示の違い、警告を出された会社が直す設定（SPF・DKIM・DMARC）を、各社の公式ヘルプから整理。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/security/keikoku.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
 <meta property="og:title" content="「なりすましメールの可能性があります」と出る理由と、送った会社が直すこと（Gmail・Yahoo!メール・Outlook・ドコモ・au）">
-<meta property="og:description" content="ドコモ・au・Yahoo!・Gmailがなりすまし警告を出す条件と、送る側がSPF・DKIM・DMARCでやること。">
+<meta property="og:description" content="「なりすましメールの可能性があります」は、送り主のドメインの確認（DMARC）に失敗したメールに出る警告です。受け取った人が開く前に確かめること、ドコモ・au・Gmail・Yahoo!メール・Outlookの表示の違い、警告を出された会社が直す設定（SPF・DKIM・DMARC）を、各社の公式ヘルプから整理。">
 <meta property="og:url" content="https://aidollargame.com/security/keikoku.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
 <meta property="og:locale" content="ja_JP">
@@ -22,7 +22,7 @@
 <meta property="article:author" content="AIdollargame 編集部">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="自社のメールになりすまし警告が出たとき【2026年版】">
-<meta name="twitter:description" content="ドコモ・au・Yahoo!・Gmailがなりすまし警告を出す条件と、送る側がSPF・DKIM・DMARCでやること。">
+<meta name="twitter:description" content="「なりすましメールの可能性があります」は、送り主のドメインの確認（DMARC）に失敗したメールに出る警告です。受け取った人が開く前に確かめること、ドコモ・au・Gmail・Yahoo!メール・Outlookの表示の違い、警告を出された会社が直す設定（SPF・DKIM・DMARC）を、各社の公式ヘルプから整理。">
 <meta name="twitter:image" content="https://aidollargame.com/og-default.png">
 <script type="application/ld+json">
 {

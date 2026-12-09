@@ -639,6 +639,8 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 .more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
 details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </style>
+<style id="answer-list">.answer ul{margin:.5rem 0 .3rem;padding-left:1.2rem}.answer li{margin:.25rem 0}.answer p{margin:.4rem 0 0}</style>
+<style id="h1-wrap">h1{word-break:keep-all;overflow-wrap:anywhere}</style>
 </head>
 <body>
 <nav>
@@ -647,8 +649,8 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </nav>
 <div class="hero">
   <div class="en">ISMS / P-MARK</div>
-  <h1>ISMSとPマークの違いと、取るのにかかる費用</h1>
-  <div class="meta"><span>2026 / 12 / 07 更新</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
+  <h1>ISMSとPマークの<wbr>違いと、<wbr>取るのにかかる費用</h1>
+  <div class="meta"><span>2026 / 12 / 09 更新</span><span>AIdollargame 編集部</span><span>読了 約10分</span></div>
 </div>
 <article class="body">
 
@@ -660,32 +662,22 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>ISMSとPマークは、守る対象と使われる場面が違います。Pマークは個人情報を正しく扱う仕組みを法人ごとに示す日本の制度で、消費者や個人情報を預ける取引先に見せる場面で使われます。ISMSは取引先の技術情報も含めた会社の情報すべてを守る仕組みを示す国際規格（ISO/IEC 27001）の認証で、部門単位でも取れ、システムの受託や入札の条件として求められる場面が多くあります。ISMSとPマークの費用は、Pマークが新規336,600円〜・更新244,200円〜（小規模、税込、JIPDECの2026年10月からの料金表）で、ISMSは認証機関ごとの見積もりです。料金表を公開している認証機関の例では、ISMSの審査料は工数1人日あたり12万円（税抜）に、申請料10万円と毎年の認証維持料金4万円が加わります。期間はPマークが申請から付与まで約6か月（指摘を直す月数は別）、ISMSが最短3〜4か月です。</div><details class="toc"><summary>この記事の目次（24）</summary><ol><li><a href="#s1">ISMS と Pマークの違い（JIPDEC の説明）</a></li><li><a href="#s2">ISMSとPマークの違いを1行で</a></li><li><a href="#s3">取るまでに求められること（難しさの比べ方）</a></li><li><a href="#s4">取っている会社の業種の例</a></li><li><a href="#s5">良い点と負担</a></li><li><a href="#s6">ISMSの費用の幅：初回・維持・更新の3つの審査</a></li><li><a href="#s7">Pマークの費用（JIPDEC の料金表、2026年10月1日から、税込）</a></li><li><a href="#s8">ISMS の費用</a></li><li><a href="#s9">Pマークの取得方法と期間（JIPDECの手順）</a></li><li><a href="#s10">Pマークの更新：いつ申請し、いくらかかるか</a></li><li><a href="#s11">ISMSの取得方法と期間（ISMS-ACの説明）</a></li><li><a href="#s12">ISMSの審査費用の組み立て（料金表を公開している認証機関の例）</a></li><li><a href="#s13">取得費用の補助（JIPDECが紹介している自治体の例）</a></li><li><a href="#s14">どんな会社が取っているか（取得企業の数と検索）</a></li><li><a href="#s15">準備にかかる手間と、外に頼む費用</a></li><li><a href="#s16">どちらを取るか</a></li><li><a href="#s17">ISMSのリスクアセスメントの方法と事例（IPAの手順）</a></li><li><a href="#s18">ISMS・Pマークの取り消しと一時停止：仕組みと、公表された事例</a></li><li><a href="#s19">PマークからISMSに切り替えられるか：Pマークにしかない要求</a></li><li><a href="#s20">PマークとISMSの審査費用を6年で並べる</a></li><li><a href="#s21">ISMSの要求事項と管理策の違い：箇条4〜10は全部やり、附属書Aの93項目は選んで使う</a></li><li><a href="#s22">ISMSの最新規格と変更点：管理策は114から93へ、旧版の認証は2025年10月31日で終了</a></li><li><a href="#s23">ISMSの内部監査とマネジメントレビュー：やることと、報告書に書く項目</a></li><li><a href="#s24">この話題で当社に頼めること</a></li></ol></details>
+<div class="answer"><b>結論</b>ISMSとPマークは、守る対象と使われる場面が違います。<ul><li>Pマーク：個人情報を扱う仕組みを法人ごとに示す日本の制度。消費者や、個人情報を預ける取引先に見せる。費用は小規模で新規336,600円〜・更新244,200円〜（税込、JIPDECの2026年10月からの料金表）。申請から付与まで約6か月</li><li>ISMS：会社の情報すべてを守る仕組みを示す国際規格（ISO/IEC 27001）の認証。部門単位でも取れ、システムの受託や入札の条件になることが多い。費用は認証機関ごとの見積もりで、料金表を公開している例では審査料が1人日12万円（税抜）に、申請料10万円と毎年の認証維持料金4万円。最短3〜4か月</li></ul></div><details class="toc"><summary>この記事の目次（22）</summary><ol><li><a href="#s2">ISMSとPマークの違い</a></li><li><a href="#s3">取るまでに求められること（難しさの比べ方）</a></li><li><a href="#s4">取っている会社の業種の例</a></li><li><a href="#s5">良い点と負担</a></li><li><a href="#s6">ISMSの費用の幅：初回・維持・更新の3つの審査</a></li><li><a href="#s7">Pマークの費用（JIPDEC の料金表、2026年10月1日から、税込）</a></li><li><a href="#s9">Pマークの取得方法と期間（JIPDECの手順）</a></li><li><a href="#s10">Pマークの更新：いつ申請し、いくらかかるか</a></li><li><a href="#s11">ISMSの取得方法と期間（ISMS-ACの説明）</a></li><li><a href="#s12">ISMSの審査費用の組み立て（料金表を公開している認証機関の例）</a></li><li><a href="#s13">取得費用の補助（JIPDECが紹介している自治体の例）</a></li><li><a href="#s14">どんな会社が取っているか（取得企業の数と検索）</a></li><li><a href="#s15">準備にかかる手間と、外に頼む費用</a></li><li><a href="#s16">どちらを取るか</a></li><li><a href="#s17">ISMSのリスクアセスメントの方法と事例（IPAの手順）</a></li><li><a href="#s18">ISMS・Pマークの取り消しと一時停止：仕組みと、公表された事例</a></li><li><a href="#s19">PマークからISMSに切り替えられるか：Pマークにしかない要求</a></li><li><a href="#s20">PマークとISMSの審査費用を6年で並べる</a></li><li><a href="#s21">ISMSの要求事項と管理策の違い：箇条4〜10は全部やり、附属書Aの93項目は選んで使う</a></li><li><a href="#s22">ISMSの最新規格と変更点：管理策は114から93へ、旧版の認証は2025年10月31日で終了</a></li><li><a href="#s23">ISMSの内部監査とマネジメントレビュー：やることと、報告書に書く項目</a></li><li><a href="#s24">この話題で当社に頼めること</a></li></ol></details>
 
 
-<h2 id="s1" data-en="DIFFERENCE" class="blue">ISMS と Pマークの違い（JIPDEC の説明）</h2>
-<div class="tblwrap">
-<table class="cmp">
-<thead><tr><th></th><th>Pマーク</th><th>ISMS</th></tr></thead>
-<tbody>
-<tr><td class="n">基準</td><td>JIS Q 15001</td><td>ISO/IEC 27001</td></tr>
+<h2 id="s2" data-en="DIFFERENCE" class="blue">ISMSとPマークの違い</h2>
+<span id="s1"></span>
+<p>守る対象と、見せる相手が違います。Pマークは「個人情報を正しく扱っている」ことを、ISMSは「会社の情報すべてのリスクを管理している」ことを示します。JIPDECはPマーク制度の目的に、消費者の目に見えるマークで示すことと、事業者が社会的な信用を得ることを挙げています。ISMS-ACが2024年に取得組織に聞いた調査（回答1,704組織）では、ISMSを入れた目的に「顧客からの信頼を確保するため」が「該当する」と答えた組織が84.7%で最も多く、「同業他社との差別化、営業上の優位性の確保のため」は51.9%でした。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th></th><th>Pマーク</th><th>ISMS</th></tr></thead><tbody>
+<tr><td class="n">示すこと</td><td>個人情報を正しく扱う仕組みがある</td><td>情報すべて（個人情報、取引先の図面や仕様、社内の財務情報など）のリスクを管理する仕組みがある</td></tr>
 <tr><td class="n">守る対象</td><td>個人情報保護法でいう個人情報</td><td>組織が持つ情報資産のすべて</td></tr>
+<tr><td class="n">見せる相手の例</td><td>消費者、個人情報の処理を任せてくる取引先</td><td>システムや業務を任せてくる取引先、入札の発注元、海外の取引先</td></tr>
+<tr><td class="n">基準</td><td>JIS Q 15001（日本の規格）</td><td>ISO/IEC 27001（国際規格）</td></tr>
 <tr><td class="n">取る単位</td><td>法人単位</td><td>事業者が決めた事業部門などでもよい</td></tr>
 <tr><td class="n">有効期間</td><td>2年</td><td>3年（毎年1回以上のサーベイランス審査）</td></tr>
 <tr><td class="n">取得している数</td><td>17,749事業者（2026年9月30日）</td><td>8,701件（2026年9月30日）</td></tr>
-</tbody>
-</table>
-</div>
-
-<!-- round27 -->
-<h2 id="s2" data-en="IN ONE LINE">ISMSとPマークの違いを1行で</h2>
-<p>守る対象と、見せる相手が違います。Pマークは「個人情報を正しく扱っている」ことを、ISMSは「会社の情報すべてのリスクを管理している」ことを示します。JIPDECはPマーク制度の目的に、消費者の目に見えるマークで示すことと、事業者が社会的な信用を得ることを挙げています。ISMS-ACが2024年に取得組織に聞いた調査（回答1,704組織）では、ISMSを入れた目的に「顧客からの信頼を確保するため」が「該当する」と答えた組織が84.7%で最も多く、「同業他社との差別化、営業上の優位性の確保のため」は51.9%でした。</p>
-<div class="tblwrap"><table class="cmp"><thead><tr><th></th><th>Pマーク</th><th>ISMS</th></tr></thead><tbody>
-<tr><td>示すこと</td><td>個人情報を正しく扱う仕組みがある</td><td>情報すべて（個人情報、取引先の図面や仕様、社内の財務情報など）のリスクを管理する仕組みがある</td></tr>
-<tr><td>見せる相手の例</td><td>消費者、個人情報の処理を任せてくる取引先</td><td>システムや業務を任せてくる取引先、入札の発注元、海外の取引先</td></tr>
-<tr><td>取る単位</td><td>法人ごと</td><td>部門・拠点だけでもよい</td></tr>
-<tr><td>規格</td><td>JIS Q 15001（日本の規格）</td><td>ISO/IEC 27001（国際規格）</td></tr>
 </tbody></table></div>
+<p>表のうち基準・取る単位・有効期間・取得している数は、JIPDECの説明によります。</p>
 
 <h2 id="s3" data-en="DIFFICULTY">取るまでに求められること（難しさの比べ方）</h2>
 <p>どちらが難しいかは会社によって変わるので、ここでは各制度の公式の資料に書かれている「申請や審査の前に済ませておくこと」と「審査の量」を並べます。どちらも、規程を作っただけでは取れず、作った仕組みを1回回した記録が要ります。</p>
@@ -726,6 +718,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </tbody></table></div>
 
 <h2 id="s6" data-en="ISMS COST RANGE">ISMSの費用の幅：初回・維持・更新の3つの審査</h2>
+<p>ISMS-AC（情報マネジメントシステム認定センター）が認定した認証機関は28社で、審査費用は各社の見積もりです。料金表を公式サイトに出している認証機関もあります（例: アームスタンダードは審査料1人日12万円、税抜）。申請から認証の登録までは、ISMS-AC のパンフレットで「最短で3〜4か月程度」とされています。</p>
 <p>ISMSの審査費用は、認証機関の「1人日あたりの審査料」と「審査の工数（人日）」の掛け算で決まります。公式の料金表を公開している認証機関の例として、この記事の「ISMSの審査費用の組み立て」の節で紹介するアームスタンダードの料金表（審査料1人日12万円、初回登録申請料10万円、再認証申請料4万円、登録証1万円、認証維持料金年4万円、いずれも税抜）に、工数の目安を当てはめると次のとおりです。工数の目安は、コンサルティング会社の株式会社一創が2026年11月14日に更新した記事の数字（JIS Q 27006の表からの抜粋と、維持審査は初回の約3分の1、更新審査は初回の少なくとも3分の2という目安）を使っています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>認証範囲の人数（初回の工数）</th><th>初回審査（申請料・審査料・登録証）</th><th>維持審査（毎年、初回の約3分の1）</th><th>更新審査（3年ごと、初回の約3分の2）</th></tr></thead><tbody>
 <tr><td>10名以下（5人日）</td><td>71万円</td><td>約20万円</td><td>約45万円</td></tr>
@@ -751,10 +744,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>規模の区分は業種で違います。サービス業の場合、小規模は従業者2〜5人、中規模は資本金5千万円以下または従業者6〜100人です（製造業などは小規模が2〜20人、中規模が資本金3億円以下または21〜300人）。従業者には役員やパート・アルバイトも含みます。現地審査の交通費・宿泊費は別に請求されます。コンサルタントに準備を頼む場合は、その費用が別にかかります。</p>
 <p>IPA の実態調査（2024年度）では、取引先から求められて取った対策の費用の例として、Pマークの取得に約120万円かかったという回答が挙がっています。</p>
 
-<h2 id="s8" data-en="ISMS COST" class="blue">ISMS の費用</h2>
-<p>ISMS-AC（情報マネジメントシステム認定センター）が認定した認証機関は28社で、審査費用は各社の見積もりです。料金表を公式サイトに出している認証機関もあります（例: アームスタンダードは審査料1人日12万円、税抜）。申請から認証の登録までは、ISMS-AC のパンフレットで「最短で3〜4か月程度」とされています。</p>
-
-<!-- round11 -->
+<span id="s8"></span>
 <h2 id="s9" data-en="P-MARK STEPS">Pマークの取得方法と期間（JIPDECの手順）</h2>
 <h3>申請できる会社の条件</h3>
 <p>JIPDEC（日本情報経済社会推進協会）の「申請資格」のページによると、Pマークを申請できるのは国内に活動拠点を持つ事業者で、付与は法人単位です。グループ会社でも1社ずつ申請します。条件は次の3つです。</p>

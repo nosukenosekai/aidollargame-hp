@@ -359,6 +359,7 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 .more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
 details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </style>
+<style id="h1-wrap">h1{word-break:keep-all;overflow-wrap:anywhere}</style>
 </head>
 <body>
 <nav>
@@ -367,7 +368,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </nav>
 <div class="hero">
   <div class="en">AFTER AN ATTACK</div>
-  <h1>サイバー攻撃を受けたら最初にやること</h1>
+  <h1>サイバー攻撃を<wbr>受けたら最初にやること</h1>
   <div class="meta"><span>2026 / 12 / 01 更新</span><span>AIdollargame 編集部</span><span>読了 約11分</span></div>
 </div>
 <article class="body">
@@ -380,7 +381,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>サイバー攻撃されたら、まずおかしい端末をネットワークから外し（電源は切らない）、記録を残したうえで、都道府県警察のサイバー犯罪相談窓口とIPAの不正アクセス特別相談窓口（03-6759-5760）に連絡します。個人情報が漏れたおそれがあれば、個人情報保護委員会へ速報を概ね3〜5日以内、確報を30日以内（不正アクセスやランサムウェアは60日以内）に出します。身代金は払わず、侵入口を塞いでからバックアップで戻します。</div><details class="toc"><summary>この記事の目次（15）</summary><ol><li><a href="#s1">サイバー攻撃を受けたら、何が起きるか</a></li><li><a href="#s2">気づいてから最初の1時間でやること</a></li><li><a href="#s3">どこに連絡するか</a></li><li><a href="#s4">サイバー攻撃されたら、最初にやってはいけない5つのこと</a></li><li><a href="#s5">被害の種類別：ランサムウェア・不正アクセス・情報漏洩・アカウント乗っ取りの初動</a></li><li><a href="#s6">情報漏洩したら報告：個人情報保護委員会への速報と確報</a></li><li><a href="#s7">警察・IPA・JPCERT/CCへの届出：どこへ、何を、どうやって</a></li><li><a href="#s8">気づいてから60日までの流れ</a></li><li><a href="#s9">ランサムウェア被害の数字（警察庁・令和7年）</a></li><li><a href="#s10">連絡先を、先に1枚の紙にしておく</a></li><li><a href="#s11">受ける前にできること</a></li><li><a href="#s12">社員のパソコンに偽の警告画面が出たら</a></li><li><a href="#s13">ホームページが改ざんされたら</a></li><li><a href="#s14">社内の役割と、外への説明の窓口を1つにする</a></li><li><a href="#s15">この話題で当社に頼めること</a></li></ol></details>
+<div class="answer"><b>結論</b>サイバー攻撃されたら、まずおかしい端末をネットワークから外し（電源は切らない）、記録を残したうえで、都道府県警察のサイバー犯罪相談窓口とIPAの不正アクセス特別相談窓口（<span style="white-space:nowrap">03-6759-5760</span>）に連絡します。個人情報が漏れたおそれがあれば、個人情報保護委員会へ速報を概ね3〜5日以内、確報を30日以内（不正アクセスやランサムウェアは60日以内）に出します。身代金は払わず、侵入口を塞いでからバックアップで戻します。</div><details class="toc"><summary>この記事の目次（15）</summary><ol><li><a href="#s1">サイバー攻撃を受けたら、何が起きるか</a></li><li><a href="#s2">気づいてから最初の1時間でやること</a></li><li><a href="#s3">どこに連絡するか</a></li><li><a href="#s4">サイバー攻撃されたら、最初にやってはいけない5つのこと</a></li><li><a href="#s5">被害の種類別：ランサムウェア・不正アクセス・情報漏洩・アカウント乗っ取りの初動</a></li><li><a href="#s6">情報漏洩したら報告：個人情報保護委員会への速報と確報</a></li><li><a href="#s7">警察・IPA・JPCERT/CCへの届出：どこへ、何を、どうやって</a></li><li><a href="#s8">気づいてから60日までの流れ</a></li><li><a href="#s9">ランサムウェア被害の数字（警察庁・令和7年）</a></li><li><a href="#s10">連絡先を、先に1枚の紙にしておく</a></li><li><a href="#s11">受ける前にできること</a></li><li><a href="#s12">社員のパソコンに偽の警告画面が出たら</a></li><li><a href="#s13">ホームページが改ざんされたら</a></li><li><a href="#s14">社内の役割と、外への説明の窓口を1つにする</a></li><li><a href="#s15">この話題で当社に頼めること</a></li></ol></details>
 <p>相談先が分からないときは、2026年10月27日に経済産業省が設けた無料の「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>特別相談窓口」（各都道府県のよろず支援拠点、中小機構のIT経営サポートセンター）に相談できます。<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>の被害（の疑い）があるときは、IPAの「不正アクセス特別相談窓口（事業者向け）」（電話 03-6759-5760）が初動の相談を受けます（<a href="./soudan.html" style="color:#111111;text-decoration:underline;">相談窓口の一覧</a>）。</p>
 
 

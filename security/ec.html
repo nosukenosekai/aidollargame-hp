@@ -439,7 +439,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="kadai"><p class="q">こんな困りごとはありませんか？</p><div class="qe">ECサイトの事業者が止まるところ</div><div class="g"><div class="c"><div class="t">何をすれば足りるのか分からない</div><div class="e">WHAT</div><ul><li>「脆弱性診断の義務化」と聞いたが、頻度や範囲が分からない</li><li>申告書に何と書けばいいか分からない</li></ul></div><div class="c"><div class="t">制作会社に任せている</div><div class="e">VENDOR</div><ul><li>ECサイトの構築・保守を外に出している</li><li>プラグインやEC-CUBEの更新を誰がしているか知らない</li></ul></div><div class="c"><div class="t">守らないとどうなるか不安</div><div class="e">RISK</div><ul><li>罰則があるのか</li><li>カード会社との契約はどうなるのか</li></ul></div></div></div>
 
 <p class="rel-link">脆弱性診断の全体（種類・流れ・費用・頼む前に用意する物）は、<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断とは</a>に1ページでまとめています。</p>
-<details class="toc"><summary>この記事の目次（9）</summary><ol><li><a href="#s1">EC加盟店に求められる脆弱性対策（6.1版 5-2-2-1）</a></li><li><a href="#s2">「義務化」と罰則の関係</a></li><li><a href="#s3">EC-CUBEを使っている場合</a></li><li><a href="#s4">どこまでが法律の義務で、どこからがガイドラインか</a></li><li><a href="#s5">自社は対象か：決済代行・ASPカート・メールリンク決済・レンタルサーバー</a></li><li><a href="#s6">いつ、何を診断するか。費用はいくらか</a></li><li><a href="#s7">ECサイトのセキュリティ対策チェックリスト：5つの分類を、運営者が1項目ずつやることに直した表</a></li><li><a href="#s8">カード情報の非保持化：自社の決済が「通過型」か「非通過型」かを確かめる</a></li><li><a href="#s9">不正ログイン対策：会員登録・ログイン・登録情報の変更の3つの場面で選ぶ</a></li></ol></details><h2 id="s1" data-en="REQUIREMENTS" class="blue">EC加盟店に求められる脆弱性対策（6.1版 5-2-2-1）</h2>
+<details class="toc"><summary>この記事の目次（10）</summary><ol><li><a href="#s1">EC加盟店に求められる脆弱性対策（6.1版 5-2-2-1）</a></li><li><a href="#s2">「義務化」と罰則の関係</a></li><li><a href="#steps">ECサイトの運営者が今やること（4つの手順）</a></li><li><a href="#s3">EC-CUBEを使っている場合</a></li><li><a href="#s4">どこまでが法律の義務で、どこからがガイドラインか</a></li><li><a href="#s5">自社は対象か：決済代行・ASPカート・メールリンク決済・レンタルサーバー</a></li><li><a href="#s6">いつ、何を診断するか。費用はいくらか</a></li><li><a href="#s7">ECサイトのセキュリティ対策チェックリスト：5つの分類を、運営者が1項目ずつやることに直した表</a></li><li><a href="#s8">カード情報の非保持化：自社の決済が「通過型」か「非通過型」かを確かめる</a></li><li><a href="#s9">不正ログイン対策：会員登録・ログイン・登録情報の変更の3つの場面で選ぶ</a></li></ol></details><h2 id="s1" data-en="REQUIREMENTS" class="blue">EC加盟店に求められる脆弱性対策（6.1版 5-2-2-1）</h2>
 <p>ガイドラインは「下記のすべての対策を講じる」としています。</p>
 <ol>
   <li>管理画面のアクセス制限とID/<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>の管理: 管理画面に入れるIPアドレスを制限する（できなければベーシック認証など）、2段階認証か<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a>を使う、10回以下のログイン失敗でアカウントをロックする。</li>
@@ -458,6 +458,14 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   <li>カード会社（アクワイアラー）は、加盟店が基準に合わない場合、指導し、従わなければ加盟店契約を解除します（第35条の17の8、施行規則第133条の9）。FAQも「加盟店契約が解除される場合がございます」としています。</li>
   <li>新規に申し込む加盟店は、「ECサイトのセキュリティ対策実施状況申告書（例）」で、必要な対策がすべてできていることを確かめて提出します。既存の加盟店も完了の報告をします。</li>
 </ul>
+
+<h2 id="steps" data-en="WHAT TO DO NOW" class="blue">ECサイトの運営者が今やること（4つの手順）</h2>
+<ol>
+<li>自社が対象かを確かめる。カード決済を入れていれば、カード情報を持たない（非保持化した）サイトも対象です。決済代行やASPカートを使う場合の線引きは<a href="#s5" style="color:#111111;text-decoration:underline;">自社は対象か</a>に、決済の形の見分け方は<a href="#s8" style="color:#111111;text-decoration:underline;">カード情報の非保持化</a>にあります。</li>
+<li>要る対策を洗い出す。日本クレジット協会の「ECサイトのセキュリティ対策実施状況申告書（例）」1.1版（Excel）は、販売方法を選ぶと要る対策が表示されます。運営者がやることに直した表は<a href="#s7" style="color:#111111;text-decoration:underline;">チェックリスト</a>にあります。</li>
+<li>脆弱性診断を頼む。目安は、公開前と改修時の診断に加えて、サーバーの診断を四半期に1回です（IPAのガイドライン）。費用は<a href="#s6" style="color:#111111;text-decoration:underline;">いつ、何を診断するか。費用はいくらか</a>にあります。</li>
+<li>見つかった穴を、危険度の高いものから直し、直した日と中身を記録に残す。</li>
+</ol>
 
 <h2 id="s3" data-en="EC-CUBE" class="blue">EC-CUBEを使っている場合</h2>
 <ul>

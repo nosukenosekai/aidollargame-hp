@@ -57,7 +57,7 @@
  "headline": "中小企業のDMARC導入率は45.7%、93%はなりすましメールを止められない設定｜1,571ドメインの調査と他調査の比較（2026年11月）",
  "description": "株式会社AIdollargame（ホワイトハック）が2026年11月24日に中小企業・地域の法人の1,571ドメインを公開DNSで調査。DMARCを入れていたのは45.7%、受信拒否・隔離まで進んでいたのは6.8%で、93.2%は自社の名前を名乗る偽メールを止められない状態だった。日経225企業（94.7%・69.8%）との比較、ドメインの種類ごとの違い、調べ方。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-11-28",
+ "dateModified": "2026-12-09",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -274,6 +274,33 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 .more-q{margin:0.4rem 0 1.6rem}.more-q>summary{color:#c81e1e}
 details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "name": "中小企業のDMARC導入率の調査（1,571ドメイン・2026年11月）",
+ "description": "株式会社AIdollargame（ホワイトハック）が2026年11月24日に、中小企業・地域の法人の1,571ドメインの公開DNSを調べた集計。DMARCの導入率は45.7%、受信拒否や隔離まで進んでいたのは6.8%。個々の会社名は公表しない。",
+ "url": "https://aidollargame.com/security/dmarc-chosa.html",
+ "creator": {
+  "@type": "Organization",
+  "name": "株式会社AIdollargame（ホワイトハック）",
+  "url": "https://aidollargame.com/company.html"
+ },
+ "temporalCoverage": "2026-11-24",
+ "spatialCoverage": "日本",
+ "variableMeasured": [
+  "DMARCの導入率",
+  "DMARCのポリシー（none・quarantine・reject）",
+  "SPFの有無",
+  "メールの基盤"
+ ],
+ "isAccessibleForFree": true,
+ "inLanguage": "ja",
+ "usageInfo": "https://aidollargame.com/security/dmarc-chosa.html#cite",
+ "citation": "株式会社AIdollargame（ホワイトハック）2026年11月「中小企業のDMARC導入率の調査」https://aidollargame.com/security/dmarc-chosa.html"
+}
+</script>
+<style id="cite-box">.citebox{border:1px solid #d6d3cc;border-left:4px solid #c8102e;background:#fafaf8;padding:14px 16px;margin:20px 0;font-size:15px;line-height:1.7}.citebox b{display:block;margin-bottom:4px}.citebox code{display:block;background:#fff;border:1px solid #e3e0da;padding:8px 10px;margin:6px 0;font-family:inherit;font-size:14px;word-break:break-all;user-select:all}</style>
 </head>
 <body>
 <nav>
@@ -297,7 +324,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <p>自社の名前で送られた偽のメールを、受け取った側が受信拒否できるようにする設定が DMARC です。日経225企業では94.7%が DMARC を入れ、69.8%が受信拒否などの強いポリシーまで進んでいます（TwoFive、2026年5月時点）。では、中小企業や地域の法人はどうか。当社が2026年11月24日に、1,571のドメインを数えました。</p>
 
-<details class="toc"><summary>この記事の目次（7）</summary><ol><li><a href="#s1">結果: 93%のドメインは、なりすましメールを止める設定になっていない</a></li><li><a href="#s2">ドメインの種類ごとの違い</a></li><li><a href="#s3">p=none で止まると、何が起きるか</a></li><li><a href="#s4">ほかの調査との比較</a></li><li><a href="#s5">メールの基盤と、ほかのDNSの設定</a></li><li><a href="#s6">調べ方</a></li><li><a href="#s7">この調査について</a></li></ol></details><h2 id="s1" data-en="RESULT">結果: 93%のドメインは、なりすましメールを止める設定になっていない</h2>
+<details class="toc"><summary>この記事の目次（7）</summary><ol><li><a href="#s1">結果: 93%のドメインは、なりすましメールを止める設定になっていない</a></li><li><a href="#s2">ドメインの種類ごとの違い</a></li><li><a href="#s3">p=none で止まると、何が起きるか</a></li><li><a href="#s4">ほかの調査との比較</a></li><li><a href="#s5">メールの基盤と、ほかのDNSの設定</a></li><li><a href="#s6">調べ方</a></li><li><a href="#s7">この調査について</a></li></ol></details><div class="citebox" id="cite"><b>この調査の数字を引用するとき</b>記事・資料・社内の説明に、数字を自由に引用できます。出典は次のように書いてください。<code>出典：株式会社AIdollargame（ホワイトハック）2026年11月「中小企業のDMARC導入率の調査」 https://aidollargame.com/security/dmarc-chosa.html</code>リンクを付けられる場合は、このページのURLにリンクしてください。個々の会社名や、どの会社がどの状態かは公表しません。</div><h2 id="s1" data-en="RESULT">結果: 93%のドメインは、なりすましメールを止める設定になっていない</h2>
 <div style="margin:1.2rem 0 1.6rem">
 <div style="display:grid;grid-template-columns:minmax(0,11rem) 1fr 4.2rem;gap:.6rem;align-items:center;margin:.35rem 0"><div style="font-size:.92rem">DMARC を入れている</div><div style="background:#F5F6F8;border-radius:3px;height:1.1rem;overflow:hidden"><div style="width:45.7%;height:100%;background:var(--wh-red)"></div></div><div style="font-size:.92rem;font-variant-numeric:tabular-nums;text-align:right">45.7%</div></div>
 <div style="display:grid;grid-template-columns:minmax(0,11rem) 1fr 4.2rem;gap:.6rem;align-items:center;margin:.35rem 0"><div style="font-size:.92rem">受信拒否などの強い設定</div><div style="background:#F5F6F8;border-radius:3px;height:1.1rem;overflow:hidden"><div style="width:6.8%;height:100%;background:var(--wh-red)"></div></div><div style="font-size:.92rem;font-variant-numeric:tabular-nums;text-align:right">6.8%</div></div>

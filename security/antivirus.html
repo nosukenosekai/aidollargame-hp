@@ -344,6 +344,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </style>
 <style id="h1-wrap">h1{word-break:keep-all;overflow-wrap:anywhere}</style>
+<style id="ask-form">.ask{scroll-margin-top:80px;margin:1.8rem 0 2.2rem;border:2px solid #111;border-radius:12px;padding:1.2rem 1.3rem;background:#fff}
+.ask h2.askh{margin:0 0 .4rem;font-size:1.15rem;border:0;padding:0}.ask p.askp{margin:0 0 .9rem;font-size:.95rem;color:#333}
+.ask .r{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.ask label{display:block;font-size:.85rem;font-weight:700;margin:.5rem 0 .2rem}
+.ask input,.ask select,.ask textarea{width:100%;box-sizing:border-box;padding:.6rem .7rem;border:1px solid #bbb;border-radius:8px;font:inherit;font-size:1rem}
+.ask textarea{min-height:4.5em}.ask .cs{display:flex;gap:.5rem;align-items:flex-start;font-weight:400;font-size:.82rem;margin:.8rem 0}
+.ask .cs input{width:auto;margin-top:.2rem}.ask button{background:#c81e1e;color:#fff;border:0;border-radius:8px;padding:.75rem 1.6rem;font-size:1rem;font-weight:700;cursor:pointer}
+.ask .nt{font-size:.8rem;color:#555;margin:.6rem 0 0}@media(max-width:560px){.ask .r{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <nav>
@@ -365,7 +372,8 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>会社のウイルス対策は、全部のパソコンにウイルス対策ソフトを入れ、定義ファイルを自動で最新にしたうえで、会社が全台の状態を見られるようにすることが基本です（IPAの情報セキュリティ6か条）。Windows標準のMicrosoft Defender ウイルス対策はマルウェアの検知と駆除を行いますが、全台をまとめて見る管理画面とEDRは含まれず、Microsoftはそれらを法人向けのDefender for Business（1ユーザー月449円相当、税別）で提供しています。</div><details class="toc"><summary>この記事の目次（10）</summary><ol><li><a href="#s1">法人のウイルス対策とは：個人のパソコンとの違いは「会社が全台を見られるか」</a></li><li><a href="#s2">中小企業の導入率と、ウイルス対策をしないとどうなるか</a></li><li><a href="#s3">Microsoft Defenderで足りるか：Microsoftの公式の説明から分かること</a></li><li><a href="#s4">EPPとEDRの違い：ウイルス対策ソフトは「入らせない」、EDRは「入られた後に気付く」</a></li><li><a href="#s5">法人のウイルス対策ソフトの選び方：契約の前に確かめる8つ</a></li><li><a href="#s6">法人向けウイルス対策ソフトの費用：公式に出ている価格の例</a></li><li><a href="#s7">ウイルス対策ソフトが検知したとき、社員と管理者がすること</a></li><li><a href="#s8">ウイルス対策の除外設定：入れる前に知っておく「穴」の話</a></li><li><a href="#s9">ネットにつながないパソコン、古いOS、サーバー、Linuxのウイルス対策</a></li><li><a href="#s10">中小企業のウイルス対策の進め方：5つの手順</a></li></ol></details>
+<div class="answer"><b>結論</b>会社のウイルス対策は、全部のパソコンにウイルス対策ソフトを入れ、定義ファイルを自動で最新にしたうえで、会社が全台の状態を見られるようにすることが基本です（IPAの情報セキュリティ6か条）。Windows標準のMicrosoft Defender ウイルス対策はマルウェアの検知と駆除を行いますが、全台をまとめて見る管理画面とEDRは含まれず、Microsoftはそれらを法人向けのDefender for Business（1ユーザー月449円相当、税別）で提供しています。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
+<details class="toc"><summary>この記事の目次（10）</summary><ol><li><a href="#s1">法人のウイルス対策とは：個人のパソコンとの違いは「会社が全台を見られるか」</a></li><li><a href="#s2">中小企業の導入率と、ウイルス対策をしないとどうなるか</a></li><li><a href="#s3">Microsoft Defenderで足りるか：Microsoftの公式の説明から分かること</a></li><li><a href="#s4">EPPとEDRの違い：ウイルス対策ソフトは「入らせない」、EDRは「入られた後に気付く」</a></li><li><a href="#s5">法人のウイルス対策ソフトの選び方：契約の前に確かめる8つ</a></li><li><a href="#s6">法人向けウイルス対策ソフトの費用：公式に出ている価格の例</a></li><li><a href="#s7">ウイルス対策ソフトが検知したとき、社員と管理者がすること</a></li><li><a href="#s8">ウイルス対策の除外設定：入れる前に知っておく「穴」の話</a></li><li><a href="#s9">ネットにつながないパソコン、古いOS、サーバー、Linuxのウイルス対策</a></li><li><a href="#s10">中小企業のウイルス対策の進め方：5つの手順</a></li></ol></details>
 
 <p class="rel-link">EDRの仕組みと、ウイルス対策ソフト・XDR・MDRとの違いは、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDRとは</a>にまとめています。</p>
 <h2 id="s1" data-en="ANTIVIRUS FOR BUSINESS" class="blue">法人のウイルス対策とは：個人のパソコンとの違いは「会社が全台を見られるか」</h2>
@@ -499,11 +507,27 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <li>ウイルス対策ソフトの外にある入口を確かめる。偽メールに入力されたパスワード、古い版のままの<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>やホームページは、パソコンのウイルス対策ソフトの守りの外です。メールの訓練は <a href="./phishing.html" style="color:#111111;text-decoration:underline;">フィッシング対策</a>、会社全体の対策の順番は <a href="./checklist.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ対策チェックリスト</a> にまとめています。</li>
 </ol>
 
+<form class="ask" id="soudan-form" action="https://formspree.io/f/xeevwrgp" method="POST">
+<h2 class="askh">この内容を、自社の場合で聞く</h2>
+<p class="askp">ホワイトハック（株式会社AIdollargame）が、2営業日以内にメールで返信します。相談は無料です。</p>
+<input type="hidden" name="_subject" value="【ホワイトハック】相談（antivirus）">
+<input type="hidden" name="page" value="https://aidollargame.com/security/antivirus.html">
+<input type="hidden" name="_next" value="https://aidollargame.com/thanks.html">
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+<div class="r"><div><label for="ask-co-antivirus">会社名</label><input id="ask-co-antivirus" type="text" name="company" required></div>
+<div><label for="ask-em-antivirus">メールアドレス</label><input id="ask-em-antivirus" type="email" name="email" required></div></div>
+<label for="ask-wh-antivirus">気になっていること</label><select id="ask-wh-antivirus" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-ms-antivirus">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-antivirus" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
+<label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
+<button type="submit">相談を送る</button>
+<p class="nt">送っていただいた内容は、返信と見積もりのためだけに使います。</p>
+</form>
+
 <div class="wh-box">
-  <div class="k">FREE CHECK — 無料の外部チェック</div>
-  <div class="h">まず、外から見える穴を無料で数える</div>
-  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=antivirus" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+  <div class="k">FREE CHECK — 無料診断</div>
+  <div class="h">外から見える穴を、当社が無料で調べます</div>
+  <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
+  <a href="#soudan-form" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
@@ -580,17 +604,24 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </footer>
 <script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
 <script defer src="../scripts/ga-events.js?v=20260824"></script>
-<div id="ask-bar" role="complementary" aria-label="無料の診断と相談">
-<style>#ask-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid #ddd;box-shadow:0 -4px 16px rgba(0,0,0,.08);padding:.55rem max(12px,env(safe-area-inset-right,0px)) calc(.55rem + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));display:flex;gap:.5rem;justify-content:center;align-items:center;transition:transform .2s}
-#ask-bar.off{transform:translateY(110%)}#ask-bar .t{font-size:.85rem;color:#333;margin-right:.4rem}
-#ask-bar a{display:inline-block;text-decoration:none;font-weight:700;font-size:.95rem;border-radius:8px;padding:.6rem 1rem;white-space:nowrap}
-#ask-bar a.a1{background:#c81e1e;color:#fff}#ask-bar a.a2{background:#fff;color:#c81e1e;border:2px solid #c81e1e}
-@media(max-width:640px){#ask-bar .t{display:none}#ask-bar a{flex:1;text-align:center;font-size:.9rem;padding:.6rem .4rem}}
-body{padding-bottom:4.5rem}@media print{#ask-bar{display:none}}</style>
-<span class="t">自社のサイト・メールの穴を、無料で確かめられます</span>
-<a class="a1" href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=antivirus&amp;utm_content=bar" target="_blank" rel="noopener">無料で外から診断</a>
-<a class="a2" href="./whitehack.html#soudan-form">無料で相談する</a>
-<script>(function(){var b=document.getElementById('ask-bar'),f=document.getElementById('soudan-form');var y0=0;function u(){var off=window.scrollY<300;if(f){var r=f.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)off=true;}b.classList.toggle('off',off);}addEventListener('scroll',u,{passive:true});u();})();</script>
+<div id="ask-bar" role="complementary" aria-label="無料診断と相談">
+<style>#ask-bar{position:fixed;z-index:50;right:max(20px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);width:232px;background:#fff;border:2px solid #111;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:18px 18px 16px;transition:opacity .2s,transform .2s;font-family:inherit}
+#ask-bar.off{opacity:0;pointer-events:none;transform:translate(16px,-50%)}
+#ask-bar .k{font-size:12px;font-weight:700;letter-spacing:.08em;color:#c81e1e;margin:0 0 6px}
+#ask-bar .h{font-size:19px;font-weight:900;line-height:1.4;color:#111;margin:0 0 8px}
+#ask-bar .p{font-size:14px;line-height:1.7;color:#222;margin:0 0 14px}
+#ask-bar a.b{display:block;text-align:center;background:#c81e1e;color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:9px;padding:12px 8px}
+#ask-bar a.s{display:block;text-align:center;color:#111;font-size:14px;font-weight:700;margin-top:10px;text-decoration:underline}
+#ask-bar .x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:18px;color:#555;cursor:pointer;line-height:1}
+@media(max-width:1319px){#ask-bar{top:auto;bottom:max(16px,env(safe-area-inset-bottom,0px));transform:none;width:auto;padding:0;border:0;background:none;box-shadow:none}#ask-bar.off{transform:translateY(16px)}#ask-bar .k,#ask-bar .h,#ask-bar .p,#ask-bar a.s,#ask-bar .x{display:none}#ask-bar a.b{border-radius:999px;padding:13px 20px;box-shadow:0 6px 18px rgba(200,30,30,.35);font-size:15px}}
+@media print{#ask-bar{display:none}}</style>
+<button class="x" type="button" aria-label="閉じる">×</button>
+<p class="k">FREE CHECK</p>
+<p class="h">外から見える穴を、無料で調べます</p>
+<p class="p">ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、2営業日以内に結果をメールで返します。</p>
+<a class="b" href="#soudan-form" data-topic="無料診断">無料診断を申し込む</a>
+<a class="s" href="#soudan-form" data-topic="料金を知りたい">料金を聞く・相談する</a>
+<script>(function(){var b=document.getElementById('ask-bar'),f=document.getElementById('soudan-form'),closed=false;b.querySelector('.x').onclick=function(){closed=true;u()};document.querySelectorAll('a[data-topic]').forEach(function(a){a.addEventListener('click',function(){var s=f&&f.querySelector('select[name=topic]');if(s){for(var i=0;i<s.options.length;i++)if(s.options[i].value.indexOf(a.dataset.topic)===0||s.options[i].text.indexOf(a.dataset.topic)===0){s.selectedIndex=i;break}}})});function u(){var off=closed||window.scrollY<400;if(f){var r=f.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)off=true}b.classList.toggle('off',off)}addEventListener('scroll',u,{passive:true});u()})();</script>
 </div>
 </body>
 </html>

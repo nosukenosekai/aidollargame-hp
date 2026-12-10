@@ -495,7 +495,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 <div class="r"><div><label for="ask-co-edrhiyo">会社名</label><input id="ask-co-edrhiyo" type="text" name="company" required></div>
 <div><label for="ask-em-edrhiyo">メールアドレス</label><input id="ask-em-edrhiyo" type="email" name="email" required></div></div>
-<label for="ask-wh-edrhiyo">気になっていること</label><select id="ask-wh-edrhiyo" name="topic"><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-wh-edrhiyo">気になっていること</label><select id="ask-wh-edrhiyo" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
 <label for="ask-ms-edrhiyo">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-edrhiyo" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
 <label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
 <button type="submit">相談を送る</button>
@@ -503,10 +503,10 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </form>
 
 <div class="wh-box">
-  <div class="k">FREE CHECK — 無料の外部チェック</div>
-  <div class="h">まず、外から見える穴を無料で数える</div>
-  <p>外から見える穴が何件あるかは、whitehack.jp にドメインを入れると無料で分かります。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、見つけた穴を直すところまで月額で引き受けます。</p>
-  <a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=edrhiyo" class="btn" target="_blank" rel="noopener">whitehack.jp で自社のドメインを調べる →</a>
+  <div class="k">FREE CHECK — 無料診断</div>
+  <div class="h">外から見える穴を、当社が無料で調べます</div>
+  <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
+  <a href="#soudan-form" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
@@ -574,17 +574,24 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </footer>
 <script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
 <script defer src="../scripts/ga-events.js?v=20260824"></script>
-<div id="ask-bar" role="complementary" aria-label="無料の診断と相談">
-<style>#ask-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid #ddd;box-shadow:0 -4px 16px rgba(0,0,0,.08);padding:.55rem max(12px,env(safe-area-inset-right,0px)) calc(.55rem + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));display:flex;gap:.5rem;justify-content:center;align-items:center;transition:transform .2s}
-#ask-bar.off{transform:translateY(110%)}#ask-bar .t{font-size:.85rem;color:#333;margin-right:.4rem}
-#ask-bar a{display:inline-block;text-decoration:none;font-weight:700;font-size:.95rem;border-radius:8px;padding:.6rem 1rem;white-space:nowrap}
-#ask-bar a.a1{background:#c81e1e;color:#fff}#ask-bar a.a2{background:#fff;color:#c81e1e;border:2px solid #c81e1e}
-@media(max-width:640px){#ask-bar .t{display:none}#ask-bar a{flex:1;text-align:center;font-size:.9rem;padding:.6rem .4rem}}
-body{padding-bottom:4.5rem}@media print{#ask-bar{display:none}}</style>
-<span class="t">自社のサイト・メールの穴を、無料で確かめられます</span>
-<a class="a1" href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=edrhiyo&amp;utm_content=bar" target="_blank" rel="noopener">無料で外から診断</a>
-<a class="a2" href="#soudan-form">無料で相談する</a>
-<script>(function(){var b=document.getElementById('ask-bar'),f=document.getElementById('soudan-form');var y0=0;function u(){var off=window.scrollY<300;if(f){var r=f.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)off=true;}b.classList.toggle('off',off);}addEventListener('scroll',u,{passive:true});u();})();</script>
+<div id="ask-bar" role="complementary" aria-label="無料診断と相談">
+<style>#ask-bar{position:fixed;z-index:50;right:max(20px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);width:232px;background:#fff;border:2px solid #111;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:18px 18px 16px;transition:opacity .2s,transform .2s;font-family:inherit}
+#ask-bar.off{opacity:0;pointer-events:none;transform:translate(16px,-50%)}
+#ask-bar .k{font-size:12px;font-weight:700;letter-spacing:.08em;color:#c81e1e;margin:0 0 6px}
+#ask-bar .h{font-size:19px;font-weight:900;line-height:1.4;color:#111;margin:0 0 8px}
+#ask-bar .p{font-size:14px;line-height:1.7;color:#222;margin:0 0 14px}
+#ask-bar a.b{display:block;text-align:center;background:#c81e1e;color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:9px;padding:12px 8px}
+#ask-bar a.s{display:block;text-align:center;color:#111;font-size:14px;font-weight:700;margin-top:10px;text-decoration:underline}
+#ask-bar .x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:18px;color:#555;cursor:pointer;line-height:1}
+@media(max-width:1319px){#ask-bar{top:auto;bottom:max(16px,env(safe-area-inset-bottom,0px));transform:none;width:auto;padding:0;border:0;background:none;box-shadow:none}#ask-bar.off{transform:translateY(16px)}#ask-bar .k,#ask-bar .h,#ask-bar .p,#ask-bar a.s,#ask-bar .x{display:none}#ask-bar a.b{border-radius:999px;padding:13px 20px;box-shadow:0 6px 18px rgba(200,30,30,.35);font-size:15px}}
+@media print{#ask-bar{display:none}}</style>
+<button class="x" type="button" aria-label="閉じる">×</button>
+<p class="k">FREE CHECK</p>
+<p class="h">外から見える穴を、無料で調べます</p>
+<p class="p">ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、2営業日以内に結果をメールで返します。</p>
+<a class="b" href="#soudan-form" data-topic="無料診断">無料診断を申し込む</a>
+<a class="s" href="#soudan-form" data-topic="料金を知りたい">料金を聞く・相談する</a>
+<script>(function(){var b=document.getElementById('ask-bar'),f=document.getElementById('soudan-form'),closed=false;b.querySelector('.x').onclick=function(){closed=true;u()};document.querySelectorAll('a[data-topic]').forEach(function(a){a.addEventListener('click',function(){var s=f&&f.querySelector('select[name=topic]');if(s){for(var i=0;i<s.options.length;i++)if(s.options[i].value.indexOf(a.dataset.topic)===0||s.options[i].text.indexOf(a.dataset.topic)===0){s.selectedIndex=i;break}}})});function u(){var off=closed||window.scrollY<400;if(f){var r=f.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)off=true}b.classList.toggle('off',off)}addEventListener('scroll',u,{passive:true});u()})();</script>
 </div>
 </body>
 </html>

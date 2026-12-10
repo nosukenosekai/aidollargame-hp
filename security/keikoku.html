@@ -148,7 +148,7 @@
    "name": "自社のドメインの設定を無料で確かめられますか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "株式会社AIdollargameの whitehack.jp にドメインを入れると、SPF・DKIM・DMARCの有無とDMARCの設定を無料でその場で確かめられます。相手のサーバーには接続しません。"
+    "text": "当社の無料診断では、ドメインを送ると、SPF・DKIM・DMARCの有無とDMARCの設定を当社が調べ、2営業日以内にメールで返します。相手のサーバーには接続しません。"
    }
   }
  ]
@@ -378,7 +378,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
-<h2 id="s3" data-en="IF TOLD" class="amber">取引先やお客様から「警告が出た」と言われたときの確かめ方</h2><p>自社が送ったメールに「なりすましメールの可能性があります」などの警告が出たと言われたら、次の順に確かめます。</p><ol><li>受け取った人に、使っているメールサービス（ドコモメール・auメール・Yahoo!メール・Gmail・Outlookなど）と、出た表示をそのまま聞く。上の表で、どの条件で出た警告かが分かります。</li><li>同じメールを自社の別のアドレスやGmailに送り、届いたメールの詳細（Gmailなら「メッセージのソースを表示」）で、SPF・DKIM・DMARCがそれぞれ PASS か FAIL かを見る。</li><li><a href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=security-keikoku" style="color:#111111;text-decoration:underline;">whitehack.jp</a> に自社のドメインを入れ、SPF・DMARCの記録が入っているか、SPFが2つ以上に分かれていないかを見る。</li><li>警告が出たのが特定のメールだけなら、そのメールを送った仕組み（メール配信サービス・予約システム・請求書の送付サービスなど）が、SPFとDKIMに入っているかを確かめる。</li></ol><p>DNSの設定を触れる人が社内にいない場合は、送信元の洗い出しからなりすましメールを止める設定までを当社に頼めます（<a href="./dmarcservice.html" style="color:#111111;text-decoration:underline;">DMARC設定代行サービス</a>。設定の書き込みはスタンダード月15万円〜、設定の見張りはライト月3万円、いずれも税別）。各社の設定代行の料金は <a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARCの費用と設定代行の比較</a> にあります。</p>
+<h2 id="s3" data-en="IF TOLD" class="amber">取引先やお客様から「警告が出た」と言われたときの確かめ方</h2><p>自社が送ったメールに「なりすましメールの可能性があります」などの警告が出たと言われたら、次の順に確かめます。</p><ol><li>受け取った人に、使っているメールサービス（ドコモメール・auメール・Yahoo!メール・Gmail・Outlookなど）と、出た表示をそのまま聞く。上の表で、どの条件で出た警告かが分かります。</li><li>同じメールを自社の別のアドレスやGmailに送り、届いたメールの詳細（Gmailなら「メッセージのソースを表示」）で、SPF・DKIM・DMARCがそれぞれ PASS か FAIL かを見る。</li><li><a href="#soudan-form" data-topic="無料診断" style="color:#111111;text-decoration:underline;">当社の無料診断</a>に自社のドメインを送り、SPF・DMARCの記録が入っているか、SPFが2つ以上に分かれていないかを当社に調べてもらう（無料）。</li><li>警告が出たのが特定のメールだけなら、そのメールを送った仕組み（メール配信サービス・予約システム・請求書の送付サービスなど）が、SPFとDKIMに入っているかを確かめる。</li></ol><p>DNSの設定を触れる人が社内にいない場合は、送信元の洗い出しからなりすましメールを止める設定までを当社に頼めます（<a href="./dmarcservice.html" style="color:#111111;text-decoration:underline;">DMARC設定代行サービス</a>。設定の書き込みはスタンダード月15万円〜、設定の見張りはライト月3万円、いずれも税別）。各社の設定代行の料金は <a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARCの費用と設定代行の比較</a> にあります。</p>
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
 <p>ホワイトハックのスタンダード（月15万円〜・税別）では、メールの設定を当社が直します。直す前に、自社の名前で送っている仕組みを洗い出し、直すと止まる送信がないかを確かめます。DNS の書き換えは、診断とは別の同意をいただいてから行います。メールの設定だけを1回で直したい場合は、<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">設定代行のサービス</a>の方が安く済みます。</p>
 
@@ -391,7 +391,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h3>DMARC failとはどういう意味ですか？</h3>
 <p>Google Workspaceの管理者ヘルプによると、DMARCに合格するには、メールがSPFまたはDKIMに合格し、かつ合格した方式のドメインがヘッダーのFromのドメインと一致している必要があります。DMARC failは、この条件を満たしていない状態です。</p>
 <h3>自社のドメインの設定を無料で確かめられますか？</h3>
-<p>株式会社AIdollargameの whitehack.jp にドメインを入れると、SPF・DKIM・DMARCの有無とDMARCの設定を無料でその場で確かめられます。相手のサーバーには接続しません。</p>
+<p><a href="#soudan-form" data-topic="無料診断" style="color:#111111;text-decoration:underline;">当社の無料診断</a>では、ドメインを送ると、SPF・DKIM・DMARCの有無とDMARCの設定を当社が調べ、2営業日以内にメールで返します。相手のサーバーには接続しません。</p>
 <details class="more-q"><summary>ほかの質問を見る（1件）</summary>
 <h3>ドコモメールの警告にはどんな文言が出ますか？</h3>
 <p>認証に失敗したメールには「送信ドメイン認証に失敗しているメールです。」、認証を導入していない送信元のメールには「送信ドメイン認証が導入されていないメールです。」と表示されます。</p>

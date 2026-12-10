@@ -281,6 +281,13 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </style>
 <style id="answer-list">.answer ul{margin:.5rem 0 .3rem;padding-left:1.2rem}.answer li{margin:.25rem 0}.answer p{margin:.4rem 0 0}</style>
 <style id="h1-wrap">h1{word-break:keep-all;overflow-wrap:anywhere}</style>
+<style id="ask-form">.ask{scroll-margin-top:80px;margin:1.8rem 0 2.2rem;border:2px solid #111;border-radius:12px;padding:1.2rem 1.3rem;background:#fff}
+.ask h2.askh{margin:0 0 .4rem;font-size:1.15rem;border:0;padding:0}.ask p.askp{margin:0 0 .9rem;font-size:.95rem;color:#333}
+.ask .r{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.ask label{display:block;font-size:.85rem;font-weight:700;margin:.5rem 0 .2rem}
+.ask input,.ask select,.ask textarea{width:100%;box-sizing:border-box;padding:.6rem .7rem;border:1px solid #bbb;border-radius:8px;font:inherit;font-size:1rem}
+.ask textarea{min-height:4.5em}.ask .cs{display:flex;gap:.5rem;align-items:flex-start;font-weight:400;font-size:.82rem;margin:.8rem 0}
+.ask .cs input{width:auto;margin-top:.2rem}.ask button{background:#c81e1e;color:#fff;border:0;border-radius:8px;padding:.75rem 1.6rem;font-size:1rem;font-weight:700;cursor:pointer}
+.ask .nt{font-size:.8rem;color:#555;margin:.6rem 0 0}@media(max-width:560px){.ask .r{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <nav>
@@ -304,6 +311,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <div class="answer"><b>結論</b>DDoS攻撃でサイトやサービスが止まったら、連絡する先は役目で分かれます。<ul><li>通信を遮る：契約している回線の会社と、サーバー・クラウドの会社</li><li>届け出る：警察庁の法人専用窓口「サイバー被害110番」（東京都は<span style="white-space:nowrap">03-3581-4321</span>、ほかの道府県は警察庁の一覧）か、都道府県警察のサイバー犯罪相談窓口</li><li>助言と調査：IPAの企業組織向け相談窓口（メール）、JNSAの「サイバーインシデント緊急対応企業一覧」</li></ul><p>警察への相談には、2025年10月から国の「DDoS攻撃事案共通様式」が使えます。</p></div>
 
+<p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
 <h2 id="s0" data-en="CALL NOW" class="amber">DDoS攻撃を受けたときの相談先と電話番号</h2>
 <p>DDoS攻撃で自社のサイトやサービスにつながらなくなったとき、連絡する先は「通信を止めてもらう先」と「被害を届け出る先」の2つに分かれます。通信を遮る作業ができるのは、回線の会社とサーバー・クラウドの会社です。警察やIPAは、届け出と助言を受け付けますが、通信を止める作業はしません。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>連絡先</th><th>頼めること</th><th>連絡の方法</th></tr></thead><tbody>
@@ -358,6 +366,22 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <li>OSやアプリ、機器のファームウェアの更新を当てる。ルーターやカメラの初期のパスワードを変える。</li>
 <li>送信元のIPアドレスを偽った通信が自社から出ていかないよう、フィルタの設定を見直す。</li>
 </ul>
+
+<form class="ask" id="soudan-form" action="https://formspree.io/f/xeevwrgp" method="POST">
+<h2 class="askh">この内容を、自社の場合で聞く</h2>
+<p class="askp">ホワイトハック（株式会社AIdollargame）が、2営業日以内にメールで返信します。相談は無料です。</p>
+<input type="hidden" name="_subject" value="【ホワイトハック】相談（ddos）">
+<input type="hidden" name="page" value="https://aidollargame.com/security/ddos.html">
+<input type="hidden" name="_next" value="https://aidollargame.com/thanks.html">
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+<div class="r"><div><label for="ask-co-ddos">会社名</label><input id="ask-co-ddos" type="text" name="company" required></div>
+<div><label for="ask-em-ddos">メールアドレス</label><input id="ask-em-ddos" type="email" name="email" required></div></div>
+<label for="ask-wh-ddos">気になっていること</label><select id="ask-wh-ddos" name="topic"><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-ms-ddos">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-ddos" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
+<label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
+<button type="submit">相談を送る</button>
+<p class="nt">送っていただいた内容は、返信と見積もりのためだけに使います。</p>
+</form>
 
 <div class="wh-box">
   <div class="k">FREE CHECK — 無料の外部チェック</div>

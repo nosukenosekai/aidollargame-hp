@@ -512,6 +512,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </style>
 <style id="h1-wrap">h1{word-break:keep-all;overflow-wrap:anywhere}</style>
+<style id="ask-form">.ask{scroll-margin-top:80px;margin:1.8rem 0 2.2rem;border:2px solid #111;border-radius:12px;padding:1.2rem 1.3rem;background:#fff}
+.ask h2.askh{margin:0 0 .4rem;font-size:1.15rem;border:0;padding:0}.ask p.askp{margin:0 0 .9rem;font-size:.95rem;color:#333}
+.ask .r{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.ask label{display:block;font-size:.85rem;font-weight:700;margin:.5rem 0 .2rem}
+.ask input,.ask select,.ask textarea{width:100%;box-sizing:border-box;padding:.6rem .7rem;border:1px solid #bbb;border-radius:8px;font:inherit;font-size:1rem}
+.ask textarea{min-height:4.5em}.ask .cs{display:flex;gap:.5rem;align-items:flex-start;font-weight:400;font-size:.82rem;margin:.8rem 0}
+.ask .cs input{width:auto;margin-top:.2rem}.ask button{background:#c81e1e;color:#fff;border:0;border-radius:8px;padding:.75rem 1.6rem;font-size:1rem;font-weight:700;cursor:pointer}
+.ask .nt{font-size:.8rem;color:#555;margin:.6rem 0 0}@media(max-width:560px){.ask .r{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <nav>
@@ -533,7 +540,8 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>UTMは会社のネットワークの出入口に置き、ファイアウォール、IDS・IPS、メールとURLのフィルタリングを1台にまとめる機器で、EDRはパソコンやサーバーに入り込んだウイルスやランサムウェアを見つけて管理者に知らせる仕組みです（IPA「中小企業の情報セキュリティ対策ガイドライン」第4.0版）。UTMは入る前の出入口を、EDRは入られた後の端末を見るので、片方がもう片方の代わりにはなりません。警察庁の調べでは、ランサムウェアの侵入口の66.3%がVPN機器で、出入口の機器そのものの更新も別に必要です。</div><details class="toc"><summary>この記事の目次（14）</summary><ol><li><a href="#s1">UTM と EDR は何が違うか</a></li><li><a href="#s2">中小企業はどのくらい入れているか（IPA 2024年度調査）</a></li><li><a href="#s3">公式に出ている価格の例</a></li><li><a href="#s4">UTM・EDRと一緒に出てくる7つの言葉の違い</a></li><li><a href="#s5">ランサムウェアの犯人はどこから入っているか（警察庁の調査）</a></li><li><a href="#s6">会社の形ごとの組み合わせ</a></li><li><a href="#s7">株式会社AIdollargameが引き受けること・引き受けないこと</a></li><li><a href="#s8">中小企業に必要か</a></li><li><a href="#s9">UTMを廃棄・返却するときの方法</a></li><li><a href="#s10">UTMで見えないもの・止まるとき（暗号化の通信、故障、保守期限）</a></li><li><a href="#s11">お助け隊サービスの新類型（2026年10月からの実証事業）</a></li><li><a href="#s12">UTMのつなぎ方：ルーターとの位置、ブリッジモードとルーターモード</a></li><li><a href="#s13">UTMの主なメーカーと、買う窓口</a></li><li><a href="#s14">この話題で当社に頼めること</a></li></ol></details>
+<div class="answer"><b>結論</b>UTMは会社のネットワークの出入口に置き、ファイアウォール、IDS・IPS、メールとURLのフィルタリングを1台にまとめる機器で、EDRはパソコンやサーバーに入り込んだウイルスやランサムウェアを見つけて管理者に知らせる仕組みです（IPA「中小企業の情報セキュリティ対策ガイドライン」第4.0版）。UTMは入る前の出入口を、EDRは入られた後の端末を見るので、片方がもう片方の代わりにはなりません。警察庁の調べでは、ランサムウェアの侵入口の66.3%がVPN機器で、出入口の機器そのものの更新も別に必要です。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
+<details class="toc"><summary>この記事の目次（14）</summary><ol><li><a href="#s1">UTM と EDR は何が違うか</a></li><li><a href="#s2">中小企業はどのくらい入れているか（IPA 2024年度調査）</a></li><li><a href="#s3">公式に出ている価格の例</a></li><li><a href="#s4">UTM・EDRと一緒に出てくる7つの言葉の違い</a></li><li><a href="#s5">ランサムウェアの犯人はどこから入っているか（警察庁の調査）</a></li><li><a href="#s6">会社の形ごとの組み合わせ</a></li><li><a href="#s7">株式会社AIdollargameが引き受けること・引き受けないこと</a></li><li><a href="#s8">中小企業に必要か</a></li><li><a href="#s9">UTMを廃棄・返却するときの方法</a></li><li><a href="#s10">UTMで見えないもの・止まるとき（暗号化の通信、故障、保守期限）</a></li><li><a href="#s11">お助け隊サービスの新類型（2026年10月からの実証事業）</a></li><li><a href="#s12">UTMのつなぎ方：ルーターとの位置、ブリッジモードとルーターモード</a></li><li><a href="#s13">UTMの主なメーカーと、買う窓口</a></li><li><a href="#s14">この話題で当社に頼めること</a></li></ol></details>
 
 
 <p class="rel-link">EDRの仕組みと、ウイルス対策ソフト・<a href="./xdr.html" style="color:#111111;text-decoration:underline;">XDR</a>・MDRとの違いは、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDRとは</a>にまとめています。</p>
@@ -606,7 +614,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>IPAの「Web Application Firewall 読本」は、名前に「ファイアウォール」が入っていても、WAFとファイアウォールは機能が違うと説明しています。ファイアウォールは送り元と送り先のIPアドレスやポート番号で通信を制限します。WAFはウェブサイトと閲覧する人の間の通信の中身を調べ、ウェブアプリケーションの脆弱性を悪用した攻撃を見つけます。同じ読本は、WAFは脆弱性を直す根本の対策ではなく、攻撃による影響を小さくする対策だとしています。</p>
 <h2 id="s5" data-en="ENTRY">ランサムウェアの犯人はどこから入っているか（警察庁の調査）</h2>
 <p>警察庁の令和8年版警察白書によると、2025年（令和7年）のランサムウェア被害の報告は226件で、そのうち中小企業が143件、大企業が64件でした。被害を受けた企業・団体へのアンケートで有効回答92件のうち、VPN機器から入られた事例が61件（66.3%）、リモートデスクトップから入られた事例が19件（20.7%）でした。警察庁は、<a href="./telework.html" style="color:#111111;text-decoration:underline;">テレワーク</a>に使う機器の脆弱性や、弱い<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を使って入ったものが大半としています。</p>
-<p>VPN機器は多くの場合、UTMと同じ出入口に置かれ、UTMそのものがVPNの機能を持っていることもあります。守りのために置いた機器のファームウェアが更新されていないと、そこが犯人の入口になります。IPAのガイドライン第4.0版には、VPN機器の入れ替えで後継機種を約半年待つと決めた間にランサムウェアに感染し、その後にEDR、<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>、監視サービスを入れた会社の事例が載っています（日本ネットワークセキュリティ協会の調査より）。UTMで入口を固め、EDRで入られた後に気づき、出入口の機器そのものは更新を続ける、という3つは別々の作業です（<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェアの対策</a>）。</p>
+<p>VPN機器は多くの場合、UTMと同じ出入口に置かれ、UTMそのものがVPNの機能を持っていることもあります。守りのために置いた機器のファームウェアが更新されていないと、そこが犯人の入口になります。IPAのガイドライン第4.0版には、VPN機器の入れ替えで後継機種を約半年待つと決めた間にランサムウェアに感染し、その後にEDR、<a href="./backup.html" style="color:#111111;text-decoration:underline;">バックアップ</a>、監視サービスを入れた会社の事例が載っています（日本ネットワークセキュリティ協会の調査より）。UTMで入口を固め、EDRで入られた後に気づき、出入口の機器そのものは更新を続ける、という3つは別々の作業です（<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェアの相談窓口と対策</a>）。</p>
 <h2 id="s6" data-en="FIT">会社の形ごとの組み合わせ</h2>
 <p>どれを入れるかは、会社のパソコンとデータがどこにあるかで変わります。IPAの定義どおり、UTMが見るのは事務所のネットワークの出入口を通る通信で、EDRが見るのは入れた端末の中です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>会社の形</th><th>出入口（UTM・ファイアウォール）</th><th>端末（EPP・EDR）</th><th>先に確かめること</th></tr></thead><tbody><tr><td>事務所にサーバーやNASがあり、社員は主に事務所で仕事をする</td><td>事務所の通信の大半がUTMを通るので、UTMが選択肢になる</td><td>ウイルス対策ソフト（EPP）は全台。EDRは追加</td><td>UTM・VPN機器のファームウェアが最新か</td></tr><tr><td>社員がノートパソコンを持ち出す、在宅勤務が多い</td><td>事務所の外での通信はUTMを通らない</td><td>EDRが選択肢になる</td><td>在宅からつなぐVPN機器やリモートデスクトップが外から見えていないか</td></tr><tr><td>サーバーを持たず、メールもファイルもクラウドのサービス</td><td>事務所のUTMで守れる範囲は小さい</td><td>端末ごとの守り（Windows ファイアウォール、EPP、EDR）が中心</td><td>クラウドのサービスのアカウントの設定（<a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365の設定</a>）</td></tr></tbody></table></div>
@@ -623,6 +631,22 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   <li>社員がノートパソコンを持ち出す、テレワークが多い会社は、端末側の EDR が選択肢になります。</li>
   <li>どちらも、入れた機器そのものの更新が必要です。UTM や VPN 機器のファームウェアが古い版のままだと、守りの機器が入口になります（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>）。</li>
 </ul>
+
+<form class="ask" id="soudan-form" action="https://formspree.io/f/xeevwrgp" method="POST">
+<h2 class="askh">この内容を、自社の場合で聞く</h2>
+<p class="askp">ホワイトハック（株式会社AIdollargame）が、2営業日以内にメールで返信します。相談は無料です。</p>
+<input type="hidden" name="_subject" value="【ホワイトハック】相談（utm）">
+<input type="hidden" name="page" value="https://aidollargame.com/security/utm.html">
+<input type="hidden" name="_next" value="https://aidollargame.com/thanks.html">
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+<div class="r"><div><label for="ask-co-utm">会社名</label><input id="ask-co-utm" type="text" name="company" required></div>
+<div><label for="ask-em-utm">メールアドレス</label><input id="ask-em-utm" type="email" name="email" required></div></div>
+<label for="ask-wh-utm">気になっていること</label><select id="ask-wh-utm" name="topic"><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-ms-utm">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-utm" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
+<label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
+<button type="submit">相談を送る</button>
+<p class="nt">送っていただいた内容は、返信と見積もりのためだけに使います。</p>
+</form>
 
 <div class="wh-box">
   <div class="k">FREE CHECK — 無料の外部チェック</div>

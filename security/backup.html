@@ -358,7 +358,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td class="n">1</td><td>1つは社外（家や事業所の外）に置く</td><td>火災、水害、盗難など、建物ごと失う出来事</td></tr>
 </tbody></table></div>
 
-<p>3-2-1ルールは、もともと機器の故障や災害に備える考え方です。<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>のように、社内に入った犯人がネットワークでつながった写しを探して壊す出来事は、2012年の資料では想定の中心ではありません。IPAは「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a><a href="./10dai.html" style="color:#111111;text-decoration:underline;">10大脅威</a> 2026」の解説書で、3-2-1に「書き換えられない写しかオフラインの写しを1つ」と「戻せるかの確認でエラー0」を足した3-2-1-1-0ルールにも触れています。中身は<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策のページ</a>に表でまとめています。</p>
+<p>3-2-1ルールは、もともと機器の故障や災害に備える考え方です。<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>のように、社内に入った犯人がネットワークでつながった写しを探して壊す出来事は、2012年の資料では想定の中心ではありません。IPAは「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a><a href="./10dai.html" style="color:#111111;text-decoration:underline;">10大脅威</a> 2026」の解説書で、3-2-1に「書き換えられない写しかオフラインの写しを1つ」と「戻せるかの確認でエラー0」を足した3-2-1-1-0ルールにも触れています。中身は<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェアの相談窓口のページ</a>に表でまとめています。</p>
 <h3>社員10〜30人の会社での3-2-1の例</h3>
 <ul><li>元のデータ：社内のNAS（共有フォルダ）と、会計ソフトの入ったパソコン</li><li>写し1：NASの中のスナップショット（数時間前、昨日の状態に戻すための写し）</li><li>写し2：クラウドのバックアップ（社外。書き換えられない設定にする）か、曜日ごとに入れ替えて持ち帰る外付けHDD（社外・オフライン）</li></ul>
 <p>この形では、NASの故障はスナップショットかクラウドで、社屋の火災はクラウドか持ち帰ったHDDで、ランサムウェアは書き換えられないクラウドかオフラインのHDDで戻します。どの写しがどの出来事から守られているかを1行ずつ確かめると、穴が見つかります。NAS自体の守り方は<a href="./nas.html" style="color:#111111;text-decoration:underline;">NASのランサムウェア対策</a>にメーカー5社の公式の案内を並べています。</p>
@@ -371,7 +371,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td class="n">論理的な分離</td><td>本番と別のアカウント、別の管理者<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>、別の認証で守られた場所に置く</td><td>本番の管理者の権限を盗まれても届かないように、ログイン情報を本当に分ける必要がある</td></tr>
 </tbody></table></div>
 
-<p>3つに共通する考え方は、本番のシステムを乗っ取った犯人が、同じ権限でバックアップまで消せないようにすることです。バックアップの管理画面に本番と同じパスワードでログインできる状態では、どの方式を選んでも守れません。バックアップの管理アカウントには本番と別のパスワードと2段階認証を付けます（<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証のページ</a>）。何世代、何日分を残すかは、<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策のページ</a>のIPAの考え方の表を見てください。</p>
+<p>3つに共通する考え方は、本番のシステムを乗っ取った犯人が、同じ権限でバックアップまで消せないようにすることです。バックアップの管理画面に本番と同じパスワードでログインできる状態では、どの方式を選んでも守れません。バックアップの管理アカウントには本番と別のパスワードと2段階認証を付けます（<a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証のページ</a>）。何世代、何日分を残すかは、<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェアの相談窓口のページ</a>のIPAの考え方の表を見てください。</p>
 <h2 id="s4" data-en="IMMUTABLE BACKUP" class="amber">イミュータブルバックアップとは・費用はいくらか</h2>
 <p>イミュータブルバックアップは、一度書き込んだら決めた期間が過ぎるまで変更も削除もできない形で保存するバックアップです。「一度書いて何度も読む」という意味でWORM（Write Once Read Many）とも呼びます。クラウドの大手2社とNASのメーカーは、次の名前でこの仕組みを出しています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>提供元</th><th>機能の名前</th><th>公式の説明の要点</th></tr></thead><tbody>
@@ -455,7 +455,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>警察庁は、実際の被害では日頃の運用の課題で、バックアップからの復旧がうまくいかない事例もあると書いています。2025年のアンケートでも、戻せなかった理由のうち19件は運用の不備でした。バックアップは、取ったことではなく、戻せたことを訓練で確かめて初めてBCPの中で使えます。</p>
 <h2 id="s9" data-en="CHECKLIST" class="blue">自社のバックアップを確かめる10の質問</h2>
 <ol><li>業務が止まるデータの一覧があるか。</li><li>データごとに「何日前まで戻ればよいか」が決まっているか。</li><li>写しが元のデータと合わせて3つ以上あるか。</li><li>写しが2種類以上の媒体にあるか。</li><li>写しの1つが社外にあるか。</li><li>写しの1つがオフラインか、書き換えできない設定か。</li><li>バックアップの管理画面のパスワードは本番と別で、2段階認証が付いているか。</li><li>複数の時点（世代）に戻せるか。</li><li>この1年に、実際に戻して開けることを確かめたか。</li><li>機器とソフトの設定、アカウントの一覧も写しを取っているか。</li></ol>
-<p>侵入の入口になりやすいVPN機器やリモートデスクトップの穴は、バックアップとは別に塞ぐ必要があります。入口の守り方は<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策のページ</a>と<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器のページ</a>にあります。</p>
+<p>侵入の入口になりやすいVPN機器やリモートデスクトップの穴は、バックアップとは別に塞ぐ必要があります。入口の守り方は<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェアの相談窓口のページ</a>と<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器のページ</a>にあります。</p>
 
 <div class="wh-box">
   <div class="k">FREE CHECK — 無料の外部チェック</div>

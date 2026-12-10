@@ -335,6 +335,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </style>
 <style id="h1-wrap">h1{word-break:keep-all;overflow-wrap:anywhere}</style>
+<style id="ask-form">.ask{scroll-margin-top:80px;margin:1.8rem 0 2.2rem;border:2px solid #111;border-radius:12px;padding:1.2rem 1.3rem;background:#fff}
+.ask h2.askh{margin:0 0 .4rem;font-size:1.15rem;border:0;padding:0}.ask p.askp{margin:0 0 .9rem;font-size:.95rem;color:#333}
+.ask .r{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.ask label{display:block;font-size:.85rem;font-weight:700;margin:.5rem 0 .2rem}
+.ask input,.ask select,.ask textarea{width:100%;box-sizing:border-box;padding:.6rem .7rem;border:1px solid #bbb;border-radius:8px;font:inherit;font-size:1rem}
+.ask textarea{min-height:4.5em}.ask .cs{display:flex;gap:.5rem;align-items:flex-start;font-weight:400;font-size:.82rem;margin:.8rem 0}
+.ask .cs input{width:auto;margin-top:.2rem}.ask button{background:#c81e1e;color:#fff;border:0;border-radius:8px;padding:.75rem 1.6rem;font-size:1rem;font-weight:700;cursor:pointer}
+.ask .nt{font-size:.8rem;color:#555;margin:.6rem 0 0}@media(max-width:560px){.ask .r{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <nav>
@@ -359,6 +366,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="answer"><b>結論</b>取引先のセキュリティチェックシートは、回答の作成を手伝うサービスに頼めます。回答だけでなく、聞かれた対策を実際に入れて記録を残したい場合は、株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>が、診断と直す作業を行い、その記録を毎月の稼働証明書として渡します（スタンダード 月15万円・税別）。取引先に出す回答の裏付けとして使えます。</div>
 
 
+<p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
 <p>取引先から「セキュリティチェックシート」「委託先調査票」が届いたものの、社内に答えられる人がいない。中小企業ではよくある状況です。IPAの2024年度の調査では、発注元から<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>の要請を受けたことがある中小企業は1割強で、対応で困ったことの1位は「費用の用意・負担の検討」（51.3%）でした。</p>
 <p>この記事では、チェックシートへの回答を助けるサービスを、回答する側向けと送る側向けに分けて、公式サイトの事実だけで比べます。</p>
 
@@ -396,6 +404,22 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   <li>やっている項目は、いつ・誰が・何をしたかの記録を残す。「やっています」に証拠が付くと、回答の手間が減ります。</li>
   <li>やっていない項目は、正直に「未対応・いつまでに対応予定」と書けるよう、予定を決める。</li>
 </ol>
+
+<form class="ask" id="soudan-form" action="https://formspree.io/f/xeevwrgp" method="POST">
+<h2 class="askh">この内容を、自社の場合で聞く</h2>
+<p class="askp">ホワイトハック（株式会社AIdollargame）が、2営業日以内にメールで返信します。相談は無料です。</p>
+<input type="hidden" name="_subject" value="【ホワイトハック】相談（checksheet）">
+<input type="hidden" name="page" value="https://aidollargame.com/security/checksheet.html">
+<input type="hidden" name="_next" value="https://aidollargame.com/thanks.html">
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+<div class="r"><div><label for="ask-co-checksheet">会社名</label><input id="ask-co-checksheet" type="text" name="company" required></div>
+<div><label for="ask-em-checksheet">メールアドレス</label><input id="ask-em-checksheet" type="email" name="email" required></div></div>
+<label for="ask-wh-checksheet">気になっていること</label><select id="ask-wh-checksheet" name="topic"><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-ms-checksheet">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-checksheet" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
+<label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
+<button type="submit">相談を送る</button>
+<p class="nt">送っていただいた内容は、返信と見積もりのためだけに使います。</p>
+</form>
 
 <div class="wh-box">
   <div class="k">FREE CHECK — 無料の外部チェック</div>

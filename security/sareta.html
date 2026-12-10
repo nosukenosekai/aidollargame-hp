@@ -360,6 +360,13 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </style>
 <style id="h1-wrap">h1{word-break:keep-all;overflow-wrap:anywhere}</style>
+<style id="ask-form">.ask{scroll-margin-top:80px;margin:1.8rem 0 2.2rem;border:2px solid #111;border-radius:12px;padding:1.2rem 1.3rem;background:#fff}
+.ask h2.askh{margin:0 0 .4rem;font-size:1.15rem;border:0;padding:0}.ask p.askp{margin:0 0 .9rem;font-size:.95rem;color:#333}
+.ask .r{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.ask label{display:block;font-size:.85rem;font-weight:700;margin:.5rem 0 .2rem}
+.ask input,.ask select,.ask textarea{width:100%;box-sizing:border-box;padding:.6rem .7rem;border:1px solid #bbb;border-radius:8px;font:inherit;font-size:1rem}
+.ask textarea{min-height:4.5em}.ask .cs{display:flex;gap:.5rem;align-items:flex-start;font-weight:400;font-size:.82rem;margin:.8rem 0}
+.ask .cs input{width:auto;margin-top:.2rem}.ask button{background:#c81e1e;color:#fff;border:0;border-radius:8px;padding:.75rem 1.6rem;font-size:1rem;font-weight:700;cursor:pointer}
+.ask .nt{font-size:.8rem;color:#555;margin:.6rem 0 0}@media(max-width:560px){.ask .r{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <nav>
@@ -381,7 +388,8 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>サイバー攻撃されたら、まずおかしい端末をネットワークから外し（電源は切らない）、記録を残したうえで、都道府県警察のサイバー犯罪相談窓口とIPAの不正アクセス特別相談窓口（<span style="white-space:nowrap">03-6759-5760</span>）に連絡します。個人情報が漏れたおそれがあれば、個人情報保護委員会へ速報を概ね3〜5日以内、確報を30日以内（不正アクセスやランサムウェアは60日以内）に出します。身代金は払わず、侵入口を塞いでからバックアップで戻します。</div><details class="toc"><summary>この記事の目次（15）</summary><ol><li><a href="#s1">サイバー攻撃を受けたら、何が起きるか</a></li><li><a href="#s2">気づいてから最初の1時間でやること</a></li><li><a href="#s3">どこに連絡するか</a></li><li><a href="#s4">サイバー攻撃されたら、最初にやってはいけない5つのこと</a></li><li><a href="#s5">被害の種類別：ランサムウェア・不正アクセス・情報漏洩・アカウント乗っ取りの初動</a></li><li><a href="#s6">情報漏洩したら報告：個人情報保護委員会への速報と確報</a></li><li><a href="#s7">警察・IPA・JPCERT/CCへの届出：どこへ、何を、どうやって</a></li><li><a href="#s8">気づいてから60日までの流れ</a></li><li><a href="#s9">ランサムウェア被害の数字（警察庁・令和7年）</a></li><li><a href="#s10">連絡先を、先に1枚の紙にしておく</a></li><li><a href="#s11">受ける前にできること</a></li><li><a href="#s12">社員のパソコンに偽の警告画面が出たら</a></li><li><a href="#s13">ホームページが改ざんされたら</a></li><li><a href="#s14">社内の役割と、外への説明の窓口を1つにする</a></li><li><a href="#s15">この話題で当社に頼めること</a></li></ol></details>
+<div class="answer"><b>結論</b>サイバー攻撃されたら、まずおかしい端末をネットワークから外し（電源は切らない）、記録を残したうえで、都道府県警察のサイバー犯罪相談窓口とIPAの不正アクセス特別相談窓口（<span style="white-space:nowrap">03-6759-5760</span>）に連絡します。個人情報が漏れたおそれがあれば、個人情報保護委員会へ速報を概ね3〜5日以内、確報を30日以内（不正アクセスやランサムウェアは60日以内）に出します。身代金は払わず、侵入口を塞いでからバックアップで戻します。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
+<details class="toc"><summary>この記事の目次（15）</summary><ol><li><a href="#s1">サイバー攻撃を受けたら、何が起きるか</a></li><li><a href="#s2">気づいてから最初の1時間でやること</a></li><li><a href="#s3">どこに連絡するか</a></li><li><a href="#s4">サイバー攻撃されたら、最初にやってはいけない5つのこと</a></li><li><a href="#s5">被害の種類別：ランサムウェア・不正アクセス・情報漏洩・アカウント乗っ取りの初動</a></li><li><a href="#s6">情報漏洩したら報告：個人情報保護委員会への速報と確報</a></li><li><a href="#s7">警察・IPA・JPCERT/CCへの届出：どこへ、何を、どうやって</a></li><li><a href="#s8">気づいてから60日までの流れ</a></li><li><a href="#s9">ランサムウェア被害の数字（警察庁・令和7年）</a></li><li><a href="#s10">連絡先を、先に1枚の紙にしておく</a></li><li><a href="#s11">受ける前にできること</a></li><li><a href="#s12">社員のパソコンに偽の警告画面が出たら</a></li><li><a href="#s13">ホームページが改ざんされたら</a></li><li><a href="#s14">社内の役割と、外への説明の窓口を1つにする</a></li><li><a href="#s15">この話題で当社に頼めること</a></li></ol></details>
 <p>相談先が分からないときは、2026年10月27日に経済産業省が設けた無料の「<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>特別相談窓口」（各都道府県のよろず支援拠点、中小機構のIT経営サポートセンター）に相談できます。<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>の被害（の疑い）があるときは、IPAの「不正アクセス特別相談窓口（事業者向け）」（電話 03-6759-5760）が初動の相談を受けます（<a href="./soudan.html" style="color:#111111;text-decoration:underline;">相談窓口の一覧</a>）。</p>
 
 
@@ -539,6 +547,22 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <h2 id="s11" data-en="BEFORE" class="amber">受ける前にできること</h2>
 <p>警察庁によると、2025年のランサムウェア被害では、侵入経路の6割以上が VPN 機器でした。外から入れる穴（古いソフト、外に出ている管理画面、VPN 機器）を先に塞いでおくことが、被害を受けないための一番の手です。株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>は、サイト・メール・VPN機器を外から試し、見つけた穴を当社が直します。被害を受けた後の駆けつけや調査も、ご相談に応じて個別にお見積りします。</p>
+
+<form class="ask" id="soudan-form" action="https://formspree.io/f/xeevwrgp" method="POST">
+<h2 class="askh">この内容を、自社の場合で聞く</h2>
+<p class="askp">ホワイトハック（株式会社AIdollargame）が、2営業日以内にメールで返信します。相談は無料です。</p>
+<input type="hidden" name="_subject" value="【ホワイトハック】相談（sareta）">
+<input type="hidden" name="page" value="https://aidollargame.com/security/sareta.html">
+<input type="hidden" name="_next" value="https://aidollargame.com/thanks.html">
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+<div class="r"><div><label for="ask-co-sareta">会社名</label><input id="ask-co-sareta" type="text" name="company" required></div>
+<div><label for="ask-em-sareta">メールアドレス</label><input id="ask-em-sareta" type="email" name="email" required></div></div>
+<label for="ask-wh-sareta">気になっていること</label><select id="ask-wh-sareta" name="topic"><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-ms-sareta">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-sareta" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
+<label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
+<button type="submit">相談を送る</button>
+<p class="nt">送っていただいた内容は、返信と見積もりのためだけに使います。</p>
+</form>
 
 <div class="wh-box">
   <div class="k">FREE CHECK — 無料の外部チェック</div>

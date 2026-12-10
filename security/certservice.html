@@ -433,5 +433,17 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </footer>
 <script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
 <script defer src="../scripts/ga-events.js?v=20260824"></script>
+<div id="ask-bar" role="complementary" aria-label="無料の診断と相談">
+<style>#ask-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid #ddd;box-shadow:0 -4px 16px rgba(0,0,0,.08);padding:.55rem max(12px,env(safe-area-inset-right,0px)) calc(.55rem + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));display:flex;gap:.5rem;justify-content:center;align-items:center;transition:transform .2s}
+#ask-bar.off{transform:translateY(110%)}#ask-bar .t{font-size:.85rem;color:#333;margin-right:.4rem}
+#ask-bar a{display:inline-block;text-decoration:none;font-weight:700;font-size:.95rem;border-radius:8px;padding:.6rem 1rem;white-space:nowrap}
+#ask-bar a.a1{background:#c81e1e;color:#fff}#ask-bar a.a2{background:#fff;color:#c81e1e;border:2px solid #c81e1e}
+@media(max-width:640px){#ask-bar .t{display:none}#ask-bar a{flex:1;text-align:center;font-size:.9rem;padding:.6rem .4rem}}
+body{padding-bottom:4.5rem}@media print{#ask-bar{display:none}}</style>
+<span class="t">自社のサイト・メールの穴を、無料で確かめられます</span>
+<a class="a1" href="https://whitehack.jp/?utm_source=aidollargame&amp;utm_campaign=certservice&amp;utm_content=bar" target="_blank" rel="noopener">無料で外から診断</a>
+<a class="a2" href="./whitehack.html#soudan-form">無料で相談する</a>
+<script>(function(){var b=document.getElementById('ask-bar'),f=document.getElementById('soudan-form');var y0=0;function u(){var off=window.scrollY<300;if(f){var r=f.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)off=true;}b.classList.toggle('off',off);}addEventListener('scroll',u,{passive:true});u();})();</script>
+</div>
 </body>
 </html>

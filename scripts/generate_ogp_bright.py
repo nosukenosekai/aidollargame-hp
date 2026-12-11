@@ -59,25 +59,28 @@ def url(d):
 
 
 def render_default():
-    """トップ用: 明るい紙色にブランドスローガン。楽しい に黄色マーカー"""
+    """トップ用: 紙色にセキュリティの一文（2026-12-11 差し替え。旧「楽ではなく、楽しいを考える。」は廃止）
+    トップの見出し「見つけた穴を、当社が塞ぐ。」と同じ文。塞ぐ に黄色マーカー"""
     img, d = base()
     wordmark(d, 80, 128, 40)
-    d.text((82, 182), "AI × DOLLAR × GAME", font=ImageFont.truetype(FONT_MED, 18), fill=MUTED)
+    d.text((82, 182), "サイバーセキュリティ担当の代行", font=ImageFont.truetype(FONT_BOLD, 20), fill=MUTED)
 
-    f = ImageFont.truetype(FONT_BLACK, 92)
-    y1, y2 = 268, 268 + 118
-    d.text((80, y1), "楽ではなく、", font=f, fill=INK)
-    # line2: 楽しい(マーカー) を考える。
+    size = 96
+    f = ImageFont.truetype(FONT_BLACK, size)
+    y1, y2 = 236, 236 + 122
+    d.text((80, y1), "見つけた穴を、", font=f, fill=INK)
     x = 80
-    tanoshii = "楽しい"
-    tw = d.textlength(tanoshii, font=f)
-    # 黄色マーカー（文字の下2/3を覆う）
-    mk_top = y2 + int(92 * 0.50)
-    mk_bot = y2 + int(92 * 0.98)
-    d.rectangle([x - 6, mk_top, x + tw + 6, mk_bot], fill=YELLOW)
-    d.text((x, y2), tanoshii, font=f, fill=INK)
-    d.text((x + tw, y2), "を考える。", font=f, fill=INK)
+    head = "当社が"
+    d.text((x, y2), head, font=f, fill=INK)
+    x += d.textlength(head, font=f)
+    key = "塞ぐ"
+    kw = d.textlength(key, font=f)
+    d.rectangle([x - 6, y2 + int(size * 0.50), x + kw + 6, y2 + int(size * 0.98)], fill=YELLOW)
+    d.text((x, y2), key, font=f, fill=INK)
+    d.text((x + kw, y2), "。", font=f, fill=INK)
 
+    d.text((82, H - 84), "脆弱性診断・ペネトレーションテスト・修正まで",
+           font=ImageFont.truetype(FONT_BOLD, 24), fill=BLUE)
     url(d)
     p = os.path.join(OUT, "og-default.png")
     img.save(p, "PNG", optimize=True)

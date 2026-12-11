@@ -580,7 +580,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p class="p">ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、2営業日以内に結果をメールで返します。</p>
 <a class="b" href="#soudan-form" data-topic="無料診断">無料診断を申し込む</a>
 <a class="s" href="#soudan-form" data-topic="料金を知りたい">料金を聞く・相談する</a>
-<script>(function(){var b=document.getElementById('ask-bar'),f=document.getElementById('soudan-form'),closed=false;b.querySelector('.x').onclick=function(){closed=true;u()};document.querySelectorAll('a[data-topic]').forEach(function(a){a.addEventListener('click',function(){var s=f&&f.querySelector('select[name=topic]');if(s){for(var i=0;i<s.options.length;i++)if(s.options[i].value.indexOf(a.dataset.topic)===0||s.options[i].text.indexOf(a.dataset.topic)===0){s.selectedIndex=i;break}}})});function u(){var off=closed||window.scrollY<400;if(f){var r=f.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)off=true}b.classList.toggle('off',off)}addEventListener('scroll',u,{passive:true});u()})();</script>
+<script>(function(){var b=document.getElementById('ask-bar'),f=document.getElementById('soudan-form'),closed=false;b.querySelector('.x').onclick=function(){closed=true;u()};document.querySelectorAll('a[data-topic]').forEach(function(a){a.addEventListener('click',function(){var s=f&&f.querySelector('select[name=topic]');if(s){for(var i=0;i<s.options.length;i++)if(s.options[i].value.indexOf(a.dataset.topic)===0||s.options[i].text.indexOf(a.dataset.topic)===0){s.selectedIndex=i;break}}})});function u(){var off=closed||(window.scrollY<400&&innerWidth<1320);if(f){var r=f.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)off=true}b.classList.toggle('off',off)}addEventListener('scroll',u,{passive:true});u()})();</script>
 </div>
 </body>
 </html>

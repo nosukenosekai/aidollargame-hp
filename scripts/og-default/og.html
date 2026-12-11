@@ -1,0 +1,20 @@
+<!-- トップのOG画像（og-default.png）の元。2026-12-11作成。bg.jpg は hero-security.mp4 の1コマ。
+     作り直し: Chrome --headless=new --window-size=1200,630 --screenshot=../../og-default.png file://このファイル -->
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1200px;height:630px;overflow:hidden;background:#0c0f16}
+.wrap{position:relative;width:1200px;height:630px;overflow:hidden;font-family:-apple-system,"SF Pro JP","SF Pro Text","Hiragino Sans",sans-serif}
+.bg{position:absolute;inset:0;background:url(bg.jpg) center/cover;filter:grayscale(1) brightness(.62) contrast(1.08)}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.72))}
+.body{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding-top:28px}
+h1{font-size:118px;font-weight:900;line-height:1.15;letter-spacing:-0.02em}
+.hi{position:relative;display:inline-block;line-height:1;color:#EE3524}
+.hi::after{content:"\2665";position:absolute;left:50%;bottom:75%;transform:translateX(-50%);font-size:.42em;line-height:1;color:#EE3524}
+.main{margin-top:26px;font-size:50px;font-weight:800;letter-spacing:.02em}
+.small{margin-top:14px;font-size:24px;font-weight:500;color:rgba(255,255,255,.62);letter-spacing:.08em}
+.btn{margin-top:34px;display:inline-block;background:#EE3524;color:#fff;border-radius:12px;padding:16px 38px;font-size:26px;font-weight:700;letter-spacing:.04em}
+</style></head><body><div class="wrap"><div class="bg"></div><div class="body">
+<h1>A<span class="hi">ı</span>dollargame</h1>
+<div class="main">見つけた穴を、当社が塞ぐ。</div>
+<div class="small">脆弱性診断・ペネトレーションテスト・修正まで</div>
+</div></div></body></html>

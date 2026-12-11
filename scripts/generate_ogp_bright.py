@@ -82,7 +82,7 @@ def render_default():
     d.text((82, H - 84), "脆弱性診断・ペネトレーションテスト・修正まで",
            font=ImageFont.truetype(FONT_BOLD, 24), fill=BLUE)
     url(d)
-    p = os.path.join(OUT, "og-default.png")
+    p = os.path.join(OUT, "og-default-light.png")  # トップのOGは scripts/og-default/og.html から作る（12/11）
     img.save(p, "PNG", optimize=True)
     print(f"  ✓ og-default.png (bright)  ({os.path.getsize(p)//1024} KB)")
 

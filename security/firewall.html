@@ -415,7 +415,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 .ask textarea{min-height:4.5em}.ask .cs{display:flex;gap:.5rem;align-items:flex-start;font-weight:400;font-size:.82rem;margin:.8rem 0}
 .ask .cs input{width:auto;margin-top:.2rem}.ask button:hover{background:#2b3342}.ask button{background:#111;color:#fff;border:0;border-radius:8px;padding:.75rem 1.6rem;font-size:1rem;font-weight:700;cursor:pointer}
 .ask .nt{font-size:.8rem;color:#555;margin:.6rem 0 0}@media(max-width:560px){.ask .r{grid-template-columns:1fr}}</style>
-</head>
+<style id="qd-form">.qd{display:grid;gap:10px;margin:0 0 6px}.qd .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:640px){.qd .row{grid-template-columns:1fr}}.qd label.t{display:block;font-size:14px;font-weight:700;margin-bottom:4px}.qd input[type=text],.qd input[type=email]{width:100%;box-sizing:border-box;font-size:17px;padding:12px 12px;border:2px solid #111;border-radius:8px;background:#fff}.qd .cs{font-size:14px;display:flex;gap:8px;align-items:flex-start}.qd button{background:#111;color:#fff;border:0;border-radius:8px;padding:14px 20px;font-size:18px;font-weight:800;cursor:pointer}.qd button:hover{background:#2b3342}</style></head>
 <body>
 <nav>
   <a href="../index.html" class="logo" style="display:inline-flex;align-items:center">A<span class="heart-i">ı</span>dollargame</a>
@@ -581,11 +581,21 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p class="nt">送っていただいた内容は、返信と見積もりのためだけに使います。</p>
 </form>
 
-<div class="wh-box">
+<div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
   <div class="h">外から見える穴を、当社が無料で調べます</div>
   <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
-  <a href="#soudan-form" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
+  <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
+<input type="hidden" name="_subject" value="【ホワイトハック】無料診断（firewall）">
+<input type="hidden" name="topic" value="無料診断">
+<input type="hidden" name="page" value="https://aidollargame.com/security/firewall.html">
+<input type="hidden" name="_next" value="https://aidollargame.com/thanks.html">
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+<div class="row"><div><label class="t" for="qd-dm-firewall">調べてほしいドメイン</label><input id="qd-dm-firewall" type="text" name="domain" placeholder="例：example.co.jp" required></div>
+<div><label class="t" for="qd-em-firewall">結果を受け取るメールアドレス</label><input id="qd-em-firewall" type="email" name="email" required></div></div>
+<label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
+<div><button type="submit">無料診断を申し込む →</button></div>
+</form>
   <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
@@ -720,7 +730,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="cta">
   <h3>まず、<em>穴の数</em>を数えませんか？</h3>
   <p>ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
-  <a href="#soudan-form" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
+  <a href="#muryo-shindan" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="#soudan-form" style="color:#111111;text-decoration:underline;">料金を聞く・相談する（無料）</a></p>
 </div>
 </article>
@@ -756,9 +766,9 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p class="k">FREE CHECK</p>
 <p class="h">外から見える穴を、無料で調べます</p>
 <p class="p">ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、2営業日以内に結果をメールで返します。</p>
-<a class="b" href="#soudan-form" data-topic="無料診断"><span class="sub">外から見える穴を、無料で調べます</span>無料診断を申し込む →</a>
+<a class="b" href="#muryo-shindan" data-topic="無料診断"><span class="sub">外から見える穴を、無料で調べます</span>無料診断を申し込む →</a>
 <a class="s" href="#soudan-form" data-topic="料金を知りたい">料金を聞く・相談する</a>
-<script>(function(){var b=document.getElementById('ask-bar'),f=document.getElementById('soudan-form'),closed=false;b.querySelector('.x').onclick=function(){closed=true;u()};document.querySelectorAll('a[data-topic]').forEach(function(a){a.addEventListener('click',function(){var s=f&&f.querySelector('select[name=topic]');if(s){for(var i=0;i<s.options.length;i++)if(s.options[i].value.indexOf(a.dataset.topic)===0||s.options[i].text.indexOf(a.dataset.topic)===0){s.selectedIndex=i;break}}})});function u(){var off=closed||(window.scrollY<400&&innerWidth<1320);if(f){var r=f.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)off=true}b.classList.toggle('off',off)}addEventListener('scroll',u,{passive:true});u()})();</script>
+<script>(function(){var b=document.getElementById('ask-bar'),f=document.getElementById('soudan-form'),closed=false;b.querySelector('.x').onclick=function(){closed=true;u()};document.querySelectorAll('a[data-topic]').forEach(function(a){a.addEventListener('click',function(){var s=f&&f.querySelector('select[name=topic]');if(s){for(var i=0;i<s.options.length;i++)if(s.options[i].value.indexOf(a.dataset.topic)===0||s.options[i].text.indexOf(a.dataset.topic)===0){s.selectedIndex=i;break}}})});function u(){var off=closed||(window.scrollY<400&&innerWidth<1320);if(f){var r=f.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)off=true}var q=document.getElementById('muryo-shindan');if(q){var r2=q.getBoundingClientRect();if(r2.top<innerHeight&&r2.bottom>0)off=true}b.classList.toggle('off',off)}addEventListener('scroll',u,{passive:true});u()})();</script>
 </div>
 </body>
 </html>

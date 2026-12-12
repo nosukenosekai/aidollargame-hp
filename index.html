@@ -2211,6 +2211,7 @@ footer.site .brand{color:#fff;font-size:1.2rem;}
   var KEY='lv6-'+jd+'-'+Math.floor(now.getTime()/300000), cache=null;
   try{cache=JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){}
   function render(v){
+    if(v.attacks!=null&&v.attDate&&v.attDate!==new Date().toISOString().slice(0,10)){ var _md=v.attDate.slice(5).replace('-','/').replace(/^0/,'').replace('/0','/'); if($('lvAttLabel')) $('lvAttLabel').textContent='昨日1日に観測された攻撃'; if($('lvAttNote')) $('lvAttNote').textContent='件　SANS Internet Storm Center のセンサー網に届いた攻撃の記録（'+_md+' 日本時間9時からの24時間。その日の集計は翌朝9時以降に出ます）'; }
     if(v.attacks!=null) countTo($('lvAttacks'),v.attacks,'a');
     if(v.cves!=null){ countTo($('lvCves'),v.cves,'c'); }
     if(v.cves!=null&&$('lvPill')) $('lvPill').textContent='今日、世界で公表された脆弱性 '+fmt(v.cves)+'件（'+hm+' 時点）';
@@ -2232,7 +2233,7 @@ footer.site .brand{color:#fff;font-size:1.2rem;}
   function load(){
     function save(){ try{ if(v.attacks!=null&&v.cves!=null&&v.countries) localStorage.setItem(KEY,JSON.stringify(v)); }catch(e){} }
     function j(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok) throw 0; return r.json();});}
-    var ud=new Date().toISOString().slice(0,10); j('https://isc.sans.edu/api/dailysummary/'+ud+'/'+ud+'?json').then(function(a){ var o=(a||[]).filter(function(x){return x.date===ud;})[0]; var t=o?Number(o.records)||0:0; if(t>0){v.attacks=t;render(v);save();} }).catch(function(){});
+    var ud=new Date().toISOString().slice(0,10); var pd=new Date(Date.now()-86400000).toISOString().slice(0,10); j('https://isc.sans.edu/api/dailysummary/'+pd+'/'+ud+'?json').then(function(a){ var o=(a||[]).filter(function(x){return Number(x.records)>0;}).sort(function(x,y){return x.date<y.date?1:-1;})[0]; if(o){v.attacks=Number(o.records);v.attDate=o.date;render(v);save();} }).catch(function(){});
     j('https://services.nvd.nist.gov/rest/json/cves/2.0?pubStartDate='+jstMidnightUTC.toISOString().replace(/\.\d+Z$/,'.000Z')+'&pubEndDate='+now.toISOString().replace(/\.\d+Z$/,'.000Z')+'&resultsPerPage=1').then(function(a){ v.cves=a.totalResults; render(v); save(); }).catch(function(){});
     j('https://isc.sans.edu/api/country?json').then(function(list){
       var c={}; (list||[]).filter(function(o){return o.country&&C[o.country];}).sort(function(a,b){return b.reports-a.reports;}).slice(0,40).forEach(function(o){c[o.country]=o.reports;});

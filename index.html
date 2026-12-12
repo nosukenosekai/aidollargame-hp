@@ -10,6 +10,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>サイバー攻撃対策・脆弱性診断・ペネトレーションテストとサイバーセキュリティ担当の代行 - 株式会社AIdollargame</title>
+<link rel="preload" as="image" href="images/hero-security-poster.jpg" fetchpriority="high">
 <meta name="description" content="社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の脆弱性診断とペネトレーションテストを行い、見つけた穴を当社が直します（ホワイトハック）。担当者を1人雇うより安く、ライト月3万円から。あわせて、助成金対象のAI研修と自社開発AIの導入も支援します。">
 <meta name="author" content="株式会社AIdollargame">
 <meta name="theme-color" content="#000000">
@@ -446,6 +447,7 @@ html.js [data-rv="down"]{translate:0 -40px;}
 html.js [data-rv="right"]{translate:32px 0;}
 html.js [data-rv="line"]{scale:0 1;transform-origin:left center;transition-duration:1.2s;}
 html.js [data-rv].in{opacity:1;translate:0 0;scale:1 1;}
+html.js .hero [data-rv]{opacity:1;translate:0 0;transition:none;}
 html.js [data-rv="draw"]{stroke-dasharray:420;stroke-dashoffset:420;opacity:1;transition:stroke-dashoffset 1.6s var(--ease);transition-delay:var(--d,0ms);}
 html.js [data-rv="draw"].in{stroke-dashoffset:0;}
 @media(prefers-reduced-motion:reduce){html.js [data-rv]{opacity:1!important;translate:none!important;scale:1 1!important;transition:none!important;}}
@@ -1155,7 +1157,7 @@ footer.site .brand{color:#fff;font-size:1.2rem;}
 <main id="main">
 <section class="hero" id="hero">
   <div class="hero-media" aria-hidden="true">
-    <video src="hero-security.mp4" muted autoplay loop playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback></video>
+    <video src="hero-security.mp4" poster="images/hero-security-poster.jpg" muted autoplay loop playsinline webkit-playsinline preload="metadata" disablepictureinpicture disableremoteplayback></video>
   </div>
   <div class="hero-body">
     <a class="hero-pill" href="#security" data-rv="up"><span class="hp-tag"><i aria-hidden="true"></i>LIVE</span><span class="hp-t" id="lvPill">今日、世界で公表された脆弱性と、観測された攻撃の数</span><span aria-hidden="true">→</span></a>

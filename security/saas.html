@@ -258,7 +258,7 @@ h1,h2,h3,h4,p,li,dt,dd,figcaption,summary,.sec-lead,.sec-title{word-break:auto-p
   .nav-back{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.78rem;letter-spacing:0.12em;color:var(--muted);text-decoration:none;transition:color 0.3s;}
   .nav-back:hover{color:var(--cyan);}
   .hero{padding:9rem 2rem 4rem;max-width:800px;margin:0 auto;}
-  h1{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;line-height:1.25;margin-bottom:1.5rem;word-break:auto-phrase;}
+  h1{font-size:clamp(1.45rem,2.6vw,1.95rem);font-weight:900;line-height:1.4;margin-bottom:1.5rem;word-break:auto-phrase;}
   .meta{display:flex;gap:2rem;align-items:center;font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;font-size:0.72rem;color:var(--muted);letter-spacing:0.1em;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,0.08);flex-wrap:wrap;}
   .body{max-width:800px;margin:0 auto;padding:3rem 2rem 6rem;}
   .body h2{font-size:1.4rem;font-weight:900;margin:3.5rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--cyan);line-height:1.4;}
@@ -704,12 +704,12 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <script>/*cpy-year*/(function(){var y=new Date().getFullYear();document.querySelectorAll(".cpy-y").forEach(function(e){var s=parseInt(e.getAttribute("data-since")||e.textContent,10)||2025;e.textContent=(y>s)?s+"-"+y:s;});})();</script>
 <script defer src="../scripts/ga-events.js?v=20260824"></script>
 <div id="ask-bar" role="complementary" aria-label="無料診断と相談">
-<style>#ask-bar{position:fixed;z-index:50;right:max(20px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);width:232px;background:#fff;border:2px solid #111;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:18px 18px 16px;transition:opacity .2s,transform .2s;font-family:inherit}
+<style>#ask-bar{position:fixed;z-index:50;right:max(20px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);width:264px;background:#fff;border:2px solid #111;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.14);padding:18px 18px 16px;transition:opacity .2s,transform .2s;font-family:inherit}
 #ask-bar.off{opacity:0;pointer-events:none;transform:translate(16px,-50%)}
 #ask-bar .k{font-size:12px;font-weight:700;letter-spacing:.08em;color:#c81e1e;margin:0 0 6px}
-#ask-bar .h{font-size:19px;font-weight:900;line-height:1.4;color:#111;margin:0 0 8px}
-#ask-bar .p{font-size:14px;line-height:1.7;color:#222;margin:0 0 14px}
-#ask-bar a.b{display:block;text-align:center;background:#111;color:#fff;text-decoration:none;font-weight:800;font-size:17px;border-radius:10px;padding:14px 8px}
+#ask-bar .h{font-size:17px;font-weight:800;line-height:1.5;color:#111;margin:0 0 8px;word-break:auto-phrase}
+#ask-bar .p{font-size:14px;line-height:1.75;color:#333;margin:0 0 14px;word-break:auto-phrase}
+#ask-bar a.b{display:block;text-align:center;background:#111;color:#fff;text-decoration:none;font-weight:700;font-size:15px;border-radius:10px;padding:12px 8px}
 #ask-bar a.b:hover{background:#2b3342}
 #ask-bar .sub{display:none}
 #ask-bar a.s{display:block;text-align:center;color:#111;font-size:14px;font-weight:700;margin-top:10px;text-decoration:underline}
@@ -719,7 +719,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <button class="x" type="button" aria-label="閉じる">×</button>
 <p class="k">FREE CHECK</p>
 <p class="h">外から見える穴を、無料で調べます</p>
-<p class="p">ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、2営業日以内に結果をメールで返します。</p>
+<p class="p">ドメインを送るだけ。結果は2営業日以内にメールで届きます。</p>
 <a class="b" href="#muryo-shindan" data-topic="無料診断"><span class="sub">外から見える穴を、無料で調べます</span>無料診断を申し込む →</a>
 <a class="s" href="#soudan-form" data-topic="料金を知りたい">料金を聞く・相談する</a>
 <script>(function(){var b=document.getElementById('ask-bar'),f=document.getElementById('soudan-form'),closed=false;b.querySelector('.x').onclick=function(){closed=true;u()};document.querySelectorAll('a[data-topic]').forEach(function(a){a.addEventListener('click',function(){var s=f&&f.querySelector('select[name=topic]');if(s){for(var i=0;i<s.options.length;i++)if(s.options[i].value.indexOf(a.dataset.topic)===0||s.options[i].text.indexOf(a.dataset.topic)===0){s.selectedIndex=i;break}}})});function u(){var off=closed||(window.scrollY<400&&innerWidth<1320);if(f){var r=f.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)off=true}var q=document.getElementById('muryo-shindan');if(q){var r2=q.getBoundingClientRect();if(r2.top<innerHeight&&r2.bottom>0)off=true}b.classList.toggle('off',off)}addEventListener('scroll',u,{passive:true});u()})();</script>

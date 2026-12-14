@@ -340,7 +340,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </figure>
 
 <div class="disclosure">
-  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
 <div class="answer"><b>結論</b>社内にセキュリティ人材がいない中小企業は、専任の人を雇う前に兼務の担当者を1人決め、診断や監視などの技術的な作業は外に頼むところから始めます。これはIPAが2026年3月に出した「中小企業のためのセキュリティ人材確保・育成の実践ガイドブック」が示す順番で、専任の採用はSTEP3、新卒採用や専門家の招聘はSTEP4の方策です。IPAの2024年度調査では、中小企業の69.7%が組織的な対策をしておらず、専門部署か担当者がある会社は9.3%、兼務の担当者を任命している会社は21.0%でした。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
@@ -440,7 +440,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td class="n">対策の実施状況の把握</td><td>兼務の担当者</td><td>5分でできる自社診断</td><td>不要</td></tr>
 <tr><td class="n">取引先・委託先の管理</td><td>担当者と経営者</td><td>情報セキュリティマネジメント試験程度</td><td>チェックシートの回答を手伝うサービスがある</td></tr>
 <tr><td class="n">事故の対応手順と連絡体制</td><td>担当者と経営者</td><td>IPAのインシデント対応の手引き</td><td>訓練を外部の専門家に頼める（<a href="./emergency.html" style="color:#111111;text-decoration:underline;">事故が起きたとき</a>）</td></tr>
-<tr><td class="n">サイト・VPN機器の穴の確認</td><td>外の会社</td><td>報告書を読める程度</td><td>脆弱性診断として頼む（<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>）</td></tr>
+<tr><td class="n">サイト・VPN機器の脆弱性の確認</td><td>外の会社</td><td>報告書を読める程度</td><td>脆弱性診断として頼む（<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>）</td></tr>
 <tr><td class="n">ネットワーク・端末の監視</td><td>外の会社</td><td>通知を受けて判断できる程度</td><td>お助け隊サービスやSOCに頼む（<a href="./soc.html" style="color:#111111;text-decoration:underline;">SOC・MDR</a>）</td></tr>
 </tbody></table></div>
 <p>表の「担当」の列が空く行が、採用・育成・外注のどれかで埋める行です。外に頼む行でも、報告や通知を受けて判断する人は社内に要ります。</p>
@@ -484,7 +484,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 <div class="r"><div><label for="ask-co-jinzai">会社名</label><input id="ask-co-jinzai" type="text" name="company" required></div>
 <div><label for="ask-em-jinzai">メールアドレス</label><input id="ask-em-jinzai" type="email" name="email" required></div></div>
-<label for="ask-wh-jinzai">気になっていること</label><select id="ask-wh-jinzai" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-wh-jinzai">気になっていること</label><select id="ask-wh-jinzai" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに脆弱性がないか調べて修正してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
 <label for="ask-ms-jinzai">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-jinzai" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
 <label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
 <button type="submit">相談を送る</button>
@@ -493,7 +493,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
-  <div class="h">外から見える穴を、当社が無料で調べます</div>
+  <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
   <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（jinzai）">
@@ -510,7 +510,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて当社が直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。人材の派遣・紹介、社員の研修、パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の脆弱性を見つけて当社が直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。人材の派遣・紹介、社員の研修、パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。</p>
 
 
 <h2>よくある質問</h2>
@@ -559,7 +559,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </details>
 
 <div class="cta">
-  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <h3>まず、<em>脆弱性の数</em>を数えませんか？</h3>
   <p>ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <a href="#muryo-shindan" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="#soudan-form" style="color:#111111;text-decoration:underline;">料金を聞く・相談する（無料）</a></p>

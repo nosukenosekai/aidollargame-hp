@@ -404,7 +404,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </figure>
 
 <div class="disclosure">
-  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
 <div class="answer"><b>結論</b>SaaSのセキュリティで利用する会社が受け持つのは、アカウント、権限、共有の範囲、預けるデータの設定です。アプリやサーバーそのものの守りはSaaSの事業者が受け持ちますが、盗まれたパスワードでのログインや共有の設定ミスは事業者からは正規の利用に見えます（総務省の設定ガイドライン）。選ぶときはIPAの「クラウドサービス安全利用の手引き」の15項目、使い始めたら多要素認証、共有、退職者、記録、バックアップの設定を確かめます。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
@@ -420,7 +420,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </ul>
 <p>総務省の「クラウドサービス利用・提供における適切な設定のためのガイドライン」（2022年10月）は、クラウドの安全を事業者と利用者で分け合う「責任共有モデル」を前提にしています。SaaSの場合、利用する会社が受け持つのは、利用者のアカウントと業務データの設定です。アプリの動作から下はSaaSの事業者が受け持ちます。IaaS・PaaSとの違いと、SIerに設定を任せた場合の責任は <a href="./cloudshindan.html" style="color:#111111;text-decoration:underline;">クラウドセキュリティ診断のページ</a> にまとめています。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>受け持つ人</th><th>SaaSで受け持つもの</th><th>具体的な例</th></tr></thead><tbody>
-<tr><td class="n">SaaSの事業者</td><td>建物、サーバー、ネットワーク、OS、アプリそのものの更新と守り</td><td>アプリの脆弱性を直す、データセンターの入退室を管理する、障害から復旧する</td></tr>
+<tr><td class="n">SaaSの事業者</td><td>建物、サーバー、ネットワーク、OS、アプリそのものの更新と守り</td><td>アプリの脆弱性を修正する、データセンターの入退室を管理する、障害から復旧する</td></tr>
 <tr><td class="n">利用する会社</td><td>誰にアカウントを渡すか、どの権限を渡すか、ログインの方法、共有の範囲、預けるデータの中身</td><td>多要素認証を入れる、退職者のアカウントを止める、「リンクを知っている全員」の共有を閉じる、手元にバックアップを取る</td></tr>
 <tr><td class="n">両方で確かめる</td><td>契約、事故のときの連絡、データの返却と消去</td><td>利用規約、SLA（サービスの品質の約束）、解約したときのデータの扱い</td></tr>
 </tbody></table></div>
@@ -536,7 +536,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 <div class="r"><div><label for="ask-co-saas">会社名</label><input id="ask-co-saas" type="text" name="company" required></div>
 <div><label for="ask-em-saas">メールアドレス</label><input id="ask-em-saas" type="email" name="email" required></div></div>
-<label for="ask-wh-saas">気になっていること</label><select id="ask-wh-saas" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-wh-saas">気になっていること</label><select id="ask-wh-saas" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに脆弱性がないか調べて修正してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
 <label for="ask-ms-saas">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-saas" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
 <label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
 <button type="submit">相談を送る</button>
@@ -545,7 +545,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
-  <div class="h">外から見える穴を、当社が無料で調べます</div>
+  <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
   <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（saas）">
@@ -611,7 +611,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>どちらも、いきなり全部を止めると、社員が業務で使っているアプリが動かなくなります。先に今の許可の一覧を出し、使っていないアプリと、メールやファイル全体を見る広い許可を持つアプリから外します。Microsoft 365・Google Workspaceのほかの初期設定は <a href="./m365.html" style="color:#111111;text-decoration:underline;">Microsoft 365・Google Workspaceのセキュリティ設定</a> にまとめています。</p>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の穴を見つけて直すセキュリティ担当の代行です。SaaSについては、会社のドメインで使っているサービスの洗い出し、多要素認証と共有の設定の確認、なりすましメールを止める設定まで引き受けます。SSPM・CASBの製品の販売と運用、パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。</p>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の脆弱性を見つけて修正するセキュリティ担当の代行です。SaaSについては、会社のドメインで使っているサービスの洗い出し、多要素認証と共有の設定の確認、なりすましメールを止める設定まで引き受けます。SSPM・CASBの製品の販売と運用、パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていません。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。</p>
 
 
 <h2>よくある質問</h2>
@@ -683,7 +683,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </details>
 
 <div class="cta">
-  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <h3>まず、<em>脆弱性の数</em>を数えませんか？</h3>
   <p>ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <a href="#muryo-shindan" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="#soudan-form" style="color:#111111;text-decoration:underline;">料金を聞く・相談する（無料）</a></p>

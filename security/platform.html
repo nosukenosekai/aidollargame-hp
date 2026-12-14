@@ -134,7 +134,7 @@
    "name": "プラットフォーム診断、アプリケーション診断、ペネトレーションテストの違いは？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "プラットフォーム診断はサーバーと機器、アプリケーション診断はサイトの画面や入力欄の作りの穴を洗い出します。ペネトレーションテストは、見つかった穴や設定の不備を実際に使い、決めた目的まで入れるかを試す試験で、経済産業省の基準第4版では脆弱性診断サービスのオプションとして加えられました。"
+    "text": "プラットフォーム診断はサーバーと機器、アプリケーション診断はサイトの画面や入力欄の作りの穴を洗い出します。ペネトレーションテストは、見つかった脆弱性や設定の不備を実際に使い、決めた目的まで入れるかを試す試験で、経済産業省の基準第4版では脆弱性診断サービスのオプションとして加えられました。"
    }
   },
   {
@@ -340,7 +340,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </figure>
 
 <div class="disclosure">
-  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
 <div class="answer"><b>結論</b>プラットフォーム診断は、サーバーとVPN機器・ルーターなどのネットワーク機器のOS・ソフトに、既知の脆弱性や危ない設定が残っていないかを調べる診断で、多くの会社が「ネットワーク診断」と呼ぶ物と同じです。インターネットから調べる外部診断と、社内ネットワークの中から調べる内部診断があり、NIST SP 800-115は両方行うなら外部を先にするとしています。中小企業は、2025年のランサムウェアの侵入経路の約66%（警察庁、92件中61件）を占めたVPN機器を含む、外から見える機器の外部診断から始めます。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
@@ -369,7 +369,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <li>ツールの自動の結果だけか、診断員が手で確かめるか</li>
 </ol>
 <p>なお、「ネットワーク診断」と検索すると、Windowsの「ネットワーク診断」（インターネットにつながらないときに原因を探す機能）も出てきます。このページで扱うのはセキュリティの診断で、つながらない原因を探す機能の話ではありません。</p><h2 id="s3" data-en="THREE TYPES" class="blue">プラットフォーム診断、アプリケーション診断、ペネトレーションテストの違い</h2>
-<p>3つの違いは、何を調べるかと、何を答えるかです。プラットフォーム診断とアプリケーション診断は、調べる物が違う「穴の洗い出し」です。ペネトレーションテストは、見つかった穴や設定の不備を実際に使って、目的のところまで入れるかを試す試験です。</p>
+<p>3つの違いは、何を調べるかと、何を答えるかです。プラットフォーム診断とアプリケーション診断は、調べる物が違う「穴の洗い出し」です。ペネトレーションテストは、見つかった脆弱性や設定の不備を実際に使って、目的のところまで入れるかを試す試験です。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>項目</th><th>プラットフォーム診断</th><th>アプリケーション診断（Web）</th><th>ペネトレーションテスト</th></tr></thead><tbody>
 <tr><td class="n">調べる物</td><td>サーバーのOS・ミドルウェア、VPN機器・ルーター・ファイアウォール</td><td>サイトの画面、入力欄、ログイン、API</td><td>会社のシステム全体の中で、決めた目的（例: 顧客データの持ち出し）</td></tr>
 <tr><td class="n">答える問い</td><td>古い版や開いたままの入口、危ない設定が残っていないか</td><td>作りの不備で、他人のデータを見られたり書き換えられたりしないか</td><td>実際に侵入した犯人と同じ手口で、目的まで届くか</td></tr>
@@ -447,7 +447,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <li>持ち主の了解：レンタルサーバー、クラウド、保守会社が管理するVPN機器は、持ち主や管理者の規約・了解を確かめる。AWSは前の項のポリシーに従う。</li>
 <li>報告と再診断：報告書の項目、危険度の付け方、直したあとの再診断が料金に入っているかを確かめる。報告書に入る項目は<a href="./pentest.html" style="color:#111111;text-decoration:underline;">ペネトレーションテストのページ</a>の「報告書に入る項目」と共通する部分が多い。</li>
 </ol>
-<p>料金は、PFUが1 IPあたり6万円（税別）、サイバーセキュリティクラウドが5 IP分で35万円から（税別）などで、会社ごとの比較と、どのくらいの頻度で診断するかは<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>にまとめています。どの料金にも、見つかった穴を直す作業は含まれていない会社が多く、直す作業を誰がするかも先に決めておきます。</p><h2 id="s10" data-en="CHOOSING A VENDOR" class="amber">診断会社の選び方：IPAの「情報セキュリティサービス基準適合サービスリスト」</h2>
+<p>料金は、PFUが1 IPあたり6万円（税別）、サイバーセキュリティクラウドが5 IP分で35万円から（税別）などで、会社ごとの比較と、どのくらいの頻度で診断するかは<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の費用相場</a>にまとめています。どの料金にも、見つかった脆弱性を修正する作業は含まれていない会社が多く、直す作業を誰がするかも先に決めておきます。</p><h2 id="s10" data-en="CHOOSING A VENDOR" class="amber">診断会社の選び方：IPAの「情報セキュリティサービス基準適合サービスリスト」</h2>
 <p>診断会社を選ぶときの公的な目安は、IPAが公開している「情報セキュリティサービス基準適合サービスリスト」です。経済産業省の「情報セキュリティサービス基準」に適合すると審査登録機関（日本セキュリティ監査協会、JASA）が認めたサービスが載っていて、脆弱性診断サービスのリストは2026年10月9日に最新版が掲載されました。</p>
 <ul>
 <li>リストには、サービス名、サービスのURL、事業者名と所在地、サービスの概要、主な顧客の業種、対象の地域、登録日と有効期限が載っている。</li>
@@ -472,7 +472,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 <div class="r"><div><label for="ask-co-platform">会社名</label><input id="ask-co-platform" type="text" name="company" required></div>
 <div><label for="ask-em-platform">メールアドレス</label><input id="ask-em-platform" type="email" name="email" required></div></div>
-<label for="ask-wh-platform">気になっていること</label><select id="ask-wh-platform" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-wh-platform">気になっていること</label><select id="ask-wh-platform" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに脆弱性がないか調べて修正してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
 <label for="ask-ms-platform">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-platform" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
 <label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
 <button type="submit">相談を送る</button>
@@ -481,7 +481,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
-  <div class="h">外から見える穴を、当社が無料で調べます</div>
+  <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
   <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（platform）">
@@ -498,7 +498,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、穴を見つけて当社が直すセキュリティ担当の代行です。プラットフォーム診断のうち、承諾を得て外から見える機器（サイト・メールのサーバー、VPN機器）を調べる外部診断を引き受けます。社内ネットワークの中からの内部診断は個別の相談です。料金はスポット診断5万円〜（税別）です。</p>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、脆弱性を見つけて当社が直すセキュリティ担当の代行です。プラットフォーム診断のうち、承諾を得て外から見える機器（サイト・メールのサーバー、VPN機器）を調べる外部診断を引き受けます。社内ネットワークの中からの内部診断は個別の相談です。料金はスポット診断5万円〜（税別）です。</p>
 
 
 <h2>よくある質問</h2>
@@ -507,7 +507,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h3>プラットフォーム診断とネットワーク診断は何が違いますか？</h3>
 <p>多くの診断会社で同じ物を指す呼び方の違いです。経済産業省の基準とIPAのリストは「プラットフォーム脆弱性診断」と呼び、診断会社の商品名は「ネットワーク診断」「インフラ診断」などに分かれます。名前より、対象の数え方（IPアドレスの数）、外部か内部か、手での確認があるかを比べます。</p>
 <h3>プラットフォーム診断、アプリケーション診断、ペネトレーションテストの違いは？</h3>
-<p>プラットフォーム診断はサーバーと機器、アプリケーション診断はサイトの画面や入力欄の作りの穴を洗い出します。ペネトレーションテストは、見つかった穴や設定の不備を実際に使い、決めた目的まで入れるかを試す試験で、経済産業省の基準第4版では脆弱性診断サービスのオプションとして加えられました。</p>
+<p>プラットフォーム診断はサーバーと機器、アプリケーション診断はサイトの画面や入力欄の作りの穴を洗い出します。ペネトレーションテストは、見つかった脆弱性や設定の不備を実際に使い、決めた目的まで入れるかを試す試験で、経済産業省の基準第4版では脆弱性診断サービスのオプションとして加えられました。</p>
 <h3>脆弱性診断の外部診断と内部診断はどう違いますか？</h3>
 <p>外部診断はインターネットから、内部診断は社内ネットワークの中から機器を調べます。NIST SP 800-115は、中からのスキャンのほうがふつう多くの脆弱性が見つかるが両方の視点が大事で、両方行うなら外部を先にすると書いています。ソフトクリエイトの例では、リモート診断が13万円から、オンサイト診断が25万円からです（税の表記なし）。</p>
 <details class="more-q"><summary>ほかの質問を見る（4件）</summary>
@@ -544,7 +544,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </details>
 
 <div class="cta">
-  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <h3>まず、<em>脆弱性の数</em>を数えませんか？</h3>
   <p>ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <a href="#muryo-shindan" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="#soudan-form" style="color:#111111;text-decoration:underline;">料金を聞く・相談する（無料）</a></p>

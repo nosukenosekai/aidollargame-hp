@@ -516,7 +516,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </figure>
 
 <div class="disclosure">
-  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
 <div class="answer"><b>結論</b>情報セキュリティとは、情報の機密性（見てはいけない人に見せない）、完全性（勝手に書き換えさせない）、可用性（必要なときに使える）の3つを保つことで、日本産業規格JIS Q 27000がこう定義しています。同じ規格の注記にある真正性・責任追跡性・否認防止・信頼性を足したものが7要素です。会社がまずやることは、IPAの「情報セキュリティ6か条」の実行と、25項目の自社診断で弱みを知ることです。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
@@ -670,7 +670,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <li>脅威や攻撃の手口を知ろう</li>
 </ol>
 <p>第4.0版（2026年3月）で、それまでの5か条に「バックアップを取ろう」が加わり、6か条になりました。古い記事には5か条と書かれたものが残っています。6か条に取り組むことを宣言するのがSECURITY ACTIONの一つ星で、補助金の申請の条件になることがあります（<a href="./action.html" style="color:#111111;text-decoration:underline;">SECURITY ACTIONの宣言方法</a>）。チェックリストの形で確かめたいときは<a href="./checklist.html" style="color:#111111;text-decoration:underline;">情報セキュリティのチェックリスト</a>を使えます。</p>
-<h3>外から見える穴を先に確かめる</h3>
+<h3>外から見える脆弱性を先に確かめる</h3>
 <p>6か条と自社診断は、社内の状態を自分で確かめる道具です。外から見たときに、更新されていないVPN機器や、管理画面が誰でも開ける状態のサイトがあるかは、社内の点検だけでは分かりにくい部分です。警察庁によると、2025年にランサムウェアの被害に遭った組織が答えた侵入経路92件のうち、61件がVPN機器、19件がリモートデスクトップでした（<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェアとは</a>）。社外から入れる入口を数えて塞ぐことは、6か条の1番目（最新の状態にする）を、社外に面した機器で確かめる作業です。</p>
 
 <form class="ask" id="soudan-form" action="https://formspree.io/f/xeevwrgp" method="POST">
@@ -682,7 +682,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 <div class="r"><div><label for="ask-co-infosec">会社名</label><input id="ask-co-infosec" type="text" name="company" required></div>
 <div><label for="ask-em-infosec">メールアドレス</label><input id="ask-em-infosec" type="email" name="email" required></div></div>
-<label for="ask-wh-infosec">気になっていること</label><select id="ask-wh-infosec" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-wh-infosec">気になっていること</label><select id="ask-wh-infosec" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに脆弱性がないか調べて修正してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
 <label for="ask-ms-infosec">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-infosec" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
 <label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
 <button type="submit">相談を送る</button>
@@ -691,7 +691,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
-  <div class="h">外から見える穴を、当社が無料で調べます</div>
+  <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
   <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（infosec）">
@@ -723,7 +723,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>「5段階評価」で調べる人が見ている可能性があるのは、IPAの「サイバーセキュリティ経営可視化ツール」です。経済産業省のサイバーセキュリティ経営ガイドラインVer3.0に沿った40問に答えると、重要10項目の実施状況が5段階で表示されます。一つ星・二つ星の申し込みは <a href="./action.html" style="color:#111111;text-decoration:underline;">SECURITY ACTIONの宣言方法</a>、星の取り方と要求事項は <a href="./scs.html" style="color:#111111;text-decoration:underline;">SCS評価制度</a>、ISMSとPマークの費用は <a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMSとPマークの違いと費用</a> にあります。</p>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わり、サイト・メール・VPN機器の穴を見つけて当社が直す代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。外から入られる入口の点検と修正を引き受け、ISMS取得の代行、規程の作成代行、EDR、WAFは引き受けていません。</p>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わり、サイト・メール・VPN機器の脆弱性を見つけて当社が直す代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。外から入られる入口の点検と修正を引き受け、ISMS取得の代行、規程の作成代行、EDR、WAFは引き受けていません。</p>
 
 
 <h2>よくある質問</h2>
@@ -819,7 +819,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </details>
 
 <div class="cta">
-  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <h3>まず、<em>脆弱性の数</em>を数えませんか？</h3>
   <p>ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <a href="#muryo-shindan" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="#soudan-form" style="color:#111111;text-decoration:underline;">料金を聞く・相談する（無料）</a></p>

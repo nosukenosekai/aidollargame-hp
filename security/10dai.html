@@ -355,7 +355,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </figure>
 
 <div class="disclosure">
-  この記事は、IPA「情報セキュリティ10大脅威 2026」と、その解説書［組織編］（2026年3月）を基に、株式会社AIdollargameが作成しました。脅威の名前はIPAの表記のままです。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している会社です。
+  この記事は、IPA「情報セキュリティ10大脅威 2026」と、その解説書［組織編］（2026年3月）を基に、株式会社AIdollargameが作成しました。脅威の名前はIPAの表記のままです。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している会社です。
 </div>
 
 <p>IPA（情報処理推進機構）は2026年1月29日、「<a href="./infosec.html" style="color:#111111;text-decoration:underline;">情報セキュリティ</a>10大脅威 2026」を公表しました。2025年に起きた事案からIPAが候補を選び、約250名の選考会が審議と投票で決めたものです。IPAは、順位は危険度でも対策の優先順位でもないと書いています。この記事では、組織編の10の脅威と、解説書に書かれた対策の要点を、中小企業が読める形でまとめます。</p>
@@ -409,7 +409,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 <div class="r"><div><label for="ask-co-10dai">会社名</label><input id="ask-co-10dai" type="text" name="company" required></div>
 <div><label for="ask-em-10dai">メールアドレス</label><input id="ask-em-10dai" type="email" name="email" required></div></div>
-<label for="ask-wh-10dai">気になっていること</label><select id="ask-wh-10dai" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-wh-10dai">気になっていること</label><select id="ask-wh-10dai" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに脆弱性がないか調べて修正してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
 <label for="ask-ms-10dai">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-10dai" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
 <label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
 <button type="submit">相談を送る</button>
@@ -418,7 +418,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
-  <div class="h">外から見える穴を、当社が無料で調べます</div>
+  <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
   <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（10dai）">
@@ -473,7 +473,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>2026年版の解説書の表には、組織編の各脅威が初めて選ばれた年と、2016年以降に何年続けて選ばれたかが載っています。「ランサム攻撃による被害」「機密情報を狙った標的型攻撃」「内部不正による情報漏えい等」は、どれも2016年に初めて選ばれ、11年連続11回目です。「ビジネスメール詐欺」は2018年から9年連続、「サプライチェーンや委託先を狙った攻撃」は2019年から8年連続です。毎年の一覧が入れ替わっても、この5つは8年以上続けて選ばれています。対策の中身は上の表と、<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策の相談先</a>・<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺の対策</a> に書いています。</p>
 
 <h2 id="s5" data-en="ABOUT US">この話題で当社に頼めること</h2>
-<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の穴を外から調べ、見つけた穴を直すところまで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた穴の修正まで）が月15万円〜です（いずれも税別）。外から見える設定は、<a href="#soudan-form" data-topic="無料診断" style="color:#111111;text-decoration:underline;">当社の無料診断</a>で確かめられます（ドメインを送ると、当社が調べて2営業日以内にメールで返します）。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）とWAFは引き受けていません。</p>
+<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の脆弱性を外から調べ、見つけた脆弱性の修正まで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた脆弱性の修正まで）が月15万円〜です（いずれも税別）。外から見える設定は、<a href="#soudan-form" data-topic="無料診断" style="color:#111111;text-decoration:underline;">当社の無料診断</a>で確かめられます（ドメインを送ると、当社が調べて2営業日以内にメールで返します）。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）とWAFは引き受けていません。</p>
 
 <p class="rel">関連：<a href="./jirei.html" style="color:#111111;text-decoration:underline;">2026年のサイバー攻撃の被害事例</a></p>
 <h2>よくある質問</h2>
@@ -514,7 +514,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </details>
 
 <div class="cta">
-  <h3>10の脅威の入口は、<em>外から見える穴</em>です</h3>
+  <h3>10の脅威の入口は、<em>外から見える脆弱性</em>です</h3>
   <p>ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <a href="#muryo-shindan" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="#soudan-form" style="color:#111111;text-decoration:underline;">料金を聞く・相談する（無料）</a></p>

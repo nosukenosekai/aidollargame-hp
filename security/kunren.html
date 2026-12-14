@@ -162,7 +162,7 @@
    "name": "標的型攻撃の対策を比較すると、訓練のほかに何が要りますか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "届く前に止める対策（なりすましメールを止めるDMARCなどの設定）、開いた後に広げない対策（パソコンの監視、多要素認証）、メールを使わない侵入を防ぐ対策（VPN機器やサイトの穴を塞ぐ）を重ねます。訓練は、開いた人がすぐに知らせる流れを作るためのものです。"
+    "text": "届く前に止める対策（なりすましメールを止めるDMARCなどの設定）、開いた後に広げない対策（パソコンの監視、多要素認証）、メールを使わない侵入を防ぐ対策（VPN機器やサイトの脆弱性を修正する）を重ねます。訓練は、開いた人がすぐに知らせる流れを作るためのものです。"
    }
   },
   {
@@ -344,7 +344,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </figure>
 
 <div class="disclosure">
-  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
 <div class="answer"><b>結論</b>標的型メール訓練サービスの公式の料金は、100通でKIS MailMonが36,000円から（税別）、Selphishが10万円（税別）、ラックのT3が210,000円（税抜）で、CYASには月10通まで0円の無料プランがあります。料金の単位は通数・人数・1回の3つに分かれるので、社員の数×年の回数で通数に直してから比べます。無料では、トレンドマイクロの無償の診断や、東京都が中小企業向けに行う訓練の事業も使えます。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
@@ -453,7 +453,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td class="n">なりすましメールを止める設定（SPF・DKIM・DMARC）</td><td>自社の名前をかたる偽メールが取引先に届くこと</td><td>設定代行 1ドメイン5,500円（税込）から</td><td><a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARCの設定</a></td></tr>
 <tr><td class="n">パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>・お助け隊の端末監視）</td><td>添付を開いた後に、ウイルスがパソコンの中で動くこと</td><td>お助け隊の端末監視 1台月500円〜2,000円（税抜き）</td><td><a href="./sochikaku.html" style="color:#111111;text-decoration:underline;">SOCサービスの比較</a></td></tr>
 <tr><td class="n">多要素認証</td><td>偽のログイン画面で<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を盗まれた後に、乗っ取られること</td><td>Microsoft 365などの設定で使える</td><td><a href="./mfa.html" style="color:#111111;text-decoration:underline;">多要素認証</a></td></tr>
-<tr><td class="n"><a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>やサイトの穴を塞ぐ</td><td>メールを使わずに外から入られること</td><td>専門家の診断 1 IPあたり6万円（税別）から</td><td><a href="./shindankaisha.html" style="color:#111111;text-decoration:underline;">脆弱性診断の会社の比較</a></td></tr>
+<tr><td class="n"><a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>やサイトの脆弱性を修正する</td><td>メールを使わずに外から入られること</td><td>専門家の診断 1 IPあたり6万円（税別）から</td><td><a href="./shindankaisha.html" style="color:#111111;text-decoration:underline;">脆弱性診断の会社の比較</a></td></tr>
 </tbody></table></div>
 <p>訓練は、開く人を0にするものではありません。開いた人がすぐに報告し、パソコンの監視やログインの多要素認証で被害が広がる前に止める、という組み合わせで考えます。社長や取引先を名乗って振り込みをさせる手口は<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺の対策</a>に分けて書いています。</p>
 
@@ -477,7 +477,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 <div class="r"><div><label for="ask-co-kunren">会社名</label><input id="ask-co-kunren" type="text" name="company" required></div>
 <div><label for="ask-em-kunren">メールアドレス</label><input id="ask-em-kunren" type="email" name="email" required></div></div>
-<label for="ask-wh-kunren">気になっていること</label><select id="ask-wh-kunren" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-wh-kunren">気になっていること</label><select id="ask-wh-kunren" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに脆弱性がないか調べて修正してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
 <label for="ask-ms-kunren">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-kunren" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
 <label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
 <button type="submit">相談を送る</button>
@@ -486,7 +486,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
-  <div class="h">外から見える穴を、当社が無料で調べます</div>
+  <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
   <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（kunren）">
@@ -503,7 +503,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて当社が直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。自社の名前をかたる偽メールを止める設定（SPF・DKIM・DMARC）の確認と、スタンダードでの修正は引き受けますが、標的型メール訓練の配信、eラーニング、パソコンの監視（EDR）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていないため、上の表のサービスと組み合わせます。</p>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の脆弱性を見つけて当社が直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。自社の名前をかたる偽メールを止める設定（SPF・DKIM・DMARC）の確認と、スタンダードでの修正は引き受けますが、標的型メール訓練の配信、eラーニング、パソコンの監視（EDR）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていないため、上の表のサービスと組み合わせます。</p>
 
 
 <h2>よくある質問</h2>
@@ -521,7 +521,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h3>標的型メール訓練は年に何回すればいいですか？</h3>
 <p>決まった回数はありません。通数で払うサービスは回数に比例して費用が増えますが、Selphishの公式ページの例では、1,000人で年1回なら1通420円、年2回なら1通270円と、回数が多いほど1通の単価は下がります。初めてなら年1〜2回で、報告できた人の割合の変化を見ます。</p>
 <h3>標的型攻撃の対策を比較すると、訓練のほかに何が要りますか？</h3>
-<p>届く前に止める対策（なりすましメールを止めるDMARCなどの設定）、開いた後に広げない対策（パソコンの監視、多要素認証）、メールを使わない侵入を防ぐ対策（VPN機器やサイトの穴を塞ぐ）を重ねます。訓練は、開いた人がすぐに知らせる流れを作るためのものです。</p>
+<p>届く前に止める対策（なりすましメールを止めるDMARCなどの設定）、開いた後に広げない対策（パソコンの監視、多要素認証）、メールを使わない侵入を防ぐ対策（VPN機器やサイトの脆弱性を修正する）を重ねます。訓練は、開いた人がすぐに知らせる流れを作るためのものです。</p>
 <h3>訓練メールのクリック数が実際より多く出ることはありますか？</h3>
 <p>あります。KIS Securityの2026年9月29日の発表は、メールのセキュリティ製品が受け取ったメールのURLに自動でアクセスし、従業員が開いていないのにクリックとして記録されることがあると説明しています。サービスを選ぶときに、この機械のアクセスを除外できるかを確かめます。</p>
 <h3>標的型メール訓練を外部に頼むときに準備することは？</h3>
@@ -547,7 +547,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </details>
 
 <div class="cta">
-  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <h3>まず、<em>脆弱性の数</em>を数えませんか？</h3>
   <p>ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <a href="#muryo-shindan" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="#soudan-form" style="color:#111111;text-decoration:underline;">料金を聞く・相談する（無料）</a></p>

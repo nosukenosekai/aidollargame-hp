@@ -182,7 +182,7 @@
    "name": "WAFは何の略ですか？読み方は？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "WAFはWebApplicationFirewall（ウェブ・アプリケーション・ファイアウォール）の略で、「ワフ」と読みます。ホームページや予約フォーム、ECサイトなどのウェブアプリケーションあての通信の中身を調べ、サイトの穴を狙う通信を止める仕組みです（IPAの「WebApplicationFirewall読本」）。名前に「ファイアウォール」と付きますが、会社の出入口に置くファイアウォールとは調べる物が違います。"
+    "text": "WAFはWebApplicationFirewall（ウェブ・アプリケーション・ファイアウォール）の略で、「ワフ」と読みます。ホームページや予約フォーム、ECサイトなどのウェブアプリケーションあての通信の中身を調べ、サイトの脆弱性を狙う通信を止める仕組みです（IPAの「WebApplicationFirewall読本」）。名前に「ファイアウォール」と付きますが、会社の出入口に置くファイアウォールとは調べる物が違います。"
    }
   },
   {
@@ -246,7 +246,7 @@
    "name": "WAFの仮想パッチとは何ですか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "サイトのソフトに穴が見つかったとき、ソフトそのものは直さずに、その穴を狙う通信だけをWAFなどで止める対策のことです（OWASPの「VirtualPatchingCheatSheet」）。正式な修正版を当てるまでの間を埋める目的で使い、穴そのものは残るので、修正は並行して進めます。IPAの資料には、2017年のApacheStruts2の穴で、公表の翌日に複数のWAFの提供会社が攻撃を止める見分け方を配った例が載っています。"
+    "text": "サイトのソフトに脆弱性が見つかったとき、ソフトそのものは直さずに、その穴を狙う通信だけをWAFなどで止める対策のことです（OWASPの「VirtualPatchingCheatSheet」）。正式な修正版を当てるまでの間を埋める目的で使い、穴そのものは残るので、修正は並行して進めます。IPAの資料には、2017年のApacheStruts2の穴で、公表の翌日に複数のWAFの提供会社が攻撃を止める見分け方を配った例が載っています。"
    }
   },
   {
@@ -476,10 +476,10 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </figure>
 
 <div class="disclosure">
-  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>WAFは、ホームページやフォームあての通信の中身を調べ、SQLインジェクションなどサイトの穴を狙う通信を止める仕組みです。費用は、AWS WAFがウェブACL 1つ月5ドルから、国内のクラウド型が月1万円前後からです（各社の公式の掲載額）。IPAはWAFを被害の緩和策と位置付けており、サイトのソフトの更新と脆弱性診断の代わりにはなりません。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
+<div class="answer"><b>結論</b>WAFは、ホームページやフォームあての通信の中身を調べ、SQLインジェクションなどサイトの脆弱性を狙う通信を止める仕組みです。費用は、AWS WAFがウェブACL 1つ月5ドルから、国内のクラウド型が月1万円前後からです（各社の公式の掲載額）。IPAはWAFを被害の緩和策と位置付けており、サイトのソフトの更新と脆弱性診断の代わりにはなりません。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
 <p class="rel-link">DDoS攻撃でサイトが止まったときの連絡先は、<a href="./ddos.html" style="color:#111111;text-decoration:underline;">DDoS攻撃の相談先と電話番号</a>にまとめています。</p>
 <details class="toc"><summary>この記事の目次（12）</summary><ol><li><a href="#s1">WAFとは：分かりやすく言うと、サイトあての通信の中身を調べて、攻撃の形をした通信を止める仕組み</a></li><li><a href="#s2">WAFで防げる攻撃と、防げない攻撃</a></li><li><a href="#s3">WAFの検知方法：ブラックリスト、ホワイトリスト、点数の合計</a></li><li><a href="#s4">WAFの種類：クラウド型・ソフトウェア型・アプライアンス型</a></li><li><a href="#s5">AWS WAFとは：AWSの上のサイトに付けるWAF</a></li><li><a href="#s6">WAFの費用：各社の公式の掲載額</a></li><li><a href="#s7">WAFの誤検知の対策：まず記録だけで動かし、止めるルールを絞る</a></li><li><a href="#s8">中小企業にWAFは必要か：入れる前に決めること</a></li><li><a href="#s9">WAFを入れるときの手順</a></li><li><a href="#s10">WAFの設定の基本：ルールの順番、デフォルトアクション、検知モードと遮断モード</a></li><li><a href="#s11">WAFのレートリミット（流量制限）とボット対策：大量アクセスとスクレイピングを止める</a></li><li><a href="#s12">WAFの403エラーとメンテナンス画面：止められたときの見分け方と直し方</a></li></ol></details>
 
@@ -594,7 +594,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>IPAの読本は、WAFを入れる意味がある場面として次の3つを挙げています。</p>
 <ul>
 <li>自社で直接管理できないウェブアプリケーションに、まとめて対策をしたいとき。</li>
-<li>穴の修正が難しいとき。制作会社が撤退していて改修を頼めない、使っている製品の提供元が修正版を出していない、サポートが終わっている、など。</li>
+<li>脆弱性の修正が難しいとき。制作会社が撤退していて改修を頼めない、使っている製品の提供元が修正版を出していない、サポートが終わっている、など。</li>
 <li>攻撃を受けていて、すぐに止める必要があるが、サイトを長く止められないとき。</li>
 </ul>
 <p>同じ読本は、WAFを入れるかどうかは、安全なプログラムの書き方などの根本の対策を検討した上で、自社のサイトにとって費用に見合うかで決めるよう書いています。</p>
@@ -605,9 +605,9 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td class="n">会社案内だけの静的なサイト</td><td>サーバーとCMSの更新、管理画面の入口の制限</td><td>まず、レンタルサーバーに付いているWAFが有効になっているかを確かめる</td></tr>
 <tr><td class="n">WordPressのサイト</td><td>本体・テーマ・プラグインの更新、使っていないプラグインの削除（<a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPressの診断と保守</a>）</td><td>更新が間に合わない間の穴を埋める</td></tr>
 <tr><td class="n">ECサイト・会員サイト</td><td>クレジットカード・セキュリティガイドラインが求める脆弱性診断と修正（<a href="./ec.html" style="color:#111111;text-decoration:underline;">ECサイトの脆弱性診断</a>）</td><td>ガイドラインの別紙「セキュリティ対策一覧」は、不正ログインとクレジットマスターの対策の例に「WAFを導入した上で、不審なIPアドレスからのアクセス制限を行う」を挙げている</td></tr>
-<tr><td class="n">自社で作った業務システム</td><td><a href="./webapp.html" style="color:#111111;text-decoration:underline;">Webアプリケーション診断</a>で穴を見つけ、作った会社に直してもらう</td><td>制作会社に改修を頼めないときの、当面の守り</td></tr>
+<tr><td class="n">自社で作った業務システム</td><td><a href="./webapp.html" style="color:#111111;text-decoration:underline;">Webアプリケーション診断</a>で脆弱性を見つけ、作った会社に直してもらう</td><td>制作会社に改修を頼めないときの、当面の守り</td></tr>
 </tbody></table></div>
-<p>クレジットカード・セキュリティガイドライン6.1版の本文には、WAFという語はありません（当社がPDFの全文を検索）。EC加盟店に求められているのは、脆弱性診断か<a href="./pentesttoha.html" style="color:#111111;text-decoration:underline;">ペネトレーションテスト</a>を定期的に行い、見つかった穴を直すことで、WAFはその代わりになりません。</p>
+<p>クレジットカード・セキュリティガイドライン6.1版の本文には、WAFという語はありません（当社がPDFの全文を検索）。EC加盟店に求められているのは、脆弱性診断か<a href="./pentesttoha.html" style="color:#111111;text-decoration:underline;">ペネトレーションテスト</a>を定期的に行い、見つかった脆弱性を修正することで、WAFはその代わりになりません。</p>
 
 <h2 id="s9" data-en="HOW TO START" class="blue">WAFを入れるときの手順</h2>
 <p>IPAの読本は、WAFの導入を「導入判断」「導入」「運用」の3つの工程に分けています。中小企業向けに、確かめることを並べ直します。</p>
@@ -618,7 +618,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <li>記録だけで動かし、正常な操作が止まらないかを確かめてから、止める設定に切り替える。</li>
 <li>月に1回、止めた通信の記録を見る。サイトを直したら、設定を見直す。</li>
 </ol>
-<p>WAFの記録に同じ送り元からの大量の攻撃が残っていたら、サイトのどこかに穴が残っていないかを確かめる合図です。記録だけで判断せず、<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>で実際の穴の有無を確かめます。</p>
+<p>WAFの記録に同じ送り元からの大量の攻撃が残っていたら、サイトのどこかに脆弱性が残っていないかを確かめる合図です。記録だけで判断せず、<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>で実際の穴の有無を確かめます。</p>
 
 <form class="ask" id="soudan-form" action="https://formspree.io/f/xeevwrgp" method="POST">
 <h2 class="askh">この内容を、自社の場合で聞く</h2>
@@ -629,7 +629,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 <div class="r"><div><label for="ask-co-waf">会社名</label><input id="ask-co-waf" type="text" name="company" required></div>
 <div><label for="ask-em-waf">メールアドレス</label><input id="ask-em-waf" type="email" name="email" required></div></div>
-<label for="ask-wh-waf">気になっていること</label><select id="ask-wh-waf" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-wh-waf">気になっていること</label><select id="ask-wh-waf" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに脆弱性がないか調べて修正してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
 <label for="ask-ms-waf">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-waf" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
 <label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
 <button type="submit">相談を送る</button>
@@ -638,7 +638,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
-  <div class="h">外から見える穴を、当社が無料で調べます</div>
+  <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
   <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（waf）">
@@ -711,7 +711,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>AWS WAFでは、ブロックしたときの応答を自分で決められます（カスタムレスポンス）。公式の説明では、ステータスコード、ヘッダー、応答の本文を決められ、静的なエラーページを返すことも、301や302のステータスコードとLocationヘッダーで別のURLに転送（リダイレクト）することもできます。これを使うと、サイトの改修中に、社内のIPアドレスだけをIPセットで許可し、それ以外の人にはメンテナンス中の画面を返す、という切り替えをWAFの設定だけでできます。終わったら、許可とブロックの設定を必ず元に戻します。</p>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。WAFの販売・設定・運用は引き受けていません。サイトの穴を診断し、WAFに頼らずに済むよう、プラグインやソフトの更新、設定の修正で穴そのものを塞ぎます。WAFが必要な場合は、上の表のような提供会社と組み合わせてください。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別）です。</p>
+<p>株式会社AIdollargameの「ホワイトハック」は、社内にセキュリティ担当がいない会社に代わり、サイト・メール・VPN機器の脆弱性を見つけて修正するセキュリティ担当の代行です。WAFの販売・設定・運用は引き受けていません。サイトの脆弱性を診断し、WAFに頼らずに済むよう、プラグインやソフトの更新、設定の修正で穴そのものを塞ぎます。WAFが必要な場合は、上の表のような提供会社と組み合わせてください。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別）です。</p>
 
 
 <h2>よくある質問</h2>
@@ -734,7 +734,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>ファイアウォールはIPアドレスとポート番号で通信を通すか止めるかを決め、通信の中身は見ません。WAFはサイトあてのHTTP・HTTPSの通信の中身を調べ、ウェブアプリケーションの穴を狙う通信を止めます。IPAの読本は、名前が似ていても機能が違うと説明しています。</p>
 
 <h3>WAFは何の略ですか？読み方は？</h3>
-<p>WAFはWeb Application Firewall（ウェブ・アプリケーション・ファイアウォール）の略で、「ワフ」と読みます。ホームページや予約フォーム、ECサイトなどのウェブアプリケーションあての通信の中身を調べ、サイトの穴を狙う通信を止める仕組みです（IPAの「Web Application Firewall 読本」）。名前に「ファイアウォール」と付きますが、会社の出入口に置くファイアウォールとは調べる物が違います。</p>
+<p>WAFはWeb Application Firewall（ウェブ・アプリケーション・ファイアウォール）の略で、「ワフ」と読みます。ホームページや予約フォーム、ECサイトなどのウェブアプリケーションあての通信の中身を調べ、サイトの脆弱性を狙う通信を止める仕組みです（IPAの「Web Application Firewall 読本」）。名前に「ファイアウォール」と付きますが、会社の出入口に置くファイアウォールとは調べる物が違います。</p>
 <h3>WAFで何ができますか？</h3>
 <p>主に5つのことができます。SQLインジェクションなど攻撃の形をした通信を止める、IPアドレスや国で通信を許可・ブロックする、同じ送り元からの回数が多すぎる通信を止める、人間かボットかを確かめる、止めた通信を記録に残す、です（AWS WAFの公式の説明）。一方で、サイトのソフトの穴そのものは直せないので、更新と脆弱性診断は別に要ります。</p>
 <h3>WAFのシグネチャとは何ですか？</h3>
@@ -750,7 +750,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h3>リバースプロキシとWAFの違いは何ですか？</h3>
 <p>リバースプロキシは、サイトの手前で通信を受けて、裏のサーバーに中継する置き方の名前で、WAFは通信の中身を調べる機能の名前です。IPAの資料によると、クラウド型（サービス型）のWAFは、提供会社のサーバーを経由させて検査し、サイトのサーバーへ中継する形で、導入はサイトへの通信をその経由に切り替える設定の変更が中心です。リバースプロキシ自体には攻撃を見分ける機能が無いので、中継するだけでは守りになりません。</p>
 <h3>WAFの仮想パッチとは何ですか？</h3>
-<p>サイトのソフトに穴が見つかったとき、ソフトそのものは直さずに、その穴を狙う通信だけをWAFなどで止める対策のことです（OWASPの「Virtual Patching Cheat Sheet」）。正式な修正版を当てるまでの間を埋める目的で使い、穴そのものは残るので、修正は並行して進めます。IPAの資料には、2017年のApache Struts 2の穴で、公表の翌日に複数のWAFの提供会社が攻撃を止める見分け方を配った例が載っています。</p>
+<p>サイトのソフトに脆弱性が見つかったとき、ソフトそのものは直さずに、その穴を狙う通信だけをWAFなどで止める対策のことです（OWASPの「Virtual Patching Cheat Sheet」）。正式な修正版を当てるまでの間を埋める目的で使い、穴そのものは残るので、修正は並行して進めます。IPAの資料には、2017年のApache Struts 2の穴で、公表の翌日に複数のWAFの提供会社が攻撃を止める見分け方を配った例が載っています。</p>
 <h3>WAFのフェイルオープンとは何ですか？</h3>
 <p>WAFが故障したり応答できなかったりしたときに、検査をせずに通信をそのままサイトに通す動き方のことです。AWSのApplication Load Balancerには、AWS WAFに通信を渡せないときにサイトへ通すかを決める設定（waf.fail_open.enabled）があり、初期の設定は「通さない」です。サイトを止めないことと、守りの無い時間を作らないことのどちらを取るかを、前もって決めておきます。</p>
 <h3>無料のオープンソースのWAF（ModSecurity）は使えますか？</h3>
@@ -808,7 +808,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </details>
 
 <div class="cta">
-  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <h3>まず、<em>脆弱性の数</em>を数えませんか？</h3>
   <p>ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <a href="#muryo-shindan" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="#soudan-form" style="color:#111111;text-decoration:underline;">料金を聞く・相談する（無料）</a></p>

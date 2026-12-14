@@ -170,7 +170,7 @@
    "name": "お助け隊サービスはSOCやMDRと同じですか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "お助け隊サービスのネットワーク監視型はUTMのログを外のSOCが見る形、端末監視型はEDRを外の会社が見張るMDRの形で、そこに相談窓口、駆け付け、簡易サイバー保険を足して国の基準で価格をそろえたものです。基準には、サイトやVPN機器の脆弱性診断と、見つけた穴を直す作業は入っていません。"
+    "text": "お助け隊サービスのネットワーク監視型はUTMのログを外のSOCが見る形、端末監視型はEDRを外の会社が見張るMDRの形で、そこに相談窓口、駆け付け、簡易サイバー保険を足して国の基準で価格をそろえたものです。基準には、サイトやVPN機器の脆弱性診断と、見つけた脆弱性を修正する作業は入っていません。"
    }
   },
   {
@@ -473,7 +473,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </figure>
 
 <div class="disclosure">
-  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の穴を見つけて直す「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
+  この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
 <div class="answer"><b>結論</b>SOCはネットワークやログを常に見張って異常を知らせる組織、SIEMはそのためにログを1か所に集めて組み合わせる道具、MDRは見張りから隔離などの対処までを外の専門チームに任せるサービスです。IDSは不正な通信を見つけて知らせ、IPSは自動で止め、NDRは社内を流れる通信のふるまいから侵入後の動きを探します（IPA・トレンドマイクロ・Microsoft）。中小企業が監視を外に任せる場合、IPAのお助け隊サービスの価格一覧ではネットワーク監視が月1,300〜10,000円、端末監視が1台月500〜2,000円（税抜き）です。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
@@ -588,7 +588,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td class="n">FastTriage AI-SOC お助け隊パック</td><td>端末監視</td><td>パソコン1台500円</td><td>初年度合計18,000円〜</td></tr>
 <tr><td class="n">セキュアエッジSOC99（50）（セキュアエッジ、2類）</td><td>併用</td><td>ネットワーク監視41,850円（うちSOC運用費20,000円）＋パソコン1台990円</td><td>427,630円〜（UTM本体を含む）</td></tr>
 </tbody></table></div>
-<p>NTT東日本のおまかせサイバーみまもりの上位プランと、大塚商会のほかのEasySOC、LANSCOPE、セコムなどの監視型サービスは、<a href="./komon.html" style="color:#111111;text-decoration:underline;">セキュリティ代行・顧問・SOCの比較</a>に料金と、見つけた穴を直す作業まで請け負うかを並べています。</p>
+<p>NTT東日本のおまかせサイバーみまもりの上位プランと、大塚商会のほかのEasySOC、LANSCOPE、セコムなどの監視型サービスは、<a href="./komon.html" style="color:#111111;text-decoration:underline;">セキュリティ代行・顧問・SOCの比較</a>に料金と、見つけた脆弱性を修正する作業まで請け負うかを並べています。</p>
 <h3>お助け隊以外のSOC・MDRの料金</h3>
 <p>お助け隊に登録されていないSOC・MDRサービスは、多くが公式サイトで「問い合わせ」としています。監視する台数、ログの量、24時間か平日昼だけか、隔離まで行うかで金額が変わるためです。見積もりを比べるときは、この4つをそろえて2〜3社に頼みます。</p>
 <h3>IPAの「情報セキュリティサービス基準」での呼び方</h3>
@@ -602,7 +602,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <li>2類は、2024年3月15日にIPAがサービス基準2.0版で作った区分です。中規模以上の中小企業向けに価格の条件をゆるめ、監視する端末の数を50台以上に増やす、クラウドの監視を足す、毎月の相談や訪問を足す、のいずれかを1類に加えることが登録の条件です。</li>
 </ul>
 <p>お助け隊サービスはデジタル化・AI導入補助金のセキュリティ対策推進枠の対象です（<a href="./hiyo.html" style="color:#111111;text-decoration:underline;">費用と補助金</a>）。IPAの利用者向けサイトでは、これまでに全国で1万社を超える企業に導入されたとする経済産業省のコメントが載っています。</p>
-<p>お助け隊サービスの4つの要件には、サイトやVPN機器の<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>と、見つけた穴を直す作業は入っていません。監視は入ってきた通信や端末の動きを見るもので、外から見える機器の古い版のままのファームウェアや、なりすましメールを止める設定の不足は、別に確かめます（<a href="./hitsuyo.html" style="color:#111111;text-decoration:underline;">脆弱性診断は必要か</a>）。</p>
+<p>お助け隊サービスの4つの要件には、サイトやVPN機器の<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断</a>と、見つけた脆弱性を修正する作業は入っていません。監視は入ってきた通信や端末の動きを見るもので、外から見える機器の古い版のままのファームウェアや、なりすましメールを止める設定の不足は、別に確かめます（<a href="./hitsuyo.html" style="color:#111111;text-decoration:underline;">脆弱性診断は必要か</a>）。</p>
 
 <h2 id="s9" data-en="HOW TO CHOOSE" class="blue">中小企業がSOC・MDRを選ぶときに確かめる7つ</h2>
 <ol>
@@ -615,7 +615,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <li>監視の外にある穴を誰が見るか。VPN機器やサイトの古い版のままのソフトは、監視では塞がりません。警察庁の調べでは、<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>の侵入口の6割以上がVPN機器です（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性診断</a>）。</li>
 </ol>
 
-<p>監視を契約する前に、サイトやVPN機器の穴そのものを塞ぎたい場合は、株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、サイト・メール・VPN機器の穴を外から調べて直すところまで引き受けます（スポット診断5万円〜、ライト月3万円、スタンダード月15万円〜、税別）。外から見える穴は、<a href="#soudan-form" data-topic="無料診断" style="color:#111111;text-decoration:underline;">当社の無料診断</a>で確かめられます（ドメインを送ると、当社が調べて2営業日以内にメールで返します）。</p>
+<p>監視を契約する前に、サイトやVPN機器の脆弱性そのものを塞ぎたい場合は、株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、サイト・メール・VPN機器の脆弱性を外から調べて直すところまで引き受けます（スポット診断5万円〜、ライト月3万円、スタンダード月15万円〜、税別）。外から見える脆弱性は、<a href="#soudan-form" data-topic="無料診断" style="color:#111111;text-decoration:underline;">当社の無料診断</a>で確かめられます（ドメインを送ると、当社が調べて2営業日以内にメールで返します）。</p>
 <form class="ask" id="soudan-form" action="https://formspree.io/f/xeevwrgp" method="POST">
 <h2 class="askh">この内容を、自社の場合で聞く</h2>
 <p class="askp">ホワイトハック（株式会社AIdollargame）が、2営業日以内にメールで返信します。相談は無料です。</p>
@@ -625,7 +625,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
 <div class="r"><div><label for="ask-co-soc">会社名</label><input id="ask-co-soc" type="text" name="company" required></div>
 <div><label for="ask-em-soc">メールアドレス</label><input id="ask-em-soc" type="email" name="email" required></div></div>
-<label for="ask-wh-soc">気になっていること</label><select id="ask-wh-soc" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに穴がないか調べて直してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
+<label for="ask-wh-soc">気になっていること</label><select id="ask-wh-soc" name="topic"><option value="無料診断">無料診断を申し込む（当社が調べて、結果をメールで返す）</option><option>自社のサイトに脆弱性がないか調べて修正してほしい</option><option>メール（なりすまし・DMARC）</option><option>VPN機器・リモートの入口</option><option>取引先からセキュリティチェックシートが届いた</option><option>被害に遭った・遭ったかもしれない</option><option>料金を知りたい</option><option>その他</option></select>
 <label for="ask-ms-soc">ドメインや状況（分かる範囲で）</label><textarea id="ask-ms-soc" name="message" placeholder="例：example.co.jp。社員20人、情シスはいません"></textarea>
 <label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
 <button type="submit">相談を送る</button>
@@ -634,7 +634,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
-  <div class="h">外から見える穴を、当社が無料で調べます</div>
+  <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
   <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（soc）">
@@ -696,7 +696,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>中小企業がこの報告書に出会うのは、主に2つの場面です。1つは、クラウドサービスを選ぶときに、相手が出しているSOC2の報告書を見る場面です。このときは、タイプ2か、対象の期間がいつまでか、自社が使うサービスが対象に入っているかを確かめます。もう1つは、大手の取引先から自社の内部統制の説明を求められる場面で、多くの場合はSOC2そのものではなく、取引先の質問票への回答や<a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMS</a>の認証で足りるかを先に確かめます。</p>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の穴を見つけて直すセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。24時間のSOC・MDR、パソコンの監視（EDR）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていないため、監視はお助け隊サービスなどと組み合わせます。</p>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の脆弱性を見つけて修正するセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。24時間のSOC・MDR、パソコンの監視（EDR）、<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>は引き受けていないため、監視はお助け隊サービスなどと組み合わせます。</p>
 
 
 <h2>よくある質問</h2>
@@ -714,7 +714,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h3>中小企業のSOCの費用はいくらですか？</h3>
 <p>IPAが公表しているお助け隊サービスの価格一覧（2026年11月6日時点）では、ネットワーク監視型33件の月額が1,300円〜10,000円、初年度の合計が64,000円〜620,000円です（税抜き）。端末監視型21件（2026年10月31日時点）は1台月500円〜2,000円です。お助け隊以外のSOC・MDRは多くが問い合わせで、台数、ログの量、時間帯、隔離まで行うかで金額が変わります。</p>
 <h3>お助け隊サービスはSOCやMDRと同じですか？</h3>
-<p>お助け隊サービスのネットワーク監視型はUTMのログを外のSOCが見る形、端末監視型はEDRを外の会社が見張るMDRの形で、そこに相談窓口、駆け付け、簡易サイバー保険を足して国の基準で価格をそろえたものです。基準には、サイトやVPN機器の脆弱性診断と、見つけた穴を直す作業は入っていません。</p>
+<p>お助け隊サービスのネットワーク監視型はUTMのログを外のSOCが見る形、端末監視型はEDRを外の会社が見張るMDRの形で、そこに相談窓口、駆け付け、簡易サイバー保険を足して国の基準で価格をそろえたものです。基準には、サイトやVPN機器の脆弱性診断と、見つけた脆弱性を修正する作業は入っていません。</p>
 <h3>SOCサービスを比較するときは何を見ればよいですか？</h3>
 <p>何を見張るか（UTM・パソコン・クラウド）、24時間か昼だけか、何分以内に知らせるか、隔離まで行うか、ログを何日残すか、報告書を取引先のチェックシートに使えるかの6つをそろえて、2〜3社に見積もりを頼みます。お助け隊の基準は重大な事故の連絡を60分以内を目標にしています。</p>
 
@@ -785,7 +785,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </details>
 
 <div class="cta">
-  <h3>まず、<em>穴の数</em>を数えませんか？</h3>
+  <h3>まず、<em>脆弱性の数</em>を数えませんか？</h3>
   <p>ドメインを送ると、当社がメールのなりすまし対策・証明書の期限・外から見えるサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <a href="#muryo-shindan" class="btn" data-topic="無料診断">無料診断を申し込む →</a>
   <p style="margin:1.2rem 0 0;font-size:0.85rem;"><a href="#soudan-form" style="color:#111111;text-decoration:underline;">料金を聞く・相談する（無料）</a></p>

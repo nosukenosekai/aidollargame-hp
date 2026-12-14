@@ -701,7 +701,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
   <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
-  <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
+  <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC</a>）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（ransomtoha）">
 <input type="hidden" name="topic" value="無料診断">
@@ -728,7 +728,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td>2025年</td><td>二重恐喝型が手口の分かった被害の88.9%に。国際共同捜査の結果、LockBitの被害は31件から19件、Phobos/8Baseは23件から1件に減る。7月に警察庁がPhobos/8Baseの復号ツールを公開</td><td>警察庁 令和7年の情勢、令和8年上半期の情勢 47頁</td></tr>
 <tr><td>2026年上半期</td><td>被害報告123件で半期の最多。AIで作ったソースコードを組み合わせてランサムウェアを作った19歳が逮捕される</td><td>警察庁 令和8年上半期の情勢 本文9頁・28頁</td></tr>
 </tbody></table></div>
-<p>今の手口の中心は、警察庁が説明する「侵入して、探して、盗んで、暗号化して、脅す」流れです。民間の会社の解説では、これに公開サイトへのDDoS攻撃（3重脅迫）や、顧客・取引先への直接の連絡（4重脅迫）を足した呼び方もあります。IPAが2026年9月8日に公開した「ランサムウェア被害から学ぶ教訓集 経営者のためのランサムウェア対策ハンドブック」も、侵入型ランサムウェアは暗号化と持ち出した情報の2つで脅すと説明しています。</p>
+<p>今の手口の中心は、警察庁が説明する「侵入して、探して、盗んで、暗号化して、脅す」流れです。民間の会社の解説では、これに公開サイトへの<a href="./ddos.html" style="color:#111111;text-decoration:underline;">DDoS攻撃</a>（3重脅迫）や、顧客・取引先への直接の連絡（4重脅迫）を足した呼び方もあります。IPAが2026年9月8日に公開した「ランサムウェア被害から学ぶ教訓集 経営者のためのランサムウェア対策ハンドブック」も、侵入型ランサムウェアは暗号化と持ち出した情報の2つで脅すと説明しています。</p>
 <p>手口が変わっても、入口は社外とつながる機器とアカウントのままです。最新の手口を追うより、自社のVPN機器、リモートデスクトップ、委託先が使うアカウントの一覧を作り、更新と多要素認証を確かめるほうが先です（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の脆弱性</a>）。</p>
 <h2 id="s14" data-en="ARREST">ランサムウェアの犯人は捕まるのか：国際共同捜査と復号ツール</h2>
 <p>ランサムウェアの犯人を捕まえるため、警察庁は欧州刑事警察機構（EUROPOL）や米国連邦捜査局（FBI）などとの国際共同捜査を進めています。警察庁の「令和8年上半期におけるサイバー空間をめぐる脅威の情勢等について」に書かれた結果は次のとおりです。</p>

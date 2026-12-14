@@ -373,7 +373,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td class="n">6</td><td>地政学的リスクに起因する<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>（情報戦を含む）</td><td>7</td><td>DDoS対策、多要素認証、Webサイトが止まったときの手順書と代わりの告知手段</td></tr>
 <tr><td class="n">7</td><td><a href="./naibu.html" style="color:#111111;text-decoration:underline;">内部不正</a>による<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>等</td><td>4</td><td>アクセス権を最小にし、異動・退職した人のIDをすぐ消す。操作の履歴を残す</td></tr>
 <tr><td class="n">8</td><td>リモートワーク等の環境や仕組みを狙った攻撃</td><td>6</td><td>サポートが切れた機器を使わない、多要素認証。2025年の<a href="./ransomtoha.html" style="color:#111111;text-decoration:underline;">ランサムウェア</a>の感染経路はVPN機器66.3%、リモートデスクトップ20.7%（<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>）</td></tr>
-<tr><td class="n">9</td><td>DDoS攻撃（分散型サービス妨害攻撃）</td><td>8</td><td>CDN・<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>の利用、冗長化。把握していないIT資産をASMで洗い出す</td></tr>
+<tr><td class="n">9</td><td><a href="./ddos.html" style="color:#111111;text-decoration:underline;">DDoS攻撃</a>（分散型サービス妨害攻撃）</td><td>8</td><td>CDN・<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAF</a>の利用、冗長化。把握していないIT資産をASMで洗い出す</td></tr>
 <tr><td class="n">10</td><td><a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺</a></td><td>9</td><td>振込や口座変更は別の経路で確認する。送信ドメイン認証（DMARC・SPF・DKIM）を入れる（<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">なりすましメール対策の設定代行</a>）</td></tr>
 </tbody>
 </table>
@@ -473,7 +473,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>2026年版の解説書の表には、組織編の各脅威が初めて選ばれた年と、2016年以降に何年続けて選ばれたかが載っています。「ランサム攻撃による被害」「機密情報を狙った標的型攻撃」「内部不正による情報漏えい等」は、どれも2016年に初めて選ばれ、11年連続11回目です。「ビジネスメール詐欺」は2018年から9年連続、「サプライチェーンや委託先を狙った攻撃」は2019年から8年連続です。毎年の一覧が入れ替わっても、この5つは8年以上続けて選ばれています。対策の中身は上の表と、<a href="./ransomware.html" style="color:#111111;text-decoration:underline;">ランサムウェア対策の相談先</a>・<a href="./bec.html" style="color:#111111;text-decoration:underline;">ビジネスメール詐欺の対策</a> に書いています。</p>
 
 <h2 id="s5" data-en="ABOUT US">この話題で当社に頼めること</h2>
-<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の脆弱性を外から調べ、見つけた脆弱性の修正まで月額で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた脆弱性の修正まで）が月15万円〜です（いずれも税別）。外から見える設定は、<a href="#soudan-form" data-topic="無料診断" style="color:#111111;text-decoration:underline;">当社の無料診断</a>で確かめられます（ドメインを送ると、当社が調べて2営業日以内にメールで返します）。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）とWAFは引き受けていません。</p>
+<p>株式会社AIdollargameの「<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a>」は、社内にセキュリティの担当者がいない中小企業に代わって、サイト・メール・VPN機器の脆弱性を外から調べ、見つけた脆弱性の<a href="./shuseimade.html" style="color:#111111;text-decoration:underline;">修正まで月額</a>で引き受けるサービスです。料金は、1回だけのスポット診断が5万円〜、ライト（毎日の診断と報告）が月3万円、スタンダード（見つけた脆弱性の修正まで）が月15万円〜です（いずれも税別）。外から見える設定は、<a href="#soudan-form" data-topic="無料診断" style="color:#111111;text-decoration:underline;">当社の無料診断</a>で確かめられます（ドメインを送ると、当社が調べて2営業日以内にメールで返します）。パソコンの監視（<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDR</a>）とWAFは引き受けていません。</p>
 
 <p class="rel">関連：<a href="./jirei.html" style="color:#111111;text-decoration:underline;">2026年のサイバー攻撃の被害事例</a></p>
 <h2>よくある質問</h2>

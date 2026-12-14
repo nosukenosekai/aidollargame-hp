@@ -504,7 +504,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
   <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
-  <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
+  <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC</a>）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（ec）">
 <input type="hidden" name="topic" value="無料診断">
@@ -691,7 +691,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h3>管理画面のIPアドレス制限ができないレンタルサーバーやカートでは、どうすればいいですか？</h3>
 <p>申告書（例）は、IPアドレスを制限できない場合は、管理画面にベーシック認証などのアクセス制限を設けるとしています。それに加えて、2段階認証か多要素認証と、10回以下のログイン失敗でのアカウントのロックも求められています。カートの提供会社に、どの設定ができるかを聞いてください。</p>
 <h3>ECサイトからカード情報が漏えいすると、どんな費用を請求されますか？</h3>
-<p>導入ガイド【附属文書20】は、漏えいが起きるとカード取引が止まり、<a href="./forensictoha.html" style="color:#111111;text-decoration:underline;">フォレンジック</a>調査から決済の再開の審査までに時間がかかること、そしてフォレンジック調査費用、不正利用の被害の補償額、被害にあったカードの差し替え費用などがEC加盟店に請求されることを書いています。金額の目安は、このページの上の「費用の試算」の節にまとめています。</p>
+<p>導入ガイド【附属文書20】は、漏えいが起きるとカード取引が止まり、<a href="./forensictoha.html" style="color:#111111;text-decoration:underline;">フォレンジック</a>調査から決済の再開の審査までに時間がかかること、そして<a href="./forensic.html" style="color:#111111;text-decoration:underline;">フォレンジック</a>調査費用、不正利用の被害の補償額、被害にあったカードの差し替え費用などがEC加盟店に請求されることを書いています。金額の目安は、このページの上の「費用の試算」の節にまとめています。</p>
 </details>
 
 <details class="sources"><summary>出典（日本クレジット協会・経済産業省・e-Gov・JVN・JPCERT/CCの公表資料。2026年11月24日確認）（19件）</summary>

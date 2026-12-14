@@ -318,10 +318,10 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h2 id="s0" data-en="CALL NOW" class="amber">DDoS攻撃を受けたときの相談先と電話番号</h2>
 <p>DDoS攻撃で自社のサイトやサービスにつながらなくなったとき、連絡する先は「通信を止めてもらう先」と「被害を届け出る先」の2つに分かれます。通信を遮る作業ができるのは、回線の会社とサーバー・クラウドの会社です。警察やIPAは、届け出と助言を受け付けますが、通信を止める作業はしません。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>連絡先</th><th>頼めること</th><th>連絡の方法</th></tr></thead><tbody>
-<tr><td class="n">回線の会社、サーバー・クラウド・CDNの会社</td><td>攻撃の通信を手前で遮る。内閣サイバーセキュリティセンターの注意喚起は、回線やクラウドの会社が別に用意している遮断の対策を使うことを挙げている</td><td>契約しているサービスの障害・緊急の窓口。契約にDDoS攻撃の遮断が入っているかを、平時に確かめておく</td></tr>
-<tr><td class="n">警察庁「サイバー被害110番」（法人専用）</td><td>会社が受けたサイバー攻撃の相談・通報。都道府県警察本部のサイバー部門の職員が受ける</td><td>東京都は03-3581-4321。ほかの道府県は警察庁の「法人専用相談・通報窓口サイバー110番受付番号一覧」（PDF）</td></tr>
+<tr><td class="n">回線の会社、サーバー・クラウド・CDNの会社</td><td>攻撃の通信を手前で遮る。内閣<a href="./cybersecurity.html" style="color:#111111;text-decoration:underline;">サイバーセキュリティ</a>センターの注意喚起は、回線やクラウドの会社が別に用意している遮断の対策を使うことを挙げている</td><td>契約しているサービスの障害・緊急の窓口。契約にDDoS攻撃の遮断が入っているかを、平時に確かめておく</td></tr>
+<tr><td class="n">警察庁「サイバー被害110番」（法人専用）</td><td>会社が受けた<a href="./cyberattack.html" style="color:#111111;text-decoration:underline;">サイバー攻撃</a>の相談・通報。都道府県警察本部のサイバー部門の職員が受ける</td><td>東京都は03-3581-4321。ほかの道府県は警察庁の「法人専用相談・通報窓口サイバー110番受付番号一覧」（PDF）</td></tr>
 <tr><td class="n">都道府県警察のサイバー犯罪相談窓口</td><td>相談と被害届。被害届は会社の所在地を管轄する警察署に出す</td><td>警視庁は03-5805-1731。各都道府県警察の窓口</td></tr>
-<tr><td class="n">IPA 企業組織向けサイバーセキュリティ相談窓口</td><td>不正アクセス以外のインシデントの初動の助言、専門業者の一覧の紹介。調査はしない</td><td>メール（cs-support@ipa.go.jp）</td></tr>
+<tr><td class="n">IPA 企業組織向けサイバーセキュリティ相談窓口</td><td><a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>以外のインシデントの初動の助言、専門業者の一覧の紹介。調査はしない</td><td>メール（cs-support@ipa.go.jp）</td></tr>
 <tr><td class="n">JNSA「サイバーインシデント緊急対応企業一覧」</td><td>調査や対応を頼める民間の会社を探す</td><td><a href="https://www.jnsa.org/emergency_response/" target="_blank" rel="noopener" style="color:#111111;text-decoration:underline;">JNSAの一覧</a>から各社に連絡</td></tr>
 <tr><td class="n">所管の省庁（電気・ガス・金融・医療などの重要インフラの会社）</td><td>業法やガイドラインで決まった報告</td><td>DDoS攻撃事案共通様式で報告できる（下の節）</td></tr>
 </tbody></table></div>
@@ -354,7 +354,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>注意喚起は、被害を小さくする対策と、被害を受けた後を想定した対策を分けて挙げています。社内にサーバーの担当者がいない会社でも、下の表の右の列なら、契約の確認と連絡先の一覧づくりで始められます。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>被害を小さくする対策</th><th>被害を受けた後を想定した対策</th></tr></thead><tbody>
 <tr><td>海外などに割り当てられたIPアドレスからの通信を遮る。決まった数を超えるリクエストを遮る</td><td>お金をかけてでも守るサービスと、しばらく止まっても許せるサービスを分ける。大事なシステムはネットワークを分ける</td></tr>
-<tr><td>WAF、IDS・IPS、UTM、DDoS攻撃対策の専用機器を入れて、必要な設定をする</td><td>普段の通信量を見ておき、その記録を一定の期間残す</td></tr>
+<tr><td>WAF、IDS・IPS、<a href="./utm.html" style="color:#111111;text-decoration:underline;">UTM</a>、DDoS攻撃対策の専用機器を入れて、必要な設定をする</td><td>普段の通信量を見ておき、その記録を一定の期間残す</td></tr>
 <tr><td>CDNを使う。元のサーバーのIPアドレスを隠し、直接アクセスされないようにする</td><td>普段と違う通信があったら、担当者に知らせが届くようにする</td></tr>
 <tr><td>回線の会社やクラウドの会社の遮断の対策を使う</td><td>SNSや別のサーバーのお知らせのページで、利用者に知らせられるようにする</td></tr>
 <tr><td>サーバー・回線を二重にして、決めた時間の中で切り替えられるようにする</td><td>警察や役所の通報先の一覧と、回線やサーバーが使えないときの代わりの手段をまとめた手順書・事業継続計画を作る</td></tr>
@@ -363,10 +363,10 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>WAFやCDN、DDoS攻撃対策のサービスに年にいくら払うかは、<a href="./wafhiyo.html" style="color:#111111;text-decoration:underline;">WAFの費用と料金の決まり方</a>の「DDoS対策とボット対策は、WAFの料金と別に数える」の節に、各社の公式の料金でまとめています。</p>
 
 <h2 id="s4" data-en="DON'T BE A BOT" class="blue">自社の機器が、他の会社へのDDoS攻撃に使われないために</h2>
-<p>注意喚起によると、2024年末からの攻撃には、マルウェアに感染したルーターやIPカメラなどの機器の集まり（IoTボットネット）が使われました。注意喚起は、ネットを使う全ての人に、こうした機器の設定と更新を求めています。会社が自分でできるのは次の3つです。</p>
+<p>注意喚起によると、2024年末からの攻撃には、<a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェア</a>に感染したルーターやIPカメラなどの機器の集まり（IoTボットネット）が使われました。注意喚起は、ネットを使う全ての人に、こうした機器の設定と更新を求めています。会社が自分でできるのは次の3つです。</p>
 <ul>
 <li>自社で管理しているDNSサーバーが、外の誰からの問い合わせにも答える設定（オープン・リゾルバ）になっていないかを確かめ、止める。</li>
-<li>OSやアプリ、機器のファームウェアの更新を当てる。ルーターやカメラの初期のパスワードを変える。</li>
+<li>OSやアプリ、機器のファームウェアの更新を当てる。ルーターやカメラの初期の<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を変える。</li>
 <li>送信元のIPアドレスを偽った通信が自社から出ていかないよう、フィルタの設定を見直す。</li>
 </ul>
 
@@ -389,7 +389,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="wh-box" id="muryo-shindan" style="scroll-margin-top:80px">
   <div class="k">FREE CHECK — 無料診断</div>
   <div class="h">外から見える脆弱性を、当社が無料で調べます</div>
-  <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・DMARC）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
+  <p>ドメインを送ると、当社がメールのなりすまし対策（SPF・DKIM・<a href="./dmarc.html" style="color:#111111;text-decoration:underline;">DMARC</a>）、証明書とドメインの期限、外から見えている管理画面やサーバーを調べ、見つかったものと直し方を2営業日以内にメールで返します。費用はかかりません。</p>
   <form class="qd" action="https://formspree.io/f/xeevwrgp" method="POST">
 <input type="hidden" name="_subject" value="【ホワイトハック】無料診断（ddos）">
 <input type="hidden" name="topic" value="無料診断">
@@ -405,7 +405,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
-<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の外から見える脆弱性を見つけ、当社が修正するセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。DDoS攻撃の通信を遮る作業、WAFやCDNの運用、警察への届け出の代行は引き受けていません。攻撃を受けている最中の遮断は、上の表の回線の会社とクラウドの会社に頼んでください。</p>
+<p>株式会社AIdollargameのホワイトハックは、社内にセキュリティ担当がいない会社に代わって、サイト・メール・<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>の外から見える脆弱性を見つけ、当社が修正するセキュリティ担当の代行です。料金はスポット診断5万円〜、ライト月3万円、スタンダード月15万円〜（税別、スタンダードは直す作業まで）。DDoS攻撃の通信を遮る作業、WAFやCDNの運用、警察への届け出の代行は引き受けていません。攻撃を受けている最中の遮断は、上の表の回線の会社とクラウドの会社に頼んでください。</p>
 
 
 <h2>よくある質問</h2>

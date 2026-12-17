@@ -118,7 +118,7 @@
    "name": "無料でサイトのセキュリティを確かめる方法は？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "このページの入力欄にドメインを入れると、証明書の期限、外から見えるサブドメイン、CAA、DNSSEC、SPF・DMARCを無料で確かめられます。登録は要りません。フォームの穴や古い版のソフトのように、実際に試さないと分からないものは、持ち主の承諾を得た脆弱性診断で確かめます。"
+    "text": "このページの入力欄にドメインを入れると、証明書の期限、外から見えるサブドメイン、CAA、DNSSEC、SPF・DMARCを無料で確かめられます。登録は要りません。フォームの脆弱性や古い版のソフトのように、実際に試さないと分からないものは、持ち主の承諾を得た脆弱性診断で確かめます。"
    }
   },
   {
@@ -150,7 +150,7 @@
    "name": "取引先のドメインを入れてもよいですか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "この道具は公開の記録を読むだけなので、取引先のドメインを入れて証明書の期限や外に出ている名前を確かめることはできます。ログインを試したり穴を突いたりする診断は、相手の承諾が無ければしてはいけません。"
+    "text": "この道具は公開の記録を読むだけなので、取引先のドメインを入れて証明書の期限や外に出ている名前を確かめることはできます。ログインを試したり脆弱性を突いたりする診断は、相手の承諾が無ければしてはいけません。"
    }
   },
   {
@@ -393,7 +393,7 @@ function run(){
   out+=row(a[0].AD===true?true:null,'DNSSEC（DNSの答えの改ざん防止）',a[0].AD===true?'DNSSECの検証が通りました。':'DNSSECの検証が通りませんでした（設定していない場合も含みます）。');
   var spf=txts(a[2]).filter(function(t){return /^v=spf1/i.test(t)});var dm=txts(a[3]).filter(function(t){return /^v=DMARC1/i.test(t)});var p=dm.length?(((dm[0].match(/;\s*p=([a-z]+)/i)||[])[1]||'').toLowerCase()):'';
   out+=row(spf.length===1&&(p==='reject'||p==='quarantine')?true:(spf.length===0||dm.length===0?false:null),'メールのなりすまし対策（SPF・DMARC）','SPF: '+(spf.length===0?'なし':(spf.length>1?spf.length+'つ（1つにまとめる必要があります）':'あり'))+'。DMARC: '+(dm.length?'あり（ポリシー '+esc(p||'不明')+'）':'なし')+'。詳しくは <a href="./mailcheck.html" style="color:#111111;text-decoration:underline;">DMARC・SPFのチェック</a> で確かめられます。');
-  out+='<p style="margin-top:14px">この道具が見ているのは、誰でも見られる公開の記録だけです。フォームやログイン画面の穴、古い版のソフト、VPN機器の修正の有無は、持ち主の承諾を得て外から試さないと分かりません（<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断とは</a>）。</p>';
+  out+='<p style="margin-top:14px">この道具が見ているのは、誰でも見られる公開の記録だけです。フォームやログイン画面の脆弱性、古い版のソフト、VPN機器の修正の有無は、持ち主の承諾を得て外から試さないと分かりません（<a href="./shindan.html" style="color:#111111;text-decoration:underline;">脆弱性診断とは</a>）。</p>';
   $('sc-r').innerHTML=out;$('sc-b').disabled=false;
  }).catch(function(){$('sc-r').innerHTML='<p>問い合わせに失敗しました。少し待ってからもう一度お試しください。</p>';$('sc-b').disabled=false});
 }
@@ -411,9 +411,9 @@ $('sc-b').addEventListener('click',run);$('sc-d').addEventListener('keydown',fun
 <p>どれも、インターネット上で誰でも見られる公開の記録です。この道具は、調べるドメインのサーバーには1回も通信しません。証明書の公開記録は、証明書を発行した会社が、発行のたびに公開のログへ記録する仕組み（RFC 6962）で集められたものです。</p>
 
 <h2 id="s3" data-en="WHAT IT CANNOT" class="blue">この道具で分からないこと</h2>
-<p>公開の記録から分かるのは、外から見える入口の数と、期限や設定の有無までです。入口に穴があるかどうかは分かりません。例えば次のものは、サイトの持ち主の承諾を得たうえで、外から実際に試して確かめる必要があります。</p>
+<p>公開の記録から分かるのは、外から見える入口の数と、期限や設定の有無までです。入口に脆弱性があるかどうかは分かりません。例えば次のものは、サイトの持ち主の承諾を得たうえで、外から実際に試して確かめる必要があります。</p>
 <ul>
-<li>お問い合わせフォームやログイン画面に、入力の仕方で中のデータを抜き出せる穴（SQLインジェクションなど）が無いか</li>
+<li>お問い合わせフォームやログイン画面に、入力の仕方で中のデータを抜き出せる脆弱性（SQLインジェクションなど）が無いか</li>
 <li><a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPress</a> や Movable Type などのソフトが、修正の出ている古い版のまま動いていないか</li>
 <li><a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器</a>に、修正の出ている脆弱性が残っていないか。<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>だけで入れる状態になっていないか</li>
 <li>管理画面が、誰でも開ける場所に出ていないか</li>
@@ -430,7 +430,7 @@ $('sc-b').addEventListener('click',run);$('sc-d').addEventListener('keydown',fun
 </tbody></table></div>
 
 <h2 id="s5" data-en="OTHER DOMAINS" class="blue">取引先のドメインを入れてもよいか</h2>
-<p>この道具は、公開の記録を読むだけで、相手のサーバーには触れません。取引先や委託先のドメインを入れて、証明書の期限や外に出ている名前を確かめることはできます。一方で、相手のサーバーにログインを試したり、穴を突く通信を送ったりする診断は、相手の承諾が無ければしてはいけません。当社も、ドメインの持ち主の確認と書面の承諾を得てから試します（<a href="./hacker.html" style="color:#111111;text-decoration:underline;">ホワイトハッカーとは</a>）。</p>
+<p>この道具は、公開の記録を読むだけで、相手のサーバーには触れません。取引先や委託先のドメインを入れて、証明書の期限や外に出ている名前を確かめることはできます。一方で、相手のサーバーにログインを試したり、脆弱性を突く通信を送ったりする診断は、相手の承諾が無ければしてはいけません。当社も、ドメインの持ち主の確認と書面の承諾を得てから試します（<a href="./hacker.html" style="color:#111111;text-decoration:underline;">ホワイトハッカーとは</a>）。</p>
 <p>委託先のシステムが入口になった不正アクセスは、12月に入ってからも続けて発表されています（<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセスとは</a>）。取引先から届く確認の質問への答え方は <a href="./checksheet.html" style="color:#111111;text-decoration:underline;">セキュリティチェックシートの答え方</a> に書いています。</p>
 
 <form class="ask" id="soudan-form" action="https://formspree.io/f/xeevwrgp" method="POST">
@@ -473,7 +473,7 @@ $('sc-b').addEventListener('click',run);$('sc-d').addEventListener('keydown',fun
 
 <h2>よくある質問</h2>
 <h3>無料でサイトのセキュリティを確かめる方法は？</h3>
-<p>このページの入力欄にドメインを入れると、証明書の期限、外から見えるサブドメイン、CAA、DNSSEC、SPF・DMARCを無料で確かめられます。登録は要りません。フォームの穴や古い版のソフトのように、実際に試さないと分からないものは、持ち主の承諾を得た脆弱性診断で確かめます。</p>
+<p>このページの入力欄にドメインを入れると、証明書の期限、外から見えるサブドメイン、CAA、DNSSEC、SPF・DMARCを無料で確かめられます。登録は要りません。フォームの脆弱性や古い版のソフトのように、実際に試さないと分からないものは、持ち主の承諾を得た脆弱性診断で確かめます。</p>
 <h3>自社のサブドメインの一覧を調べる方法は？</h3>
 <p>証明書の公開記録（Certificate Transparency）を検索すると、証明書を取ったことのある名前が分かります。このページの道具は crt.sh という公開の検索サービスに問い合わせ、名前ごとに今もDNSで引けるかを表示します。証明書を取っていない名前は載らないので、DNSの管理画面の一覧とも突き合わせます。</p>
 <h3>SSL証明書の期限を確かめる方法は？</h3>
@@ -482,7 +482,7 @@ $('sc-b').addEventListener('click',run);$('sc-d').addEventListener('keydown',fun
 <p>分かりません。この道具が見ているのは公開の記録だけで、相手のサーバーには通信しないためです。脆弱性の有無は、持ち主の承諾を得て外から実際に試す診断で確かめます。</p>
 <details class="more-q"><summary>ほかの質問を見る（3件）</summary>
 <h3>取引先のドメインを入れてもよいですか？</h3>
-<p>この道具は公開の記録を読むだけなので、取引先のドメインを入れて証明書の期限や外に出ている名前を確かめることはできます。ログインを試したり穴を突いたりする診断は、相手の承諾が無ければしてはいけません。</p>
+<p>この道具は公開の記録を読むだけなので、取引先のドメインを入れて証明書の期限や外に出ている名前を確かめることはできます。ログインを試したり脆弱性を突いたりする診断は、相手の承諾が無ければしてはいけません。</p>
 <h3>入れたドメインは記録されますか？</h3>
 <p>当社には送られません。お使いのブラウザから、crt.sh と Cloudflare社の公開DNS（1.1.1.1）に直接問い合わせます。両方のサービスの側でどのように記録されるかは、それぞれの運営者の方針によります。</p>
 <h3>CAAとは何ですか？</h3>

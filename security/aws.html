@@ -412,7 +412,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>AWSで起きる<a href="./leak.html" style="color:#111111;text-decoration:underline;">情報漏えい</a>の多くは、AWSの設備が破られたのではなく、利用する会社の設定から起きます。下の表は、AWSの公式の説明と総務省の設定ガイドラインに書かれている範囲で、起きやすい設定ミスを並べたものです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>設定ミス</th><th>何が起きるか</th><th>確かめる場所</th></tr></thead><tbody>
 <tr><td class="n">1. S3のファイル置き場を公開</td><td>保存したファイルを誰でも見られる</td><td>S3のブロックパブリックアクセス、IAM Access Analyzer</td></tr>
-<tr><td class="n">2. セキュリティグループで22・3389・データベースのポートを全開</td><td><a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>の総当たりや、古い版のままのソフトの穴を突かれる</td><td>上のEC2.13・EC2.14・EC2.19</td></tr>
+<tr><td class="n">2. セキュリティグループで22・3389・データベースのポートを全開</td><td><a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>の総当たりや、古い版のままのソフトの脆弱性を突かれる</td><td>上のEC2.13・EC2.14・EC2.19</td></tr>
 <tr><td class="n">3. ルートユーザーを日常の作業に使う、多要素認証が無い</td><td>パスワードが漏れると、アカウントのすべてを操作される</td><td>IAMの画面のルートユーザーの多要素認証</td></tr>
 <tr><td class="n">4. アクセスキーをプログラムや設定ファイルに書いたまま</td><td>コードの公開や持ち出しでキーが漏れ、APIで操作される。総務省のガイドラインはシステム全体を乗っ取られるリスクと書く</td><td>IAMの「最後にアクセスした情報」、使っていないキー</td></tr>
 <tr><td class="n">5. 操作の記録を長く残していない</td><td>CloudTrailのイベント履歴は90日分。それより前に入られていたかが分からない</td><td>CloudTrailの証跡（トレイル）を作っているか</td></tr>

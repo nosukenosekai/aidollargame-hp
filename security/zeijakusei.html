@@ -421,12 +421,12 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p class="rel-link">お金をかける前に無料で確かめたいときは、<a href="./muryo.html" style="color:#111111;text-decoration:underline;">無料の脆弱性診断ツール</a>に、無料で使える道具と、それぞれで分かること・分からないことを並べています。</p>
 <p class="rel-link">自社のドメインの証明書の期限と、外から見えるサブドメインは、<a href="./sitecheck.html" style="color:#111111;text-decoration:underline;">サイトの無料セキュリティチェック</a>でドメインを入れるだけで確かめられます。</p>
 <h2 id="s2" data-en="SECURITY HOLE" class="amber">脆弱性とセキュリティホールの違い：同じものを指す</h2>
-<p>脆弱性とセキュリティホールは、同じものを指す言葉です。総務省の同じページは、脆弱性は「セキュリティホール」とも呼ばれると書いています。「ホール」は穴という意味で、欠陥を壁に開いた穴に見立てた呼び方です。新聞やメーカーの発表では「脆弱性」を使うことが多く、IPAやJPCERT/CCの公的な文書も「脆弱性」で統一しています。</p>
+<p>脆弱性とセキュリティホールは、同じものを指す言葉です。総務省の同じページは、脆弱性は「セキュリティホール」とも呼ばれると書いています。「ホール」は脆弱性という意味で、欠陥を壁に開いた脆弱性に見立てた呼び方です。新聞やメーカーの発表では「脆弱性」を使うことが多く、IPAやJPCERT/CCの公的な文書も「脆弱性」で統一しています。</p>
 <p>似た言葉との違いは次のとおりです。</p>
 <div class="tblwrap"><table class="cmp"><thead><tr><th>言葉</th><th>意味</th><th>脆弱性との関係</th></tr></thead><tbody>
 <tr><td class="n">セキュリティホール</td><td>セキュリティ上の欠陥</td><td>脆弱性と同じもの</td></tr>
 <tr><td class="n">バグ</td><td>プログラムの誤り全般</td><td>バグのうち、悪用されると情報が漏れたり乗っ取られたりするものが脆弱性。画面の表示がずれるだけのバグは脆弱性ではない</td></tr>
-<tr><td class="n">パッチ（修正プログラム）</td><td>欠陥を直すための差分のプログラム</td><td>脆弱性を塞ぐ手段。「アップデート」「セキュリティ更新プログラム」とも呼ぶ</td></tr>
+<tr><td class="n">パッチ（修正プログラム）</td><td>欠陥を直すための差分のプログラム</td><td>脆弱性を修正する手段。「アップデート」「セキュリティ更新プログラム」とも呼ぶ</td></tr>
 <tr><td class="n">PoC（概念実証コード）</td><td>脆弱性が本当に悪用できることを示すための見本のプログラム</td><td>PoCが公開されると、誰でも試せる状態になり、悪用が始まりやすい</td></tr>
 <tr><td class="n">エクスプロイト</td><td>脆弱性を悪用するためのプログラム</td><td>実際に被害を出す道具。PoCを元に作られることがある</td></tr>
 </tbody></table></div>
@@ -554,7 +554,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <li>Windowsのパソコン: Windows Updateを自動にし、月に1回、全台に当たっているかを確かめる。再起動を後回しにしている台は、更新が完了していません。</li>
 <li>ブラウザ（Chrome、Edge等）: 基本は自動で更新されるが、開いたままだと再起動まで当たらない。</li>
 <li>VPN機器・ルーター・UTM: メーカーのサイトから修正版のファームウェアを入れる。当てると数分止まるので、時間を決めて当てる。保守の会社に任せている場合は、注意喚起が出てから何日で当てる契約かを確かめる。</li>
-<li>サイト（WordPress等）: 本体とプラグインを更新する。WordPressの穴の多くはプラグインにあります（<a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPressの脆弱性のページ</a>）。</li>
+<li>サイト（WordPress等）: 本体とプラグインを更新する。WordPressの脆弱性の多くはプラグインにあります（<a href="./wordpress.html" style="color:#111111;text-decoration:underline;">WordPressの脆弱性のページ</a>）。</li>
 <li>業務ソフト・サーバーのソフト: 開発元や販売店の案内に沿って当てる。動作の確認が要るものは、試す環境で先に当てる。</li>
 </ul>
 <p>ISMS（ISO/IEC 27001）を取っている、取ろうとしている会社では、附属書Aの管理策8.8「技術的ぜい弱性の管理」がこの仕組みを求める管理策です。情報を集める、影響を評価する、対策を当てる、を手順として決めて記録を残すことが審査で見られます（<a href="./isms.html" style="color:#111111;text-decoration:underline;">ISMSとPマークのページ</a>）。社内のルールとして文書にする場合は <a href="./kitei.html" style="color:#111111;text-decoration:underline;">情報セキュリティ規程の雛形</a> の章立てに入れられます。</p>

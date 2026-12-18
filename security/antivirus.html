@@ -182,7 +182,7 @@
    "name": "ウイルス対策の除外設定はしても大丈夫ですか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Microsoftは、除外を作ると守りに穴ができるとし、問題の原因を突き止めた後にだけ使うよう書いています。Windows Server 2016以降ではHyper-VやActive Directoryなどの役割の除外は自動で入り、SQL ServerやExchange Serverなどは各製品の文書に沿って除外を作ります。範囲を狭くし、誰が何のために作ったかを記録しておきます。"
+    "text": "Microsoftは、除外を作ると守りに抜けができるとし、問題の原因を突き止めた後にだけ使うよう書いています。Windows Server 2016以降ではHyper-VやActive Directoryなどの役割の除外は自動で入り、SQL ServerやExchange Serverなどは各製品の文書に沿って除外を作ります。範囲を狭くし、誰が何のために作ったかを記録しておきます。"
    }
   },
   {
@@ -376,7 +376,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </div>
 
 <div class="answer"><b>結論</b>会社のウイルス対策は、全部のパソコンにウイルス対策ソフトを入れ、定義ファイルを自動で最新にしたうえで、会社が全台の状態を見られるようにすることが基本です（IPAの情報セキュリティ6か条）。Windows標準のMicrosoft Defender ウイルス対策はマルウェアの検知と駆除を行いますが、全台をまとめて見る管理画面とEDRは含まれず、Microsoftはそれらを法人向けのDefender for Business（1ユーザー月449円相当、税別）で提供しています。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
-<details class="toc"><summary>この記事の目次（10）</summary><ol><li><a href="#s1">法人のウイルス対策とは：個人のパソコンとの違いは「会社が全台を見られるか」</a></li><li><a href="#s2">中小企業の導入率と、ウイルス対策をしないとどうなるか</a></li><li><a href="#s3">Microsoft Defenderで足りるか：Microsoftの公式の説明から分かること</a></li><li><a href="#s4">EPPとEDRの違い：ウイルス対策ソフトは「入らせない」、EDRは「入られた後に気付く」</a></li><li><a href="#s5">法人のウイルス対策ソフトの選び方：契約の前に確かめる8つ</a></li><li><a href="#s6">法人向けウイルス対策ソフトの費用：公式に出ている価格の例</a></li><li><a href="#s7">ウイルス対策ソフトが検知したとき、社員と管理者がすること</a></li><li><a href="#s8">ウイルス対策の除外設定：入れる前に知っておく「穴」の話</a></li><li><a href="#s9">ネットにつながないパソコン、古いOS、サーバー、Linuxのウイルス対策</a></li><li><a href="#s10">中小企業のウイルス対策の進め方：5つの手順</a></li></ol></details>
+<details class="toc"><summary>この記事の目次（10）</summary><ol><li><a href="#s1">法人のウイルス対策とは：個人のパソコンとの違いは「会社が全台を見られるか」</a></li><li><a href="#s2">中小企業の導入率と、ウイルス対策をしないとどうなるか</a></li><li><a href="#s3">Microsoft Defenderで足りるか：Microsoftの公式の説明から分かること</a></li><li><a href="#s4">EPPとEDRの違い：ウイルス対策ソフトは「入らせない」、EDRは「入られた後に気付く」</a></li><li><a href="#s5">法人のウイルス対策ソフトの選び方：契約の前に確かめる8つ</a></li><li><a href="#s6">法人向けウイルス対策ソフトの費用：公式に出ている価格の例</a></li><li><a href="#s7">ウイルス対策ソフトが検知したとき、社員と管理者がすること</a></li><li><a href="#s8">ウイルス対策の除外設定：入れる前に知っておく「脆弱性」の話</a></li><li><a href="#s9">ネットにつながないパソコン、古いOS、サーバー、Linuxのウイルス対策</a></li><li><a href="#s10">中小企業のウイルス対策の進め方：5つの手順</a></li></ol></details>
 
 <p class="rel-link">EDRの仕組みと、ウイルス対策ソフト・XDR・MDRとの違いは、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDRとは</a>にまとめています。</p>
 <h2 id="s1" data-en="ANTIVIRUS FOR BUSINESS" class="blue">法人のウイルス対策とは：個人のパソコンとの違いは「会社が全台を見られるか」</h2>
@@ -480,9 +480,9 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <li>知らせが「隔離できなかった」「削除に失敗した」の場合や、パスワードを盗むマルウェアの名前が出ている場合は、ネットワークから外して <a href="./malware.html" style="color:#111111;text-decoration:underline;">マルウェアに感染したときの手順</a> に進む</li>
 </ul>
 <p>検知が出た日時、端末、処理の結果、取った対応を1行ずつ残しておくと、同じことが繰り返されたときや、取引先から対策の状況を聞かれたときに説明できます。</p>
-<h2 id="s8" data-en="EXCLUSIONS" class="amber">ウイルス対策の除外設定：入れる前に知っておく「穴」の話</h2>
+<h2 id="s8" data-en="EXCLUSIONS" class="amber">ウイルス対策の除外設定：入れる前に知っておく「脆弱性」の話</h2>
 <p>業務のソフトがウイルス対策ソフトに止められる、データベースやバックアップの処理が極端に遅くなる、ということがあります。そのときに使うのが、特定のファイル、フォルダー、プログラムを検査から外す「除外設定」です。</p>
-<p>Microsoftは、除外や許可の設定を作ると守りに穴ができるとし、問題の原因を突き止めてからだけ使うよう書いています。誤検知のときは、まず知らせの中身を確かめ、ファイルをMicrosoftに送って判定を見直してもらうなど、除外の前に試す手順を挙げています。</p>
+<p>Microsoftは、除外や許可の設定を作ると守りに抜けができるとし、問題の原因を突き止めてからだけ使うよう書いています。誤検知のときは、まず知らせの中身を確かめ、ファイルをMicrosoftに送って判定を見直してもらうなど、除外の前に試す手順を挙げています。</p>
 <h3>自分で除外を作らなくてよいもの</h3>
 <p>Microsoftの説明では、Defender ウイルス対策はWindowsのOSのファイルを最初から除外しており、Windows Server 2016以降では、Hyper-V、Active Directory、DNSサーバーなどのサーバーの役割を入れると、その役割の除外も自動で入ります。一方、SQL Server、Exchange Server、SharePoint Serverなど、Windows Serverに最初から入っている役割以外の業務のソフトは、自動では除外されません。Microsoftはそれぞれの除外の文書を用意しており、バックアップのソフトなど他社の製品は、その会社の文書を見るよう案内しています。</p>
 <h3>除外を作るときの注意</h3>
@@ -567,7 +567,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h3>自分のパソコンにウイルス対策が入っているか確認する方法は？</h3>
 <p>Windows セキュリティを開き、「ウイルスと脅威の防止」から「プロバイダーの管理」を開くと、動いているウイルス対策ソフトの名前が出ます。管理者はPowerShellの Get-MpComputerStatus で、AMRunningMode の行が「通常」かどうかを確かめられます。</p>
 <h3>ウイルス対策の除外設定はしても大丈夫ですか？</h3>
-<p>Microsoftは、除外を作ると守りに穴ができるとし、問題の原因を突き止めた後にだけ使うよう書いています。Windows Server 2016以降ではHyper-VやActive Directoryなどの役割の除外は自動で入り、SQL ServerやExchange Serverなどは各製品の文書に沿って除外を作ります。範囲を狭くし、誰が何のために作ったかを記録しておきます。</p>
+<p>Microsoftは、除外を作ると守りに抜けができるとし、問題の原因を突き止めた後にだけ使うよう書いています。Windows Server 2016以降ではHyper-VやActive Directoryなどの役割の除外は自動で入り、SQL ServerやExchange Serverなどは各製品の文書に沿って除外を作ります。範囲を狭くし、誰が何のために作ったかを記録しておきます。</p>
 <h3>Windows 10のパソコンはウイルス対策ソフトがあれば使い続けられますか？</h3>
 <p>Windows 10のサポートは2025年10月14日に終わりました。Microsoftは、Defender ウイルス対策の定義の更新を2028年10月まで続けるとしていますが、Windows 10そのものの弱点の修正は、有償のESUを除いて届きません。ウイルス対策ソフトはOSの更新の代わりにならないため、移行の予定と並べて考えます。</p>
 <h3>ネットにつながっていないパソコンにもウイルス対策は必要ですか？</h3>

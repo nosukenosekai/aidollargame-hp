@@ -52,8 +52,7 @@
  ]
 }
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
  "@context": "https://schema.org",
  "@type": "Article",
  "headline": "ホワイトハック（WHITEHACK）｜株式会社AIdollargameのセキュリティ担当の代行サービス。ホワイトハック診断で脆弱性を外から試し、当社が修正する",
@@ -80,30 +79,10 @@
  "mainEntityOfPage": "https://aidollargame.com/security/whitehack.html",
  "image": "https://aidollargame.com/og-default.png",
  "inLanguage": "ja",
- "about": [
-  {
-   "@type": "Thing",
-   "name": "ホワイトハック"
-  },
-  {
-   "@type": "Thing",
-   "name": "WHITEHACK"
-  },
-  {
-   "@type": "Thing",
-   "name": "セキュリティ担当の代行"
-  },
-  {
-   "@type": "Thing",
-   "name": "脆弱性診断"
-  },
-  {
-   "@type": "Thing",
-   "name": "ペネトレーションテスト"
-  }
- ]
-}
-</script>
+ "about": {
+  "@id": "https://aidollargame.com/security/whitehack.html#service"
+ }
+}</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -329,13 +308,12 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
 .cta p,.cta p a{color:#D6D9DE !important}
 @media(max-width:600px){.cta{padding:2rem 1.2rem !important}.kadai{padding:1.6rem 1rem}}
 </style>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
  "@context": "https://schema.org",
  "@type": "Service",
- "name": "ホワイトハック（セキュリティ担当の代行）",
+ "name": "ホワイトハック",
  "serviceType": "サイバーセキュリティ（脆弱性診断・ペネトレーションテスト・修正）",
- "url": "https://aidollargame.com/security/",
+ "url": "https://aidollargame.com/security/whitehack.html",
  "description": "社内にセキュリティ担当がいない会社に代わって、サイト・メール・VPN機器の脆弱性診断とペネトレーションテストを行い、見つけた脆弱性を当社が修正する「ホワイトハック」。毎日診断し、直した記録を稼働証明書として毎月お渡しします。ライト月3万円・スタンダード月15万円〜（税別）。",
  "areaServed": "JP",
  "provider": {
@@ -345,10 +323,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
   "url": "https://aidollargame.com/"
  },
  "alternateName": [
-  "ホワイトハック",
   "WHITEHACK",
   "whitehack",
-  "ホワイトハック診断"
+  "ホワイトハック診断",
+  "ホワイトハック（セキュリティ担当の代行）"
  ],
  "brand": {
   "@type": "Brand",
@@ -405,10 +383,10 @@ table.cmp th{background:var(--wh-soft)} table.cmp tr.self td{background:#FFF4F2}
    "description": "月額・修正と毎月の稼働証明書（税別）"
   }
  ],
- "@id": "https://aidollargame.com/security/#service",
- "serviceOutput": "診断書、修正、毎月の稼働証明書"
-}
-</script>
+ "@id": "https://aidollargame.com/security/whitehack.html#service",
+ "serviceOutput": "診断書、修正、毎月の稼働証明書",
+ "disambiguatingDescription": "人を指す「ホワイトハッカー」とは別の言葉。株式会社AIdollargameが2026年11月に始めたサービスの名前。"
+}</script>
 <style id="simple-parts">
 .toc{margin:1.6rem 0 2.2rem;border:1px solid #e5e7eb;border-radius:10px;padding:0 1.2rem}
 .toc>summary,.more-q>summary,details.sources>summary{cursor:pointer;list-style:none;font-weight:700;padding:0.9rem 0;color:#111}

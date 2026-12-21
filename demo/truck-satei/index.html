@@ -211,7 +211,7 @@ function mailtoFor(q, r) {
     '売却をご検討の時期：', '',
     r ? '（サイト表示の相場：中央値 ' + r.med + '万円／' + r.min + '〜' + r.max + '万円・根拠' + r.n + '台）' : '',
   ].join('\n');
-  return 'mailto:nosuke@aidollargame.com?subject=' + encodeURIComponent('トラック買取査定の依頼') + '&body=' + encodeURIComponent(body);
+  return 'mailto:info@aidollargame.com?subject=' + encodeURIComponent('トラック買取査定の依頼') + '&body=' + encodeURIComponent(body);
 }
 
 $('go').addEventListener('click', () => {

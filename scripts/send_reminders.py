@@ -237,7 +237,7 @@ def send_email(subject, body):
     port = int(os.environ.get("SMTP_PORT") or "587")
     user = os.environ.get("SMTP_USER") or ""
     password = os.environ.get("SMTP_PASS") or ""
-    mail_to = os.environ.get("MAIL_TO") or "nosuke@aidollargame.com"
+    mail_to = os.environ.get("MAIL_TO") or "info@aidollargame.com"
     mail_from = os.environ.get("MAIL_FROM") or user
 
     if not user or not password:

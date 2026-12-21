@@ -8,14 +8,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DMARCの費用と設定代行・運用代行の料金比較：0円でできる範囲と、頼める11サービス（SPF・DKIMも） | AIdollargame</title>
+<title>DMARCとは？費用と設定代行・運用代行の料金比較：0円でできる範囲と、頼める11サービス（SPF・DKIMとの違いも） | AIdollargame</title>
 <meta name="description" content="自社の名前で送られる偽メールを止め、Gmailに届くようにするSPF・DKIM・DMARCの設定を頼める先を、公式サイトの事実だけで比較。三蔵堂ITエンジニアリング・A.T.WORKS・オートビズ・NTTドコモビジネス・フィードテイラー・ライトアップ・GMO・TwoFive・dmarcian・Proofpoint・当社。DNSへの書き込みまで代行するか、Googleの要件、急いでrejectにしたときに止まるもの。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/security/dmarc.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
-<meta property="og:title" content="DMARCの費用と設定代行・運用代行の料金比較：0円でできる範囲と、頼める11サービス（SPF・DKIMも）">
+<meta property="og:title" content="DMARCとは？費用と設定代行・運用代行の料金比較：0円でできる範囲と、頼める11サービス（SPF・DKIMとの違いも）">
 <meta property="og:description" content="SPF・DKIM・DMARCの設定を頼める11サービスを、料金とDNSへの書き込みまで代行するかで比較。Googleの要件も。">
 <meta property="og:url" content="https://aidollargame.com/security/dmarc.html">
 <meta property="og:image" content="https://aidollargame.com/og-default.png">
@@ -56,10 +56,10 @@
 {
  "@context": "https://schema.org",
  "@type": "Article",
- "headline": "DMARCの費用と設定代行・運用代行の料金比較：0円でできる範囲と、頼める11サービス（SPF・DKIMも）",
+ "headline": "DMARCとは？費用と設定代行・運用代行の料金比較：0円でできる範囲と、頼める11サービス（SPF・DKIMとの違いも）",
  "description": "自社の名前で送られる偽メールを止め、Gmailに届くようにするSPF・DKIM・DMARCの設定を頼める先を、公式サイトの事実だけで比較。三蔵堂ITエンジニアリング・A.T.WORKS・オートビズ・NTTドコモビジネス・フィードテイラー・ライトアップ・GMO・TwoFive・dmarcian・Proofpoint・当社。DNSへの書き込みまで代行するか、Googleの要件、急いでrejectにしたときに止まるもの。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-12-07",
+ "dateModified": "2026-12-21",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -185,11 +185,34 @@
  ]
 }
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "DMARCとは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "自社のドメインを名乗る偽のメールを、受け取った相手のメールサーバーで見分けて、不合格のときにどう扱うかを送る会社が指定する仕組みです。決まりはRFC 7489に書かれています。DNSに「_dmarc.ドメイン」で「v=DMARC1」から始まる記録を置いて使います。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DMARCのnone・quarantine・rejectの違いは何ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "none は不合格のメールもそのまま届けて記録だけします。quarantine は迷惑メールフォルダに入れ、reject は受け取りません。Googleは none で始め、レポートで正規のメールが全部合格しているのを確かめてから上げるよう勧めています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "DMARCは中小企業も入れるべきですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Googleは1日5,000件以上を送る送信者にDMARCを求めていて、それより少ない会社に義務はありません。ただ、DMARCが無いドメインは、取引先を狙った偽のメールの差出人に使われても、受け取った側で見分けにくくなります。当社の調査では中小企業・地域の法人の45.7%が入れていました。"
+   }
+  },
   {
    "@type": "Question",
    "name": "SPF・DKIM・DMARCの設定を代行してくれる会社はどこですか？",
@@ -455,8 +478,7 @@
    }
   }
  ]
-}
-</script>
+}</script>
 
 <style>
 html{font-family:-apple-system,BlinkMacSystemFont,'SF Pro JP','SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif}button,input,select,textarea{font-family:inherit}
@@ -607,7 +629,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </nav>
 <div class="hero">
   <div class="en">EMAIL SPOOFING GUIDE</div>
-  <h1>DMARCの<wbr>費用と設定代行・<wbr>運用代行の<wbr>料金比較：<wbr>0円でできる範囲と、<wbr>頼める11サービス<wbr>（SPF・<wbr>DKIMも）</h1>
+  <h1>DMARCとは？費用と設定代行・運用代行の料金比較：<wbr>0円でできる範囲と、頼める11サービス（SPF・DKIMとの違いも）</h1>
   <div class="meta"><span>2026 / 12 / 07 更新</span><span>AIdollargame 編集部</span><span>読了 約7分</span></div>
 </div>
 <article class="body">
@@ -621,12 +643,24 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </div>
 
 <div class="answer"><b>結論</b>SPF・DKIM・DMARCの設定は、DNSへの書き込みまで代行する会社に頼めます（1ドメイン数千円から数万円）。メールの設定だけでなく、サイトやVPN機器の脆弱性も毎日診断して直してほしい場合は、株式会社AIdollargameの<a href="./" style="color:#111111;text-decoration:underline;">ホワイトハック</a>（ライト月3万円・スタンダード月15万円〜、税別）が、メールの設定を含めて見つけた脆弱性を修正します（スタンダード）。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
-<details class="toc"><summary>この記事の目次（12）</summary><ol><li><a href="#s1">設定を頼める先の比較表（公式サイトで確認できる事実のみ）</a></li><li><a href="#s2">今、設定が求められている理由</a></li><li><a href="#s3">急いで reject にすると、自社のメールも止まる</a></li><li><a href="#s4">SPF・DKIM・DMARCとは（3つの役割と、DMARCのポリシー）</a></li><li><a href="#s5">当社にDMARCの設定を頼む場合（すること・料金・受け取る物）</a></li><li><a href="#s6">使っているメールの仕組みごとの設定（Microsoft 365・Google Workspace・配信サービス）</a></li><li><a href="#s7">送信元の洗い出しの手順と、SPFの「参照10回」の上限</a></li><li><a href="#s8">DMARCの費用は4つに分かれる（どこが0円で、どこにお金がかかるか）</a></li><li><a href="#s9">DMARCレポートの分析ツールの料金（各社の公式の料金表）</a></li><li><a href="#s10">1年目にいくらかかるか（公式の料金だけで足し算した例）</a></li><li><a href="#s11">SPF・DKIM・DMARCの違いを1つの表で：何を確かめるか・どこに書くか・壊れるとどうなるか</a></li><li><a href="#s12">迷惑メールの対策方法：受け取る会社と、送る会社でやることが違う</a></li></ol></details>
+<details class="toc"><summary>この記事の目次（14）</summary><ol><li><a href="#t0">DMARCの意味</a></li><li><a href="#t2">DMARCの3つのポリシーと記録の例</a></li><li><a href="#s1">設定を頼める先の比較表（公式サイトで確認できる事実のみ）</a></li><li><a href="#s2">今、設定が求められている理由</a></li><li><a href="#s3">急いで reject にすると、自社のメールも止まる</a></li><li><a href="#s4">SPF・DKIM・DMARCとは（3つの役割と、DMARCのポリシー）</a></li><li><a href="#s5">当社にDMARCの設定を頼む場合（すること・料金・受け取る物）</a></li><li><a href="#s6">使っているメールの仕組みごとの設定（Microsoft 365・Google Workspace・配信サービス）</a></li><li><a href="#s7">送信元の洗い出しの手順と、SPFの「参照10回」の上限</a></li><li><a href="#s8">DMARCの費用は4つに分かれる（どこが0円で、どこにお金がかかるか）</a></li><li><a href="#s9">DMARCレポートの分析ツールの料金（各社の公式の料金表）</a></li><li><a href="#s10">1年目にいくらかかるか（公式の料金だけで足し算した例）</a></li><li><a href="#s11">SPF・DKIM・DMARCの違いを1つの表で：何を確かめるか・どこに書くか・壊れるとどうなるか</a></li><li><a href="#s12">迷惑メールの対策方法：受け取る会社と、送る会社でやることが違う</a></li></ol></details>
 
 
 <p>「自社の名前で偽のメールが送られていないか」「Gmail に送ったメールが迷惑メールに入る」。どちらも、メールの送信元を証明する3つの設定（SPF・DKIM・DMARC）が入っていないか、途中で止まっていることが原因の1つです。この記事では、その設定を外に頼める先を、公式サイトの事実だけで比べます。</p>
 
 <div class="kadai"><p class="q">こんな困りごとはありませんか？</p><div class="qe">なりすましメール対策で、中小企業が止まるところ</div><div class="g"><div class="c"><div class="t">自社のメールが届かない</div><div class="e">DELIVERY</div><ul><li>Gmail に送ったメールが迷惑メールに入る</li><li>取引先から「メールが来ていない」と言われる</li></ul></div><div class="c"><div class="t">偽メールが出ていても分からない</div><div class="e">SPOOFING</div><ul><li>自社の名前を名乗るメールを誰が送っているか見えない</li><li>DMARC が none のまま止まっている</li></ul></div><div class="c"><div class="t">DNSを誰が触れるか分からない</div><div class="e">DNS</div><ul><li>ドメインの管理画面に入れる人がいない</li><li>設定を変えると何が止まるか分からない</li></ul></div></div></div>
+
+<div id="toha"></div>
+<h2 id="t0" data-en="MEANING" class="blue">DMARCの意味</h2>
+<p>DMARCは Domain-based Message Authentication, Reporting and Conformance の略で、決まりは RFC 7489 に書かれています。メールの差出人の欄は、メールソフトの設定で誰でも好きな名前とアドレスに書き換えられます。DMARCは、受け取ったメールサーバーが「このメールは本当にそのドメインの会社が送ったのか」を判定し、不合格だったときの扱いを、ドメインの持ち主があらかじめ指定しておく仕組みです。判定の結果は、集計レポートとして持ち主に届きます。</p>
+
+<h2 id="t2" data-en="POLICY" class="blue">DMARCの3つのポリシーと記録の例</h2>
+<ul>
+<li>none：不合格のメールもそのまま届け、日ごとのレポートに記録する。</li>
+<li>quarantine：不合格のメールを受信者の迷惑メールフォルダに入れる。</li>
+<li>reject：不合格のメールを受け取らない。</li>
+</ul>
+<p>記録の例は <code>v=DMARC1; p=none; rua=mailto:dmarc-report@example.co.jp</code> のような1行です。p がポリシー、rua がレポートの送り先です。Googleは、最初は p=none で始め、レポートで自社の名前で送っているメールが全部合格しているのを確かめてから、quarantine、reject と上げるよう勧めています。会計ソフトの請求書メールやメール配信サービスが漏れていると、reject にした時点でそのメールも届かなくなります。</p>
 
 <h2 id="s1" data-en="COMPARISON">設定を頼める先の比較表（公式サイトで確認できる事実のみ）</h2>
 <p class="note" style="margin-top:0;">2026年11月24日時点で確認して作成。料金は各社の表記のままです（税込・税別が混ざっています）。「記載なし」は公式ページに見当たらなかったという意味です。</p>
@@ -751,8 +785,14 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <p>ほかの診断・代行の会社は<a href="./hikaku.html" style="color:#111111;text-decoration:underline;">セキュリティを任せられる会社の比較</a>に、料金は<a href="./ryokin.html" style="color:#111111;text-decoration:underline;">脆弱性診断の料金の比較</a>にまとめました。</p>
 
 
-<p class="rel">関連：<a href="./dmarctoha.html" style="color:#111111;text-decoration:underline;">DMARCとは（仕組みとポリシー）</a>／<a href="./keikoku.html" style="color:#111111;text-decoration:underline;">「なりすましメールの可能性があります」と出る理由</a></p>
+<p class="rel">関連：<a href="./dmarc.html#toha" style="color:#111111;text-decoration:underline;">DMARCとは（仕組みとポリシー）</a>／<a href="./keikoku.html" style="color:#111111;text-decoration:underline;">「なりすましメールの可能性があります」と出る理由</a></p>
 <h2>よくある質問</h2>
+<h3>DMARCとは何ですか？</h3>
+<p>自社のドメインを名乗る偽のメールを、受け取った相手のメールサーバーで見分けて、不合格のときにどう扱うかを送る会社が指定する仕組みです。決まりはRFC 7489に書かれています。DNSに「_dmarc.ドメイン」で「v=DMARC1」から始まる記録を置いて使います。</p>
+<h3>DMARCのnone・quarantine・rejectの違いは何ですか？</h3>
+<p>none は不合格のメールもそのまま届けて記録だけします。quarantine は迷惑メールフォルダに入れ、reject は受け取りません。Googleは none で始め、レポートで正規のメールが全部合格しているのを確かめてから上げるよう勧めています。</p>
+<h3>DMARCは中小企業も入れるべきですか？</h3>
+<p>Googleは1日5,000件以上を送る送信者にDMARCを求めていて、それより少ない会社に義務はありません。ただ、DMARCが無いドメインは、取引先を狙った偽のメールの差出人に使われても、受け取った側で見分けにくくなります。当社の調査では中小企業・地域の法人の45.7%が入れていました。</p>
 <h3>SPF・DKIM・DMARCの設定を代行してくれる会社はどこですか？</h3>
 <p>公式サイトでDNSへの書き込みまで代行すると書いているのは、IBAコーポレーション（三蔵堂ITエンジニアリング、29,800円〜・税込）、A.T.WORKS（DMARC 1ドメイン5,500円・税込）、オートビズ（配信サービス利用者向け、9,900円・税込）、NTTドコモビジネス（同社レンタルサーバー利用者向け）などです。フィードテイラー、ライトアップ、GMOグローバルサイン・ホールディングスは伴走支援や運用代行の形です。株式会社AIdollargameのホワイトハックは、サイト・VPN機器の診断と合わせて、メールの設定も当社が直すセキュリティ担当の代行です。</p>
 <h3>DMARCの設定を代行してもらう料金はいくらですか？</h3>

@@ -59,7 +59,7 @@
  "headline": "WAFの費用と料金の決まり方、クラウド型を比較するときの物差し",
  "description": "WAFの費用を公式の掲載額で比較。AWS WAFはウェブACL月5ドル＋ルール月1ドル、国内のクラウド型は攻撃遮断くん月10,000円から、Scutum月32,780円。エックスサーバーは全プラン無料。料金の決まり方、サイト1つの年額、比較の6つの物差しも。",
  "datePublished": "2026-12-03",
- "dateModified": "2026-12-03",
+ "dateModified": "2026-12-23",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -147,6 +147,14 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "ウェブACL 1つ月5.00ドル、ルール1つ月1.00ドル、マネージドルールグループ1つ月1.00ドル、リクエスト100万件あたり0.60ドルです。AWSの公式の計算例では、ルール19件・月1,000万リクエストで月30.00ドルです。ボット対策などは別料金です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "さくらインターネットのWAFの費用はいくらですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "レンタルサーバ、VPS、クラウド、専用サーバ PHY では、SiteGuard を追加の料金なしで使えます（専用サーバ PHY の料金表は初期0円・月0円）。さくらのクラウドの有料のWAFは、攻撃遮断くんが1サイト月11,000円（500kbps）から110,000円（10Mbps）、AIWAF-VE が2coreで月77,000円、4coreで月154,000円です（税込・2026年12月23日に公式ページで確認）。"
    }
   },
   {
@@ -356,7 +364,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 </div>
 
 <div class="answer"><b>結論</b>WAFの費用は、レンタルサーバーに付いているものなら無料（エックスサーバーは全プラン）、AWS WAFなどクラウドの基盤のWAFはルールとリクエストの数による従量課金（公式の計算例で月30ドル）、国内のクラウド型は月1万円〜3万円台に初期費用が10万円前後です（各社の公式の掲載額、税抜）。差の多くは、誤検知を直す人の手間を料金に含めるかどうかの違いです。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
-<details class="toc"><summary>この記事の目次（11）</summary><ol><li><a href="#s1">WAFの料金の決まり方：形によって、何に払うかが違う</a></li><li><a href="#s2">WAFの料金：公式サイトに載っている金額の一覧</a></li><li><a href="#s3">クラウド型WAFの料金：従量課金と、月額の定額の2つの型</a></li><li><a href="#s4">サイトの形ごとに、どのWAFにいくら払うか</a></li><li><a href="#s5">サイト1つを守ると、年にいくらかかるか</a></li><li><a href="#s6">DDoS対策とボット対策は、WAFの料金と別に数える</a></li><li><a href="#s7">ソフトウェア型・アプライアンス型の費用：機器とライセンスと、見る人</a></li><li><a href="#s8">WAFのサービスを比較するときの6つの物差し</a></li><li><a href="#s9">WAFにお金を払う前に確かめる3つ</a></li><li><a href="#s10">WAFの見積もりで確かめる7つ</a></li><li><a href="#s11">WAFの費用と補助金、セキュリティ全体の費用</a></li></ol></details>
+<details class="toc"><summary>この記事の目次（12）</summary><ol><li><a href="#s1">WAFの料金の決まり方：形によって、何に払うかが違う</a></li><li><a href="#s2">WAFの料金：公式サイトに載っている金額の一覧</a></li><li><a href="#sakura">さくらインターネットのWAFの費用</a></li><li><a href="#s3">クラウド型WAFの料金：従量課金と、月額の定額の2つの型</a></li><li><a href="#s4">サイトの形ごとに、どのWAFにいくら払うか</a></li><li><a href="#s5">サイト1つを守ると、年にいくらかかるか</a></li><li><a href="#s6">DDoS対策とボット対策は、WAFの料金と別に数える</a></li><li><a href="#s7">ソフトウェア型・アプライアンス型の費用：機器とライセンスと、見る人</a></li><li><a href="#s8">WAFのサービスを比較するときの6つの物差し</a></li><li><a href="#s9">WAFにお金を払う前に確かめる3つ</a></li><li><a href="#s10">WAFの見積もりで確かめる7つ</a></li><li><a href="#s11">WAFの費用と補助金、セキュリティ全体の費用</a></li></ol></details>
 
 <h2 id="s1" data-en="HOW PRICE IS SET" class="blue">WAFの料金の決まり方：形によって、何に払うかが違う</h2>
 <p>WAF（ホームページやフォームあての通信の中身を調べ、サイトの脆弱性を狙う通信を止める仕組み）の料金は、どの形で入れるかで、払う物と数え方が変わります。WAFとは何か、何を防げて何を防げないか、誤検知の直し方は<a href="./waf.html" style="color:#111111;text-decoration:underline;">WAFのページ</a>に書いています。ここでは、費用と、サービスの比べ方だけを扱います。</p>
@@ -385,6 +393,23 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td class="n">アプライアンス型（各社）</td><td>各メーカー</td><td>見積もり</td><td>社内やデータセンターに機器を置く会社</td><td>2026年12月3日</td></tr>
 </tbody></table></div>
 <p>SiteGuard Cloud Edition など、比較サイトに金額が載っていても当社が公式サイトで確かめられなかったサービスは、表に入れていません（未確認）。さくらインターネットは、WAFは通常、数万〜数十万円程度の費用がかかるものだと、2020年のお知らせに書いています。</p>
+
+<h2 id="sakura" data-en="SAKURA INTERNET" class="blue">さくらインターネットのWAFの費用：無料のSiteGuardと、有料の攻撃遮断くん・AIWAF-VE</h2>
+<p>さくらインターネットのWAFは、使うサービスで費用が分かれます。レンタルサーバ、VPS、クラウド、専用サーバ PHY では SiteGuard を追加の料金なしで使えます。さくらのクラウドには、月額の有料のWAFが2つあります（攻撃遮断くんは月11,000円から、AIWAF-VE は月77,000円から・税込）。2026年12月23日に、さくらインターネットの各ページで確かめた金額です。</p>
+<div class="tblwrap">
+<table class="cmp">
+<thead><tr><th>WAF</th><th>使えるサービス</th><th>費用（税込）</th><th>条件</th></tr></thead>
+<tbody>
+<tr><td class="n">SiteGuard（レンタルサーバ）</td><td>さくらのレンタルサーバ（ライト、スタンダード、ビジネス、ビジネスプロ）、マネージドサーバ</td><td>機能の一覧に載っていて、有料オプションの表示はない</td><td>コントロールパネルで有効にする。WAFを使うと mod_deflate は使えない</td></tr>
+<tr><td class="n">SiteGuard Server Edition</td><td>さくらのVPS、さくらのクラウド、さくらの専用サーバ PHY</td><td>0円（専用サーバ PHY の料金表は初期0円・月0円）。サーバーの料金は別</td><td>自分でインストールして設定する。設定の代行はない。プロキシライセンスとマネージドライセンスは有料</td></tr>
+<tr><td class="n">攻撃遮断くん（DNS切り替え型・Webセキュリティタイプ）</td><td>さくらのクラウド</td><td>1サイト 月11,000円（500kbps）、33,000円（2Mbps）、55,000円（5Mbps）、110,000円（10Mbps）</td><td>DDoSセキュリティタイプは月16,500円〜132,000円。月次レポートは月22,000円</td></tr>
+<tr><td class="n">攻撃遮断くん（エージェント連動型・サーバセキュリティタイプ）</td><td>さくらのクラウド</td><td>ベーシック 月44,000円、ベーシック（4IP以上）月11,000円</td><td>サーバー台数無制限の使い放題は12か月の契約で、期間中は解約できない</td></tr>
+<tr><td class="n">AIWAF-VE for さくらのクラウド</td><td>さくらのクラウド</td><td>2core 月77,000円（日3,850円・時間385円）、4core 月154,000円（日7,700円・時間770円）</td><td>サーバーとディスクの料金が別にかかる</td></tr>
+</tbody>
+</table>
+</div>
+<p>無料の SiteGuard Server Edition は、入れる作業と、止めてはいけない通信を止めていないかの確認を自社で行います。VPS では、ライセンス認証をしないと見分け方（シグネチャ）が更新されないと、さくらインターネットのマニュアルに書かれています。攻撃遮断くんと AIWAF-VE は、その運用を月額で外に出す形です。</p>
+<p style="font-size:14px;">出典: さくらインターネット <a href="https://rs.sakura.ad.jp/function/waf/" style="color:#111111;text-decoration:underline;" target="_blank" rel="noopener">レンタルサーバのWAF</a>、<a href="https://cloud.sakura.ad.jp/products/siteguard-server-edition/" style="color:#111111;text-decoration:underline;" target="_blank" rel="noopener">SiteGuard Server Edition</a>、<a href="https://server.sakura.ad.jp/specification/appliance/waf/" style="color:#111111;text-decoration:underline;" target="_blank" rel="noopener">専用サーバ PHY のWAF</a>、<a href="https://cloud.sakura.ad.jp/products/shadan-kun/" style="color:#111111;text-decoration:underline;" target="_blank" rel="noopener">攻撃遮断くん</a>、<a href="https://cloud.sakura.ad.jp/products/aiwaf-ve/" style="color:#111111;text-decoration:underline;" target="_blank" rel="noopener">AIWAF-VE</a></p>
 
 <h2 id="s3" data-en="CLOUD WAF PRICING" class="blue">クラウド型WAFの料金：従量課金と、月額の定額の2つの型</h2>
 <h3>従量課金（AWS WAF、Google Cloud Armor、Azure WAF）</h3>
@@ -502,7 +527,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <label class="cs"><input type="checkbox" required><span><a href="../privacy.html" target="_blank" rel="noopener">個人情報のお取り扱い</a>（米国 Formspree 社のサーバーへの保存を含みます）に同意する</span></label>
 <div><button type="submit">無料診断を申し込む →</button></div>
 </form>
-  <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./shindanservice.html" style="color:#111111;text-decoration:underline;">脆弱性診断の依頼</a>、<a href="./vpnservice.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
+  <p class="wh-more" style="margin-top:14px;font-size:15px;">頼む先を探している場合は、<a href="./daikoservice.html" style="color:#111111;text-decoration:underline;">セキュリティ対策の依頼・代行</a>、<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック（脆弱性診断と修正の依頼）</a>、<a href="./vpn.html" style="color:#111111;text-decoration:underline;">VPN機器の診断</a>の中身と料金を見てください。</p>
 </div>
 
 <h2 data-en="ABOUT US">当社について、正直に書きます</h2>
@@ -521,6 +546,8 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <details class="more-q"><summary>ほかの質問を見る（6件）</summary>
 <h3>AWS WAFの料金はいくらですか？</h3>
 <p>ウェブACL 1つ月5.00ドル、ルール1つ月1.00ドル、マネージドルールグループ1つ月1.00ドル、リクエスト100万件あたり0.60ドルです。AWSの公式の計算例では、ルール19件・月1,000万リクエストで月30.00ドルです。ボット対策などは別料金です。</p>
+<h3>さくらインターネットのWAFの費用はいくらですか？</h3>
+<p>レンタルサーバ、VPS、クラウド、専用サーバ PHY では、SiteGuard を追加の料金なしで使えます（専用サーバ PHY の料金表は初期0円・月0円）。さくらのクラウドの有料のWAFは、攻撃遮断くんが1サイト月11,000円（500kbps）から110,000円（10Mbps）、AIWAF-VE が2coreで月77,000円、4coreで月154,000円です（税込・2026年12月23日に公式ページで確認）。</p>
 <h3>無料で使えるWAFはありますか？</h3>
 <p>エックスサーバーは、エックスサーバーとエックスサーバービジネスの全プランでWAF設定を無料の標準機能にしています。さくらインターネットは、VPS、クラウド、専用サーバでSiteGuard Server Editionを無料で提供しています。CloudflareはFreeプランでも Free Managed Ruleset を使えます。</p>
 <h3>中小企業にWAFは必要ですか？</h3>

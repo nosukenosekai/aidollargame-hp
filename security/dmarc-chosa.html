@@ -225,6 +225,8 @@ blockquote p { color:#000 !important; }
 footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
 footer a { color:#000 !important; }
 .fc { color:#000 !important; }
+.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}
+.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -332,6 +334,8 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="disclosure">
   この調査をしたのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。調べたのは公開されているDNSの記録だけで、各社のサーバーには接続していません。個々の会社名は公表しません。
 </div>
+
+<div class="answer"><b>結論</b>中小企業・地域の法人の1,571ドメインのうち、DMARCを入れているのは45.7%、なりすましメールを止める設定（隔離・受信拒否）まで進んでいるのは6.8%でした（株式会社AIdollargame、2026年11月24日調査）。残りの93.2%は、自社の名前を名乗る偽メールを、受け取った側が止められない状態です。日経225企業では、導入が94.7%、隔離・受信拒否が69.8%です（TwoFive、2026年5月）。</div>
 
 <p>自社の名前で送られた偽のメールを、受け取った側が受信拒否できるようにする設定が DMARC です。日経225企業では94.7%が DMARC を入れ、69.8%が受信拒否などの強いポリシーまで進んでいます（TwoFive、2026年5月時点）。では、中小企業や地域の法人はどうか。当社が2026年11月24日に、1,571のドメインを数えました。</p>
 

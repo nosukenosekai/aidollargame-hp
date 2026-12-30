@@ -59,7 +59,7 @@
  "headline": "退職者のアカウント削除と、情報の持ち出しを防ぐ手順",
  "description": "2025年に検挙されたID・パスワードを使う不正アクセス399件のうち61件は元従業員や知人などによる犯行（警察庁ほか）。IPAのガイドラインは退職者のIDを「ただちに削除」と定める。Microsoft 365とGoogle Workspaceで退職者のアカウントを止める公式手順と、退職日に確かめる7項目。",
  "datePublished": "2026-11-25",
- "dateModified": "2026-12-07",
+ "dateModified": "2026-12-30",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -293,6 +293,8 @@ blockquote p { color:#000 !important; }
 footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
 footer a { color:#000 !important; }
 .fc { color:#000 !important; }
+.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}
+.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -362,7 +364,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="hero">
   <div class="en">OFFBOARDING</div>
   <h1>退職者の<wbr>アカウント削除と、<wbr>情報の<wbr>持ち出しを<wbr>防ぐ手順</h1>
-  <div class="meta"><span>2026 / 12 / 07 更新</span><span>AIdollargame 編集部</span><span>読了 約5分</span></div>
+  <div class="meta"><span>2026 / 12 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約5分</span></div>
 </div>
 <article class="body">
 
@@ -373,6 +375,8 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="disclosure">
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
+
+<div class="answer"><b>結論</b>退職者のアカウントは、退職日のうちに止めます。IPAのガイドラインは、不要になったIDを「ただちに削除しなければならない」としています。Microsoft 365は、サインインのブロックの反映に最大24時間かかるため、パスワードのリセットを先に行います。Google Workspaceは、管理コンソールでユーザーを停止します。その後にデータを引き継ぎ、VPN、会計ソフト、サイトの管理画面、共用のパスワードも確かめます。</div>
 
 <p>警察庁・総務省・経済産業省が2026年3月12日に公表した資料によると、2025年に検挙された、ID と<a href="./password.html" style="color:#111111;text-decoration:underline;">パスワード</a>を使う型の<a href="./fuseiaccess.html" style="color:#111111;text-decoration:underline;">不正アクセス</a>399件のうち61件は「識別符号を知り得る立場にあった元従業員や知人等による犯行」でした（2024年は107件）。辞めた人の ID が生きたままだと、その人は辞めた翌日も社内のシステムに入れます。この記事では、退職者のアカウントを止める手順を、Microsoft 365 と Google Workspace の公式ヘルプからまとめます。</p>
 

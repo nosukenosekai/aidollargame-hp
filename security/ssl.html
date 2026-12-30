@@ -59,7 +59,7 @@
  "headline": "SSL証明書の有効期限：短縮の日程と、期限切れを防ぐためにやること",
  "description": "CA/Browser ForumのBallot SC-081で、SSL/TLSサーバー証明書の最大有効期間は2026年3月15日から200日、2027年に100日、2029年に47日へ短くなる。国内の認証局（GMOグローバルサイン・DigiCert・JPRS）の対応、期限切れで実際に起きた事例、自動更新・期限監視のサービスと料金、中小企業が今やることを公式の事実だけでまとめた。",
  "datePublished": "2026-11-24",
- "dateModified": "2026-12-05",
+ "dateModified": "2026-12-30",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -369,6 +369,9 @@ blockquote p { color:#000 !important; }
 footer { background:#fafbfc !important; border-top:1px solid #e5e7eb !important; color:#000 !important; }
 footer a { color:#000 !important; }
 .fc { color:#000 !important; }
+.answer{border-left:4px solid var(--wh-red,#EE3524);background:#fff6f4;padding:16px 20px;margin:20px 0 28px;border-radius:6px;line-height:1.9}
+.answer b{display:block;font-size:14px;letter-spacing:.08em;color:#EE3524;margin-bottom:6px}
+article p,article li{overflow-wrap:anywhere}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -438,7 +441,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="hero">
   <div class="en">CERTIFICATE GUIDE</div>
   <h1>SSL証明書の<wbr>有効期限が<wbr>短くなる：<wbr>期限切れを<wbr>防ぐためにやること</h1>
-  <div class="meta"><span>2026 / 12 / 05 更新</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+  <div class="meta"><span>2026 / 12 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
 </div>
 <article class="body">
 
@@ -449,6 +452,8 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="disclosure">
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
+
+<div class="answer"><b>結論</b>SSL証明書の有効期間は、2026年3月15日の発行分から最大200日になり、2027年3月15日から100日、2029年3月15日から47日に縮みます。年1回の手作業の更新では間に合わなくなるので、サイトとサブドメインの証明書を一覧にし、自動更新（ACME）に切り替え、期限の通知が自社にも届くようにします。</div>
 
 <p>SSL/TLSのサーバー証明書の有効期間は、2026年3月15日から段階的に短くなっています。ブラウザと認証局が決める業界ルール（CA/Browser Forum の Ballot SC-081）によるもので、2029年3月15日以降は最長47日になります。期限が切れると、ブラウザは「安全ではありません」と表示し、お客様はサイトに入れなくなります。</p>
 

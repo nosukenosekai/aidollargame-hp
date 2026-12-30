@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>商談の最中は、AIに文章を作らせない。答えを45件、先に書いておいた | AIdollargame</title>
-<meta name="description" content="商談の最中に使う道具を、自分用に1つ作りました。相手の声をその場で文字にして、質問が出た瞬間に答えを画面に大きく出すだけのものです。">
+<meta name="description" content="商談中に相手の質問を聞き取り、答えを画面に出す道具を自分用に作りました。AIにその場で文章を作らせるのはやめ、先に書いた45件の答えから一番近い1つを出す形にしています。そう決めた理由と、答えより先に書いた「言わないこと」、今日やれることを書きました。">
 <meta name="author" content="AIdollargame 編集部">
 <meta name="theme-color" content="#0a1238">
 <link rel="canonical" href="https://aidollargame.com/articles/shodan-ai-kaitou-45-2026.html">
@@ -43,7 +43,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社AIdollargame">
 <meta property="og:title" content="商談の最中は、AIに文章を作らせない">
-<meta property="og:description" content="商談の最中に使う道具を、自分用に1つ作りました。相手の声をその場で文字にして、質問が出た瞬間に答えを画面に大きく出すだけのものです。">
+<meta property="og:description" content="商談中に相手の質問を聞き取り、答えを画面に出す道具を自分用に作りました。AIにその場で文章を作らせるのはやめ、先に書いた45件の答えから一番近い1つを出す形にしています。そう決めた理由と、答えより先に書いた「言わないこと」、今日やれることを書きました。">
 <meta property="og:url" content="https://aidollargame.com/articles/shodan-ai-kaitou-45-2026.html">
 <meta property="og:image" content="https://aidollargame.com/articles/shodan-ai-kaitou-45-2026-hero.jpg">
 <meta property="og:locale" content="ja_JP">
@@ -52,7 +52,7 @@
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="商談の最中は、AIに文章を作らせない">
-<meta name="twitter:description" content="商談の最中に使う道具を、自分用に1つ作りました。相手の声をその場で文字にして、質問が出た瞬間に答えを画面に大きく出すだけのものです。">
+<meta name="twitter:description" content="商談中に相手の質問を聞き取り、答えを画面に出す道具を自分用に作りました。AIにその場で文章を作らせるのはやめ、先に書いた45件の答えから一番近い1つを出す形にしています。そう決めた理由と、答えより先に書いた「言わないこと」、今日やれることを書きました。">
 <meta name="twitter:image" content="https://aidollargame.com/articles/shodan-ai-kaitou-45-2026-hero.jpg">
 
 <script type="application/ld+json">
@@ -60,7 +60,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "商談の最中は、AIに文章を作らせない",
-  "description": "商談の最中に使う道具を、自分用に1つ作りました。相手の声をその場で文字にして、質問が出た瞬間に答えを画面に大きく出すだけのものです。",
+  "description": "商談中に相手の質問を聞き取り、答えを画面に出す道具を自分用に作りました。AIにその場で文章を作らせるのはやめ、先に書いた45件の答えから一番近い1つを出す形にしています。そう決めた理由と、答えより先に書いた「言わないこと」、今日やれることを書きました。",
   "datePublished": "2026-10-16",
   "author": {
     "@type": "Organization",
@@ -219,7 +219,7 @@ h1{font-weight:700 !important;line-height:1.5 !important;letter-spacing:0.04em !
 <p>作りながら一番迷ったのが、その答えをAIに書かせるかどうかでした。同じところで迷っている方がいると思うので、どちらに決めたかを書きます。</p>
 <h2>迷っていたこと</h2>
 <p>手元のAIは、材料さえ渡せば、それらしい答えを数秒で書きます。</p>
-<p>商談で聞かれることは毎回少しずつ違うので、答えを何十件用意しても、必ず外れる質問は来ます。それならその場で作らせたほうが脆弱性がない。最初はそう考えていました。</p>
+<p>商談で聞かれることは毎回少しずつ違うので、答えを何十件用意しても、必ず外れる質問は来ます。それならその場で作らせたほうが答えの抜けがない。最初はそう考えていました。</p>
 <p>決めたのは逆でした。商談の最中に出る画面からは、AIの文章生成を外しました。出るのは、私が先に書いた45件の答えだけです。相手の言葉に近いものを探して、一番近い1つを大きく出す。それだけの仕組みにしました。</p>
 <p>理由は1つで、その場では検品ができないからです。</p>
 <p>普段AIに文章を書かせるときは、出てきたものを読んで、数字を確かめて、言い過ぎを削ってから使います。ところが商談の最中は、相手が目の前で返事を待っています。画面に出た文を疑う時間がありません。読んだら、そのまま口に出ます。</p>

@@ -59,7 +59,7 @@
  "headline": "XDR・MDRとは？EDRとの違いと、中小企業はどれを入れるか",
  "description": "XDR・MDR・NDR・SIEM・SOARの定義を、Microsoft・トレンドマイクロ・クラウドストライクの公式の説明で1枚の表に。XDRの4つの段階、ネイティブとオープンの違い、SOARのプレイブック、中小企業が入れるものを4つの問い（お助け隊の端末監視は1台月500〜2,000円）で決める方法まで。",
  "datePublished": "2026-11-30",
- "dateModified": "2026-12-03",
+ "dateModified": "2026-12-30",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -125,6 +125,7 @@
     "text": "XDR（Extended Detection and Response）は、パソコン、メール、アカウント、クラウド、ネットワークの記録を1か所で突き合わせ、攻撃を見つけて、調べて、止めるための道具です（Microsoftの説明）。EDRが見るのはパソコンの中だけですが、XDRは感染を運んだメールや、そのとき使われたアカウントのログインまで1つの出来事として並べます。"
    }
   },
+  {"@type": "Question", "name": "中小企業はEDR・XDR・MDRのどれを入れるべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "情シスがいない会社は、EDRとMDRの組み合わせです。EDRだけを入れると、夜や休日の警告を社内の誰かが読み、パソコンを切り離す判断をすることになります。その人がいる会社はEDRだけで始められます。XDRは、メールやクラウドの記録まで突き合わせる担当者がいる会社が検討します。どれも侵入された後に見つける仕組みなので、VPN機器の更新と、アカウントの多要素認証は別に行います。"}},
   {
    "@type": "Question",
    "name": "EDR・XDR・MDRの違いは何ですか？",
@@ -495,7 +496,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="hero">
   <div class="en">XDR MDR SOAR</div>
   <h1>XDR・<wbr>MDRとは<wbr>？EDRとの<wbr>違いと、<wbr>中小企業はどれを<wbr>入れるか</h1>
-  <div class="meta"><span>2026 / 12 / 03 更新</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
+  <div class="meta"><span>2026 / 12 / 30 更新</span><span>AIdollargame 編集部</span><span>読了 約9分</span></div>
 </div>
 <article class="body">
 
@@ -507,7 +508,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
   この記事の立場を先に書きます。書いているのは、社内にセキュリティ担当がいない会社に代わってサイト・メール・VPN機器の脆弱性を見つけて修正する「ホワイトハック」を提供している株式会社AIdollargameです。比較表には当社も入れています。各社の説明は公式サイト・公式発表に書いてある事実だけに限り、順位や評価は付けていません。
 </div>
 
-<div class="answer"><b>結論</b>XDRは、パソコンに加えてメール、アカウント、クラウド、ネットワークの記録を突き合わせ、攻撃を見つけて止めるところまでつなげる道具です（Microsoft・トレンドマイクロ）。MDRはEDRやXDRの見張りと対応を外の専門チームに任せるサービス、SOARは見つけた後の対応の手順を自動で進める道具です。社員が数十人までの会社が契約を考えるのは主にEDRとMDRで、XDR・SIEM・SOARは社内に監視の担当者がいる会社か、監視サービスの会社が中で使う道具です。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
+<div class="answer"><b>結論</b>情シスがいない中小企業が入れるのは、EDRとMDRの組み合わせです。EDRはパソコンの中の怪しい動きを見つける道具、XDRはそれにメール・アカウント・クラウド・ネットワークの記録を足して突き合わせる道具で、どちらも警告を見る人が要ります。MDRは、その見張りと、パソコンをネットワークから切り離す対応を、外の専門チームに任せるサービスです。監視まで付いたお助け隊サービスの端末監視型は1台月500円〜2,000円（税抜き）で、30台なら月15,000円〜60,000円です。XDRは、社内に監視の担当者がいる会社が検討します。</div><p class="rel-link" style="font-weight:700;"><a href="#soudan-form" style="color:#c81e1e;text-decoration:underline;">自社の場合はどうか、この記事を書いた会社に無料で聞く（2営業日以内に返信）</a></p>
 <details class="toc"><summary>この記事の目次（11）</summary><ol><li><a href="#s1">EDR・XDR・MDR・NDR・SIEM・SOARの違い：「何を見るか」と「誰が動かすか」で分ける</a></li><li><a href="#s2">XDRとは：分かりやすく言うと、別々の守りの記録を1つの画面でつなげる道具</a></li><li><a href="#s3">MDRとは：EDR（やXDR）の見張りと対応を、外の専門チームに任せるサービス</a></li><li><a href="#s4">NDRとSIEMを短く：どちらも「読む人」がいて初めて動く</a></li><li><a href="#s5">SOARとは：見つけた後の対応の手順を、決めたとおりに自動で進める道具</a></li><li><a href="#s6">中小企業はどれを入れるか：4つの問いで決める</a></li><li><a href="#s7">EDR・MDRを入れる前に、社内で決めておく4つ</a></li><li><a href="#s8">XDR・MDRの見積もりで確かめる5つ</a></li><li><a href="#s9">EDRとは何の略で、何ができるか：記録、切り離し、ハンティング</a></li><li><a href="#s10">EDRとEPP・振る舞い検知・NDR・ITDRの違い</a></li><li><a href="#s11">EDRで検知できないもの：EDRキラー、入っていない機器、除外の設定</a></li></ol></details>
 
 <p class="rel-link">EDRの仕組みと、ウイルス対策ソフト・XDR・MDRとの違いは、<a href="./edr.html" style="color:#111111;text-decoration:underline;">EDRとは</a>にまとめています。</p>
@@ -584,6 +585,12 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 <h2 id="s6" data-en="WHICH ONE" class="amber">中小企業はどれを入れるか：4つの問いで決める</h2>
 <p>6つの言葉のうち、社員が数十人までの会社が自分で契約を考えるのは、主にEDRとMDR（またはその組み合わせのサービス）です。XDR・SIEM・SOAR・NDRは、社内にSOCの担当者がいる会社か、監視サービスの会社が中で使う道具です。次の4つの問いに順に答えると、入れるものが決まります。</p>
+<div class="tblwrap"><table class="cmp"><thead><tr><th>候補</th><th>見る範囲</th><th>警告を見る人</th><th>公式の料金の例</th><th>向いている会社</th></tr></thead><tbody>
+<tr><td class="n">EDR＋MDR</td><td>パソコン・サーバー</td><td>外の専門チーム</td><td>お助け隊サービスの端末監視型 1台月500円〜2,000円（税抜き）</td><td>情シスがいない、または兼任1人で、夜と休日に警告を見られない会社</td></tr>
+<tr><td class="n">EDRだけ</td><td>パソコン・サーバー</td><td>自社</td><td>Microsoft Defender for Business 1ユーザー月449円相当（税別・年払い）</td><td>警告を読み、切り離しを判断できる人が社内にいる会社</td></tr>
+<tr><td class="n">XDR</td><td>パソコンに加えて、メール、アカウント、クラウド、ネットワーク</td><td>自社、またはXDRに対応したMDR</td><td>見積もり（当社は、公式の金額を確かめていません）</td><td>情報システム部門があり、守りの製品を5種類以上使っている会社</td></tr>
+</tbody></table></div>
+<p>料金は、お助け隊サービスがIPAの価格一覧（2026年10〜11月時点）、Microsoftが公式サイト（2026年12月3日確認）の金額です。製品ごとの金額は<a href="./edrhiyo.html" style="color:#111111;text-decoration:underline;">EDRの価格相場</a>に並べています。</p>
 <h3>問い1：ウイルス対策ソフトは全台に入っているか</h3>
 <p>IPAの2024年度の調査では、中小企業の80.0%がウイルス対策ソフト・サービスを入れています。まだ入っていないパソコンがあれば、EDRより先にそこを埋めます。Windowsに付いている Microsoft Defender ウイルス対策が動いているかを確かめるだけで済む場合もあります。</p>
 <h3>問い2：警告を、夜と休日に誰が見て、誰がパソコンを切り離すか</h3>
@@ -695,6 +702,8 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h2>よくある質問</h2>
 <h3>XDRとは何ですか？分かりやすく教えてください。</h3>
 <p>XDR（Extended Detection and Response）は、パソコン、メール、アカウント、クラウド、ネットワークの記録を1か所で突き合わせ、攻撃を見つけて、調べて、止めるための道具です（Microsoftの説明）。EDRが見るのはパソコンの中だけですが、XDRは感染を運んだメールや、そのとき使われたアカウントのログインまで1つの出来事として並べます。</p>
+<h3>中小企業はEDR・XDR・MDRのどれを入れるべきですか？</h3>
+<p>情シスがいない会社は、EDRとMDRの組み合わせです。EDRだけを入れると、夜や休日の警告を社内の誰かが読み、パソコンを切り離す判断をすることになります。その人がいる会社はEDRだけで始められます。XDRは、メールやクラウドの記録まで突き合わせる担当者がいる会社が検討します。どれも侵入された後に見つける仕組みなので、VPN機器の更新と、アカウントの多要素認証は別に行います。</p>
 <h3>EDR・XDR・MDRの違いは何ですか？</h3>
 <p>EDRはパソコンの中の動きを見る道具、XDRはそれにメール・アカウント・クラウド・ネットワークの記録を足して突き合わせる道具、MDRはEDR（やXDR）の見張りと対応を外の専門チームが行うサービスです。EDRとXDRは警告を見る人が要り、MDRはその人を外から借りる形です。</p>
 <h3>MDRとは何ですか？</h3>

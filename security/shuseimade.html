@@ -59,7 +59,7 @@
  "headline": "脆弱性の修正代行：診断から修正まで月額で頼めるサービス7件の公式料金と「誰が何を直すか」",
  "description": "外からの脆弱性診断と、見つかった脆弱性を修正する作業まで月額で引き受けるサービスを、各社の公式ページで確かめた料金（月2万円〜15万円）で比較。Nortiq Labs、J-COOL WSM、サイトドック、DEHA SOLUTIONS、セキュプラ、セキュサポ、ホワイトハックの7件を、直すのはコードか・WAFの遮断か・指摘までか、の3つに分けた。2026年12月9日確認。",
  "datePublished": "2026-12-09",
- "dateModified": "2026-12-09",
+ "dateModified": "2026-12-30",
  "author": {
   "@type": "Organization",
   "name": "AIdollargame 編集部",
@@ -136,7 +136,8 @@
         "text": "サイトだけなら、直す作業まで月額に入っているNortiq LabsやJ-COOL WSMが候補です。メールの設定やVPN機器まで外からの入口をまとめて任せたいなら、ホワイトハックのスタンダードが当てはまります。まず当社の無料診断で、外から見える脆弱性がどこにあるかを確かめてから選べます（ドメインを送ると、当社が調べて2営業日以内にメールで返します）。"
       }
     },
-    {
+    {"@type": "Question", "name": "脆弱性診断から修正まで、まとめて1社に頼める会社はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "あります。毎月の診断と修正を月額で頼めるのは、Nortiq Labs（月5.5万円）、J-COOL WSM（月3.3万円〜・税込、別に初期費用66万円）、当社のホワイトハック スタンダード（月15万円〜）です。1回だけ診断して直したい会社は、オーバーエックスのように、外部からの設定診断（1サイト5万円）の後に修正を見積もりで引き受ける会社に頼めます。税の表記が無い金額は税別です。"}},
+  {
       "@type": "Question",
       "name": "脆弱性の修正だけを代行してもらえますか？",
       "acceptedAnswer": {
@@ -306,7 +307,7 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <div class="hero">
   <div class="en">DIAGNOSE AND FIX</div>
   <h1>脆弱性の<wbr>修正代行：<wbr>診断から修正まで<wbr>月額で<wbr>頼めるサービス7件の<wbr>公式料金と<wbr>「誰が<wbr>何を<wbr>直すか」</h1>
-  <div class="meta"><span>2026 / 12 / 09</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
+  <div class="meta"><span>2026 / 12 / 30</span><span>AIdollargame 編集部</span><span>読了 約6分</span></div>
 </div>
 <article class="body">
 
@@ -340,6 +341,15 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <tr><td class="n">入口で遮断する（WAF・仮想パッチ）</td><td>脆弱性は残ったまま、脆弱性を突く通信を手前で止める。プログラムを直すまでのつなぎ</td><td>サイトドック</td></tr>
 <tr><td class="n">指摘・助言まで</td><td>報告書と直し方の説明を受け取り、直す作業は自社か制作会社がする</td><td>セキュプラ（ライト）、セキュサポ、ホワイトハック（ライト）</td></tr>
 </tbody></table></div>
+
+<h2 id="s4" data-en="THREE WAYS" class="blue">情シスがいない会社が、診断から修正までまとめて頼む3つの形</h2>
+<p>社内に直す人がいない会社の頼み方は、直してほしい物がサイトだけか、メールやVPN機器も含むか、社内のパソコンまで含むかで分かれます。料金は2026年12月30日に各社の公式ページで確かめたものです（ホワイトハックは当社の料金）。</p>
+<div class="tblwrap"><table class="cmp" style="min-width:680px;width:100%;"><thead><tr><th>頼み方</th><th>会社の例と料金（税別）</th><th>まとめて頼める物</th><th>向いている会社</th><th>注意点</th></tr></thead><tbody>
+<tr><td class="n" style="white-space:normal;min-width:7em;">月額で診断と修正</td><td>Nortiq Labs 月5.5万円、<a href="./whitehack.html" style="color:#111111;text-decoration:underline;">ホワイトハック</a> スタンダード 月15万円〜（当社）</td><td>毎日の診断、見つかった脆弱性の修正、直った後の確かめ直し</td><td>サイトを更新し続ける会社、取引先に毎月の記録を出したい会社</td><td>Nortiq Labsは最低6か月で、VPN機器は報告まで。ホワイトハックは社員のパソコンの監視を引き受けない</td></tr>
+<tr><td class="n" style="white-space:normal;min-width:7em;">1回診断し、修正は見積もり</td><td>オーバーエックス 外部からの設定診断 5万円（1サイト）、内部診断 10万円〜</td><td>報告書の後、設定の変更、プラグインの更新、プログラムの修正、サーバー移行（WordPressは8万円〜）</td><td>古いPHPやWordPressのまま動いているサイトを、一度直したい会社</td><td>修正の金額は診断の後に決まる。診断の後も続けて見てもらう保守は月8万円〜</td></tr>
+<tr><td class="n" style="white-space:normal;min-width:7em;">情シス代行にITごと頼む</td><td>オーバーエックス IT顧問ライト 月7万円（10時間）、情シス代行スタンダード 月15万円（20時間）</td><td>パソコンとアカウントの管理、社員の問い合わせ、更新とウイルス対策の月1回の確認</td><td>セキュリティより前に、パソコンやアカウントの管理者がいない会社</td><td>初期費用10万円、最低6か月。サイトの脆弱性診断は別の料金の表に載っている</td></tr>
+</tbody></table></div>
+<p>見積もりを頼むときは「見つかった脆弱性を、どこまで月額の中で直しますか。直した後に、外からもう一度確かめますか」と書いて送ると、3つの形のどれに当たるかが返事で分かります。</p>
 
 <h2 id="s2" data-en="CHECK BEFORE" class="amber">契約の前に確かめる5つ</h2>
 <ol>
@@ -390,6 +400,8 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 
 
 <h2>よくある質問</h2>
+<h3>脆弱性診断から修正まで、まとめて1社に頼める会社はありますか？</h3>
+<p>あります。毎月の診断と修正を月額で頼めるのは、Nortiq Labs（月5.5万円）、J-COOL WSM（月3.3万円〜・税込、別に初期費用66万円）、当社のホワイトハック スタンダード（月15万円〜）です。1回だけ診断して直したい会社は、オーバーエックスのように、外部からの設定診断（1サイト5万円）の後に修正を見積もりで引き受ける会社に頼めます。税の表記が無い金額は税別です。</p>
 <h3>脆弱性の修正だけを代行してもらえますか？</h3>
 <p>頼めます。他社の診断で見つかった脆弱性でも、修正の作業だけを外に頼むことはできます。当社では、サーバーの中の修正や移行は、内容を見てお見積りします。毎月続けて直してほしい場合は、ホワイトハックのスタンダード（月15万円〜・税別）です。</p>
 <h3>脆弱性が見つかったら、修正は誰に頼めばいいですか？</h3>
@@ -403,9 +415,11 @@ details.sources{margin:2rem 0;border-top:1px solid #e5e7eb;font-size:0.9rem}
 <h3>情シスがいない会社は、どれを選べばいいですか？</h3>
 <p>サイトだけなら、直す作業まで月額に入っているNortiq LabsやJ-COOL WSMが候補です。メールの設定やVPN機器まで外からの入口をまとめて任せたいなら、ホワイトハックのスタンダードが当てはまります。まず<a href="#soudan-form" data-topic="無料診断" style="color:#111111;text-decoration:underline;">当社の無料診断</a>で、外から見える脆弱性がどこにあるかを確かめてから選べます（ドメインを送ると、当社が調べて2営業日以内にメールで返します）。</p>
 
-<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年12月9日確認）（7件）</summary>
+<details class="sources"><summary>出典（公的機関・各社の公式サイト。2026年12月9日確認、Nortiq Labsとオーバーエックスは12月30日確認）（9件）</summary>
   <ul>
     <li>Nortiq Labs セキュリティ保守 <a href="https://nortiqlab.com/security" target="_blank" rel="noopener">nortiqlab.com/security</a></li>
+    <li>オーバーエックス セキュリティ診断・対策 <a href="https://overx.co.jp/service/security/" target="_blank" rel="noopener">overx.co.jp/service/security/</a></li>
+    <li>オーバーエックス 情シス代行 <a href="https://overx.co.jp/service/it-support/" target="_blank" rel="noopener">overx.co.jp/service/it-support/</a></li>
     <li>J-COOL WSM（株式会社ジェイクール） <a href="https://www.j-cool.co.jp/security/" target="_blank" rel="noopener">www.j-cool.co.jp/security/</a></li>
     <li>サイトドック（日本情報基盤サービス株式会社） <a href="https://sitedock.jp/" target="_blank" rel="noopener">sitedock.jp/</a></li>
     <li>DEHA SOLUTIONS 継続保守・EOL監視 <a href="https://deha.co.jp/security-maintenance/" target="_blank" rel="noopener">deha.co.jp/security-maintenance/</a></li>
